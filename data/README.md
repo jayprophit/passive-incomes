@@ -5,7 +5,7 @@ This folder holds the machine-readable backbone of Passive Incomes.
 | File | Rows | What it is |
 |---|---:|---|
 | [`source/Commercial_Portfolio_All_Entries.csv`](source/Commercial_Portfolio_All_Entries.csv) | 921 | The original attached register, unmodified, exactly as supplied in `Commercial_Portfolio_All_Entries.csv` (UTF-8 with BOM, 35 columns). |
-| [`passive-incomes-catalog.csv`](passive-incomes-catalog.csv) | 742 | The cleaned catalogue: the 742 `Opportunity / component` rows, preserved in source order, plus six build-tracking columns merged from `registry/built-products.csv`. |
+| [`passive-incomes-catalog.csv`](passive-incomes-catalog.csv) | 742 | The cleaned catalogue: the 742 `Opportunity / component` rows, preserved in source order, plus six build-tracking columns merged from `registry/built-products.csv` and a `Product folder` path column. |
 | [`divisions.csv`](divisions.csv) | 14 | Category (division) index: order, name, slug, scope, opportunity count, subjects, wave counts. |
 | [`subjects.csv`](subjects.csv) | 17 | Subject (market segment) index: name, slug, opportunity count, division breakdown. |
 
@@ -13,10 +13,10 @@ This folder holds the machine-readable backbone of Passive Incomes.
 
 The 921 source rows break down as:
 
-- **742** `Opportunity / component` → these become `OP-001`–`OP-742` and populate `catalog/`.
+- **742** `Opportunity / component` → these become `OP-001`–`OP-742` and populate `master/`.
 - **179** other rows (14 divisions, 41 field/formats, 33 repositories/businesses, 30 revenue methods, 24 process stages, 17 asset classes, 20 aliases) → kept in the source file; context is presented in `docs/` and in the category READMEs.
 
-Nothing in the source file has been deleted or rewritten. The cleaned catalogue keeps every one of the 35 original columns and adds: `Build status`, `Repository built`, `Artifact or app URL`, `Built by`, `Built at`, `Build notes`.
+Nothing in the source file has been deleted or rewritten. The cleaned catalogue keeps every one of the 35 original columns and adds: `Build status`, `Repository built`, `Artifact or app URL`, `Built by`, `Built at`, `Build notes`, `Product folder`.
 
 ## Regenerating
 
@@ -24,7 +24,7 @@ Nothing in the source file has been deleted or rewritten. The cleaned catalogue 
 python3 scripts/build_catalog.py
 ```
 
-This rewrites `passive-incomes-catalog.csv`, `divisions.csv`, `subjects.csv` and the whole `catalog/` tree from the source CSV and the registry.
+This rewrites `passive-incomes-catalog.csv`, `divisions.csv`, `subjects.csv` and the whole `master/` tree from the source CSV and the registry.
 
 Column definitions, YAML front-matter fields and status values are documented in [`docs/data-dictionary.md`](../docs/data-dictionary.md).
 

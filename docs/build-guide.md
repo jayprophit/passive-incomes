@@ -1,12 +1,14 @@
-# Build guide — turning a catalogue item into something real
+# Build guide — turning a catalogue product into something real
 
-This guide explains how to use Passive Incomes as a build list, what “done” means for an item, and how to register the repository you build so the catalogue can cite it.
+This guide explains how to use Passive Incomes as a build list, what “done” means for a product, and how to register the repository you build so the catalogue can cite it.
 
-## 1. Pick an item
+## 1. Pick a product
 
-- Start at [`catalog/README.md`](../catalog/README.md) or the [recommended first ten](../README.md#recommended-first-ten).
+- Browse [`master/README.md`](../master/README.md) → category folder → subject folder → **product folder**.
+
+- Start at [`master/README.md`](../master/README.md) or the [recommended first ten](../README.md#recommended-first-ten).
 - Prefer items in **W1 (digital products)** and **W2 (paid services)** when you need early cash or customer evidence; prefer **W3 (standalone software)** when you have an existing asset to extract.
-- Read the item record in `catalog/<category>/<subject>/items/OP-xxx.md`. Pay particular attention to:
+- Read the product record in `master/<category>/<subject>/<product-folder>/README.md` (for example `master/digital-products/construction-and-infrastructure/op-001-timesheet-and-pay-tracker/README.md`). Pay particular attention to:
   - `Origin / canonical owner`;
   - `Readiness / evidence`;
   - `Market validation action`;
@@ -26,14 +28,14 @@ Record the result in the build register `Notes` field.
 
 ## 3. Build the smallest sufficient thing
 
-- **One item, one repo (or one clearly named deliverable).** Use a repository name prefixed with the item ID, e.g. `op-001-timesheet-pay-tracker`.
+- **One product, one folder, one build.** The product already has its own folder under `master/<category>/<subject>/<product-folder>/`; put build notes and digital artefacts there (keeping its `README.md` record intact), **or** build in its own repository named with the item ID, e.g. `op-001-timesheet-pay-tracker`, and register that URL.
 - **Bundle components.** Many IDs are features of one product (for example the timesheet/payroll cluster around `OP-001`). Ship the bundle as one product and reference all contributing IDs in the README.
 - **Put a README in the build repo** with: what it does, who it is for, how to run/use it, price (if sold), limitations, licence, and the citation block:
 
   ```markdown
   Built from **Passive Incomes** catalogue item OP-xxx — <item title>.
   Catalogue: https://github.com/jayprophit/passive-incomes
-  Item record: https://github.com/jayprophit/passive-incomes/blob/main/catalog/<category>/<subject>/items/OP-xxx.md
+  Product record: https://github.com/jayprophit/passive-incomes/tree/main/master/<category>/<subject>/<product-folder>
   ```
 
 - **Definition of done** (all that apply):

@@ -1,0 +1,191 @@
+# Business technology
+
+[← Master index](../README.md)
+
+> Ergynth, construction, transport, rail, finance, property, retail, logistics, health administration
+
+## Summary
+
+| Measure | Value |
+|---|---|
+| Opportunities | 161 |
+| Subjects | 5 |
+| Launch phases | W1 (44), W2 (6), W3 (61), W4 (49), W5 (1) |
+| Price span (listed prices) | £4.99–£2,500 |
+| Build status | `idea` (161) |
+
+## Subjects in this category
+
+| Subject | Items | Waves | Price span |
+|---|---|---|---|
+| [Construction and infrastructure](construction-and-infrastructure/README.md) | 67 | W1 (35), W3 (32) | £4.99–£100 |
+| [Small business productivity](small-business-productivity/README.md) | 59 | W1 (2), W2 (6), W3 (14), W4 (36), W5 (1) | £5–£2,500 |
+| [Financial administration and research](financial-administration-and-research/README.md) | 22 | W1 (4), W3 (15), W4 (3) | £5–£200 |
+| [Professional administration](professional-administration/README.md) | 12 | W1 (3), W4 (9) | £5–£200 |
+| [Sustainability and industrial efficiency](sustainability-and-industrial-efficiency/README.md) | 1 | W4 (1) | £20–£200 |
+
+## All opportunities in this category
+
+| ID | Opportunity | Subject | Wave | Proposed price | Build status |
+|---|---|---|---|---|---|
+| [OP-008](construction-and-infrastructure/op-008-construction-administration-templates/README.md) | Construction administration templates | Construction and infrastructure | W1 | £10–£50 per pack | `idea` |
+| [OP-011](construction-and-infrastructure/op-011-contractor-management-bundle/README.md) | Contractor management bundle | Construction and infrastructure | W1 | £30–£100 per bundle | `idea` |
+| [OP-101](construction-and-infrastructure/op-101-mileage-fuel-and-vehicle-expense-calculator/README.md) | Mileage, fuel and vehicle expense calculator | Construction and infrastructure | W1 | £5–£20 per licence | `idea` |
+| [OP-103](construction-and-infrastructure/op-103-training-and-certification-register/README.md) | Training and certification register | Construction and infrastructure | W1 | £10–£50 per licence | `idea` |
+| [OP-104](construction-and-infrastructure/op-104-equipment-and-asset-register/README.md) | Equipment and asset register | Construction and infrastructure | W1 | £10–£50 per licence | `idea` |
+| [OP-176](construction-and-infrastructure/op-176-adjustable-hourly-rates/README.md) | Adjustable hourly rates | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-177](construction-and-infrastructure/op-177-adjustable-10-hour-and-12-hour-shifts/README.md) | Adjustable 10-hour and 12-hour shifts | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-178](construction-and-infrastructure/op-178-variable-times-and-shift-allocation/README.md) | Variable times and shift allocation | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-179](construction-and-infrastructure/op-179-day-and-night-shift-tracker/README.md) | Day and night shift tracker | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-180](construction-and-infrastructure/op-180-overtime-calculator/README.md) | Overtime calculator | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-181](construction-and-infrastructure/op-181-weekly-earnings-roll-up/README.md) | Weekly earnings roll-up | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-182](construction-and-infrastructure/op-182-monthly-earnings-roll-up/README.md) | Monthly earnings roll-up | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-183](construction-and-infrastructure/op-183-quarterly-earnings-roll-up/README.md) | Quarterly earnings roll-up | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-184](construction-and-infrastructure/op-184-four-month-earnings-roll-up/README.md) | Four-month earnings roll-up | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-185](construction-and-infrastructure/op-185-annual-earnings-roll-up/README.md) | Annual earnings roll-up | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-186](construction-and-infrastructure/op-186-paye-deduction-estimator/README.md) | PAYE deduction estimator | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-187](construction-and-infrastructure/op-187-cis-deduction-estimator/README.md) | CIS deduction estimator | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-188](construction-and-infrastructure/op-188-mileage-tracker/README.md) | Mileage tracker | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-189](construction-and-infrastructure/op-189-vehicle-fuel-expense-register/README.md) | Vehicle fuel expense register | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-190](construction-and-infrastructure/op-190-earnings-and-overtime-calculator/README.md) | Earnings and overtime calculator | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-191](construction-and-infrastructure/op-191-cash-flow-forecasting/README.md) | Cash flow forecasting | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-192](construction-and-infrastructure/op-192-profit-and-loss-dashboard/README.md) | Profit and loss dashboard | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-193](construction-and-infrastructure/op-193-complete-small-business-management-suite/README.md) | Complete small business management suite | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-194](construction-and-infrastructure/op-194-self-employed-earnings-calculator/README.md) | Self-employed earnings calculator | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-195](construction-and-infrastructure/op-195-site-diary/README.md) | Site diary | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-196](construction-and-infrastructure/op-196-site-reporting-templates/README.md) | Site reporting templates | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-197](construction-and-infrastructure/op-197-shift-planning-dashboard/README.md) | Shift planning dashboard | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-198](construction-and-infrastructure/op-198-supervisor-administration-bundle/README.md) | Supervisor administration bundle | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-199](construction-and-infrastructure/op-199-complete-construction-administration-bundle/README.md) | Complete construction administration bundle | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-200](construction-and-infrastructure/op-200-customised-company-edition/README.md) | Customised company edition | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-201](construction-and-infrastructure/op-201-contractor-job-management-dashboard/README.md) | Contractor job management dashboard | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-202](construction-and-infrastructure/op-202-staff-training-tracker/README.md) | Staff training tracker | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-203](construction-and-infrastructure/op-203-equipment-maintenance-register/README.md) | Equipment maintenance register | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-204](construction-and-infrastructure/op-204-excel-compatible-workbook/README.md) | Excel-compatible workbook | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-205](construction-and-infrastructure/op-205-google-sheets-compatible-workbook/README.md) | Google Sheets-compatible workbook | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-045](construction-and-infrastructure/op-045-contractor-management-application/README.md) | Contractor management application | Construction and infrastructure | W3 | £10–£50 per month | `idea` |
+| [OP-107](construction-and-infrastructure/op-107-roadworks-planning-and-reports/README.md) | Roadworks planning and reports | Construction and infrastructure | W3 | £10–£50 per month | `idea` |
+| [OP-108](construction-and-infrastructure/op-108-staff-and-subcontractor-allocation/README.md) | Staff and subcontractor allocation | Construction and infrastructure | W3 | £10–£50 per month | `idea` |
+| [OP-110](construction-and-infrastructure/op-110-tender-quotations-and-equipment-hire-management/README.md) | Tender, quotations and equipment hire management | Construction and infrastructure | W3 | £10–£50 per month | `idea` |
+| [OP-111](construction-and-infrastructure/op-111-asset-inspection-and-defect-records/README.md) | Asset inspection and defect records | Construction and infrastructure | W3 | £10–£50 per month | `idea` |
+| [OP-291](construction-and-infrastructure/op-291-traffic-management-equipment-inventory/README.md) | Traffic management equipment inventory | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
+| [OP-292](construction-and-infrastructure/op-292-roadworks-planning/README.md) | Roadworks planning | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
+| [OP-293](construction-and-infrastructure/op-293-roadworks-reporting/README.md) | Roadworks reporting | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
+| [OP-294](construction-and-infrastructure/op-294-staff-allocation/README.md) | Staff allocation | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
+| [OP-295](construction-and-infrastructure/op-295-subcontractor-allocation/README.md) | Subcontractor allocation | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
+| [OP-296](construction-and-infrastructure/op-296-training-tracking/README.md) | Training tracking | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
+| [OP-297](construction-and-infrastructure/op-297-certification-tracking/README.md) | Certification tracking | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
+| [OP-298](construction-and-infrastructure/op-298-construction-cost-estimator/README.md) | Construction cost estimator | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
+| [OP-299](construction-and-infrastructure/op-299-material-quantity-calculator/README.md) | Material quantity calculator | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
+| [OP-300](construction-and-infrastructure/op-300-tender-management/README.md) | Tender management | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
+| [OP-301](construction-and-infrastructure/op-301-quotation-management/README.md) | Quotation management | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
+| [OP-302](construction-and-infrastructure/op-302-asset-inspection-record/README.md) | Asset inspection record | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
+| [OP-303](construction-and-infrastructure/op-303-fleet-management/README.md) | Fleet management | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
+| [OP-304](construction-and-infrastructure/op-304-vehicle-maintenance-tracker/README.md) | Vehicle maintenance tracker | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
+| [OP-305](construction-and-infrastructure/op-305-delivery-route-planner/README.md) | Delivery route planner | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
+| [OP-306](construction-and-infrastructure/op-306-defect-reporting/README.md) | Defect reporting | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
+| [OP-307](construction-and-infrastructure/op-307-equipment-hire-management/README.md) | Equipment hire management | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
+| [OP-308](construction-and-infrastructure/op-308-weather-monitoring/README.md) | Weather monitoring | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
+| [OP-309](construction-and-infrastructure/op-309-environmental-monitoring/README.md) | Environmental monitoring | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
+| [OP-310](construction-and-infrastructure/op-310-site-induction-record/README.md) | Site induction record | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
+| [OP-311](construction-and-infrastructure/op-311-contractor-job-allocation/README.md) | Contractor job allocation | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
+| [OP-312](construction-and-infrastructure/op-312-roadworks-reporting-dashboard/README.md) | Roadworks reporting dashboard | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
+| [OP-313](construction-and-infrastructure/op-313-railway-infrastructure-analytics/README.md) | Railway infrastructure analytics | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
+| [OP-314](construction-and-infrastructure/op-314-railway-weather-monitoring-research/README.md) | Railway weather monitoring research | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
+| [OP-315](construction-and-infrastructure/op-315-railway-cctv-analytics-research/README.md) | Railway CCTV analytics research | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
+| [OP-316](construction-and-infrastructure/op-316-railway-automation-research/README.md) | Railway automation research | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
+| [OP-317](construction-and-infrastructure/op-317-building-information-modelling-tools/README.md) | Building information modelling tools | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
+| [OP-102](small-business-productivity/op-102-property-and-accommodation-payment-tracker/README.md) | Property and accommodation payment tracker | Small business productivity | W1 | £5–£30 per licence | `idea` |
+| [OP-223](small-business-productivity/op-223-early-vacate-agreement-template/README.md) | Early-vacate agreement template | Small business productivity | W1 | £5–£30 per template pack | `idea` |
+| [OP-020](small-business-productivity/op-020-custom-spreadsheet-development/README.md) | Custom spreadsheet development | Small business productivity | W2 | £50–£150 per project | `idea` |
+| [OP-021](small-business-productivity/op-021-custom-business-dashboard/README.md) | Custom business dashboard | Small business productivity | W2 | £100–£300 per project | `idea` |
+| [OP-022](small-business-productivity/op-022-small-business-website/README.md) | Small business website | Small business productivity | W2 | £150–£500 per project | `idea` |
+| [OP-024](small-business-productivity/op-024-business-document-automation/README.md) | Business document automation | Small business productivity | W2 | £150–£500 per project | `idea` |
+| [OP-027](small-business-productivity/op-027-custom-business-workflow-automation/README.md) | Custom business workflow automation | Small business productivity | W2 | £250–£1000 per project | `idea` |
+| [OP-030](small-business-productivity/op-030-custom-business-management-application/README.md) | Custom business management application | Small business productivity | W2 | £500–£2500 per project | `idea` |
+| [OP-042](small-business-productivity/op-042-automated-website-generator/README.md) | Automated website generator | Small business productivity | W3 | £10–£50 per month | `idea` |
+| [OP-046](small-business-productivity/op-046-digital-product-generation-tool/README.md) | Digital product generation tool | Small business productivity | W3 | £10–£50 per month | `idea` |
+| [OP-112](small-business-productivity/op-112-fleet-management-and-vehicle-maintenance/README.md) | Fleet management and vehicle maintenance | Small business productivity | W3 | £10–£50 per month | `idea` |
+| [OP-590](small-business-productivity/op-590-subscription-tracking/README.md) | Subscription tracking | Small business productivity | W3 | £5–£100 per licence or month | `idea` |
+| [OP-595](small-business-productivity/op-595-market-data-analysis/README.md) | Market data analysis | Small business productivity | W3 | £5–£100 per licence or month | `idea` |
+| [OP-597](small-business-productivity/op-597-crowdfunding-infrastructure/README.md) | Crowdfunding infrastructure | Small business productivity | W3 | £5–£100 per licence or month | `idea` |
+| [OP-598](small-business-productivity/op-598-loyalty-systems/README.md) | Loyalty systems | Small business productivity | W3 | £5–£100 per licence or month | `idea` |
+| [OP-599](small-business-productivity/op-599-digital-asset-inventory/README.md) | Digital asset inventory | Small business productivity | W3 | £5–£100 per licence or month | `idea` |
+| [OP-601](small-business-productivity/op-601-procurement-platform/README.md) | Procurement platform | Small business productivity | W3 | £5–£100 per licence or month | `idea` |
+| [OP-602](small-business-productivity/op-602-supplier-management/README.md) | Supplier management | Small business productivity | W3 | £5–£100 per licence or month | `idea` |
+| [OP-603](small-business-productivity/op-603-business-performance-analytics/README.md) | Business performance analytics | Small business productivity | W3 | £5–£100 per licence or month | `idea` |
+| [OP-604](small-business-productivity/op-604-business-personal-ledger-separation/README.md) | Business/personal ledger separation | Small business productivity | W3 | £5–£100 per licence or month | `idea` |
+| [OP-607](small-business-productivity/op-607-business-reinvestment-tracker/README.md) | Business reinvestment tracker | Small business productivity | W3 | £5–£100 per licence or month | `idea` |
+| [OP-608](small-business-productivity/op-608-fee-and-slippage-simulator/README.md) | Fee and slippage simulator | Small business productivity | W3 | £5–£100 per licence or month | `idea` |
+| [OP-061](small-business-productivity/op-061-digital-business-operating-system/README.md) | Digital business operating system | Small business productivity | W4 | £15–£100 per month | `idea` |
+| [OP-065](small-business-productivity/op-065-job-search-and-recruitment-platform/README.md) | Job search and recruitment platform | Small business productivity | W4 | £10–£200 per listing | `idea` |
+| [OP-072](small-business-productivity/op-072-business-intelligence-and-forecasting/README.md) | Business intelligence and forecasting | Small business productivity | W4 | £20–£200 per month | `idea` |
+| [OP-155](small-business-productivity/op-155-retail-stock-and-point-of-sale-administration/README.md) | Retail stock and point-of-sale administration | Small business productivity | W4 | £10–£100 per month | `idea` |
+| [OP-156](small-business-productivity/op-156-hospitality-events-and-booking-tools/README.md) | Hospitality, events and booking tools | Small business productivity | W4 | £10–£100 per month | `idea` |
+| [OP-157](small-business-productivity/op-157-automotive-workshop-records-and-maintenance/README.md) | Automotive workshop records and maintenance | Small business productivity | W4 | £10–£100 per month | `idea` |
+| [OP-158](small-business-productivity/op-158-agricultural-crop-and-equipment-monitoring/README.md) | Agricultural crop and equipment monitoring | Small business productivity | W4 | £10–£100 per month | `idea` |
+| [OP-163](small-business-productivity/op-163-research-experiment-and-evidence-management/README.md) | Research experiment and evidence management | Small business productivity | W4 | £10–£100 per month | `idea` |
+| [OP-164](small-business-productivity/op-164-charity-fundraising-and-local-business-crm/README.md) | Charity fundraising and local business CRM | Small business productivity | W4 | £10–£100 per month | `idea` |
+| [OP-167](small-business-productivity/op-167-procurement-supplier-and-performance-analytics/README.md) | Procurement, supplier and performance analytics | Small business productivity | W4 | £20–£200 per month | `idea` |
+| [OP-553](small-business-productivity/op-553-retail-stock-management/README.md) | Retail stock management | Small business productivity | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-554](small-business-productivity/op-554-retail-sales-management/README.md) | Retail sales management | Small business productivity | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-555](small-business-productivity/op-555-hospitality-booking-management/README.md) | Hospitality booking management | Small business productivity | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-556](small-business-productivity/op-556-hospitality-operational-management/README.md) | Hospitality operational management | Small business productivity | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-557](small-business-productivity/op-557-automotive-vehicle-records/README.md) | Automotive vehicle records | Small business productivity | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-558](small-business-productivity/op-558-automotive-workshop-management/README.md) | Automotive workshop management | Small business productivity | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-559](small-business-productivity/op-559-agricultural-crop-monitoring/README.md) | Agricultural crop monitoring | Small business productivity | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-560](small-business-productivity/op-560-agricultural-equipment-monitoring/README.md) | Agricultural equipment monitoring | Small business productivity | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-561](small-business-productivity/op-561-property-maintenance-records/README.md) | Property maintenance records | Small business productivity | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-570](small-business-productivity/op-570-recruitment-candidate-management/README.md) | Recruitment candidate management | Small business productivity | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-571](small-business-productivity/op-571-recruitment-application-management/README.md) | Recruitment application management | Small business productivity | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-572](small-business-productivity/op-572-manufacturing-production-management/README.md) | Manufacturing production management | Small business productivity | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-573](small-business-productivity/op-573-manufacturing-quality-management/README.md) | Manufacturing quality management | Small business productivity | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-574](small-business-productivity/op-574-logistics-delivery-management/README.md) | Logistics delivery management | Small business productivity | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-575](small-business-productivity/op-575-warehouse-management/README.md) | Warehouse management | Small business productivity | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-576](small-business-productivity/op-576-insurance-document-administration/README.md) | Insurance document administration | Small business productivity | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-578](small-business-productivity/op-578-telecommunications-network-management/README.md) | Telecommunications network management | Small business productivity | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-579](small-business-productivity/op-579-telecommunications-service-management/README.md) | Telecommunications service management | Small business productivity | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-580](small-business-productivity/op-580-research-experiment-management/README.md) | Research experiment management | Small business productivity | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-581](small-business-productivity/op-581-research-evidence-management/README.md) | Research evidence management | Small business productivity | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-582](small-business-productivity/op-582-charity-fundraising-management/README.md) | Charity fundraising management | Small business productivity | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-583](small-business-productivity/op-583-charity-project-management/README.md) | Charity project management | Small business productivity | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-584](small-business-productivity/op-584-event-ticketing/README.md) | Event ticketing | Small business productivity | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-585](small-business-productivity/op-585-event-organiser-tools/README.md) | Event organiser tools | Small business productivity | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-586](small-business-productivity/op-586-local-business-crm/README.md) | Local business CRM | Small business productivity | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-587](small-business-productivity/op-587-local-business-automation/README.md) | Local business automation | Small business productivity | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-077](small-business-productivity/op-077-autonomous-business-creation-platform/README.md) | Autonomous business creation platform | Small business productivity | W5 | £20–£200 per month or usage | `idea` |
+| [OP-002](financial-administration-and-research/op-002-income-and-expenditure-tracker/README.md) | Income and expenditure tracker | Financial administration and research | W1 | £5–£15 per licence | `idea` |
+| [OP-003](financial-administration-and-research/op-003-invoice-generator-and-tracker/README.md) | Invoice generator and tracker | Financial administration and research | W1 | £5–£20 per licence | `idea` |
+| [OP-004](financial-administration-and-research/op-004-cash-flow-and-profit-calculator/README.md) | Cash flow and profit calculator | Financial administration and research | W1 | £8–£30 per licence | `idea` |
+| [OP-010](financial-administration-and-research/op-010-business-finance-spreadsheet-bundle/README.md) | Business finance spreadsheet bundle | Financial administration and research | W1 | £20–£50 per bundle | `idea` |
+| [OP-043](financial-administration-and-research/op-043-online-invoice-management/README.md) | Online invoice management | Financial administration and research | W3 | £5–£20 per month | `idea` |
+| [OP-044](financial-administration-and-research/op-044-business-financial-dashboard/README.md) | Business financial dashboard | Financial administration and research | W3 | £5–£30 per month | `idea` |
+| [OP-165](financial-administration-and-research/op-165-subscription-tracker-and-personal-budget-dashboard/README.md) | Subscription tracker and personal budget dashboard | Financial administration and research | W3 | £5–£20 per licence or month | `idea` |
+| [OP-166](financial-administration-and-research/op-166-portfolio-tracker-and-paper-trading-simulator/README.md) | Portfolio tracker and paper-trading simulator | Financial administration and research | W3 | £5–£30 per month | `idea` |
+| [OP-588](financial-administration-and-research/op-588-personal-finance-dashboard/README.md) | Personal finance dashboard | Financial administration and research | W3 | £5–£100 per licence or month | `idea` |
+| [OP-589](financial-administration-and-research/op-589-business-expense-management/README.md) | Business expense management | Financial administration and research | W3 | £5–£100 per licence or month | `idea` |
+| [OP-591](financial-administration-and-research/op-591-invoice-automation/README.md) | Invoice automation | Financial administration and research | W3 | £5–£100 per licence or month | `idea` |
+| [OP-592](financial-administration-and-research/op-592-budgeting-tools/README.md) | Budgeting tools | Financial administration and research | W3 | £5–£100 per licence or month | `idea` |
+| [OP-593](financial-administration-and-research/op-593-financial-education-application/README.md) | Financial education application | Financial administration and research | W3 | £5–£100 per licence or month | `idea` |
+| [OP-594](financial-administration-and-research/op-594-portfolio-tracking/README.md) | Portfolio tracking | Financial administration and research | W3 | £5–£100 per licence or month | `idea` |
+| [OP-596](financial-administration-and-research/op-596-business-valuation-calculator/README.md) | Business valuation calculator | Financial administration and research | W3 | £5–£100 per licence or month | `idea` |
+| [OP-600](financial-administration-and-research/op-600-bookkeeping-automation/README.md) | Bookkeeping automation | Financial administration and research | W3 | £5–£100 per licence or month | `idea` |
+| [OP-605](financial-administration-and-research/op-605-treasury-reserves-tracker/README.md) | Treasury reserves tracker | Financial administration and research | W3 | £5–£100 per licence or month | `idea` |
+| [OP-606](financial-administration-and-research/op-606-capital-allocation-simulator/README.md) | Capital allocation simulator | Financial administration and research | W3 | £5–£100 per licence or month | `idea` |
+| [OP-609](financial-administration-and-research/op-609-portfolio-risk-dashboard/README.md) | Portfolio risk dashboard | Financial administration and research | W3 | £5–£100 per licence or month | `idea` |
+| [OP-563](financial-administration-and-research/op-563-financial-recordkeeping/README.md) | Financial recordkeeping | Financial administration and research | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-564](financial-administration-and-research/op-564-financial-analytics/README.md) | Financial analytics | Financial administration and research | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-565](financial-administration-and-research/op-565-business-bookkeeping/README.md) | Business bookkeeping | Financial administration and research | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-221](professional-administration/op-221-notice-terminating-permission-to-occupy/README.md) | Notice terminating permission to occupy | Professional administration | W1 | £5–£30 per template pack | `idea` |
+| [OP-222](professional-administration/op-222-occupancy-termination-record/README.md) | Occupancy termination record | Professional administration | W1 | £5–£30 per template pack | `idea` |
+| [OP-224](professional-administration/op-224-abandoned-belongings-notice/README.md) | Abandoned belongings notice | Professional administration | W1 | £5–£30 per template pack | `idea` |
+| [OP-159](professional-administration/op-159-property-maintenance-and-occupancy-administration/README.md) | Property maintenance and occupancy administration | Professional administration | W4 | £10–£100 per month | `idea` |
+| [OP-160](professional-administration/op-160-legal-and-healthcare-administrative-workflows/README.md) | Legal and healthcare administrative workflows | Professional administration | W4 | £20–£200 per month | `idea` |
+| [OP-161](professional-administration/op-161-insurance-claims-document-administration/README.md) | Insurance claims document administration | Professional administration | W4 | £20–£200 per month | `idea` |
+| [OP-562](professional-administration/op-562-tenancy-administration/README.md) | Tenancy administration | Professional administration | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-566](professional-administration/op-566-legal-document-organisation/README.md) | Legal document organisation | Professional administration | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-567](professional-administration/op-567-legal-workflow-management/README.md) | Legal workflow management | Professional administration | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-568](professional-administration/op-568-healthcare-non-diagnostic-scheduling/README.md) | Healthcare non-diagnostic scheduling | Professional administration | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-569](professional-administration/op-569-healthcare-records-administration/README.md) | Healthcare records administration | Professional administration | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-577](professional-administration/op-577-insurance-claims-administration/README.md) | Insurance claims administration | Professional administration | W4 | £10–£200 per month (illustrative) | `idea` |
+| [OP-162](sustainability-and-industrial-efficiency/op-162-manufacturing-production-and-quality-management/README.md) | Manufacturing production and quality management | Sustainability and industrial efficiency | W4 | £20–£200 per month | `idea` |

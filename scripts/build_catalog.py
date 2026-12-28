@@ -16,11 +16,11 @@ registry/built-products.csv
 
 Outputs
 -------
-catalog/<category>/README.md
-catalog/<category>/<subject>/README.md
-catalog/<category>/<subject>/entries.csv
-catalog/<category>/<subject>/items/OP-xxx.md
-catalog/README.md
+master/<category>/README.md
+master/<category>/<subject>/README.md
+master/<category>/<subject>/entries.csv
+master/<category>/<subject>/<product-folder>/README.md
+master/README.md
 data/passive-incomes-catalog.csv
 data/divisions.csv
 data/subjects.csv
@@ -42,7 +42,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "data" / "source" / "Commercial_Portfolio_All_Entries.csv"
-CATALOG = ROOT / "catalog"
+MASTER = ROOT / "master"
+LEGACY_CATALOG = ROOT / "catalog"
 DATA = ROOT / "data"
 REGISTRY = ROOT / "registry" / "built-products.csv"
 
@@ -57,6 +58,8 @@ TRACKING_COLUMNS = [
     "Built at",
     "Build notes",
 ]
+
+EXPORT_COLUMNS = TRACKING_COLUMNS + ["Product folder"]
 
 REGISTRY_COLUMNS = [
     "Item ID",
@@ -121,6 +124,36 @@ def slugify(value: str) -> str:
     value = value.lower()
     value = re.sub(r"[^a-z0-9]+", "-", value)
     return value.strip("-")
+
+
+def product_folder(row) -> str:
+    """Folder name for one product: op-001-timesheet-and-pay-tracker."""
+    item_id = row["Opportunity ID or reference"].strip().lower()
+    return f"{item_id}-{slugify(row['Entry / product / service'].strip())}"
+
+
+def product_folder_path(row) -> str:
+    """Repo-relative link to the product's README.md."""
+    division_slug = slugify(row["Division / field"].strip())
+    subject_slug = slugify(row["Market segment"].strip())
+    return f"master/{division_slug}/{subject_slug}/{product_folder(row)}/README.md"
+
+
+def export_row(r, tracking_row) -> dict:
+    """One catalogue row with build-tracking columns and product folder path."""
+    out = dict(r)
+    out.update(
+        {
+            "Build status": tracking_row.get("Build status", DEFAULT_STATUS),
+            "Repository built": tracking_row.get("Repository URL", ""),
+            "Artifact or app URL": tracking_row.get("Artifact or app URL", ""),
+            "Built by": tracking_row.get("Built by", ""),
+            "Built at": tracking_row.get("Built at", ""),
+            "Build notes": tracking_row.get("Notes", ""),
+            "Product folder": product_folder_path(r),
+        }
+    )
+    return out
 
 
 def esc(value) -> str:
@@ -290,6 +323,7 @@ def item_front_matter(r, tracking) -> str:
         ("source_entry_id", r.get("Source entry ID", "").strip() or None),
         ("provenance", r.get("Original discussion / provenance", "").strip() or None),
         ("trace_resolution", r.get("Trace resolution", "").strip() or None),
+        ("product_folder", f"master/{slugify(r['Division / field'])}/{slugify(r['Market segment'])}/{product_folder(r)}/"),
         ("build_status", (tracking.get("Build status") or DEFAULT_STATUS).strip()),
         ("repository_built", (tracking.get("Repository URL") or "").strip() or None),
         ("artifact_url", (tracking.get("Artifact or app URL") or "").strip() or None),
@@ -330,9 +364,11 @@ def render_item(r, tracking) -> str:
 
     body = f"""# {item_id} — {title}
 
-[← {esc(subject)}](../README.md) · [← {esc(division)}](../../README.md) · [Catalogue index](../../../README.md)
+[← {esc(subject)}](../README.md) · [← {esc(division)}](../../README.md) · [Master index](../../../README.md)
 
 **Division:** {esc(division)} · **Subject:** {esc(subject)} · **Launch phase:** {esc(dash(phase))}
+
+**Product folder:** `master/{division_slug}/{subject_slug}/{product_folder(r)}/`
 
 ## At a glance
 
@@ -426,7 +462,7 @@ def render_subject_readme(division, subject, rows, division_slug, subject_slug, 
     lines = [
         f"# {subject} — {division}",
         "",
-        f"[← All categories](../../README.md) · [← {division}](../README.md)",
+        f"[← Master index](../../README.md) · [← {division}](../README.md)",
         "",
         f"**Category:** [{division}](../README.md) · **Subject:** {subject}  ",
         f"**Items:** {len(rows)} · **Waves:** {wave_text} · **Price span:** {price_span}  ",
@@ -448,8 +484,9 @@ def render_subject_readme(division, subject, rows, division_slug, subject_slug, 
         repo_url = (t.get("Repository URL") or "").strip()
         built = f"[repository]({repo_url})" if repo_url else "—"
         lines.append(
-            "| [{id}](items/{id}.md) | {title} | {wave} | {price} | {dev} | {launch} | `{status}` | {built} |".format(
+            "| [{id}]({folder}/README.md) | {title} | {wave} | {price} | {dev} | {launch} | `{status}` | {built} |".format(
                 id=item_id,
+                folder=product_folder(r),
                 title=esc(r["Entry / product / service"]),
                 wave=esc(phase_short(r.get("Launch phase", ""))),
                 price=esc(price_range(r)),
@@ -465,13 +502,13 @@ def render_subject_readme(division, subject, rows, division_slug, subject_slug, 
         "## Files in this folder",
         "",
         "- `README.md` — this subject list and build tracker summary",
-        "- `items/OP-xxx.md` — one detailed record per opportunity (metadata, pricing, market thesis, risks, validation, citation)",
-        "- `entries.csv` — full tabular data for this subject, including build-tracking columns",
+        "- `<product-folder>/README.md` — one folder per product; each product folder holds that item's detailed record (metadata, pricing, market thesis, risks, validation, citation) and can hold its own files once built",
+        "- `entries.csv` — full tabular data for this subject, including build-tracking columns and product folder paths",
         "",
         "## Adding an item to this folder",
         "",
-        f"Items live under the division **{division}** and subject **{subject}**. If you build one,",
-        "register the repository in [`registry/built-products.csv`](../../../registry/built-products.csv)",
+        f"Products live under the division **{division}** and subject **{subject}**, one folder each.",
+        "If you build one, register the repository in [`registry/built-products.csv`](../../../registry/built-products.csv)",
         "so every generated page and CSV shows the link.",
         "",
     ]
@@ -488,7 +525,7 @@ def render_division_readme(division, scope, subjects, division_slug, tracking) -
     lines = [
         f"# {division}",
         "",
-        "[← Catalogue index](../README.md)",
+        "[← Master index](../README.md)",
         "",
     ]
     if scope:
@@ -533,9 +570,10 @@ def render_division_readme(division, scope, subjects, division_slug, tracking) -
         subject = r["Market segment"].strip()
         t = tracking.get(item_id, {})
         lines.append(
-            "| [{id}]({subj}/items/{id}.md) | {title} | {subject} | {wave} | {price} | `{status}` |".format(
+            "| [{id}]({subj}/{folder}/README.md) | {title} | {subject} | {wave} | {price} | `{status}` |".format(
                 id=item_id,
                 subj=slugify(subject),
+                folder=product_folder(r),
                 title=esc(r["Entry / product / service"]),
                 subject=esc(subject),
                 wave=esc(phase_short(r.get("Launch phase", ""))),
@@ -549,18 +587,30 @@ def render_division_readme(division, scope, subjects, division_slug, tracking) -
 
 
 def render_catalog_index(divisions, tracked_opps) -> str:
-    total_items = sum(len(rows) for _, _, _, rows in divisions.values())
     lines = [
-        "# Passive Incomes — Catalogue Index",
+        "# Passive Incomes — Master Index",
         "",
-        "**742 opportunities · 14 categories (divisions) · 17 subjects (market segments)**",
+        "**742 products · 14 categories (divisions) · 17 subjects (market segments)**",
         "",
-        f"Part of the [Passive Incomes](../README.md) public catalogue. "
-        "Every record has a stable ID from `OP-001` to `OP-742`.",
+        "Part of the [Passive Incomes](../README.md) public catalogue. This is the **master** folder:",
+        "category folders → subject folders → one folder per product.",
+        "Every product has a stable ID from `OP-001` to `OP-742`.",
+        "",
+        "```text",
+        "master/",
+        "  README.md                              this index",
+        "  <category>/",
+        "    README.md                            category overview",
+        "    <subject>/",
+        "      README.md                          subject list and build tracker",
+        "      entries.csv                        full data for this subject",
+        "      <product-folder>/                  one folder per product",
+        "        README.md                        full product record",
+        "```",
         "",
         "## Categories and subjects",
         "",
-        "| # | Category | Scope | Subjects (items) | Items |",
+        "| # | Category | Scope | Subjects (products) | Products |",
         "|---|---|---|---|---|",
     ]
     for index, (division, (scope, division_slug, subjects, rows)) in enumerate(divisions.items(), start=1):
@@ -576,7 +626,7 @@ def render_catalog_index(divisions, tracked_opps) -> str:
         "",
         "## Subjects (market segments) across all categories",
         "",
-        "| Subject | Items | Categories |",
+        "| Subject | Products | Categories |",
         "|---|---|---|",
     ]
     subject_totals = Counter()
@@ -592,7 +642,7 @@ def render_catalog_index(divisions, tracked_opps) -> str:
         "",
         "## Launch waves",
         "",
-        "| Wave | Meaning | Guide | Items |",
+        "| Wave | Meaning | Guide | Products |",
         "|---|---|---|---|",
     ]
     wave_defs = [
@@ -608,22 +658,27 @@ def render_catalog_index(divisions, tracked_opps) -> str:
 
     lines += [
         "",
-        "## How to read an item",
+        "## How to read the tree",
         "",
         "```",
-        "catalog/<category>/<subject>/items/OP-xxx.md   full record and build tracker for one opportunity",
-        "catalog/<category>/<subject>/README.md         list of items in that subject",
-        "catalog/<category>/<subject>/entries.csv       the same items as tabular data",
-        "catalog/<category>/README.md                   division overview and all items",
+        "master/<category>/<subject>/<product-folder>/README.md   full record and build tracker for one product",
+        "master/<category>/<subject>/README.md                   list of products in that subject",
+        "master/<category>/<subject>/entries.csv                 the same products as tabular data",
+        "master/<category>/README.md                             category overview and all products",
+        "master/README.md                                        this master index",
         "```",
+        "",
+        "A product folder is named `<op-id>-<product-slug>` (for example `op-001-timesheet-and-pay-tracker`).",
+        "Each one currently contains its `README.md`; when a product is built, its folder can hold the build's",
+        "own files or link out to the dedicated repository registered in the build register.",
         "",
         "## Build tracking",
         "",
         "The source register records what the portfolio *could* earn. It does not mark anything as built.",
-        "Each item therefore carries three tracking fields:",
+        "Each product therefore carries build tracking fields:",
         "",
         "- `Build status` — starts at `idea` (`spec` → `building` → `beta` → `built` → `released`, or `archived`)",
-        "- `Repository built` — URL of the repository that implements the item",
+        "- `Repository built` — URL of the repository that implements the product",
         "- `Artifact / app URL` — URL of the working product or download, if any",
         "",
         "Edit [`registry/built-products.csv`](../registry/built-products.csv) and run",
@@ -631,7 +686,7 @@ def render_catalog_index(divisions, tracked_opps) -> str:
         "",
         "## Other registers",
         "",
-        "- [`data/passive-incomes-catalog.csv`](../data/passive-incomes-catalog.csv) — all 742 opportunities with tracking columns",
+        "- [`data/passive-incomes-catalog.csv`](../data/passive-incomes-catalog.csv) — all 742 products with tracking columns and product folder paths",
         "- [`data/source/Commercial_Portfolio_All_Entries.csv`](../data/source/Commercial_Portfolio_All_Entries.csv) — the original 921-row register",
         "- [`docs/revenue-models.md`](../docs/revenue-models.md) — 21 revenue models",
         "- [`docs/repository-lineage.md`](../docs/repository-lineage.md) — 33 repositories and businesses",
@@ -685,70 +740,50 @@ def main():
         ordered_subjects = dict(sorted(subjects.items(), key=lambda kv: (-len(kv[1]), kv[0])))
         division_data[division] = (division_scopes.get(division, ""), slugify(division), ordered_subjects, responsibilities)
 
-    # Fresh catalog directory
-    if CATALOG.exists():
-        shutil.rmtree(CATALOG)
-    CATALOG.mkdir(parents=True)
+    # Fresh master directory + remove legacy catalog/ if present
+    if MASTER.exists():
+        shutil.rmtree(MASTER)
+    if LEGACY_CATALOG.exists():
+        shutil.rmtree(LEGACY_CATALOG)
+    MASTER.mkdir(parents=True)
 
     for division, (scope, division_slug, subjects, responsibilities) in division_data.items():
-        ddir = CATALOG / division_slug
+        ddir = MASTER / division_slug
         ddir.mkdir(parents=True, exist_ok=True)
         for subject, subject_rows in subjects.items():
             subject_slug = slugify(subject)
             sdir = ddir / subject_slug
-            (sdir / "items").mkdir(parents=True, exist_ok=True)
+            sdir.mkdir(parents=True, exist_ok=True)
             for r in subject_rows:
                 item_id = r["Opportunity ID or reference"].strip()
-                (sdir / "items" / f"{item_id}.md").write_text(render_item(r, tracking[item_id]), encoding="utf-8")
+                pdir = sdir / product_folder(r)
+                pdir.mkdir(parents=True, exist_ok=True)
+                (pdir / "README.md").write_text(render_item(r, tracking[item_id]), encoding="utf-8")
             (sdir / "README.md").write_text(
                 render_subject_readme(division, subject, subject_rows, division_slug, subject_slug, tracking, scope),
                 encoding="utf-8",
             )
             with (sdir / "entries.csv").open("w", encoding="utf-8", newline="") as handle:
-                cols = fieldnames + TRACKING_COLUMNS
+                cols = fieldnames + EXPORT_COLUMNS
                 writer = csv.DictWriter(handle, fieldnames=cols)
                 writer.writeheader()
                 for r in subject_rows:
                     item_id = r["Opportunity ID or reference"].strip()
-                    t = tracking[item_id]
-                    out = {k: r.get(k, "") for k in fieldnames}
-                    out.update(
-                        {
-                            "Build status": t.get("Build status", DEFAULT_STATUS),
-                            "Repository built": t.get("Repository URL", ""),
-                            "Artifact or app URL": t.get("Artifact or app URL", ""),
-                            "Built by": t.get("Built by", ""),
-                            "Built at": t.get("Built at", ""),
-                            "Build notes": t.get("Notes", ""),
-                        }
-                    )
-                    writer.writerow(out)
+                    writer.writerow(export_row(r, tracking[item_id]))
         (ddir / "README.md").write_text(
             render_division_readme(division, scope, subjects, division_slug, tracking), encoding="utf-8"
         )
 
-    (CATALOG / "README.md").write_text(render_catalog_index(division_data, opps), encoding="utf-8")
+    (MASTER / "README.md").write_text(render_catalog_index(division_data, opps), encoding="utf-8")
 
     # Combined catalogue CSV
     with (DATA / "passive-incomes-catalog.csv").open("w", encoding="utf-8", newline="") as handle:
-        cols = fieldnames + TRACKING_COLUMNS
+        cols = fieldnames + EXPORT_COLUMNS
         writer = csv.DictWriter(handle, fieldnames=cols)
         writer.writeheader()
         for r in opps:
             item_id = r["Opportunity ID or reference"].strip()
-            t = tracking[item_id]
-            out = {k: r.get(k, "") for k in fieldnames}
-            out.update(
-                {
-                    "Build status": t.get("Build status", DEFAULT_STATUS),
-                    "Repository built": t.get("Repository URL", ""),
-                    "Artifact or app URL": t.get("Artifact or app URL", ""),
-                    "Built by": t.get("Built by", ""),
-                    "Built at": t.get("Built at", ""),
-                    "Build notes": t.get("Notes", ""),
-                }
-            )
-            writer.writerow(out)
+            writer.writerow(export_row(r, tracking[item_id]))
 
     # Divisions CSV
     with (DATA / "divisions.csv").open("w", encoding="utf-8", newline="") as handle:
@@ -782,7 +817,7 @@ def main():
             breakdown = "; ".join(f"{d}: {n}" for d, n in subject_divisions[subject].most_common())
             writer.writerow([subject, slugify(subject), count, breakdown])
 
-    print(f"Built catalogue: {len(opps)} items, {len(division_data)} categories")
+    print(f"Built master catalogue: {len(opps)} products, {len(division_data)} categories")
     for division, (_, _, subjects, responsibilities) in division_data.items():
         print(f"  {division}: {len(responsibilities)} items, {len(subjects)} subjects")
     print(f"Registry: {REGISTRY}")

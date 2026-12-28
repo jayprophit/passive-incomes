@@ -7,12 +7,12 @@ This page explains every file, column, YAML field and status value in the reposi
 | File | Rows | Description |
 |---|---:|---|
 | `data/source/Commercial_Portfolio_All_Entries.csv` | 921 | Original source register, unmodified. Includes opportunities, taxonomy/context rows and aliases. |
-| `data/passive-incomes-catalog.csv` | 742 | Clean catalogue: the 742 `Opportunity / component` rows plus six build-tracking columns. |
+| `data/passive-incomes-catalog.csv` | 742 | Clean catalogue: the 742 `Opportunity / component` rows plus six build-tracking columns and a `Product folder` path column. |
 | `data/divisions.csv` | 14 | Category index: order, name, slug, scope, counts, waves. |
 | `data/subjects.csv` | 17 | Subject index: name, slug, count, division breakdown. |
-| `catalog/<category>/<subject>/entries.csv` | subset | Same columns as `data/passive-incomes-catalog.csv`, filtered to one division + subject. |
+| `master/<category>/<subject>/entries.csv` | subset | Same columns as `data/passive-incomes-catalog.csv`, filtered to one division + subject. |
 | `registry/built-products.csv` | 742 | The editable build register (one row per item). Source of truth for build tracking. |
-| `catalog/<category>/<subject>/items/OP-xxx.md` | 1 per item | Human + machine record for one opportunity. |
+| `master/<category>/<subject>/<product-folder>/README.md` | 1 per product | Product folder with a human + machine record for one opportunity. |
 | `docs/market-evidence.md` | 16 | Sector indicators with source links and limitations. |
 | `docs/revenue-models.md` | 21 | Revenue models reference register. |
 | `docs/repository-lineage.md` | 33 | Repository/business lineage records. |
@@ -57,9 +57,9 @@ This page explains every file, column, YAML field and status value in the reposi
 | `Original discussion / provenance` | The discussion or catalogue the row came from. |
 | `Trace resolution` | `Preserved original row`, `New granular opportunity`, `Taxonomy or strategy; not a separate SKU` or `Existing opportunity or alias`. |
 
-## Added build-tracking columns (6)
+## Added columns (7)
 
-These are **not** part of the source data. They come from `registry/built-products.csv` and are merged into `data/passive-incomes-catalog.csv`, subject `entries.csv` files and item YAML front matter.
+The six build-tracking columns are **not** part of the source data. They come from `registry/built-products.csv` and are merged into `data/passive-incomes-catalog.csv`, subject `entries.csv` files and product YAML front matter. `Product folder` is generated from the division, subject and product name.
 
 | Column | Meaning |
 |---|---|
@@ -69,6 +69,7 @@ These are **not** part of the source data. They come from `registry/built-produc
 | `Built by` | GitHub handle or name of the builder. |
 | `Built at` | Build/release date (ISO `YYYY-MM-DD`), or a free-text date. |
 | `Build notes` | Scope, limitations, validation outcome, links to evidence. |
+| `Product folder` | Repo-relative path to the product's record, e.g. `master/digital-products/construction-and-infrastructure/op-001-timesheet-and-pay-tracker/README.md`. |
 
 ### Registry column mapping
 
@@ -87,9 +88,9 @@ These are **not** part of the source data. They come from `registry/built-produc
 | `Built at` | `Built at` | `built_at` |
 | `Notes` | `Build notes` | `build_notes` |
 
-## Item YAML front matter
+## Product YAML front matter
 
-Each `catalog/<category>/<subject>/items/OP-xxx.md` starts with a YAML block:
+Each `master/<category>/<subject>/<product-folder>/README.md` starts with a YAML block:
 
 | Key | Type | Description |
 |---|---|---|
@@ -115,6 +116,7 @@ Each `catalog/<category>/<subject>/items/OP-xxx.md` starts with a YAML block:
 | `source_entry_id` | string or null | `SRC-xxxx` |
 | `provenance` | string or null | Original discussion / provenance |
 | `trace_resolution` | string or null | Trace resolution |
+| `product_folder` | string | Repo-relative product folder, e.g. `master/digital-products/construction-and-infrastructure/op-001-timesheet-and-pay-tracker/` |
 | `build_status` | string | Build status (default `idea`) |
 | `repository_built` | string or null | Repository URL |
 | `artifact_url` | string or null | Artifact/app URL |
@@ -138,5 +140,5 @@ Each `catalog/<category>/<subject>/items/OP-xxx.md` starts with a YAML block:
 - **Category** = commercial division (the `Division / field` field). 14 values.
 - **Subject** = market segment (the `Market segment` field). 17 values.
 - **Wave** = launch phase `W1`…`W5` (the first token of `Launch phase`).
-- **Item** = one `Opportunity / component` row, identified by `OP-xxx`.
+- **Product** = one `Opportunity / component` row, identified by `OP-xxx`, stored in its own product folder `master/<category>/<subject>/<product-folder>/`.
 - **Record** = any row in the 921-row source register (item, taxonomy, alias, etc.).

@@ -5,11 +5,11 @@
 | | |
 |---|---|
 | **Author** | Jonathan Powell ([@jayprophit](https://github.com/jayprophit)) |
-| **Version** | 1.0.0 |
+| **Version** | 1.1.0 |
 | **Date** | 28 December 2026 |
 | **Repository** | <https://github.com/jayprophit/passive-incomes> |
 | **Licence** | [MIT](LICENSE) |
-| **Catalogue** | [`catalog/`](catalog/README.md) · 742 items · 14 categories · 17 subjects |
+| **Catalogue** | [`master/`](master/README.md) · 742 items · 14 categories · 17 subjects |
 | **Data** | [`data/passive-incomes-catalog.csv`](data/passive-incomes-catalog.csv) |
 
 ---
@@ -22,7 +22,7 @@ The headline position is deliberately honest:
 
 - There are **742 opportunities/components**, but **none is launched**. 718 are `Not started`; 24 are `Audit required` (existing assets or repository capabilities that still need auditing).
 - The value is not in the number. The value is in **narrowing**: every item now has a stable ID, a category and subject, a proposed price range, a first revenue route, a market thesis, pros and cons, competitors, a validation action, a next action and a release gate.
-- The items are grouped into **14 category folders** (divisions) and **17 subject folders** (market segments). Each subject folder holds a list, a CSV and one detailed Markdown record per item.
+- The items are grouped inside one **master** folder (`master/`): **14 category folders** (divisions), then **17 subject folders** (market segments) within them, then **one folder per product** — 742 product folders, each holding its own `README.md` record. Each subject folder also holds a list and a CSV.
 - A **build register** (`registry/built-products.csv`) links each catalogue item to the repository or app built for it — so the list can be used to make things, store them digitally, and cite the repo that was built for it.
 
 **The core recommendation is unchanged from the source portfolio:** commercialise individual capabilities now, while the larger ecosystem continues to mature. Do not wait for the ecosystem; do not try to launch all 742 at once.
@@ -120,20 +120,20 @@ The catalogue uses a two-level folder taxonomy:
 
 | # | Category | Scope | Subjects | Items |
 |---:|---|---|---:|---:|
-| 1 | [Digital products](catalog/digital-products/README.md) | Templates, trackers, printable resources, reference packs, original digital assets | 5 | 62 |
-| 2 | [Software](catalog/software/README.md) | Scripts, utilities, IDE, QA, browser extensions, office suite, developer SDKs | 2 | 65 |
-| 3 | [Artificial intelligence](catalog/artificial-intelligence/README.md) | Agents, models, knowledge assistants, AI teams, orchestration, chatbots | 1 | 11 |
-| 4 | [Scientific intelligence](catalog/scientific-intelligence/README.md) | MAT, chemistry, physics, biology, materials, astronomy, archaeology, geology, nanotech | 3 | 70 |
-| 5 | [Engineering](catalog/engineering/README.md) | CAD, CNC, electronics, robotics, digital twins, manufacturing, IoT, STEM kits | 4 | 74 |
-| 6 | [Sustainability](catalog/sustainability/README.md) | SURPLUSFORGE, circular economy, waste, energy, water, resource efficiency | 1 | 29 |
-| 7 | [Creative technology](catalog/creative-technology/README.md) | Poietek, Universal-Bridge, music, audio, graphics, photography, video, animation, AR/VR | 3 | 76 |
-| 8 | [Education](catalog/education/README.md) | Children, adults, STEM, programming, construction revision, language, financial literacy | 3 | 41 |
-| 9 | [Business technology](catalog/business-technology/README.md) | Ergynth, construction, transport, rail, finance, property, retail, logistics, health administration | 5 | 161 |
-| 10 | [Infrastructure](catalog/infrastructure/README.md) | Cloud, cybersecurity, privacy, identity, IoT, agent communication, managed execution | 1 | 37 |
-| 11 | [Gaming](catalog/gaming/README.md) | Original games, educational finance games, football strategy, original game assets | 1 | 3 |
-| 12 | [Commerce](catalog/commerce/README.md) | E-commerce, stores, directories, job listings, industrial surplus, creative and knowledge marketplaces | 5 | 66 |
-| 13 | [Research and development](catalog/research-and-development/README.md) | Low-bit, binary/ternary/quantum computing, scientific simulation, experimental systems | 1 | 45 |
-| 14 | [Intellectual property](catalog/intellectual-property/README.md) | Publications, original designs, research assets, trade secrets and technology licensing | 1 | 2 |
+| 1 | [Digital products](master/digital-products/README.md) | Templates, trackers, printable resources, reference packs, original digital assets | 5 | 62 |
+| 2 | [Software](master/software/README.md) | Scripts, utilities, IDE, QA, browser extensions, office suite, developer SDKs | 2 | 65 |
+| 3 | [Artificial intelligence](master/artificial-intelligence/README.md) | Agents, models, knowledge assistants, AI teams, orchestration, chatbots | 1 | 11 |
+| 4 | [Scientific intelligence](master/scientific-intelligence/README.md) | MAT, chemistry, physics, biology, materials, astronomy, archaeology, geology, nanotech | 3 | 70 |
+| 5 | [Engineering](master/engineering/README.md) | CAD, CNC, electronics, robotics, digital twins, manufacturing, IoT, STEM kits | 4 | 74 |
+| 6 | [Sustainability](master/sustainability/README.md) | SURPLUSFORGE, circular economy, waste, energy, water, resource efficiency | 1 | 29 |
+| 7 | [Creative technology](master/creative-technology/README.md) | Poietek, Universal-Bridge, music, audio, graphics, photography, video, animation, AR/VR | 3 | 76 |
+| 8 | [Education](master/education/README.md) | Children, adults, STEM, programming, construction revision, language, financial literacy | 3 | 41 |
+| 9 | [Business technology](master/business-technology/README.md) | Ergynth, construction, transport, rail, finance, property, retail, logistics, health administration | 5 | 161 |
+| 10 | [Infrastructure](master/infrastructure/README.md) | Cloud, cybersecurity, privacy, identity, IoT, agent communication, managed execution | 1 | 37 |
+| 11 | [Gaming](master/gaming/README.md) | Original games, educational finance games, football strategy, original game assets | 1 | 3 |
+| 12 | [Commerce](master/commerce/README.md) | E-commerce, stores, directories, job listings, industrial surplus, creative and knowledge marketplaces | 5 | 66 |
+| 13 | [Research and development](master/research-and-development/README.md) | Low-bit, binary/ternary/quantum computing, scientific simulation, experimental systems | 1 | 45 |
+| 14 | [Intellectual property](master/intellectual-property/README.md) | Publications, original designs, research assets, trade secrets and technology licensing | 1 | 2 |
 | | **Total** | | **17 unique** | **742** |
 
 ### Concentration
@@ -153,16 +153,16 @@ The source portfolio's recommended launch sequence balances reusable assets, nea
 
 | Priority | ID | Opportunity | Proposed price | Origin | First action |
 |---:|---|---|---|---|---|
-| 1 | [OP-001](catalog/digital-products/construction-and-infrastructure/items/OP-001.md) | Timesheet and pay tracker | £5–£20 per licence | Prior Powell tracker | Recover workbook; test formulas and create a purchase-ready version |
-| 2 | [OP-005](catalog/scientific-intelligence/publications-and-intellectual-property/items/OP-005.md) | MAT digital reference book | £10–£30 per copy | MAT | Audit printable edition; check sources and publish a qualified edition |
-| 3 | [OP-009](catalog/creative-technology/creative-audio/items/OP-009.md) | Original Poietek sound packs | £5–£50 per pack | Poietek → Aetherius OS | Inventory original recipes and one-shots; render and verify pack |
-| 4 | [OP-022](catalog/business-technology/small-business-productivity/items/OP-022.md) | Small business website | £150–£500 per project | Ergynth | Define fixed scope, sample deliverable, quote and outreach |
-| 5 | [OP-026](catalog/software/developer-tools/items/OP-026.md) | Repository and software audit | £100–£500 per project | Aetherius ONE / Pi-Agent | Define fixed scope, sample output, price and first customer outreach |
-| 6 | [OP-036](catalog/creative-technology/creative-audio/items/OP-036.md) | Music project health checker | £10–£40 per licence | Universal-Bridge → Aetherius OS | Extract read-only report; test representative source-safe projects |
-| 7 | [OP-040](catalog/software/developer-tools/items/OP-040.md) | Software testing and verification toolkit | £20–£150 per licence | Pi-Agent → Aetherius ONE | Identify scoped feature; run release tests and package |
-| 8 | [OP-027](catalog/business-technology/small-business-productivity/items/OP-027.md) | Custom business workflow automation | £250–£1,000 per project | Ergynth | Define fixed scope, sample output, price and first customer outreach |
-| 9 | [OP-011](catalog/business-technology/construction-and-infrastructure/items/OP-011.md) | Contractor management bundle | £30–£100 per bundle | Construction experience | Validate customer need; define MVP and acceptance criteria |
-| 10 | [OP-034](catalog/scientific-intelligence/scientific-intelligence/items/OP-034.md) | Materials comparison tool | £5–£20 per month | MAT | Identify scoped feature; run release tests and package |
+| 1 | [OP-001](master/digital-products/construction-and-infrastructure/op-001-timesheet-and-pay-tracker/README.md) | Timesheet and pay tracker | £5–£20 per licence | Prior Powell tracker | Recover workbook; test formulas and create a purchase-ready version |
+| 2 | [OP-005](master/scientific-intelligence/publications-and-intellectual-property/op-005-mat-digital-reference-book/README.md) | MAT digital reference book | £10–£30 per copy | MAT | Audit printable edition; check sources and publish a qualified edition |
+| 3 | [OP-009](master/creative-technology/creative-audio/op-009-original-poietek-sound-packs/README.md) | Original Poietek sound packs | £5–£50 per pack | Poietek → Aetherius OS | Inventory original recipes and one-shots; render and verify pack |
+| 4 | [OP-022](master/business-technology/small-business-productivity/op-022-small-business-website/README.md) | Small business website | £150–£500 per project | Ergynth | Define fixed scope, sample deliverable, quote and outreach |
+| 5 | [OP-026](master/software/developer-tools/op-026-repository-and-software-audit/README.md) | Repository and software audit | £100–£500 per project | Aetherius ONE / Pi-Agent | Define fixed scope, sample output, price and first customer outreach |
+| 6 | [OP-036](master/creative-technology/creative-audio/op-036-music-project-health-checker/README.md) | Music project health checker | £10–£40 per licence | Universal-Bridge → Aetherius OS | Extract read-only report; test representative source-safe projects |
+| 7 | [OP-040](master/software/developer-tools/op-040-software-testing-and-verification-toolkit/README.md) | Software testing and verification toolkit | £20–£150 per licence | Pi-Agent → Aetherius ONE | Identify scoped feature; run release tests and package |
+| 8 | [OP-027](master/business-technology/small-business-productivity/op-027-custom-business-workflow-automation/README.md) | Custom business workflow automation | £250–£1,000 per project | Ergynth | Define fixed scope, sample output, price and first customer outreach |
+| 9 | [OP-011](master/business-technology/construction-and-infrastructure/op-011-contractor-management-bundle/README.md) | Contractor management bundle | £30–£100 per bundle | Construction experience | Validate customer need; define MVP and acceptance criteria |
+| 10 | [OP-034](master/scientific-intelligence/scientific-intelligence/op-034-materials-comparison-tool/README.md) | Materials comparison tool | £5–£20 per month | MAT | Identify scoped feature; run release tests and package |
 
 **Why these ten:** they mix low-price, fast digital products (1, 2, 3, 9), high-value services (4, 5, 8) and extractable software (6, 7, 10). Each is tied to an existing asset or direct industry experience. Each also has a clear, testable release gate.
 
@@ -272,7 +272,7 @@ The second purpose of this repository is practical: **to be used to make the thi
 
 ### The record for each item
 
-Every item has a dedicated page with machine-readable front matter and a human-readable body. For example, [`OP-001`](catalog/digital-products/construction-and-infrastructure/items/OP-001.md) records:
+Every product has its own folder and a dedicated `README.md` page with machine-readable front matter and a human-readable body. For example, [`OP-001`](master/digital-products/construction-and-infrastructure/op-001-timesheet-and-pay-tracker/README.md) records:
 
 - **Who it is for:** UK contractors, agency workers, site supervisors and small contractors.
 - **Price:** £5–£20 per licence.
@@ -340,8 +340,8 @@ The register starts with all 742 items at `idea`. Nothing is marked built by def
 |---|---|
 | [`REPORT.md`](REPORT.md) | This public report |
 | [`README.md`](README.md) | Entry point, folder guide, categories, build loop |
-| [`catalog/`](catalog/README.md) | 14 category folders → 17 subject folders → 742 item records |
-| [`data/passive-incomes-catalog.csv`](data/passive-incomes-catalog.csv) | Clean 742-row catalogue with build-tracking columns |
+| [`master/`](master/README.md) | Master library: 14 category folders → 17 subject folders → 742 product folders (one `README.md` each) |
+| [`data/passive-incomes-catalog.csv`](data/passive-incomes-catalog.csv) | Clean 742-row catalogue with build-tracking columns and product folder paths |
 | [`data/source/Commercial_Portfolio_All_Entries.csv`](data/source/Commercial_Portfolio_All_Entries.csv) | Original 921-row register, unmodified |
 | [`data/divisions.csv`](data/divisions.csv) / [`data/subjects.csv`](data/subjects.csv) | Category and subject indexes with counts |
 | [`docs/market-evidence.md`](docs/market-evidence.md) | 16 sourced indicators + caveats |
@@ -357,14 +357,15 @@ The register starts with all 742 items at `idea`. Nothing is marked built by def
 ### Folder shape
 
 ```text
-catalog/
+master/
   README.md
   <category>/
     README.md
     <subject>/
       README.md
       entries.csv
-      items/OP-xxx.md
+      <product-folder>/
+        README.md
 ```
 
 ---

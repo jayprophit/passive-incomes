@@ -2,7 +2,7 @@
 
 `built-products.csv` is where the catalogue becomes a living index.
 
-Every one of the 742 catalogue items has one row here, starting at `Build status = idea` with empty build fields. When an item is built (or scoped, tested, released, blocked or archived), update its row here. Then run:
+Every one of the 742 products has one row here, starting at `Build status = idea` with empty build fields. When a product is built (or scoped, tested, released, blocked or archived), update its row here. Then run:
 
 ```bash
 python3 scripts/build_catalog.py
@@ -10,10 +10,10 @@ python3 scripts/build_catalog.py
 
 The change is propagated into:
 
-- `catalog/<category>/<subject>/items/OP-xxx.md` (front matter + Build tracker table);
-- `catalog/<category>/<subject>/README.md` (item table);
-- `catalog/<category>/README.md` (division table);
-- `catalog/<category>/<subject>/entries.csv` and `data/passive-incomes-catalog.csv` (tracking columns).
+- `master/<category>/<subject>/<product-folder>/README.md` (front matter + Build tracker table);
+- `master/<category>/<subject>/README.md` (item table);
+- `master/<category>/README.md` (division table);
+- `master/<category>/<subject>/entries.csv` and `data/passive-incomes-catalog.csv` (tracking columns).
 
 ## Columns
 

@@ -45,6 +45,8 @@ Of the 742 items: 567 are new granular opportunities from detailed feed ingestio
 
 ## 4. Taxonomy decisions
 
+**Folder hierarchy.** One `master/` folder at the repository root contains: category folders (division slug), subject folders (market-segment slug) inside each category, and one product folder (`<op-id>-<product-slug>`) inside each subject. This mirrors the source spreadsheet: division → market segment → product.
+
 **Category = `Division / field`.** The 14 divisions and their order come from the Division rows (Order 875–888) in the master portfolio and the source conversation. Folder slugs are lower-case, ASCII and hyphenated (e.g. `business-technology`).
 
 **Subject = `Market segment`.** There are 17 non-empty segments. Subjects were kept exactly as recorded in the source; within a category they are ordered by item count (descending) then alphabetically; across the catalogue they are ordered by count.
@@ -59,16 +61,16 @@ No source wording was rewritten. Long text fields are reproduced verbatim from t
 
 [`scripts/build_catalog.py`](../scripts/build_catalog.py) reads the source CSV and the build register and writes:
 
-- `catalog/README.md` — index of all categories/subjects;
-- `catalog/<category>/README.md` — category summary, subject list, every item in the division;
-- `catalog/<category>/<subject>/README.md` — subject summary and item table;
-- `catalog/<category>/<subject>/entries.csv` — full tabular rows for the subject plus build-tracking columns;
-- `catalog/<category>/<subject>/items/OP-xxx.md` — one record per item, with YAML front matter and a citation block;
-- `data/passive-incomes-catalog.csv` — all 742 items with build-tracking columns;
+- `master/README.md` — master index of all categories/subjects (category → subject → product);
+- `master/<category>/README.md` — category summary, subject list, every product in the division;
+- `master/<category>/<subject>/README.md` — subject summary and product table;
+- `master/<category>/<subject>/entries.csv` — full tabular rows for the subject plus build-tracking columns and product folder paths;
+- `master/<category>/<subject>/<product-folder>/README.md` — one folder per product, each holding its full record with YAML front matter and a citation block;
+- `data/passive-incomes-catalog.csv` — all 742 products with build-tracking columns and `Product folder` paths;
 - `data/divisions.csv`, `data/subjects.csv` — indexes with counts;
 - `registry/built-products.csv` — created with 742 rows if absent; existing values are preserved on re-run.
 
-The script uses only the Python standard library (3.9+). It deletes and rewrites `catalog/` on each run, so do not store hand-written files inside `catalog/`; put build information in `registry/built-products.csv` instead.
+The script uses only the Python standard library (3.9+). It deletes and rewrites `master/` on each run and removes the old `catalog/` folder if it still exists, so do not store hand-written files inside generated `master/` index/product files; put build information in `registry/built-products.csv` instead. Product folders may gain their own build files alongside their `README.md`; those files are not touched by the generator's rewrite of `README.md`.
 
 ## 6. What is authored vs what is source
 
