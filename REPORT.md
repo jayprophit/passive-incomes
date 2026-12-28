@@ -1,0 +1,403 @@
+# Passive Incomes — Public Report
+
+**Public report on a portfolio of 742 income-generating opportunities, organised by category and subject so each one can be built, stored digitally, or cited to the repository built for it.**
+
+| | |
+|---|---|
+| **Author** | Jonathan Powell ([@jayprophit](https://github.com/jayprophit)) |
+| **Version** | 1.0.0 |
+| **Date** | 28 December 2026 |
+| **Repository** | <https://github.com/jayprophit/passive-incomes> |
+| **Licence** | [MIT](LICENSE) |
+| **Catalogue** | [`catalog/`](catalog/README.md) · 742 items · 14 categories · 17 subjects |
+| **Data** | [`data/passive-incomes-catalog.csv`](data/passive-incomes-catalog.csv) |
+
+---
+
+## 1. Executive summary
+
+**Passive Incomes** is a public report and a working catalogue. It takes a large, sprawling commercial brainstorm — 88 original ideas expanded to 742 traceable opportunities across 14 commercial divisions — and turns it into a structured, navigable, buildable register.
+
+The headline position is deliberately honest:
+
+- There are **742 opportunities/components**, but **none is launched**. 718 are `Not started`; 24 are `Audit required` (existing assets or repository capabilities that still need auditing).
+- The value is not in the number. The value is in **narrowing**: every item now has a stable ID, a category and subject, a proposed price range, a first revenue route, a market thesis, pros and cons, competitors, a validation action, a next action and a release gate.
+- The items are grouped into **14 category folders** (divisions) and **17 subject folders** (market segments). Each subject folder holds a list, a CSV and one detailed Markdown record per item.
+- A **build register** (`registry/built-products.csv`) links each catalogue item to the repository or app built for it — so the list can be used to make things, store them digitally, and cite the repo that was built for it.
+
+**The core recommendation is unchanged from the source portfolio:** commercialise individual capabilities now, while the larger ecosystem continues to mature. Do not wait for the ecosystem; do not try to launch all 742 at once.
+
+> **Read this report as a map, not a guarantee.** All prices, timelines, adoption horizons and market theses are planning estimates or hypotheses from the source portfolio. Market capitalisation is not applicable to any of these unlisted concepts, and TAM/SAM/SOM are deliberately blank until assumptions are evidenced.
+
+---
+
+## 2. What was ingested
+
+Two sources were absorbed and reconciled:
+
+1. **The conversation “Monetising Existing Ideas”** — the full visible chat feed, including the initial organised portfolio of 88 opportunities, the expansion into additional areas (digital products, construction, science, sustainability, engineering, cybersecurity, education, industry verticals, financial technology, marketplaces, revenue methods, asset classes), and the final ingestion pass that produced the expanded register.
+2. **The attached exports** — `Commercial_Portfolio_Master.xlsx` (11 worksheets, version 1) and `Commercial_Portfolio_All_Entries.csv` (921 rows × 35 columns).
+
+The original 921-row CSV is preserved unmodified at [`data/source/Commercial_Portfolio_All_Entries.csv`](data/source/Commercial_Portfolio_All_Entries.csv).
+
+### Source register reconciliation
+
+| Record type | Rows | What it is |
+|---|---:|---|
+| Opportunity / component | 742 | Catalogue items `OP-001`–`OP-742` — the only rows that become items |
+| Field / format | 41 | Delivery formats and channels (taxonomy) |
+| Repository / business | 33 | Repository and business lineage |
+| Revenue method | 30 | Revenue models and billing channels |
+| Process stage | 24 | Execution roadmap stages |
+| Additional mention / alias | 20 | Additional mentions that map to an existing opportunity ID |
+| Asset class | 17 | Portfolio asset inventory |
+| Division | 14 | The 14 commercial divisions |
+| **Total** | **921** | |
+
+Of the 742 opportunity rows:
+
+- **567** are new granular opportunities from detailed feed ingestion;
+- **175** are preserved original rows (88 original + 87 expanded);
+- **0** are unresolved.
+
+The 742 items decompose as **184 + 14 + 287 + 177 + 80** across the five delivery waves. All 742 carry a first revenue route, a market thesis, pros/cons, competitors, a validation action, a next action and a release gate. **Price data is present for 587 items (79%)**; the remaining 155 are intentionally blank where a numeric price is not yet meaningful.
+
+---
+
+## 3. Portfolio at a glance
+
+| Measure | Value |
+|---|---:|
+| Opportunities / components | **742** |
+| Categories (commercial divisions) | **14** |
+| Subjects (market segments) | **17** |
+| Launch waves | **5** |
+| Revenue models in the reference register | **21** |
+| Repository / business lineage records | **33** |
+| Public sector indicators (context only) | **16** |
+| Items marked launched | **0** |
+| Items marked ready to launch | **0** |
+| Commercial status: Not started / Audit required | **718 / 24** |
+
+### Status is honest by design
+
+| Commercial status | Items | Share |
+|---|---:|---:|
+| Not started | 718 | 96.8% |
+| Audit required | 24 | 3.2% |
+| Ready to launch | 0 | 0% |
+| Launched | 0 | 0% |
+
+**Readiness evidence** tells the same story: 651 items are *proposed expansion; not implemented*, 67 are *prior commercial idea; readiness unknown*, 18 are *repo capability documented; qualification needed*, and 6 are *existing asset reported; audit needed*.
+
+### Prices and timelines
+
+- **Price span (where listed):** £3 low to £2,500 high; median low £5, median high £100.
+- **First revenue route:** paid pilot or first sale dominates (464 items, 62.5%), followed by first purchase at launch (184, 24.8%), commercial pilot/partner (80, 10.8%) and quote/first customer (14, 1.9%).
+- **Billing:** monthly and licence-monthly models are the most common, alongside per-pack, per-download, per-course, per-project and commission/listing models.
+- **Adoption horizons** range from 3–12 months for simple digital products to 1–5 years or *uncertain* for ecosystem-scale items.
+
+### Launch waves
+
+| Wave | Meaning | Planning horizon | Items | Share |
+|---|---|---|---:|---:|
+| **W1** | Digital products | 1–14 days (editorial review excepted) | 184 | 24.8% |
+| **W2** | Paid services | Advertise within 1–7 days; deliver to scope | 14 | 1.9% |
+| **W3** | Standalone software | 1–12 weeks | 287 | 38.7% |
+| **W4** | Scalable platforms | 1–12 months | 177 | 23.9% |
+| **W5** | Major ecosystems | 6 months to multi-year R&D | 80 | 10.8% |
+
+**Analysis.** The portfolio is heaviest in W3 (standalone software), with a solid W1 base for near-term cashflow and a substantial W4/W5 tail for long-term optionality. W2 is tiny by count (14) but disproportionate by price — services such as small business websites, repository audits and workflow automation carry the highest per-customer price ranges and the fastest path to first revenue. The practical sequencing message is: *use W1/W2 to create cash and customer evidence while extracting W3 products from existing assets.*
+
+---
+
+## 4. How the portfolio is organised
+
+The catalogue uses a two-level folder taxonomy:
+
+- **Category = commercial division** (14). Each division describes a field of commercial activity and is the top-level folder.
+- **Subject = market segment** (17). Each subject groups similar things. Some subjects span multiple categories; every category folder contains only the subjects that actually occur in it.
+
+| # | Category | Scope | Subjects | Items |
+|---:|---|---|---:|---:|
+| 1 | [Digital products](catalog/digital-products/README.md) | Templates, trackers, printable resources, reference packs, original digital assets | 5 | 62 |
+| 2 | [Software](catalog/software/README.md) | Scripts, utilities, IDE, QA, browser extensions, office suite, developer SDKs | 2 | 65 |
+| 3 | [Artificial intelligence](catalog/artificial-intelligence/README.md) | Agents, models, knowledge assistants, AI teams, orchestration, chatbots | 1 | 11 |
+| 4 | [Scientific intelligence](catalog/scientific-intelligence/README.md) | MAT, chemistry, physics, biology, materials, astronomy, archaeology, geology, nanotech | 3 | 70 |
+| 5 | [Engineering](catalog/engineering/README.md) | CAD, CNC, electronics, robotics, digital twins, manufacturing, IoT, STEM kits | 4 | 74 |
+| 6 | [Sustainability](catalog/sustainability/README.md) | SURPLUSFORGE, circular economy, waste, energy, water, resource efficiency | 1 | 29 |
+| 7 | [Creative technology](catalog/creative-technology/README.md) | Poietek, Universal-Bridge, music, audio, graphics, photography, video, animation, AR/VR | 3 | 76 |
+| 8 | [Education](catalog/education/README.md) | Children, adults, STEM, programming, construction revision, language, financial literacy | 3 | 41 |
+| 9 | [Business technology](catalog/business-technology/README.md) | Ergynth, construction, transport, rail, finance, property, retail, logistics, health administration | 5 | 161 |
+| 10 | [Infrastructure](catalog/infrastructure/README.md) | Cloud, cybersecurity, privacy, identity, IoT, agent communication, managed execution | 1 | 37 |
+| 11 | [Gaming](catalog/gaming/README.md) | Original games, educational finance games, football strategy, original game assets | 1 | 3 |
+| 12 | [Commerce](catalog/commerce/README.md) | E-commerce, stores, directories, job listings, industrial surplus, creative and knowledge marketplaces | 5 | 66 |
+| 13 | [Research and development](catalog/research-and-development/README.md) | Low-bit, binary/ternary/quantum computing, scientific simulation, experimental systems | 1 | 45 |
+| 14 | [Intellectual property](catalog/intellectual-property/README.md) | Publications, original designs, research assets, trade secrets and technology licensing | 1 | 2 |
+| | **Total** | | **17 unique** | **742** |
+
+### Concentration
+
+The five largest categories account for **447 items (60.2%)**: Business technology (161), Creative technology (76), Engineering (74), Scientific intelligence (70) and Commerce (66). On the subject side, **Small business productivity (113)**, **Construction and infrastructure (74)** and **Creative audio (73)** are the three largest groups.
+
+That concentration is a feature and a risk:
+
+- **Feature:** it means the portfolio has real clusters where reusable assets (Ergynth, Aetherius ONE, Poietek, MAT, Universal-Bridge) can be commercialised repeatedly across variants.
+- **Risk:** many "items" are components, features or variants inside one larger product (for example, dozens of timesheet and payroll features or dozens of spreadsheet components). The source workbook explicitly says the 742 entries include **individual components and overlapping commercial applications — not necessarily 742 independently saleable products**. Builders should bundle tightly related items into one product rather than treating every ID as a separate SKU.
+
+---
+
+## 5. Recommended first ten
+
+The source portfolio's recommended launch sequence balances reusable assets, near-term paid services and standalone software. The same ten are reproduced here.
+
+| Priority | ID | Opportunity | Proposed price | Origin | First action |
+|---:|---|---|---|---|---|
+| 1 | [OP-001](catalog/digital-products/construction-and-infrastructure/items/OP-001.md) | Timesheet and pay tracker | £5–£20 per licence | Prior Powell tracker | Recover workbook; test formulas and create a purchase-ready version |
+| 2 | [OP-005](catalog/scientific-intelligence/publications-and-intellectual-property/items/OP-005.md) | MAT digital reference book | £10–£30 per copy | MAT | Audit printable edition; check sources and publish a qualified edition |
+| 3 | [OP-009](catalog/creative-technology/creative-audio/items/OP-009.md) | Original Poietek sound packs | £5–£50 per pack | Poietek → Aetherius OS | Inventory original recipes and one-shots; render and verify pack |
+| 4 | [OP-022](catalog/business-technology/small-business-productivity/items/OP-022.md) | Small business website | £150–£500 per project | Ergynth | Define fixed scope, sample deliverable, quote and outreach |
+| 5 | [OP-026](catalog/software/developer-tools/items/OP-026.md) | Repository and software audit | £100–£500 per project | Aetherius ONE / Pi-Agent | Define fixed scope, sample output, price and first customer outreach |
+| 6 | [OP-036](catalog/creative-technology/creative-audio/items/OP-036.md) | Music project health checker | £10–£40 per licence | Universal-Bridge → Aetherius OS | Extract read-only report; test representative source-safe projects |
+| 7 | [OP-040](catalog/software/developer-tools/items/OP-040.md) | Software testing and verification toolkit | £20–£150 per licence | Pi-Agent → Aetherius ONE | Identify scoped feature; run release tests and package |
+| 8 | [OP-027](catalog/business-technology/small-business-productivity/items/OP-027.md) | Custom business workflow automation | £250–£1,000 per project | Ergynth | Define fixed scope, sample output, price and first customer outreach |
+| 9 | [OP-011](catalog/business-technology/construction-and-infrastructure/items/OP-011.md) | Contractor management bundle | £30–£100 per bundle | Construction experience | Validate customer need; define MVP and acceptance criteria |
+| 10 | [OP-034](catalog/scientific-intelligence/scientific-intelligence/items/OP-034.md) | Materials comparison tool | £5–£20 per month | MAT | Identify scoped feature; run release tests and package |
+
+**Why these ten:** they mix low-price, fast digital products (1, 2, 3, 9), high-value services (4, 5, 8) and extractable software (6, 7, 10). Each is tied to an existing asset or direct industry experience. Each also has a clear, testable release gate.
+
+### Execution programme from the source conversation
+
+The source portfolio proposed three parallel workstreams rather than serial execution:
+
+| Workstream | Suggested effort | What it covers |
+|---|---:|---|
+| Immediate income | 40% | Digital products, websites, business services and customer contracts |
+| Software commercialisation | 35% | MAT, Poietek, Universal-Bridge, Ergynth and Aetherius ONE product extraction |
+| Long-term ecosystem growth | 25% | Genesis, Aetherius OS, Hive Mind, Agent-Bridge and strategic research |
+
+The source conversation also tested an **illustrative revenue scenario** — 50 digital sales/month, 8 service clients/month and 75 subscribers — giving about **£4,523.75/month gross (£54,285/year)**. That was explicitly a scenario, not a forecast, and it excludes tax, fees, refunds, operating costs and acquisition costs. It is noted here only to show the arithmetic shape the portfolio was aiming at: several small revenue lines, not one silver bullet.
+
+---
+
+## 6. Market evidence, market sizing and commercial assessment
+
+### Evidence is context, not TAM
+
+The source workbook records **16 public sector indicators** (as of 28 December 2026), each with a source link and a limitation. They are reproduced with anchors in [`docs/market-evidence.md`](docs/market-evidence.md). In summary:
+
+| ID | Indicator | Reported value | Period |
+|---|---|---:|---|
+| MKT-01 | UK small businesses (0–49 employees) | 5,640,000 | Start of 2025 |
+| MKT-02 | Construction SMEs | 885,000 | Start of 2025 |
+| MKT-03 | Businesses using AI (10+ employees) | 35% | 2026 |
+| MKT-04 | Construction businesses reporting AI use (10+ employees) | 13% | 2026 |
+| MKT-05 | Digital and Technologies sector companies | 107,082 | 2024 |
+| MKT-06 | Digital and Technologies sector turnover | £408bn | 2024 |
+| MKT-07 | Digital sector gross value added | £177.2bn | 2024 (provisional) |
+| MKT-08 | Creative industries gross value added | £145.8bn | 2024 (provisional) |
+| MKT-09 | Cybersecurity sector annual revenue | £13.234bn | 2025 report |
+| MKT-10 | Gross domestic R&D expenditure | £79.4bn | 2024 |
+| MKT-11 | Business R&D expenditure | £55.6bn | 2024 |
+| MKT-12 | Schools in England | 24,499 | 2025/26 |
+| MKT-13 | Pupils of all ages (England) | 8,920,227 | January 2026 |
+| MKT-14 | Low-carbon and renewable energy economy turnover | £77bn | 2024 (estimate) |
+| MKT-15 | Businesses reporting low-carbon / renewable energy activity | 118,000 | 2024 |
+| MKT-16 | Game software consumer expenditure (UK) | £6.03bn | 2025 |
+
+**Read these carefully.** The indicators come from different methods, populations and periods; they overlap; they are not product-level addressable markets; and they must not be summed. None is a market capitalisation. No item in the catalogue asserts a market cap — all say `N/A — no listed equity`.
+
+### Sizing is intentionally blank
+
+For all 742 items:
+
+- **TAM / SAM / SOM (£/yr):** empty.
+- **Market sizing input status:** `Missing assumptions`.
+- **Product-specific market size:** `Not researched; see sizing inputs`.
+- **Market cap:** `N/A — no listed equity`.
+
+This is a deliberate integrity choice: a made-up TAM would be worse than no TAM. The catalogue instead records the *evidence IDs* that give broad context and leaves the sizing model to be completed with real assumptions and customer evidence.
+
+### Every item carries a commercial assessment
+
+The 742 items reduce to a manageable set of **market-segment theses** — repeated patterns of customers, scope, pros, cons, alternatives and validation actions. Each item page spells out these fields. Examples of the segment logic:
+
+| Subject | Core thesis | Typical risks | Typical validation |
+|---|---|---|---|
+| Small business productivity | Reduce repetitive administration and improve financial/operational visibility | Crowded category; support burden; data accuracy and retention | Interview businesses; test a paid fixed-scope sample |
+| Construction and infrastructure | Industry-specific hours, records and admin, using existing industry knowledge | Fragmented workflows; payroll accuracy; compliance-sensitive claims; price sensitivity | Demonstrate a workflow to 5–10 contractors; confirm willingness to pay |
+| Creative audio | Solve a specific music-production or audio-asset problem | Crowded sound-pack/DAW market; audio quality; hardware interoperability; rights | Demo original assets; verify DAW compatibility or audio quality |
+| Developer tools | Improve repeatable integration, testing, audit and build workflows | Open-source alternatives; security burden; developer trust and compatibility | Pilot on clean repositories; compare time saved, success rate, cost and false positives |
+| Scientific intelligence | Provide structured, qualified reference material and searchable comparisons | Scientific accuracy, source rights, maintenance, academic credibility | Audit a narrow data slice; validate against authoritative science and interview buyers |
+| Engineering and physical products | Provide specialised designs, parts, tools or engineering automation | Prototype cost, testing, safety, accuracy, manufacturing and support | Validate design rights, prototype performance, manufacturing cost and buyer need |
+| Commerce and marketplaces | Connect a focused group of buyers and sellers; earn on transactions/services | Two-sided acquisition, payments, moderation, trust and unit economics | Validate both sides with a narrow community and paid pilot |
+| Sustainability and industrial efficiency | Reduce waste, energy use and resource cost for industrial users | Long sales cycles; measurement credibility; integration and safety | Narrow assessment with a defined scope and a measurable savings case |
+| Education | Provide targeted learning materials or professional-development tools | Free resources; curriculum fit; child privacy | Test learning objectives with educators/parents; collect paid-demand evidence |
+| Cybersecurity and digital infrastructure | Protect data, identities, software supply chains and agent execution | Security burden; compliance; trust; changing threat landscape | Threat-model review, security tests and a controlled pilot |
+
+These are **hypotheses to test**, not conclusions.
+
+---
+
+## 7. Revenue models and repository lineage
+
+### Revenue models
+
+The register carries **21 revenue models** (plus 30 revenue-method records in the raw source) — see [`docs/revenue-models.md`](docs/revenue-models.md). They span:
+
+- **Direct sales, bundles and upgrades, subscriptions**;
+- **Commercial licensing, enterprise/OEM licensing, white-label services**;
+- **API usage, hosting and infrastructure, managed services**;
+- **Marketplace commissions, professional services, consulting and assessment, maintenance and support**;
+- **Training, publishing royalties, data access, advertising and affiliates**;
+- **Manufacturing royalties, sponsorship, franchising, research grants, technology partnerships**.
+
+Most items suggest a primary route and a billing model. The source portfolio's first-revenue routes are dominated by *paid pilot or first sale* (464 items) — a reminder that evidence of a paying customer is the point, not the existence of a price list.
+
+### Repository and business lineage
+
+The catalogue names **33 repositories, products and businesses** in [`docs/repository-lineage.md`](docs/repository-lineage.md). These are the origins and canonical owners behind many items, including Agent-Bridge, Agent-Bridge-Comm, Hive Mind, Aetherius ONE, Aetherius OS, Ergynth, Genesis, Genesis-Model, IDE-Workspace, MAT, Pi-Agent, Poietek, Universal-Bridge, Veyra, Niche Platform, Aetherial Platform, Aetherial, Aetherium, Web Platform, Self-Building AI, Aetherion Engine, QVA-Merged, Quantum OS, VirtualAssistant, Crossplatform Multiplatform, CryptoMonopoly, LedgerLands, Football Card Game, The Architecture of Shadows, GitHub Markdown Syntax, Athena, SURPLUSFORGE and Sifdat.
+
+Key principles recorded in the source:
+
+- **Sifdat remains retired.** No storefront or brand revival is planned.
+- **Absorbed repositories retain their commercial potential through their canonical parent project**, rather than being restarted as independent businesses.
+- Repository names are lineage labels, not proof of readiness. No repository URL is asserted in the lineage table; actual repository links belong in the build register once a build exists.
+
+---
+
+## 8. How the list becomes buildable things
+
+The second purpose of this repository is practical: **to be used to make the things on the list, store them digitally, or at least cite the repository that was built for it.**
+
+### The record for each item
+
+Every item has a dedicated page with machine-readable front matter and a human-readable body. For example, [`OP-001`](catalog/digital-products/construction-and-infrastructure/items/OP-001.md) records:
+
+- **Who it is for:** UK contractors, agency workers, site supervisors and small contractors.
+- **Price:** £5–£20 per licence.
+- **Planning estimates:** developed in 1 day, launched in 1–2 days, adoption in 3–12 months.
+- **Status:** `Audit required` — existing asset reported; audit needed.
+- **First action:** recover the workbook, test the formulas and create a purchase-ready version.
+- **Release gate:** quality, rights, customer demand and a checkout/delivery test.
+
+### The build loop
+
+1. **Choose an item** from a subject folder.
+2. **Read its validation action, next action and release gate.**
+3. **Do the smallest sufficient validation** (a demo, a pilot, a preview, a fixed-scope quote).
+4. **Build it** in its own repository or as a named product.
+5. **Register it** in [`registry/built-products.csv`](registry/built-products.csv):
+   `Build status · Repository URL · Artifact or app URL · Built by · Built at · Notes`.
+6. **Regenerate** (`python3 scripts/build_catalog.py`) or open the *Register a built item* issue. The link appears in the item page, the subject list, the category overview and the combined catalogue CSV.
+7. **Cite it** using the citation block on the item page — either citing the catalogue record (before a build exists) or the repository that was built for it.
+
+### Status vocabulary
+
+`idea` → `spec` → `building` → `beta` → `built` → `released`; or `archived` / `blocked`.
+
+The register starts with all 742 items at `idea`. Nothing is marked built by default.
+
+### Citation pattern
+
+- **Not yet built:** cite the catalogue item and the repo URL, e.g.  
+  `Powell, J. Passive Incomes (catalogue item OP-036). https://github.com/jayprophit/passive-incomes`
+- **Built:** cite the implementation repository and note the catalogue ID it came from.
+
+---
+
+## 9. Data quality, integrity and limitations
+
+### What is solid
+
+- The 742 opportunity IDs are unique (`OP-001`–`OP-742`), contiguous, and every one maps to exactly one division and one market segment.
+- The 921-row source decomposes cleanly into 742 opportunities + 179 context/alias rows.
+- Every opportunity has a non-empty first revenue route, market thesis, pros, cons, competitors, validation action, next action and release gate.
+- The catalogue generator is reproducible from the source CSV with no third-party dependencies.
+
+### What is uncertain or incomplete
+
+- **Market sizing is missing for every item.** No TAM/SAM/SOM is asserted.
+- **155 items have no price** (mostly upstream research, ecosystem, infrastructure or context-heavy items).
+- **Overlaps and components are real.** Many "items" are features of the same product family; the correct build unit is often a bundle rather than a single ID.
+- **The feed itself is a planning artefact.** It contains estimates and hypotheses generated in a conversation, not audited financials. Some source evidence is dated 2026; always check the live source.
+- **Provenance labels** (for example `Expanded commercial catalogue`, `Detailed feed ingestion`) trace which discussion produced each item, but they are not a legal title chain.
+
+### Responsible-use notes
+
+- **Financial items:** keep to recordkeeping, analysis, simulation and education. Do not promise returns or operate live trading/investment without the necessary qualification and regulatory permissions.
+- **Health-adjacent items:** non-diagnostic scheduling, records and administration only.
+- **Construction, transport and rail:** do not present any unqualified tool as safety-critical. The rail accident pattern tracker concept is research/infrastructure analytics, not a certified safety system.
+- **AI, security and data items:** apply privacy, security, licensing and human-review controls before handling third-party data.
+- **Anything physical:** validate design rights, prototype performance, manufacturing cost, product safety and buyer need before scaling.
+- **Children/education:** consider child privacy, safeguarding and curriculum fit.
+
+---
+
+## 10. Repository design
+
+| Path | Contents |
+|---|---|
+| [`REPORT.md`](REPORT.md) | This public report |
+| [`README.md`](README.md) | Entry point, folder guide, categories, build loop |
+| [`catalog/`](catalog/README.md) | 14 category folders → 17 subject folders → 742 item records |
+| [`data/passive-incomes-catalog.csv`](data/passive-incomes-catalog.csv) | Clean 742-row catalogue with build-tracking columns |
+| [`data/source/Commercial_Portfolio_All_Entries.csv`](data/source/Commercial_Portfolio_All_Entries.csv) | Original 921-row register, unmodified |
+| [`data/divisions.csv`](data/divisions.csv) / [`data/subjects.csv`](data/subjects.csv) | Category and subject indexes with counts |
+| [`docs/market-evidence.md`](docs/market-evidence.md) | 16 sourced indicators + caveats |
+| [`docs/revenue-models.md`](docs/revenue-models.md) | 21 revenue models |
+| [`docs/repository-lineage.md`](docs/repository-lineage.md) | 33 repository/business records |
+| [`docs/methodology.md`](docs/methodology.md) | Ingestion, reconciliation, maintenance and provenance |
+| [`docs/build-guide.md`](docs/build-guide.md) | How to turn an item into a product and register it |
+| [`docs/data-dictionary.md`](docs/data-dictionary.md) | Every column, status and field explained |
+| [`registry/built-products.csv`](registry/built-products.csv) | Build register — repository per item |
+| [`scripts/build_catalog.py`](scripts/build_catalog.py) | Reproducible generator (Python standard library only) |
+| [`LICENSE`](LICENSE) | MIT licence |
+
+### Folder shape
+
+```text
+catalog/
+  README.md
+  <category>/
+    README.md
+    <subject>/
+      README.md
+      entries.csv
+      items/OP-xxx.md
+```
+
+---
+
+## 11. Conclusions and next steps
+
+1. **The portfolio is rich but over-broad.** 742 entries is a library, not a plan. The catalogue's job is to make narrowing easy.
+2. **Start with the first ten.** They are chosen to combine fast digital products, paid services and extractable software from existing assets.
+3. **Validate before building.** Every item has a validation action and a release gate. Do those first; do not assume the price list is evidence of demand.
+4. **Bundle components into products.** Treat the IDs as capabilities, not necessarily separate SKUs.
+5. **Record what gets built.** Use the build register so the catalogue becomes a living index, and cite the repo that was built for each item.
+6. **Fill the gaps honestly.** Where market sizing, price or readiness is missing, leave it missing until evidence exists.
+
+**Next steps for this repository:**
+
+- [ ] Build and register the first item (`OP-001` or `OP-005` are the most self-contained starting points).
+- [ ] Set `Audit required` items to `spec` or `building` only after their audit is done.
+- [ ] When an item is built, add its repository URL to `registry/built-products.csv` and open a pull request.
+- [ ] Replace `Missing assumptions` with documented TAM/SAM/SOM workings for the top-priority items.
+- [ ] Add repository URLs to the lineage register only where a real, public repository exists.
+
+---
+
+## 12. Citation and licence
+
+**Cite this report / catalogue:**
+
+> Powell, Jonathan. *Passive Incomes: public report and buildable catalogue of 742 income-generating opportunities* (v1.0.0, 28 December 2026). https://github.com/jayprophit/passive-incomes
+
+Machine-readable metadata: [`CITATION.cff`](CITATION.cff).
+
+**Licence:** [MIT](LICENSE) © 2026 Jonathan Powell. Use it, build on it, sell what you build; attribution is appreciated, and there is no warranty.
+
+---
+
+*This report is a planning and organisational resource. It is not financial, legal, tax, security or professional advice. Verify all figures, rights and regulatory boundaries before acting.*

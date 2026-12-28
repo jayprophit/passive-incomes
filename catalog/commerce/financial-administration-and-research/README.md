@@ -1,0 +1,27 @@
+# Financial administration and research — Commerce
+
+[← All categories](../../README.md) · [← Commerce](../README.md)
+
+**Category:** [Commerce](../README.md) · **Subject:** Financial administration and research  
+**Items:** 1 · **Waves:** W5: 1 · **Price span:** —  
+**Build status:** `idea`: 1
+
+> E-commerce, stores, directories, job listings, industrial surplus, creative and knowledge marketplaces
+
+## Opportunities in this subject
+
+| ID | Opportunity | Wave | Proposed price | Development | Launch | Build status | Built repo |
+|---|---|---|---|---|---|---|---|
+| [OP-723](items/OP-723.md) | Business treasury and reinvestment | W5 | — | 6–36+ months | Qualification dependent | `idea` | — |
+
+## Files in this folder
+
+- `README.md` — this subject list and build tracker summary
+- `items/OP-xxx.md` — one detailed record per opportunity (metadata, pricing, market thesis, risks, validation, citation)
+- `entries.csv` — full tabular data for this subject, including build-tracking columns
+
+## Adding an item to this folder
+
+Items live under the division **Commerce** and subject **Financial administration and research**. If you build one,
+register the repository in [`registry/built-products.csv`](../../../registry/built-products.csv)
+so every generated page and CSV shows the link.

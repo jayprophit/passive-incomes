@@ -1,0 +1,792 @@
+#!/usr/bin/env python3
+"""Build the Passive Incomes catalogue from the source register.
+
+Source of truth
+---------------
+data/source/Commercial_Portfolio_All_Entries.csv
+    The 921-row commercial portfolio register (742 opportunities/components plus
+    159 taxonomy/context rows and 20 alias rows).
+
+Optional build tracking
+-----------------------
+registry/built-products.csv
+    One row per opportunity (OP-001 ... OP-742). Fill in the build fields as
+    products get built; re-running this script propagates the values into every
+    generated item page, subject folder and the combined catalogue CSV.
+
+Outputs
+-------
+catalog/<category>/README.md
+catalog/<category>/<subject>/README.md
+catalog/<category>/<subject>/entries.csv
+catalog/<category>/<subject>/items/OP-xxx.md
+catalog/README.md
+data/passive-incomes-catalog.csv
+data/divisions.csv
+data/subjects.csv
+registry/built-products.csv  (created on first run; never overwrites values)
+
+No third-party packages are required. Python 3.9+.
+"""
+
+from __future__ import annotations
+
+import csv
+import json
+import re
+import shutil
+import statistics
+import unicodedata
+from collections import Counter, defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SOURCE = ROOT / "data" / "source" / "Commercial_Portfolio_All_Entries.csv"
+CATALOG = ROOT / "catalog"
+DATA = ROOT / "data"
+REGISTRY = ROOT / "registry" / "built-products.csv"
+
+REPO = "jayprophit/passive-incomes"
+REPO_URL = f"https://github.com/{REPO}"
+
+TRACKING_COLUMNS = [
+    "Build status",
+    "Repository built",
+    "Artifact or app URL",
+    "Built by",
+    "Built at",
+    "Build notes",
+]
+
+REGISTRY_COLUMNS = [
+    "Item ID",
+    "Opportunity",
+    "Division",
+    "Subject",
+    "Build status",
+    "Repository URL",
+    "Artifact or app URL",
+    "Built by",
+    "Built at",
+    "Notes",
+]
+
+DEFAULT_STATUS = "idea"
+
+# Divisions are presented in the order recorded in the master portfolio
+# (Division rows, Order 875-888). Any division found only in opportunity rows
+# is appended alphabetically.
+DIVISION_ORDER = [
+    "Digital products",
+    "Software",
+    "Artificial intelligence",
+    "Scientific intelligence",
+    "Engineering",
+    "Sustainability",
+    "Creative technology",
+    "Education",
+    "Business technology",
+    "Infrastructure",
+    "Gaming",
+    "Commerce",
+    "Research and development",
+    "Intellectual property",
+]
+
+PHASE_ORDER = [
+    "W1 Digital products",
+    "W2 Paid services",
+    "W3 Standalone software",
+    "W4 Scalable platforms",
+    "W5 Major ecosystems",
+]
+
+PHASE_LABELS = {
+    "W1": "W1 — Digital products (1–14 days)",
+    "W2": "W2 — Paid services (advertise within 1–7 days)",
+    "W3": "W3 — Standalone software (1–12 weeks)",
+    "W4": "W4 — Scalable platforms (1–12 months)",
+    "W5": "W5 — Major ecosystems (6 months to multi-year R&D)",
+}
+
+
+# --------------------------------------------------------------------------
+# Helpers
+# --------------------------------------------------------------------------
+
+def slugify(value: str) -> str:
+    """Lower-case, ASCII, hyphen-separated slug."""
+    value = unicodedata.normalize("NFKD", value).encode("ascii", "ignore").decode("ascii")
+    value = value.replace("&", " and ")
+    value = value.lower()
+    value = re.sub(r"[^a-z0-9]+", "-", value)
+    return value.strip("-")
+
+
+def esc(value) -> str:
+    """Escape text for a Markdown table cell."""
+    return str(value if value is not None else "").replace("|", "\\|").replace("\n", " ").strip()
+
+
+def dash(value) -> str:
+    """Return an em dash for empty values."""
+    text = "" if value is None else str(value).strip()
+    return text if text else "—"
+
+
+def indent_block(value: str, prefix: str = "> ") -> str:
+    text = (value or "").strip()
+    if not text:
+        return f"{prefix}—"
+    return "\n".join(prefix + line for line in text.splitlines())
+
+
+def phase_short(phase: str) -> str:
+    phase = (phase or "").strip()
+    return phase.split()[0] if phase else "—"
+
+
+def wave_of(row) -> str:
+    return phase_short(row.get("Launch phase", ""))
+
+
+def price_value(text: str):
+    text = (text or "").strip()
+    if not text:
+        return None
+    try:
+        number = float(text)
+    except ValueError:
+        return None
+    return int(number) if number.is_integer() else number
+
+
+def price_range(row) -> str:
+    """Human-readable proposed price, e.g. '£5–£20 per licence'."""
+    low, high = row.get("Price low (£)", "").strip(), row.get("Price high (£)", "").strip()
+    billing = row.get("Billing unit / model", "").strip()
+    if low and high:
+        amount = f"£{low}" if low == high else f"£{low}–£{high}"
+    elif low:
+        amount = f"£{low}+"
+    elif high:
+        amount = f"up to £{high}"
+    else:
+        amount = "—"
+    if amount != "—" and billing:
+        amount = f"{amount} {billing}"
+    return amount
+
+
+def price_bounds(rows):
+    lows = [float(r["Price low (£)"]) for r in rows if r.get("Price low (£)", "").strip()]
+    highs = [float(r["Price high (£)"]) for r in rows if r.get("Price high (£)", "").strip()]
+    if not lows or not highs:
+        return None
+    return min(lows), max(highs)
+
+
+def fmt_money(number) -> str:
+    if number is None:
+        return "—"
+    return f"£{int(number):,}" if float(number).is_integer() else f"£{number:,.2f}"
+
+
+def yaml_value(value) -> str:
+    """Serialise a scalar for the small YAML front matter block."""
+    if value is None:
+        return "null"
+    if isinstance(value, bool):
+        return "true" if value else "false"
+    if isinstance(value, (int, float)):
+        return str(value)
+    if isinstance(value, (list, tuple)):
+        return "[" + ", ".join(yaml_value(v) for v in value) + "]"
+    return json.dumps(str(value), ensure_ascii=False)
+
+
+def md_list(values) -> str:
+    return ", ".join(f"`{v}`" for v in values) if values else "—"
+
+
+# --------------------------------------------------------------------------
+# Load source records
+# --------------------------------------------------------------------------
+
+def load_source():
+    with SOURCE.open(encoding="utf-8-sig", newline="") as handle:
+        reader = csv.DictReader(handle)
+        fieldnames = list(reader.fieldnames or [])
+        rows = list(reader)
+    return fieldnames, rows
+
+
+def build_registry(opps):
+    REGISTRY.parent.mkdir(parents=True, exist_ok=True)
+    existing = {}
+    if REGISTRY.exists():
+        with REGISTRY.open(encoding="utf-8-sig", newline="") as handle:
+            for row in csv.DictReader(handle):
+                existing[row.get("Item ID", "").strip()] = row
+
+    out_rows = []
+    for r in opps:
+        item_id = r["Opportunity ID or reference"].strip()
+        old = existing.get(item_id, {})
+        out_rows.append(
+            {
+                "Item ID": item_id,
+                "Opportunity": r["Entry / product / service"],
+                "Division": r["Division / field"],
+                "Subject": r["Market segment"],
+                "Build status": (old.get("Build status") or DEFAULT_STATUS).strip() or DEFAULT_STATUS,
+                "Repository URL": (old.get("Repository URL") or "").strip(),
+                "Artifact or app URL": (old.get("Artifact or app URL") or "").strip(),
+                "Built by": (old.get("Built by") or "").strip(),
+                "Built at": (old.get("Built at") or "").strip(),
+                "Notes": (old.get("Notes") or "").strip(),
+            }
+        )
+
+    with REGISTRY.open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=REGISTRY_COLUMNS)
+        writer.writeheader()
+        writer.writerows(out_rows)
+
+    return {row["Item ID"]: row for row in out_rows}
+
+
+# --------------------------------------------------------------------------
+# Renderers
+# --------------------------------------------------------------------------
+
+def item_front_matter(r, tracking) -> str:
+    evidence = [part.strip() for part in r.get("Sector evidence IDs", "").split(";") if part.strip()]
+    fields = [
+        ("id", r["Opportunity ID or reference"].strip()),
+        ("title", r["Entry / product / service"].strip()),
+        ("record_type", r["Record type"].strip()),
+        ("division", r["Division / field"].strip()),
+        ("division_slug", slugify(r["Division / field"])),
+        ("subject", r["Market segment"].strip()),
+        ("subject_slug", slugify(r["Market segment"])),
+        ("price_low", price_value(r.get("Price low (£)", ""))),
+        ("price_high", price_value(r.get("Price high (£)", ""))),
+        ("currency", "GBP"),
+        ("billing_model", r.get("Billing unit / model", "").strip() or None),
+        ("launch_phase", r.get("Launch phase", "").strip() or None),
+        ("launch_wave", wave_of(r) if wave_of(r) != "—" else None),
+        ("development_estimate", r.get("Development estimate", "").strip() or None),
+        ("launch_estimate", r.get("Launch estimate", "").strip() or None),
+        ("adoption_after_launch", r.get("Adoption scenario after launch", "").strip() or None),
+        ("origin", r.get("Origin / canonical owner", "").strip() or None),
+        ("commercial_status", r.get("Commercial status", "").strip() or None),
+        ("readiness_evidence", r.get("Readiness / evidence", "").strip() or None),
+        ("target_customers", r.get("Target customers", "").strip() or None),
+        ("market_segment", r.get("Market segment", "").strip() or None),
+        ("first_revenue_route", r.get("First revenue route", "").strip() or None),
+        ("market_sizing_status", r.get("Market sizing input status", "").strip() or None),
+        ("sector_evidence_ids", evidence),
+        ("source_entry_id", r.get("Source entry ID", "").strip() or None),
+        ("provenance", r.get("Original discussion / provenance", "").strip() or None),
+        ("trace_resolution", r.get("Trace resolution", "").strip() or None),
+        ("build_status", (tracking.get("Build status") or DEFAULT_STATUS).strip()),
+        ("repository_built", (tracking.get("Repository URL") or "").strip() or None),
+        ("artifact_url", (tracking.get("Artifact or app URL") or "").strip() or None),
+        ("built_by", (tracking.get("Built by") or "").strip() or None),
+        ("built_at", (tracking.get("Built at") or "").strip() or None),
+        ("build_notes", (tracking.get("Notes") or "").strip() or None),
+    ]
+    lines = ["---"]
+    for key, value in fields:
+        lines.append(f"{key}: {yaml_value(value)}")
+    lines.append("---")
+    return "\n".join(lines)
+
+
+def render_item(r, tracking) -> str:
+    item_id = r["Opportunity ID or reference"].strip()
+    title = r["Entry / product / service"].strip()
+    division = r["Division / field"].strip()
+    subject = r["Market segment"].strip()
+    division_slug = slugify(division)
+    subject_slug = slugify(subject)
+    phase = r.get("Launch phase", "").strip()
+    wave = wave_of(r)
+    repo_url = (tracking.get("Repository URL") or "").strip()
+    artifact = (tracking.get("Artifact or app URL") or "").strip()
+    built_by = (tracking.get("Built by") or "").strip()
+    built_at = (tracking.get("Built at") or "").strip()
+    notes = (tracking.get("Notes") or "").strip()
+    status = (tracking.get("Build status") or DEFAULT_STATUS).strip()
+
+    evidence_ids = [part.strip() for part in r.get("Sector evidence IDs", "").split(";") if part.strip()]
+    evidence_links = ", ".join(
+        f"[{eid}](../../../../docs/market-evidence.md)" for eid in evidence_ids
+    ) or "—"
+
+    repo_display = f"<{repo_url}>" if repo_url else "_not yet built_"
+    artifact_display = f"<{artifact}>" if artifact else "_none_"
+
+    body = f"""# {item_id} — {title}
+
+[← {esc(subject)}](../README.md) · [← {esc(division)}](../../README.md) · [Catalogue index](../../../README.md)
+
+**Division:** {esc(division)} · **Subject:** {esc(subject)} · **Launch phase:** {esc(dash(phase))}
+
+## At a glance
+
+| Field | Value |
+|---|---|
+| Opportunity ID | `{item_id}` |
+| Proposed price | {esc(price_range(r))} |
+| Billing model | {esc(dash(r.get("Billing unit / model")))} |
+| Development estimate | {esc(dash(r.get("Development estimate")))} |
+| Launch estimate | {esc(dash(r.get("Launch estimate")))} |
+| Adoption horizon after launch | {esc(dash(r.get("Adoption scenario after launch")))} |
+| Launch phase | {esc(dash(phase))} |
+| Origin / canonical owner | {esc(dash(r.get("Origin / canonical owner")))} |
+| Commercial status | {esc(dash(r.get("Commercial status")))} |
+| Readiness / evidence | {esc(dash(r.get("Readiness / evidence")))} |
+| First revenue route | {esc(dash(r.get("First revenue route")))} |
+
+## Market opportunity
+
+- **Target customers:** {dash(r.get("Target customers"))}
+- **Market segment:** {dash(subject)}
+- **Opportunity scope:** {dash(r.get("Market opportunity / scope"))}
+- **Sector evidence IDs:** {evidence_links}
+- **Market capitalisation:** {dash(r.get("Market cap"))}
+- **Product-specific market size:** {dash(r.get("Product-specific market size"))}
+- **TAM / SAM / SOM (£/yr):** {dash(r.get("Scenario TAM (£/yr)"))} / {dash(r.get("Scenario SAM (£/yr)"))} / {dash(r.get("Scenario SOM (£/yr)"))} — *{dash(r.get("Market sizing input status"))}*
+
+## Commercial assessment
+
+**Pros / advantages**
+
+{indent_block(r.get("Pros / advantages", ""))}
+
+**Cons / risks**
+
+{indent_block(r.get("Cons / risks", ""))}
+
+**Competitive alternatives**
+
+{indent_block(r.get("Competitive alternatives", ""))}
+
+## Validation and next action
+
+- **Market validation action:** {dash(r.get("Market validation action"))}
+- **Next action:** {dash(r.get("Next action"))}
+- **Release gate / requirements:** {dash(r.get("Release gate / requirements"))}
+
+## Provenance
+
+| Field | Value |
+|---|---|
+| Source entry | `{dash(r.get("Source entry ID"))}` |
+| Original discussion / provenance | {esc(dash(r.get("Original discussion / provenance")))} |
+| Trace resolution | {esc(dash(r.get("Trace resolution")))} |
+
+## Build tracker
+
+| Field | Value |
+|---|---|
+| Build status | `{esc(status)}` |
+| Repository built | {repo_display} |
+| Artifact / app URL | {artifact_display} |
+| Built by | {esc(dash(built_by))} |
+| Built at | {esc(dash(built_at))} |
+| Notes | {esc(dash(notes))} |
+
+**Is this built?** Add the repository URL (and optional app URL) to
+[`registry/built-products.csv`](../../../../registry/built-products.csv) and open a pull request,
+or use the *Register a built item* issue template. Re-running `scripts/build_catalog.py`
+updates this page.
+
+## Citation
+
+If this item is not yet built, cite the Passive Incomes catalogue record:
+
+> Powell, J. *Passive Incomes* (catalogue item {item_id}). {REPO_URL}
+
+If you build it, replace that citation with the repository you created and record the URL above.
+"""
+    return item_front_matter(r, tracking) + "\n\n" + body
+
+
+def render_subject_readme(division, subject, rows, division_slug, subject_slug, tracking, division_scope="") -> str:
+    waves = Counter(wave_of(r) for r in rows)
+    wave_text = ", ".join(f"{w}: {waves[w]}" for w in sorted(waves))
+    bounds = price_bounds(rows)
+    price_span = f"{fmt_money(bounds[0])}–{fmt_money(bounds[1])}" if bounds else "—"
+    statuses = Counter((tracking[r["Opportunity ID or reference"].strip()].get("Build status") or DEFAULT_STATUS) for r in rows)
+    status_text = ", ".join(f"`{k}`: {v}" for k, v in sorted(statuses.items()))
+
+    lines = [
+        f"# {subject} — {division}",
+        "",
+        f"[← All categories](../../README.md) · [← {division}](../README.md)",
+        "",
+        f"**Category:** [{division}](../README.md) · **Subject:** {subject}  ",
+        f"**Items:** {len(rows)} · **Waves:** {wave_text} · **Price span:** {price_span}  ",
+        f"**Build status:** {status_text}",
+        "",
+    ]
+    if division_scope:
+        lines += [f"> {division_scope}", ""]
+
+    lines += [
+        "## Opportunities in this subject",
+        "",
+        "| ID | Opportunity | Wave | Proposed price | Development | Launch | Build status | Built repo |",
+        "|---|---|---|---|---|---|---|---|",
+    ]
+    for r in rows:
+        item_id = r["Opportunity ID or reference"].strip()
+        t = tracking.get(item_id, {})
+        repo_url = (t.get("Repository URL") or "").strip()
+        built = f"[repository]({repo_url})" if repo_url else "—"
+        lines.append(
+            "| [{id}](items/{id}.md) | {title} | {wave} | {price} | {dev} | {launch} | `{status}` | {built} |".format(
+                id=item_id,
+                title=esc(r["Entry / product / service"]),
+                wave=esc(phase_short(r.get("Launch phase", ""))),
+                price=esc(price_range(r)),
+                dev=esc(dash(r.get("Development estimate"))),
+                launch=esc(dash(r.get("Launch estimate"))),
+                status=esc((t.get("Build status") or DEFAULT_STATUS).strip()),
+                built=built,
+            )
+        )
+
+    lines += [
+        "",
+        "## Files in this folder",
+        "",
+        "- `README.md` — this subject list and build tracker summary",
+        "- `items/OP-xxx.md` — one detailed record per opportunity (metadata, pricing, market thesis, risks, validation, citation)",
+        "- `entries.csv` — full tabular data for this subject, including build-tracking columns",
+        "",
+        "## Adding an item to this folder",
+        "",
+        f"Items live under the division **{division}** and subject **{subject}**. If you build one,",
+        "register the repository in [`registry/built-products.csv`](../../../registry/built-products.csv)",
+        "so every generated page and CSV shows the link.",
+        "",
+    ]
+    return "\n".join(lines)
+
+
+def render_division_readme(division, scope, subjects, division_slug, tracking) -> str:
+    rows = [r for rs in subjects.values() for r in rs]
+    waves = Counter(wave_of(r) for r in rows)
+    bounds = price_bounds(rows)
+    price_span = f"{fmt_money(bounds[0])}–{fmt_money(bounds[1])}" if bounds else "—"
+    statuses = Counter((tracking[r["Opportunity ID or reference"].strip()].get("Build status") or DEFAULT_STATUS) for r in rows)
+
+    lines = [
+        f"# {division}",
+        "",
+        "[← Catalogue index](../README.md)",
+        "",
+    ]
+    if scope:
+        lines += [f"> {scope}", ""]
+
+    lines += [
+        "## Summary",
+        "",
+        "| Measure | Value |",
+        "|---|---|",
+        f"| Opportunities | {len(rows)} |",
+        f"| Subjects | {len(subjects)} |",
+        f"| Launch phases | {', '.join(f'{w} ({waves[w]})' for w in sorted(waves))} |",
+        f"| Price span (listed prices) | {price_span} |",
+        f"| Build status | {', '.join(f'`{k}` ({v})' for k, v in sorted(statuses.items()))} |",
+        "",
+        "## Subjects in this category",
+        "",
+        "| Subject | Items | Waves | Price span |",
+        "|---|---|---|---|",
+    ]
+    for subject in sorted(subjects, key=lambda s: (-len(subjects[s]), s)):
+        srows = subjects[subject]
+        swaves = Counter(wave_of(r) for r in srows)
+        sb = price_bounds(srows)
+        sspan = f"{fmt_money(sb[0])}–{fmt_money(sb[1])}" if sb else "—"
+        lines.append(
+            f"| [{esc(subject)}]({slugify(subject)}/README.md) | {len(srows)} | "
+            + ", ".join(f"{w} ({swaves[w]})" for w in sorted(swaves))
+            + f" | {sspan} |"
+        )
+
+    lines += [
+        "",
+        "## All opportunities in this category",
+        "",
+        "| ID | Opportunity | Subject | Wave | Proposed price | Build status |",
+        "|---|---|---|---|---|---|",
+    ]
+    for r in rows:
+        item_id = r["Opportunity ID or reference"].strip()
+        subject = r["Market segment"].strip()
+        t = tracking.get(item_id, {})
+        lines.append(
+            "| [{id}]({subj}/items/{id}.md) | {title} | {subject} | {wave} | {price} | `{status}` |".format(
+                id=item_id,
+                subj=slugify(subject),
+                title=esc(r["Entry / product / service"]),
+                subject=esc(subject),
+                wave=esc(phase_short(r.get("Launch phase", ""))),
+                price=esc(price_range(r)),
+                status=esc((t.get("Build status") or DEFAULT_STATUS).strip()),
+            )
+        )
+
+    lines.append("")
+    return "\n".join(lines)
+
+
+def render_catalog_index(divisions, tracked_opps) -> str:
+    total_items = sum(len(rows) for _, _, _, rows in divisions.values())
+    lines = [
+        "# Passive Incomes — Catalogue Index",
+        "",
+        "**742 opportunities · 14 categories (divisions) · 17 subjects (market segments)**",
+        "",
+        f"Part of the [Passive Incomes](../README.md) public catalogue. "
+        "Every record has a stable ID from `OP-001` to `OP-742`.",
+        "",
+        "## Categories and subjects",
+        "",
+        "| # | Category | Scope | Subjects (items) | Items |",
+        "|---|---|---|---|---|",
+    ]
+    for index, (division, (scope, division_slug, subjects, rows)) in enumerate(divisions.items(), start=1):
+        subject_links = ", ".join(
+            f"[{esc(s)}]({division_slug}/{slugify(s)}/README.md) ({len(subjects[s])})"
+            for s in sorted(subjects, key=lambda x: (-len(subjects[x]), x))
+        )
+        lines.append(
+            f"| {index} | [{esc(division)}]({division_slug}/README.md) | {esc(scope or '—')} | {subject_links} | {len(rows)} |"
+        )
+
+    lines += [
+        "",
+        "## Subjects (market segments) across all categories",
+        "",
+        "| Subject | Items | Categories |",
+        "|---|---|---|",
+    ]
+    subject_totals = Counter()
+    subject_divisions = defaultdict(set)
+    for division, (_, _, subjects, _) in divisions.items():
+        for s, srows in subjects.items():
+            subject_totals[s] += len(srows)
+            subject_divisions[s].add(division)
+    for s, count in subject_totals.most_common():
+        lines.append(f"| {esc(s)} | {count} | {', '.join(esc(d) for d in sorted(subject_divisions[s]))} |")
+
+    lines += [
+        "",
+        "## Launch waves",
+        "",
+        "| Wave | Meaning | Guide | Items |",
+        "|---|---|---|---|",
+    ]
+    wave_defs = [
+        ("W1", "Digital products", "Reusable digital assets; 1–14 days (editorial review excepted)"),
+        ("W2", "Paid services", "Advertise in 1–7 days; deliver to agreed scope"),
+        ("W3", "Standalone software", "Micro-SaaS, apps, plugins and developer tools; 1–12 weeks"),
+        ("W4", "Scalable platforms", "Platform businesses; 1–12 months"),
+        ("W5", "Major ecosystems", "Strategic technology and R&D; 6 months to multi-year"),
+    ]
+    wave_counts = Counter(wave_of(r) for r in tracked_opps)
+    for w, label, meaning in wave_defs:
+        lines.append(f"| {w} | {label} | {meaning} | {wave_counts.get(w, 0)} |")
+
+    lines += [
+        "",
+        "## How to read an item",
+        "",
+        "```",
+        "catalog/<category>/<subject>/items/OP-xxx.md   full record and build tracker for one opportunity",
+        "catalog/<category>/<subject>/README.md         list of items in that subject",
+        "catalog/<category>/<subject>/entries.csv       the same items as tabular data",
+        "catalog/<category>/README.md                   division overview and all items",
+        "```",
+        "",
+        "## Build tracking",
+        "",
+        "The source register records what the portfolio *could* earn. It does not mark anything as built.",
+        "Each item therefore carries three tracking fields:",
+        "",
+        "- `Build status` — starts at `idea` (`spec` → `building` → `beta` → `built` → `released`, or `archived`)",
+        "- `Repository built` — URL of the repository that implements the item",
+        "- `Artifact / app URL` — URL of the working product or download, if any",
+        "",
+        "Edit [`registry/built-products.csv`](../registry/built-products.csv) and run",
+        "`python3 scripts/build_catalog.py` (or open a *Register a built item* issue).",
+        "",
+        "## Other registers",
+        "",
+        "- [`data/passive-incomes-catalog.csv`](../data/passive-incomes-catalog.csv) — all 742 opportunities with tracking columns",
+        "- [`data/source/Commercial_Portfolio_All_Entries.csv`](../data/source/Commercial_Portfolio_All_Entries.csv) — the original 921-row register",
+        "- [`docs/revenue-models.md`](../docs/revenue-models.md) — 21 revenue models",
+        "- [`docs/repository-lineage.md`](../docs/repository-lineage.md) — 33 repositories and businesses",
+        "- [`docs/market-evidence.md`](../docs/market-evidence.md) — 16 sourced sector indicators",
+        "",
+    ]
+    return "\n".join(lines)
+
+
+# --------------------------------------------------------------------------
+# Main build
+# --------------------------------------------------------------------------
+
+def main():
+    fieldnames, rows = load_source()
+    opps = sorted(
+        [r for r in rows if r.get("Record type") == "Opportunity / component"],
+        key=lambda r: int(r["Order"]),
+    )
+    if len(opps) != 742:
+        raise SystemExit(f"Expected 742 opportunity records, found {len(opps)}")
+
+    # Sanity: IDs unique, categories/subjects present
+    ids = [r["Opportunity ID or reference"].strip() for r in opps]
+    if len(set(ids)) != len(ids):
+        raise SystemExit("Duplicate opportunity IDs found in source")
+    for r in opps:
+        if not r["Division / field"].strip() or not r["Market segment"].strip():
+            raise SystemExit(f"Missing division/subject on {r['Opportunity ID or reference']}")
+
+    tracking = build_registry(opps)
+    for skipped in [r for r in rows if r.get("Record type") == "Opportunity / component" and r["Opportunity ID or reference"].strip() not in tracking]:
+        raise SystemExit(f"Registry missing {skipped['Opportunity ID or reference']}")
+
+    # Division scopes from Division context rows
+    division_scopes = {}
+    for r in rows:
+        if r.get("Record type") == "Division":
+            division_scopes[r["Entry / product / service"].strip()] = r.get("Market opportunity / scope", "").strip() or r.get("Division / field", "").strip()
+
+    # Order divisions
+    present = list(dict.fromkeys([r["Division / field"].strip() for r in opps]))
+    order = [d for d in DIVISION_ORDER if d in present] + sorted(d for d in present if d not in DIVISION_ORDER)
+    division_data = {}
+    for division in order:
+        responsibilities = [r for r in opps if r["Division / field"].strip() == division]
+        subjects = defaultdict(list)
+        for r in responsibilities:
+            subjects[r["Market segment"].strip()].append(r)
+        # Order subjects by item count descending, then alphabetically
+        ordered_subjects = dict(sorted(subjects.items(), key=lambda kv: (-len(kv[1]), kv[0])))
+        division_data[division] = (division_scopes.get(division, ""), slugify(division), ordered_subjects, responsibilities)
+
+    # Fresh catalog directory
+    if CATALOG.exists():
+        shutil.rmtree(CATALOG)
+    CATALOG.mkdir(parents=True)
+
+    for division, (scope, division_slug, subjects, responsibilities) in division_data.items():
+        ddir = CATALOG / division_slug
+        ddir.mkdir(parents=True, exist_ok=True)
+        for subject, subject_rows in subjects.items():
+            subject_slug = slugify(subject)
+            sdir = ddir / subject_slug
+            (sdir / "items").mkdir(parents=True, exist_ok=True)
+            for r in subject_rows:
+                item_id = r["Opportunity ID or reference"].strip()
+                (sdir / "items" / f"{item_id}.md").write_text(render_item(r, tracking[item_id]), encoding="utf-8")
+            (sdir / "README.md").write_text(
+                render_subject_readme(division, subject, subject_rows, division_slug, subject_slug, tracking, scope),
+                encoding="utf-8",
+            )
+            with (sdir / "entries.csv").open("w", encoding="utf-8", newline="") as handle:
+                cols = fieldnames + TRACKING_COLUMNS
+                writer = csv.DictWriter(handle, fieldnames=cols)
+                writer.writeheader()
+                for r in subject_rows:
+                    item_id = r["Opportunity ID or reference"].strip()
+                    t = tracking[item_id]
+                    out = {k: r.get(k, "") for k in fieldnames}
+                    out.update(
+                        {
+                            "Build status": t.get("Build status", DEFAULT_STATUS),
+                            "Repository built": t.get("Repository URL", ""),
+                            "Artifact or app URL": t.get("Artifact or app URL", ""),
+                            "Built by": t.get("Built by", ""),
+                            "Built at": t.get("Built at", ""),
+                            "Build notes": t.get("Notes", ""),
+                        }
+                    )
+                    writer.writerow(out)
+        (ddir / "README.md").write_text(
+            render_division_readme(division, scope, subjects, division_slug, tracking), encoding="utf-8"
+        )
+
+    (CATALOG / "README.md").write_text(render_catalog_index(division_data, opps), encoding="utf-8")
+
+    # Combined catalogue CSV
+    with (DATA / "passive-incomes-catalog.csv").open("w", encoding="utf-8", newline="") as handle:
+        cols = fieldnames + TRACKING_COLUMNS
+        writer = csv.DictWriter(handle, fieldnames=cols)
+        writer.writeheader()
+        for r in opps:
+            item_id = r["Opportunity ID or reference"].strip()
+            t = tracking[item_id]
+            out = {k: r.get(k, "") for k in fieldnames}
+            out.update(
+                {
+                    "Build status": t.get("Build status", DEFAULT_STATUS),
+                    "Repository built": t.get("Repository URL", ""),
+                    "Artifact or app URL": t.get("Artifact or app URL", ""),
+                    "Built by": t.get("Built by", ""),
+                    "Built at": t.get("Built at", ""),
+                    "Build notes": t.get("Notes", ""),
+                }
+            )
+            writer.writerow(out)
+
+    # Divisions CSV
+    with (DATA / "divisions.csv").open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.writer(handle)
+        writer.writerow(["division_order", "division", "slug", "scope", "opportunities", "subjects", "launch_waves"])
+        for index, (division, (scope, division_slug, subjects, responsibilities)) in enumerate(division_data.items(), start=1):
+            waves = Counter(wave_of(r) for r in responsibilities)
+            writer.writerow(
+                [
+                    index,
+                    division,
+                    division_slug,
+                    scope,
+                    len(responsibilities),
+                    "; ".join(subjects.keys()),
+                    "; ".join(f"{w}: {waves[w]}" for w in sorted(waves)),
+                ]
+            )
+
+    # Subjects CSV
+    subject_totals = Counter()
+    subject_divisions = defaultdict(Counter)
+    for division, (_, _, subjects, _) in division_data.items():
+        for subject, srows in subjects.items():
+            subject_totals[subject] += len(srows)
+            subject_divisions[subject][division] += len(srows)
+    with (DATA / "subjects.csv").open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.writer(handle)
+        writer.writerow(["subject", "slug", "opportunities", "division_breakdown"])
+        for subject, count in subject_totals.most_common():
+            breakdown = "; ".join(f"{d}: {n}" for d, n in subject_divisions[subject].most_common())
+            writer.writerow([subject, slugify(subject), count, breakdown])
+
+    print(f"Built catalogue: {len(opps)} items, {len(division_data)} categories")
+    for division, (_, _, subjects, responsibilities) in division_data.items():
+        print(f"  {division}: {len(responsibilities)} items, {len(subjects)} subjects")
+    print(f"Registry: {REGISTRY}")
+
+
+if __name__ == "__main__":
+    main()

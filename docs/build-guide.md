@@ -1,0 +1,101 @@
+# Build guide — turning a catalogue item into something real
+
+This guide explains how to use Passive Incomes as a build list, what “done” means for an item, and how to register the repository you build so the catalogue can cite it.
+
+## 1. Pick an item
+
+- Start at [`catalog/README.md`](../catalog/README.md) or the [recommended first ten](../README.md#recommended-first-ten).
+- Prefer items in **W1 (digital products)** and **W2 (paid services)** when you need early cash or customer evidence; prefer **W3 (standalone software)** when you have an existing asset to extract.
+- Read the item record in `catalog/<category>/<subject>/items/OP-xxx.md`. Pay particular attention to:
+  - `Origin / canonical owner`;
+  - `Readiness / evidence`;
+  - `Market validation action`;
+  - `Next action`;
+  - `Release gate / requirements`.
+
+## 2. Validate before you build
+
+Minimum evidence that an item is worth building:
+
+- **Problem evidence:** 3–10 conversations with the target customers named on the record, or a documented workflow/pain from your own experience.
+- **Willingness-to-pay evidence:** a paid pilot, pre-order, quote request, deposit or signed scope. Interest is not evidence; money or a committed next step is.
+- **Rights check:** you own, or can license, all source material named in `Origin / canonical owner` and `Provenance`. Do not use employer, client or third-party material without permission.
+- **Regulatory check:** confirm whether the item touches regulated activity (financial advice or trading, health, safety-critical engineering, child data, security). If so, stop at the permitted boundary or seek advice before building.
+
+Record the result in the build register `Notes` field.
+
+## 3. Build the smallest sufficient thing
+
+- **One item, one repo (or one clearly named deliverable).** Use a repository name prefixed with the item ID, e.g. `op-001-timesheet-pay-tracker`.
+- **Bundle components.** Many IDs are features of one product (for example the timesheet/payroll cluster around `OP-001`). Ship the bundle as one product and reference all contributing IDs in the README.
+- **Put a README in the build repo** with: what it does, who it is for, how to run/use it, price (if sold), limitations, licence, and the citation block:
+
+  ```markdown
+  Built from **Passive Incomes** catalogue item OP-xxx — <item title>.
+  Catalogue: https://github.com/jayprophit/passive-incomes
+  Item record: https://github.com/jayprophit/passive-incomes/blob/main/catalog/<category>/<subject>/items/OP-xxx.md
+  ```
+
+- **Definition of done** (all that apply):
+  - [ ] The `Market validation action` has been carried out and recorded.
+  - [ ] Every requirement in `Release gate / requirements` is met or explicitly listed as not applicable with a reason.
+  - [ ] Functional tests cover the core workflow; security and privacy basics are handled.
+  - [ ] Any third-party licences are compatible and attributed.
+  - [ ] Pricing and purchase/delivery route work end-to-end (even if it is a paid pilot invoice).
+  - [ ] The README contains the citation block.
+  - [ ] The register row is updated with repository URL and status.
+
+## 4. Register the build
+
+Edit [`registry/built-products.csv`](../registry/built-products.csv) and fill in:
+
+| Column | Example |
+|---|---|
+| `Build status` | `built`, `beta`, `released`… |
+| `Repository URL` | `https://github.com/jayprophit/op-001-timesheet-pay-tracker` |
+| `Artifact or app URL` | `https://example.com/app` (optional) |
+| `Built by` | `jayprophit` |
+| `Built at` | `2027-01-15` |
+| `Notes` | `Scope, price, limitations, test summary` |
+
+Then either:
+
+- run `python3 scripts/build_catalog.py` and commit the registry plus regenerated files; or
+- open an issue with the **Register a built item** template and a maintainer will do it.
+
+**Status vocabulary**
+
+| Status | Meaning |
+|---|---|
+| `idea` | Catalogue entry only (default for all 742) |
+| `spec` | Scope, acceptance criteria and pricing defined |
+| `building` | Implementation in progress |
+| `beta` | Working build with test users / pilot |
+| `built` | Implementation complete and passes its release gate |
+| `released` | Publicly available / on sale |
+| `blocked` | Cannot proceed; reason in Notes |
+| `archived` | Retired or superseded; kept for the record |
+
+## 5. Cite it
+
+- **Before a build exists**, cite the catalogue record:
+  `Powell, J. Passive Incomes (catalogue item OP-xxx). https://github.com/jayprophit/passive-incomes`
+- **After a build exists**, cite the build repository and mention the catalogue item ID as its origin.
+- Never describe an item as launched, certified, safe or investment-grade unless it actually is and you can evidence it.
+
+## 6. Compliance reminders by domain
+
+| Domain | Must-do before selling |
+|---|---|
+| Financial tools, trading research | Keep to recordkeeping, education and simulation. No live trading/investment execution or return promises without regulatory cover. |
+| Health / care | Non-diagnostic scheduling, records and administration only; handle personal data lawfully. |
+| Construction, transport, rail | Do not describe unqualified tools as safety-critical or certified. Make limitations prominent. |
+| AI / agents / chatbots | Disclose AI use, handle data lawfully, add human review where errors matter. |
+| Cybersecurity / identity | No unauthorised scanning or access; security testing requires permission. |
+| Children / education | Safeguarding, child privacy, curriculum accuracy and age-appropriate design. |
+| Physical products | Design rights, product safety, testing and manufacturing compliance before sale. |
+| Content, audio, publications | Ownership and third-party rights clearance; accurate attribution. |
+
+## 7. If an item turns out not to be worth building
+
+Set its status to `archived` or `blocked` and explain why in `Notes`. A negative result is useful data; the catalogue stays honest.

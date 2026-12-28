@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use the Passive Incomes report, catalogue or data, please cite it as below."
+type: dataset
+title: "Passive Incomes"
+abstract: >-
+  Public report and buildable catalogue of 742 income-generating
+  opportunities, grouped into 14 commercial divisions (categories) and 17
+  market segments (subjects), with proposed pricing, commercial assessment,
+  validation actions, release gates, provenance and a register linking each
+  item to the repository built for it.
+authors:
+  - family-names: Powell
+    given-names: Jonathan
+    alias: jayprophit
+repository-code: "https://github.com/jayprophit/passive-incomes"
+url: "https://github.com/jayprophit/passive-incomes"
+version: "1.0.0"
+date-released: "2026-12-28"
+license: MIT
+keywords:
+  - passive income
+  - commercial portfolio
+  - product catalogue
+  - indie software
+  - digital products
+  - open catalogue

@@ -1,0 +1,72 @@
+name: Register a built item
+description: Link a repository or product you built from a Passive Incomes catalogue item
+title: "[Build] OP-xxx — item name"
+labels: ["built-item"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for building something from Passive Incomes. Fill this in and a maintainer will update `registry/built-products.csv` and regenerate the catalogue pages.
+  - type: input
+    id: item_id
+    attributes:
+      label: Catalogue item ID
+      description: The OP-xxx ID from the catalogue
+      placeholder: OP-036
+    validations:
+      required: true
+  - type: input
+    id: item_title
+    attributes:
+      label: Item title
+      placeholder: Music project health checker
+    validations:
+      required: true
+  - type: input
+    id: repo_url
+    attributes:
+      label: Repository URL
+      placeholder: https://github.com/jayprophit/op-036-music-project-health-checker
+    validations:
+      required: true
+  - type: input
+    id: artifact_url
+    attributes:
+      label: Artifact, app or download URL (optional)
+      placeholder: https://example.com/health-checker
+  - type: dropdown
+    id: status
+    attributes:
+      label: Build status
+      options:
+        - spec
+        - building
+        - beta
+        - built
+        - released
+        - blocked
+        - archived
+    validations:
+      required: true
+  - type: input
+    id: built_by
+    attributes:
+      label: Built by
+      placeholder: your GitHub handle
+  - type: textarea
+    id: notes
+    attributes:
+      label: What did you build?
+      description: Scope, validation evidence, price, limitations, release-gate status.
+      placeholder: Short description of the build and any limitations.
+    validations:
+      required: true
+  - type: checkboxes
+    id: honesty
+    attributes:
+      label: Confirmations
+      options:
+        - label: I built (or have permission to list) this repository and it actually exists.
+          required: true
+        - label: The description is accurate about status and limitations, and does not overstate readiness.
+          required: true
