@@ -4,7 +4,7 @@
 
 Part of the [Passive Incomes](../README.md) public catalogue. This is the **master** folder:
 category folders → subject folders → one folder per product.
-Every product has a stable ID from `OP-001` to `OP-742`.
+Every product has a permanent opportunity ID. New opportunities receive new IDs.
 
 ```text
 master/
@@ -80,25 +80,26 @@ master/README.md                                        this master index
 ```
 
 A product folder is named `<op-id>-<product-slug>` (for example `op-001-timesheet-and-pay-tracker`).
-Each one currently contains its `README.md`; when a product is built, its folder can hold the build's
-own files or link out to the dedicated repository registered in the build register.
+Each one contains a generated catalogue record. Store local builds under `products/<OP-ID>/`,
+or cite an existing repository and its actual artifact in the build register.
 
 ## Build tracking
 
 The source register records what the portfolio *could* earn. It does not mark anything as built.
 Each product therefore carries build tracking fields:
 
-- `Build status` — starts at `idea` (`spec` → `building` → `beta` → `built` → `released`, or `archived`)
+- `Build status` — `idea` → `spec` → `building` → `prototype` → `beta` → `built` → `released`, or `blocked` / `archived`
 - `Repository built` — URL of the repository that implements the product
 - `Artifact / app URL` — URL of the working product or download, if any
 
 Edit [`registry/built-products.csv`](../registry/built-products.csv) and run
 `python3 scripts/build_catalog.py` (or open a *Register a built item* issue).
+See the [live build dashboard](../registry/BUILD_STATUS.md) and [stored product library](../products/README.md).
 
 ## Other registers
 
-- [`data/passive-incomes-catalog.csv`](../data/passive-incomes-catalog.csv) — all 742 products with tracking columns and product folder paths
-- [`data/source/Commercial_Portfolio_All_Entries.csv`](../data/source/Commercial_Portfolio_All_Entries.csv) — the original 921-row register
+- [`data/passive-incomes-catalog.csv`](../data/passive-incomes-catalog.csv) — all current products with tracking columns and product folder paths
+- [`data/source/Commercial_Portfolio_All_Entries.csv`](../data/source/Commercial_Portfolio_All_Entries.csv) — source register
 - [`docs/revenue-models.md`](../docs/revenue-models.md) — 21 revenue models
 - [`docs/repository-lineage.md`](../docs/repository-lineage.md) — 33 repositories and businesses
 - [`docs/market-evidence.md`](../docs/market-evidence.md) — 16 sourced sector indicators

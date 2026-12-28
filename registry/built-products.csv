@@ -1,14 +1,14 @@
 Item ID,Opportunity,Division,Subject,Build status,Repository URL,Artifact or app URL,Built by,Built at,Notes
-OP-001,Timesheet and pay tracker,Digital products,Construction and infrastructure,idea,,,,,
-OP-002,Income and expenditure tracker,Business technology,Financial administration and research,idea,,,,,
-OP-003,Invoice generator and tracker,Business technology,Financial administration and research,idea,,,,,
-OP-004,Cash flow and profit calculator,Business technology,Financial administration and research,idea,,,,,
+OP-001,Timesheet and pay tracker,Digital products,Construction and infrastructure,prototype,https://github.com/jayprophit/passive-incomes/tree/main/products/OP-001,https://github.com/jayprophit/passive-incomes/blob/main/products/OP-001/OP-001_Timesheet_and_Gross_Pay.xlsx,Kai (AI-assisted),2026-12-28,"Local formula/export checks passed; customer validation, native Excel compatibility, rights and checkout/delivery gates outstanding."
+OP-002,Income and expenditure tracker,Business technology,Financial administration and research,prototype,https://github.com/jayprophit/passive-incomes/tree/main/products/OP-002,https://github.com/jayprophit/passive-incomes/blob/main/products/OP-002/OP-002_Income_and_Expenditure.xlsx,Kai (AI-assisted),2026-12-28,"Local formula/export checks passed; customer validation, native Excel compatibility, rights and checkout/delivery gates outstanding."
+OP-003,Invoice generator and tracker,Business technology,Financial administration and research,prototype,https://github.com/jayprophit/passive-incomes/tree/main/products/OP-003,https://github.com/jayprophit/passive-incomes/blob/main/products/OP-003/OP-003_Invoice_Draft_and_Tracker.xlsx,Kai (AI-assisted),2026-12-28,"Local formula/export checks passed; customer validation, native Excel compatibility, rights and checkout/delivery gates outstanding."
+OP-004,Cash flow and profit calculator,Business technology,Financial administration and research,prototype,https://github.com/jayprophit/passive-incomes/tree/main/products/OP-004,https://github.com/jayprophit/passive-incomes/blob/main/products/OP-004/OP-004_Cash_Flow_and_Profit.xlsx,Kai (AI-assisted),2026-12-28,"Local formula/export checks passed; customer validation, native Excel compatibility, rights and checkout/delivery gates outstanding."
 OP-005,MAT digital reference book,Scientific intelligence,Publications and intellectual property,idea,,,,,
 OP-006,AI engineering prompt packs,Digital products,Developer tools,idea,,,,,
 OP-007,Autonomous development workflow templates,Digital products,Small business productivity,idea,,,,,
 OP-008,Construction administration templates,Business technology,Construction and infrastructure,idea,,,,,
 OP-009,Original Poietek sound packs,Creative technology,Creative audio,idea,,,,,
-OP-010,Business finance spreadsheet bundle,Business technology,Financial administration and research,idea,,,,,
+OP-010,Business finance spreadsheet bundle,Business technology,Financial administration and research,prototype,https://github.com/jayprophit/passive-incomes/tree/main/products/OP-010,https://github.com/jayprophit/passive-incomes/blob/main/products/OP-010/OP-010_Business_Finance_Starter_Bundle.zip,Kai (AI-assisted),2026-12-28,"Four locally tested workbooks bundled; ZIP integrity and component hashes verified. Not an integrated ledger; customer, compatibility, rights and checkout gates outstanding."
 OP-011,Contractor management bundle,Business technology,Construction and infrastructure,idea,,,,,
 OP-012,AI agent team configuration packs,Artificial intelligence,AI and automation,idea,,,,,
 OP-013,Educational worksheets and workbooks,Education,Education,idea,,,,,

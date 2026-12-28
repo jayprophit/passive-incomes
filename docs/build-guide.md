@@ -28,7 +28,7 @@ Record the result in the build register `Notes` field.
 
 ## 3. Build the smallest sufficient thing
 
-- **One product, one folder, one build.** The product already has its own folder under `master/<category>/<subject>/<product-folder>/`; put build notes and digital artefacts there (keeping its `README.md` record intact), **or** build in its own repository named with the item ID, e.g. `op-001-timesheet-pay-tracker`, and register that URL.
+- **One persistent ID, one canonical implementation.** Store public artifacts and evidence under `products/<OP-ID>/`, or build in/cite the appropriate existing repository with an exact path or release link. The generated `master/` record remains separate. Never duplicate or resurrect a retired repository merely to create a SKU.
 - **Bundle components.** Many IDs are features of one product (for example the timesheet/payroll cluster around `OP-001`). Ship the bundle as one product and reference all contributing IDs in the README.
 - **Put a README in the build repo** with: what it does, who it is for, how to run/use it, price (if sold), limitations, licence, and the citation block:
 
@@ -69,12 +69,13 @@ Then either:
 
 | Status | Meaning |
 |---|---|
-| `idea` | Catalogue entry only (default for all 742) |
+| `idea` | Catalogue entry only (default for new records) |
 | `spec` | Scope, acceptance criteria and pricing defined |
 | `building` | Implementation in progress |
+| `prototype` | Working local artifact; preliminary tests passed, release gates outstanding |
 | `beta` | Working build with test users / pilot |
 | `built` | Implementation complete and passes its release gate |
-| `released` | Publicly available / on sale |
+| `released` | Commercially released; delivery and applicable release gates evidenced |
 | `blocked` | Cannot proceed; reason in Notes |
 | `archived` | Retired or superseded; kept for the record |
 
@@ -101,3 +102,4 @@ Then either:
 ## 7. If an item turns out not to be worth building
 
 Set its status to `archived` or `blocked` and explain why in `Notes`. A negative result is useful data; the catalogue stays honest.
+

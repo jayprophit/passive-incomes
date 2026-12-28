@@ -1,0 +1,47 @@
+{
+  "batch": "001",
+  "date": "2026-12-28",
+  "scope": "Local prototype validation only",
+  "artifact_engine_formula_checks": 37,
+  "catalogue_regression_checks": 4,
+  "files": {
+    "products/OP-001/OP-001_Timesheet_and_Gross_Pay.xlsx": {
+      "sha256": "19a79b150293efd68d30a100034dadd169a7fb5004163e331487249abf214f3f",
+      "bytes": 19822,
+      "formula_cells": 483,
+      "xlsx_container": "PASS",
+      "no_cached_error_cells": "PASS",
+      "no_macro_or_external_link_parts": "PASS"
+    },
+    "products/OP-002/OP-002_Income_and_Expenditure.xlsx": {
+      "sha256": "aa4cbb746edf12df58dc526f87810d0986dbfad7395b7304268f162f5d192e88",
+      "bytes": 14087,
+      "formula_cells": 484,
+      "xlsx_container": "PASS",
+      "no_cached_error_cells": "PASS",
+      "no_macro_or_external_link_parts": "PASS"
+    },
+    "products/OP-003/OP-003_Invoice_Draft_and_Tracker.xlsx": {
+      "sha256": "fd6dd88a87f7c7b8ecb520cafec45f3442f1bca5aff3bdb6566a4bc990d8ee0a",
+      "bytes": 17985,
+      "formula_cells": 396,
+      "xlsx_container": "PASS",
+      "no_cached_error_cells": "PASS",
+      "no_macro_or_external_link_parts": "PASS"
+    },
+    "products/OP-004/OP-004_Cash_Flow_and_Profit.xlsx": {
+      "sha256": "38a90634215401c7f7498f5a8a6b9be8896acd9d0db94608a2cd5876496f3788",
+      "bytes": 6027,
+      "formula_cells": 62,
+      "xlsx_container": "PASS",
+      "no_cached_error_cells": "PASS",
+      "no_macro_or_external_link_parts": "PASS"
+    },
+    "products/OP-010/OP-010_Business_Finance_Starter_Bundle.zip": {
+      "sha256": "803bb7f91832426155e96d3a10c9773c186cce35a1f093ef722ed6a29e194de5",
+      "bytes": 38349,
+      "zip_integrity": "PASS",
+      "components_match_verified_originals": "PASS"
+    }
+  }
+}

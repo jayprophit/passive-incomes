@@ -63,7 +63,7 @@ The six build-tracking columns are **not** part of the source data. They come fr
 
 | Column | Meaning |
 |---|---|
-| `Build status` | `idea` (default), `spec`, `building`, `beta`, `built`, `released`, `blocked` or `archived`. |
+| `Build status` | `idea` (default), `spec`, `building`, `prototype`, `beta`, `built`, `released`, `blocked` or `archived`. |
 | `Repository built` | URL of the repository implementing the item. Blank until built. |
 | `Artifact or app URL` | URL of the live product, download or demo. Optional. |
 | `Built by` | GitHub handle or name of the builder. |
@@ -126,12 +126,13 @@ Each `master/<category>/<subject>/<product-folder>/README.md` starts with a YAML
 
 | Value | Meaning |
 |---|---|
-| `idea` | Catalogue entry only; nothing built (default for all 742) |
+| `idea` | Catalogue entry only; nothing built (default for new records) |
 | `spec` | Scope, acceptance criteria and pricing defined |
 | `building` | Implementation in progress |
+| `prototype` | Working local artifact; preliminary tests passed, release gates outstanding |
 | `beta` | Working build with test users / pilot |
 | `built` | Implementation complete and passes its release gate |
-| `released` | Publicly available / on sale |
+| `released` | Commercially released; delivery and applicable release gates evidenced |
 | `blocked` | Cannot proceed; reason in notes |
 | `archived` | Retired or superseded; kept for the record |
 
@@ -142,3 +143,4 @@ Each `master/<category>/<subject>/<product-folder>/README.md` starts with a YAML
 - **Wave** = launch phase `W1`…`W5` (the first token of `Launch phase`).
 - **Product** = one `Opportunity / component` row, identified by `OP-xxx`, stored in its own product folder `master/<category>/<subject>/<product-folder>/`.
 - **Record** = any row in the 921-row source register (item, taxonomy, alias, etc.).
+

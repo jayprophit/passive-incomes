@@ -12,7 +12,7 @@
 | Subjects | 5 |
 | Launch phases | W1 (44), W2 (6), W3 (61), W4 (49), W5 (1) |
 | Price span (listed prices) | £4.99–£2,500 |
-| Build status | `idea` (161) |
+| Build status | `idea` (157), `prototype` (4) |
 
 ## Subjects in this category
 
@@ -154,10 +154,10 @@
 | [OP-586](small-business-productivity/op-586-local-business-crm/README.md) | Local business CRM | Small business productivity | W4 | £10–£200 per month (illustrative) | `idea` |
 | [OP-587](small-business-productivity/op-587-local-business-automation/README.md) | Local business automation | Small business productivity | W4 | £10–£200 per month (illustrative) | `idea` |
 | [OP-077](small-business-productivity/op-077-autonomous-business-creation-platform/README.md) | Autonomous business creation platform | Small business productivity | W5 | £20–£200 per month or usage | `idea` |
-| [OP-002](financial-administration-and-research/op-002-income-and-expenditure-tracker/README.md) | Income and expenditure tracker | Financial administration and research | W1 | £5–£15 per licence | `idea` |
-| [OP-003](financial-administration-and-research/op-003-invoice-generator-and-tracker/README.md) | Invoice generator and tracker | Financial administration and research | W1 | £5–£20 per licence | `idea` |
-| [OP-004](financial-administration-and-research/op-004-cash-flow-and-profit-calculator/README.md) | Cash flow and profit calculator | Financial administration and research | W1 | £8–£30 per licence | `idea` |
-| [OP-010](financial-administration-and-research/op-010-business-finance-spreadsheet-bundle/README.md) | Business finance spreadsheet bundle | Financial administration and research | W1 | £20–£50 per bundle | `idea` |
+| [OP-002](financial-administration-and-research/op-002-income-and-expenditure-tracker/README.md) | Income and expenditure tracker | Financial administration and research | W1 | £5–£15 per licence | `prototype` |
+| [OP-003](financial-administration-and-research/op-003-invoice-generator-and-tracker/README.md) | Invoice generator and tracker | Financial administration and research | W1 | £5–£20 per licence | `prototype` |
+| [OP-004](financial-administration-and-research/op-004-cash-flow-and-profit-calculator/README.md) | Cash flow and profit calculator | Financial administration and research | W1 | £8–£30 per licence | `prototype` |
+| [OP-010](financial-administration-and-research/op-010-business-finance-spreadsheet-bundle/README.md) | Business finance spreadsheet bundle | Financial administration and research | W1 | £20–£50 per bundle | `prototype` |
 | [OP-043](financial-administration-and-research/op-043-online-invoice-management/README.md) | Online invoice management | Financial administration and research | W3 | £5–£20 per month | `idea` |
 | [OP-044](financial-administration-and-research/op-044-business-financial-dashboard/README.md) | Business financial dashboard | Financial administration and research | W3 | £5–£30 per month | `idea` |
 | [OP-165](financial-administration-and-research/op-165-subscription-tracker-and-personal-budget-dashboard/README.md) | Subscription tracker and personal budget dashboard | Financial administration and research | W3 | £5–£20 per licence or month | `idea` |

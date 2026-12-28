@@ -12,7 +12,7 @@
 | Subjects | 5 |
 | Launch phases | W1 (62) |
 | Price span (listed prices) | £3–£50 |
-| Build status | `idea` (62) |
+| Build status | `idea` (61), `prototype` (1) |
 
 ## Subjects in this category
 
@@ -88,5 +88,5 @@
 | [OP-261](publications-and-intellectual-property/op-261-printable-reference-cards/README.md) | Printable reference cards | Publications and intellectual property | W1 | £3–£50 per download or pack | `idea` |
 | [OP-213](professional-administration/op-213-property-condition-checklist/README.md) | Property condition checklist | Professional administration | W1 | £5–£30 per pack | `idea` |
 | [OP-220](professional-administration/op-220-abandoned-belongings-administrative-checklist/README.md) | Abandoned belongings administrative checklist | Professional administration | W1 | £5–£30 per pack | `idea` |
-| [OP-001](construction-and-infrastructure/op-001-timesheet-and-pay-tracker/README.md) | Timesheet and pay tracker | Construction and infrastructure | W1 | £5–£20 per licence | `idea` |
+| [OP-001](construction-and-infrastructure/op-001-timesheet-and-pay-tracker/README.md) | Timesheet and pay tracker | Construction and infrastructure | W1 | £5–£20 per licence | `prototype` |
 | [OP-006](developer-tools/op-006-ai-engineering-prompt-packs/README.md) | AI engineering prompt packs | Developer tools | W1 | £10–£30 per pack | `idea` |

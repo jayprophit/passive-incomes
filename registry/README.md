@@ -2,7 +2,7 @@
 
 `built-products.csv` is where the catalogue becomes a living index.
 
-Every one of the 742 products has one row here, starting at `Build status = idea` with empty build fields. When a product is built (or scoped, tested, released, blocked or archived), update its row here. Then run:
+Every opportunity has exactly one row here; new opportunities start at `Build status = idea`. See [live build status](BUILD_STATUS.md), [public artifacts](../products/README.md), and the [existing-asset audit queue](asset-audit-queue.csv) (reported origins are candidates, not evidence of completed builds). When a product is built (or scoped, tested, released, blocked or archived), update its row here. Then run:
 
 ```bash
 python3 scripts/build_catalog.py
@@ -10,6 +10,7 @@ python3 scripts/build_catalog.py
 
 The change is propagated into:
 
+- `registry/BUILD_STATUS.md` (live counts and links);
 - `master/<category>/<subject>/<product-folder>/README.md` (front matter + Build tracker table);
 - `master/<category>/<subject>/README.md` (item table);
 - `master/<category>/README.md` (division table);
@@ -34,12 +35,13 @@ The change is propagated into:
 
 | Status | Meaning |
 |---|---|
-| `idea` | Catalogue entry only — nothing built (default for all 742) |
+| `idea` | Catalogue entry only — nothing built (default for new records) |
 | `spec` | Scope, acceptance criteria and pricing defined |
 | `building` | Implementation in progress |
+| `prototype` | Working local artifact; preliminary tests passed, release gates outstanding |
 | `beta` | Working build with test users / pilot |
 | `built` | Implementation complete and passes its release gate |
-| `released` | Publicly available / on sale |
+| `released` | Commercially released; delivery and applicable release gates evidenced |
 | `blocked` | Cannot proceed; put the reason in `Notes` |
 | `archived` | Retired or superseded; kept for the record |
 
@@ -58,6 +60,7 @@ Open an issue using the **Register a built item** template with the item ID, rep
 ## Rules
 
 - Only add a repository URL for something that actually exists and that you built (or have permission to list).
-- Be honest about status. `beta` and `built` are fine; `released` means it is actually available.
+- Be honest about status. `beta` and `built` are fine; `released` means commercial release and delivery are evidenced; merely publishing a prototype is not a release.
 - Do not put credentials, customer data or private information in any field.
 - Note relevant licence, rights and regulatory limits in `Notes`.
+

@@ -24,7 +24,7 @@ Nothing in the source file has been deleted or rewritten. The cleaned catalogue 
 python3 scripts/build_catalog.py
 ```
 
-This rewrites `passive-incomes-catalog.csv`, `divisions.csv`, `subjects.csv` and the whole `master/` tree from the source CSV and the registry.
+This rewrites `passive-incomes-catalog.csv`, `divisions.csv`, `subjects.csv` and the generated files in `master/` from the source CSV and registry, without deleting other files or asset directories. It updates `registry/BUILD_STATUS.md` as well.
 
 Column definitions, YAML front-matter fields and status values are documented in [`docs/data-dictionary.md`](../docs/data-dictionary.md).
 
@@ -37,3 +37,4 @@ Column definitions, YAML front-matter fields and status values are documented in
 - Commercial status: 718 `Not started`, 24 `Audit required`; 0 launched.
 - Waves: W1 184 · W2 14 · W3 287 · W4 177 · W5 80.
 - Licence: MIT (see [`LICENSE`](../LICENSE)).
+

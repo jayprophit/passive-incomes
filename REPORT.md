@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Author** | Jonathan Powell ([@jayprophit](https://github.com/jayprophit)) |
-| **Version** | 1.1.0 |
+| **Version** | 1.2.0 |
 | **Date** | 28 December 2026 |
 | **Repository** | <https://github.com/jayprophit/passive-incomes> |
 | **Licence** | [MIT](LICENSE) |
@@ -20,7 +20,7 @@
 
 The headline position is deliberately honest:
 
-- There are **742 opportunities/components**, but **none is launched**. 718 are `Not started`; 24 are `Audit required` (existing assets or repository capabilities that still need auditing).
+- There are **742 opportunities/components**, but **none is launched**. the original source snapshot has 718 `Not started` and 24 `Audit required` (existing assets or repository capabilities that still need auditing).
 - The value is not in the number. The value is in **narrowing**: every item now has a stable ID, a category and subject, a proposed price range, a first revenue route, a market thesis, pros and cons, competitors, a validation action, a next action and a release gate.
 - The items are grouped inside one **master** folder (`master/`): **14 category folders** (divisions), then **17 subject folders** (market segments) within them, then **one folder per product** — 742 product folders, each holding its own `README.md` record. Each subject folder also holds a list and a CSV.
 - A **build register** (`registry/built-products.csv`) links each catalogue item to the repository or app built for it — so the list can be used to make things, store them digitally, and cite the repo that was built for it.
@@ -277,7 +277,7 @@ Every product has its own folder and a dedicated `README.md` page with machine-r
 - **Who it is for:** UK contractors, agency workers, site supervisors and small contractors.
 - **Price:** £5–£20 per licence.
 - **Planning estimates:** developed in 1 day, launched in 1–2 days, adoption in 3–12 months.
-- **Status:** `Audit required` — existing asset reported; audit needed.
+- **Source status:** `Audit required` — earlier asset reported; audit needed. A separately constructed local prototype is tracked in the live registry.
 - **First action:** recover the workbook, test the formulas and create a purchase-ready version.
 - **Release gate:** quality, rights, customer demand and a checkout/delivery test.
 
@@ -286,7 +286,7 @@ Every product has its own folder and a dedicated `README.md` page with machine-r
 1. **Choose an item** from a subject folder.
 2. **Read its validation action, next action and release gate.**
 3. **Do the smallest sufficient validation** (a demo, a pilot, a preview, a fixed-scope quote).
-4. **Build it** in its own repository or as a named product.
+4. **Build it** under `products/<OP-ID>/` or in its canonical repository; link the actual artifact or exact implementation.
 5. **Register it** in [`registry/built-products.csv`](registry/built-products.csv):
    `Build status · Repository URL · Artifact or app URL · Built by · Built at · Notes`.
 6. **Regenerate** (`python3 scripts/build_catalog.py`) or open the *Register a built item* issue. The link appears in the item page, the subject list, the category overview and the combined catalogue CSV.
@@ -294,9 +294,9 @@ Every product has its own folder and a dedicated `README.md` page with machine-r
 
 ### Status vocabulary
 
-`idea` → `spec` → `building` → `beta` → `built` → `released`; or `archived` / `blocked`.
+`idea` → `spec` → `building` → `prototype` → `beta` → `built` → `released`; or `archived` / `blocked`.
 
-The register starts with all 742 items at `idea`. Nothing is marked built by default.
+The register originally started with all items at `idea`. See the [live build dashboard](registry/BUILD_STATUS.md) for current implementation counts and [the product library](products/README.md) for artifacts.
 
 ### Citation pattern
 
@@ -402,3 +402,4 @@ Machine-readable metadata: [`CITATION.cff`](CITATION.cff).
 ---
 
 *This report is a planning and organisational resource. It is not financial, legal, tax, security or professional advice. Verify all figures, rights and regulatory boundaries before acting.*
+

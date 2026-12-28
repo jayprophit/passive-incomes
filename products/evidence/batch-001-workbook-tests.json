@@ -1,0 +1,302 @@
+{
+  "test_engine": "artifact-tool calculation and export",
+  "qualification": "local prototype only",
+  "tests": [
+    {
+      "name": "OP-001 day shift paid hours",
+      "sheet": "Timesheet",
+      "cell": "J10",
+      "expected": 11,
+      "actual": 11,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-001 day shift and overtime",
+      "sheet": "Timesheet",
+      "cell": "L10",
+      "expected": 192,
+      "actual": 192,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-001 summary",
+      "sheet": "Timesheet",
+      "cell": "C5",
+      "expected": 192,
+      "actual": 192,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-001 overnight shift",
+      "sheet": "Timesheet",
+      "cell": "L11",
+      "expected": 230,
+      "actual": 230,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-001 combined pay",
+      "sheet": "Timesheet",
+      "cell": "C5",
+      "expected": 422,
+      "actual": 422,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-001 invalid break",
+      "sheet": "Timesheet",
+      "cell": "M11",
+      "expected": "Invalid input",
+      "actual": "Invalid input",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-001 invalid row excluded",
+      "sheet": "Timesheet",
+      "cell": "C5",
+      "expected": 192,
+      "actual": 192,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-001 missing rate",
+      "sheet": "Timesheet",
+      "cell": "M11",
+      "expected": "Missing input",
+      "actual": "Missing input",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-001 restored blank template",
+      "sheet": "Timesheet",
+      "cell": "C5",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-002 income",
+      "sheet": "Cash ledger",
+      "cell": "C5",
+      "expected": 500,
+      "actual": 500,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-002 expenditure and genuine zero",
+      "sheet": "Cash ledger",
+      "cell": "E5",
+      "expected": 125,
+      "actual": 125,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-002 net cash",
+      "sheet": "Cash ledger",
+      "cell": "G5",
+      "expected": 375,
+      "actual": 375,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-002 negative amount",
+      "sheet": "Cash ledger",
+      "cell": "J11",
+      "expected": "Invalid input",
+      "actual": "Invalid input",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-002 invalid row excluded",
+      "sheet": "Cash ledger",
+      "cell": "G5",
+      "expected": 500,
+      "actual": 500,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-002 missing amount",
+      "sheet": "Cash ledger",
+      "cell": "J11",
+      "expected": "Missing input",
+      "actual": "Missing input",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-002 restored blank template",
+      "sheet": "Cash ledger",
+      "cell": "G5",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-003 unpaid balance",
+      "sheet": "Invoice register",
+      "cell": "H10",
+      "expected": 150,
+      "actual": 150,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-003 overdue",
+      "sheet": "Invoice register",
+      "cell": "J10",
+      "expected": "Overdue",
+      "actual": "Overdue",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-003 outstanding summary",
+      "sheet": "Invoice register",
+      "cell": "G5",
+      "expected": 150,
+      "actual": 150,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-003 paid",
+      "sheet": "Invoice register",
+      "cell": "J10",
+      "expected": "Paid",
+      "actual": "Paid",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-003 overpayment review",
+      "sheet": "Invoice register",
+      "cell": "I10",
+      "expected": "Invalid input",
+      "actual": "Invalid input",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-003 rejects duplicate invoice",
+      "sheet": "Invoice register",
+      "cell": "I10",
+      "expected": "Invalid input",
+      "actual": "Invalid input",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-003 restored ledger",
+      "sheet": "Invoice register",
+      "cell": "G5",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-003 draft total",
+      "sheet": "Invoice draft",
+      "cell": "E26",
+      "expected": 95,
+      "actual": 95,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-003 draft field check",
+      "sheet": "Invoice draft",
+      "cell": "E27",
+      "expected": "Complete fields",
+      "actual": "Complete fields",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-003 draft missing line price",
+      "sheet": "Invoice draft",
+      "cell": "E27",
+      "expected": "Review",
+      "actual": "Review",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-003 restored draft",
+      "sheet": "Invoice draft",
+      "cell": "E26",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-004 cash flow",
+      "sheet": "Forecast",
+      "cell": "G10",
+      "expected": 200,
+      "actual": 200,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-004 cash roll-forward",
+      "sheet": "Forecast",
+      "cell": "H10",
+      "expected": 1200,
+      "actual": 1200,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-004 operating result distinct from cash",
+      "sheet": "Forecast",
+      "cell": "J10",
+      "expected": 170,
+      "actual": 170,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-004 zero receipts",
+      "sheet": "Forecast",
+      "cell": "H11",
+      "expected": 1150,
+      "actual": 1150,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-004 missing flow",
+      "sheet": "Forecast",
+      "cell": "I10",
+      "expected": "Missing input",
+      "actual": "Missing input",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-004 missing preceding balance",
+      "sheet": "Forecast",
+      "cell": "H11",
+      "expected": "",
+      "actual": "",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-004 independent result",
+      "sheet": "Forecast",
+      "cell": "J10",
+      "expected": 170,
+      "actual": 170,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-004 annual cash",
+      "sheet": "Forecast",
+      "cell": "F5",
+      "expected": 1150,
+      "actual": 1150,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-004 annual operating result",
+      "sheet": "Forecast",
+      "cell": "I5",
+      "expected": 120,
+      "actual": 120,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-004 restored blank year-end",
+      "sheet": "Forecast",
+      "cell": "F5",
+      "expected": "",
+      "actual": "",
+      "result": "PASS"
+    }
+  ]
+}

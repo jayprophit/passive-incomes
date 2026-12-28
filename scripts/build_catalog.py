@@ -34,7 +34,6 @@ from __future__ import annotations
 import csv
 import json
 import re
-import shutil
 import statistics
 import unicodedata
 from collections import Counter, defaultdict
@@ -75,6 +74,8 @@ REGISTRY_COLUMNS = [
 ]
 
 DEFAULT_STATUS = "idea"
+BUILD_STATUSES = {"idea", "spec", "building", "prototype", "beta", "built",
+                  "released", "blocked", "archived"}
 
 # Divisions are presented in the order recorded in the master portfolio
 # (Division rows, Order 875-888). Any division found only in opportunity rows
@@ -260,7 +261,17 @@ def build_registry(opps):
     if REGISTRY.exists():
         with REGISTRY.open(encoding="utf-8-sig", newline="") as handle:
             for row in csv.DictReader(handle):
-                existing[row.get("Item ID", "").strip()] = row
+                key = row.get("Item ID", "").strip()
+                if not key or key in existing:
+                    raise SystemExit(f"Blank or duplicate registry ID: {key!r}")
+                status = (row.get("Build status") or DEFAULT_STATUS).strip()
+                if status not in BUILD_STATUSES:
+                    raise SystemExit(f"Invalid build status for {key}: {status}")
+                existing[key] = row
+    removed = set(existing) - {r["Opportunity ID or reference"].strip() for r in opps}
+    if removed:
+        raise SystemExit("Source omits registered IDs; preserve or explicitly migrate them: "
+                         + ", ".join(sorted(removed)))
 
     out_rows = []
     for r in opps:
@@ -587,14 +598,15 @@ def render_division_readme(division, scope, subjects, division_slug, tracking) -
 
 
 def render_catalog_index(divisions, tracked_opps) -> str:
+    all_subjects = {subject for _, _, subjects, _ in divisions.values() for subject in subjects}
     lines = [
         "# Passive Incomes — Master Index",
         "",
-        "**742 products · 14 categories (divisions) · 17 subjects (market segments)**",
+        f"**{len(tracked_opps)} products · {len(divisions)} categories (divisions) · {len(all_subjects)} subjects (market segments)**",
         "",
         "Part of the [Passive Incomes](../README.md) public catalogue. This is the **master** folder:",
         "category folders → subject folders → one folder per product.",
-        "Every product has a stable ID from `OP-001` to `OP-742`.",
+        "Every product has a permanent opportunity ID. New opportunities receive new IDs.",
         "",
         "```text",
         "master/",
@@ -669,25 +681,26 @@ def render_catalog_index(divisions, tracked_opps) -> str:
         "```",
         "",
         "A product folder is named `<op-id>-<product-slug>` (for example `op-001-timesheet-and-pay-tracker`).",
-        "Each one currently contains its `README.md`; when a product is built, its folder can hold the build's",
-        "own files or link out to the dedicated repository registered in the build register.",
+        "Each one contains a generated catalogue record. Store local builds under `products/<OP-ID>/`,",
+        "or cite an existing repository and its actual artifact in the build register.",
         "",
         "## Build tracking",
         "",
         "The source register records what the portfolio *could* earn. It does not mark anything as built.",
         "Each product therefore carries build tracking fields:",
         "",
-        "- `Build status` — starts at `idea` (`spec` → `building` → `beta` → `built` → `released`, or `archived`)",
+        "- `Build status` — `idea` → `spec` → `building` → `prototype` → `beta` → `built` → `released`, or `blocked` / `archived`",
         "- `Repository built` — URL of the repository that implements the product",
         "- `Artifact / app URL` — URL of the working product or download, if any",
         "",
         "Edit [`registry/built-products.csv`](../registry/built-products.csv) and run",
         "`python3 scripts/build_catalog.py` (or open a *Register a built item* issue).",
+        "See the [live build dashboard](../registry/BUILD_STATUS.md) and [stored product library](../products/README.md).",
         "",
         "## Other registers",
         "",
-        "- [`data/passive-incomes-catalog.csv`](../data/passive-incomes-catalog.csv) — all 742 products with tracking columns and product folder paths",
-        "- [`data/source/Commercial_Portfolio_All_Entries.csv`](../data/source/Commercial_Portfolio_All_Entries.csv) — the original 921-row register",
+        "- [`data/passive-incomes-catalog.csv`](../data/passive-incomes-catalog.csv) — all current products with tracking columns and product folder paths",
+        "- [`data/source/Commercial_Portfolio_All_Entries.csv`](../data/source/Commercial_Portfolio_All_Entries.csv) — source register",
         "- [`docs/revenue-models.md`](../docs/revenue-models.md) — 21 revenue models",
         "- [`docs/repository-lineage.md`](../docs/repository-lineage.md) — 33 repositories and businesses",
         "- [`docs/market-evidence.md`](../docs/market-evidence.md) — 16 sourced sector indicators",
@@ -700,22 +713,64 @@ def render_catalog_index(divisions, tracked_opps) -> str:
 # Main build
 # --------------------------------------------------------------------------
 
+def check_generated_paths(opps):
+    """Never erase a product directory on a rename or taxonomy migration."""
+    desired = {r["Opportunity ID or reference"].strip().lower():
+               ROOT / product_folder_path(r) for r in opps}
+    if MASTER.exists():
+        for existing in MASTER.rglob("README.md"):
+            match = re.match(r"^(op-\d{3,})-", existing.parent.name)
+            if match and desired.get(match.group(1)) != existing:
+                raise SystemExit(f"Catalogue path migration required: {existing.relative_to(ROOT)}. "
+                                 "Move the record explicitly; no files were deleted.")
+
+
+def write_build_dashboard(opps, tracking):
+    statuses = Counter(t["Build status"] for t in tracking.values())
+    status_order = ["idea", "spec", "building", "prototype", "beta", "built",
+                    "released", "blocked", "archived"]
+    lines = ["# Live build status", "", f"**{len(opps)} registered opportunities**",
+             "", "A prototype is locally tested; it is not a qualified release or a sale.",
+             "", "| Build status | Count |", "|---|---:|"]
+    lines.extend(f"| {s} | {statuses[s]} |" for s in status_order)
+    lines.extend(["", "## Tracked work and artifacts", "",
+                  "| Opportunity | Status | Implementation | Artifact | Evidence / next gate |",
+                  "|---|---|---|---|---|"])
+    for r in opps:
+        key = r["Opportunity ID or reference"].strip()
+        t = tracking[key]
+        if t["Build status"] == "idea" and not t["Repository URL"] and not t["Artifact or app URL"]:
+            continue
+        impl = f"[Repository]({t['Repository URL']})" if t["Repository URL"] else "—"
+        artifact = f"[Artifact]({t['Artifact or app URL']})" if t["Artifact or app URL"] else "—"
+        lines.append(f"| [{key}](../{product_folder_path(r)}) {esc(r['Entry / product / service'])} | "
+                     f"{t['Build status']} | {impl} | {artifact} | {esc(t['Notes'])} |")
+    lines.extend(["", "The editable source is [built-products.csv](built-products.csv).", ""])
+    (REGISTRY.parent / "BUILD_STATUS.md").write_text("\n".join(lines), encoding="utf-8")
+
+
 def main():
     fieldnames, rows = load_source()
     opps = sorted(
         [r for r in rows if r.get("Record type") == "Opportunity / component"],
         key=lambda r: int(r["Order"]),
     )
-    if len(opps) != 742:
-        raise SystemExit(f"Expected 742 opportunity records, found {len(opps)}")
+    if not opps:
+        raise SystemExit("No opportunity records found; refusing empty catalogue")
 
     # Sanity: IDs unique, categories/subjects present
     ids = [r["Opportunity ID or reference"].strip() for r in opps]
     if len(set(ids)) != len(ids):
         raise SystemExit("Duplicate opportunity IDs found in source")
+    if any(not re.fullmatch(r"OP-\d{3,}", item_id) for item_id in ids):
+        raise SystemExit("Opportunity IDs must use the permanent OP-NNN format")
     for r in opps:
         if not r["Division / field"].strip() or not r["Market segment"].strip():
             raise SystemExit(f"Missing division/subject on {r['Opportunity ID or reference']}")
+        if not all(slugify(r[field].strip()) for field in
+                   ("Division / field", "Market segment", "Entry / product / service")):
+            raise SystemExit(f"Empty generated path component for {r['Opportunity ID or reference']}")
+    check_generated_paths(opps)
 
     tracking = build_registry(opps)
     for skipped in [r for r in rows if r.get("Record type") == "Opportunity / component" and r["Opportunity ID or reference"].strip() not in tracking]:
@@ -740,12 +795,8 @@ def main():
         ordered_subjects = dict(sorted(subjects.items(), key=lambda kv: (-len(kv[1]), kv[0])))
         division_data[division] = (division_scopes.get(division, ""), slugify(division), ordered_subjects, responsibilities)
 
-    # Fresh master directory + remove legacy catalog/ if present
-    if MASTER.exists():
-        shutil.rmtree(MASTER)
-    if LEGACY_CATALOG.exists():
-        shutil.rmtree(LEGACY_CATALOG)
-    MASTER.mkdir(parents=True)
+    # Update only generated files. Preserve hand-authored assets and legacy folders.
+    MASTER.mkdir(parents=True, exist_ok=True)
 
     for division, (scope, division_slug, subjects, responsibilities) in division_data.items():
         ddir = MASTER / division_slug
@@ -821,7 +872,9 @@ def main():
     for division, (_, _, subjects, responsibilities) in division_data.items():
         print(f"  {division}: {len(responsibilities)} items, {len(subjects)} subjects")
     print(f"Registry: {REGISTRY}")
+    write_build_dashboard(opps, tracking)
 
 
 if __name__ == "__main__":
     main()
+

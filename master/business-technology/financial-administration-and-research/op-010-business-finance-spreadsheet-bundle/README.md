@@ -27,12 +27,12 @@ source_entry_id: "SRC-0010"
 provenance: "Original 88-opportunity catalogue"
 trace_resolution: "Preserved original row"
 product_folder: "master/business-technology/financial-administration-and-research/op-010-business-finance-spreadsheet-bundle/"
-build_status: "idea"
-repository_built: null
-artifact_url: null
-built_by: null
-built_at: null
-build_notes: null
+build_status: "prototype"
+repository_built: "https://github.com/jayprophit/passive-incomes/tree/main/products/OP-010"
+artifact_url: "https://github.com/jayprophit/passive-incomes/blob/main/products/OP-010/OP-010_Business_Finance_Starter_Bundle.zip"
+built_by: "Kai (AI-assisted)"
+built_at: "2026-12-28"
+build_notes: "Four locally tested workbooks bundled; ZIP integrity and component hashes verified. Not an integrated ledger; customer, compatibility, rights and checkout gates outstanding."
 ---
 
 # OP-010 — Business finance spreadsheet bundle
@@ -101,12 +101,12 @@ build_notes: null
 
 | Field | Value |
 |---|---|
-| Build status | `idea` |
-| Repository built | _not yet built_ |
-| Artifact / app URL | _none_ |
-| Built by | — |
-| Built at | — |
-| Notes | — |
+| Build status | `prototype` |
+| Repository built | <https://github.com/jayprophit/passive-incomes/tree/main/products/OP-010> |
+| Artifact / app URL | <https://github.com/jayprophit/passive-incomes/blob/main/products/OP-010/OP-010_Business_Finance_Starter_Bundle.zip> |
+| Built by | Kai (AI-assisted) |
+| Built at | 2026-12-28 |
+| Notes | Four locally tested workbooks bundled; ZIP integrity and component hashes verified. Not an integrated ledger; customer, compatibility, rights and checkout gates outstanding. |
 
 **Is this built?** Add the repository URL (and optional app URL) to
 [`registry/built-products.csv`](../../../../registry/built-products.csv) and open a pull request,

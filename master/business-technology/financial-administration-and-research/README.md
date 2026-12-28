@@ -4,7 +4,7 @@
 
 **Category:** [Business technology](../README.md) · **Subject:** Financial administration and research  
 **Items:** 22 · **Waves:** W1: 4, W3: 15, W4: 3 · **Price span:** £5–£200  
-**Build status:** `idea`: 22
+**Build status:** `idea`: 18, `prototype`: 4
 
 > Ergynth, construction, transport, rail, finance, property, retail, logistics, health administration
 
@@ -12,10 +12,10 @@
 
 | ID | Opportunity | Wave | Proposed price | Development | Launch | Build status | Built repo |
 |---|---|---|---|---|---|---|---|
-| [OP-002](op-002-income-and-expenditure-tracker/README.md) | Income and expenditure tracker | W1 | £5–£15 per licence | 1 day | 1–2 days | `idea` | — |
-| [OP-003](op-003-invoice-generator-and-tracker/README.md) | Invoice generator and tracker | W1 | £5–£20 per licence | 1 day | 1–2 days | `idea` | — |
-| [OP-004](op-004-cash-flow-and-profit-calculator/README.md) | Cash flow and profit calculator | W1 | £8–£30 per licence | 1–2 days | 2–3 days | `idea` | — |
-| [OP-010](op-010-business-finance-spreadsheet-bundle/README.md) | Business finance spreadsheet bundle | W1 | £20–£50 per bundle | 2–3 days | 3–5 days | `idea` | — |
+| [OP-002](op-002-income-and-expenditure-tracker/README.md) | Income and expenditure tracker | W1 | £5–£15 per licence | 1 day | 1–2 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-002) |
+| [OP-003](op-003-invoice-generator-and-tracker/README.md) | Invoice generator and tracker | W1 | £5–£20 per licence | 1 day | 1–2 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-003) |
+| [OP-004](op-004-cash-flow-and-profit-calculator/README.md) | Cash flow and profit calculator | W1 | £8–£30 per licence | 1–2 days | 2–3 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-004) |
+| [OP-010](op-010-business-finance-spreadsheet-bundle/README.md) | Business finance spreadsheet bundle | W1 | £20–£50 per bundle | 2–3 days | 3–5 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-010) |
 | [OP-043](op-043-online-invoice-management/README.md) | Online invoice management | W3 | £5–£20 per month | 2–4 weeks | 2–4 weeks | `idea` | — |
 | [OP-044](op-044-business-financial-dashboard/README.md) | Business financial dashboard | W3 | £5–£30 per month | 2–6 weeks | 2–6 weeks | `idea` | — |
 | [OP-165](op-165-subscription-tracker-and-personal-budget-dashboard/README.md) | Subscription tracker and personal budget dashboard | W3 | £5–£20 per licence or month | 1–4 weeks | 1–4 weeks | `idea` | — |

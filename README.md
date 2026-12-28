@@ -24,7 +24,7 @@ Every opportunity has a permanent ID, `OP-001` through `OP-742`, so it can be re
 
 ### What this repository is not
 
-It is **not** a claim that 742 products are launched, ready or validated. Nothing here is marked as launched. The portfolio's own status column says `Not started` for 718 items and `Audit required` for 24. Prices, timelines, adoption horizons and market theses are **planning estimates and hypotheses** drawn from the source portfolio. See [Scope, caveats and responsible use](#scope-caveats-and-responsible-use).
+It is **not** a claim that 742 products are launched, ready or validated. Nothing here is marked as commercially launched. The [live build dashboard](registry/BUILD_STATUS.md) tracks actual prototypes separately. The original portfolio snapshot's commercial status column says `Not started` for 718 items and `Audit required` for 24. Prices, timelines, adoption horizons and market theses are **planning estimates and hypotheses** drawn from the source portfolio. See [Scope, caveats and responsible use](#scope-caveats-and-responsible-use).
 
 ---
 
@@ -38,6 +38,8 @@ It is **not** a claim that 742 products are launched, ready or validated. Nothin
 | Read one product in full | e.g. [`master/digital-products/construction-and-infrastructure/op-001-timesheet-and-pay-tracker/README.md`](master/digital-products/construction-and-infrastructure/op-001-timesheet-and-pay-tracker/README.md) |
 | Download tabular data | [`data/passive-incomes-catalog.csv`](data/passive-incomes-catalog.csv) |
 | See how the catalogue was produced | [`docs/methodology.md`](docs/methodology.md) |
+| Browse built prototypes | [`products/README.md`](products/README.md) |
+| Track all build progress | [`registry/BUILD_STATUS.md`](registry/BUILD_STATUS.md) |
 | Register a repository you built | [`registry/README.md`](registry/README.md) |
 | Understand a field or status value | [`docs/data-dictionary.md`](docs/data-dictionary.md) |
 
@@ -112,7 +114,8 @@ passive-incomes/
 │   │           └── README.md  product record, citation and build tracker
 ├── data/                      source register, cleaned catalogue and indexes
 ├── docs/                      methodology, evidence, revenue models, lineage, guides
-├── registry/                  built-products.csv — link every build here
+├── products/                  permanent-ID artifact library and test evidence
+├── registry/                  built-products.csv and live build dashboard
 ├── scripts/build_catalog.py   regenerates master/ and data/ indexes
 └── .github/ISSUE_TEMPLATE/    "Register a built item" issue form
 ```
@@ -128,7 +131,7 @@ Each **product folder** is named `<op-id>-<product-slug>` (for example `op-001-t
 - a **Build tracker** (status, repository built, artifact URL, notes);
 - a **Citation** block showing how to cite the catalogue — or the repository you built.
 
-The product folder is the natural home for build files and links. When a product is built, either keep it in its own repository and register the URL, or place its files alongside the product's `README.md` in its folder and record the repository in the register.
+Store public build files in [`products/<OP-ID>/`](products/README.md), or cite their actual implementation repository/path in the register. The generated catalogue record stays separate.
 
 ---
 
@@ -170,7 +173,7 @@ Each catalogue item is designed to become **one sayable, buildable thing**. The 
 1. **Pick an item** (for example `OP-036`) from a subject folder.
 2. **Read its record** — the market thesis, pros/cons, validation action, next action and release gate.
 3. **Do the validation first.** The `Market validation action` and `Release gate / requirements` fields are the acceptance bar; do not skip them.
-4. **Build it in its own repository** (or as a named deliverable), however small.
+4. **Build it** under `products/<OP-ID>/` or in its appropriate existing repository; record the exact artifact/path.
 5. **Register the build** in [`registry/built-products.csv`](registry/built-products.csv):
    `Build status`, `Repository URL`, `Artifact or app URL`, `Built by`, `Built at`, `Notes`.
 6. **Re-run the generator** (`python3 scripts/build_catalog.py`) or open a *Register a built item* issue. The item page, its subject folder, the category folder and the combined CSV all pick up the repository link.
@@ -184,7 +187,7 @@ Until an item is built, cite the catalogue record itself (every item page includ
 
 Build status vocabulary (see [`registry/README.md`](registry/README.md)):
 
-`idea` → `spec` → `building` → `beta` → `built` → `released`, or `archived` / `blocked`.
+`idea` → `spec` → `building` → `prototype` → `beta` → `built` → `released`, or `archived` / `blocked`.
 
 The detailed how-to, including a definition of done and compliance reminders, is in [`docs/build-guide.md`](docs/build-guide.md).
 
@@ -226,7 +229,7 @@ Full detail, including column definitions and known limitations, is in [`docs/me
 python3 scripts/build_catalog.py
 ```
 
-This reads `data/source/Commercial_Portfolio_All_Entries.csv` and `registry/built-products.csv` and rewrites `master/` plus `data/passive-incomes-catalog.csv`, `data/divisions.csv` and `data/subjects.csv`. Only the Python standard library is needed. Do not edit generated catalogue files by hand for build tracking — edit the registry and regenerate.
+This reads `data/source/Commercial_Portfolio_All_Entries.csv` and `registry/built-products.csv` and updates generated files in `master/` without deleting other files, plus `data/passive-incomes-catalog.csv`, `data/divisions.csv` and `data/subjects.csv` and `registry/BUILD_STATUS.md`. Only the Python standard library is needed. Do not edit generated catalogue files by hand for build tracking — edit the registry and regenerate.
 
 ---
 
@@ -256,3 +259,4 @@ See [`CITATION.cff`](CITATION.cff). Plain-text form:
 ## Acknowledgements and provenance
 
 Derived from the source portfolio conversation “Monetising Existing Ideas” and the attached `Commercial_Portfolio_Master.xlsx` / `Commercial_Portfolio_All_Entries.csv`. The public-sector indicators in [`docs/market-evidence.md`](docs/market-evidence.md) are sourced to DBT, ONS, DSIT, DCMS, DfE and Ukie as recorded in the workbook.
+

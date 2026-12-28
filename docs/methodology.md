@@ -68,9 +68,10 @@ No source wording was rewritten. Long text fields are reproduced verbatim from t
 - `master/<category>/<subject>/<product-folder>/README.md` — one folder per product, each holding its full record with YAML front matter and a citation block;
 - `data/passive-incomes-catalog.csv` — all 742 products with build-tracking columns and `Product folder` paths;
 - `data/divisions.csv`, `data/subjects.csv` — indexes with counts;
-- `registry/built-products.csv` — created with 742 rows if absent; existing values are preserved on re-run.
+- `registry/built-products.csv` — created with one row per opportunity if absent; existing values are preserved on re-run.
+- `registry/BUILD_STATUS.md` — live build counts and artifact/implementation links.
 
-The script uses only the Python standard library (3.9+). It deletes and rewrites `master/` on each run and removes the old `catalog/` folder if it still exists, so do not store hand-written files inside generated `master/` index/product files; put build information in `registry/built-products.csv` instead. Product folders may gain their own build files alongside their `README.md`; those files are not touched by the generator's rewrite of `README.md`.
+The script uses only the Python standard library (3.9+). It now updates only generated files, preserves other files and legacy directories, and fails closed on ID removal, duplicates or path migrations. Store new artifacts in `products/<OP-ID>/`; change tracking in `registry/built-products.csv`. The original source is preserved for this build batch; future source additions must use unique permanent IDs and preserve provenance. Run `python3 -m unittest discover -s tests -v` before regeneration changes are published.
 
 ## 6. What is authored vs what is source
 
@@ -98,3 +99,4 @@ The script uses only the Python standard library (3.9+). It deletes and rewrites
 ## 9. Provenance statement and licence
 
 The public report and catalogue were assembled on 28 December 2026 from the user's own ChatGPT conversation “Monetising Existing Ideas” and attached exports. Published under the MIT Licence; see [`LICENSE`](../LICENSE). No warranty is given.
+
