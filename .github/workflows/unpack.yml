@@ -1,0 +1,48 @@
+name: Publish Passive Incomes master library
+
+on:
+  push:
+    paths:
+      - 'bundle/READY'
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Download and verify master bundle
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          WANT="af025f7da44dd4d0cf949fd1d064cd7a74f25298261dfd39fc50c21d85101c0f"
+          curl -fsSL --retry 3 --max-time 120 "https://pomf2.lain.la/f/d2duh0dt.tar.xz" -o repo.tar.xz
+          echo "$WANT  repo.tar.xz" | sha256sum -c -
+
+      - name: Extract and rebuild master library
+        run: |
+          set -euo pipefail
+          tar -xJf "$RUNNER_TEMP/repo.tar.xz" -C .
+          python3 scripts/build_catalog.py
+          rm -rf bundle
+          rm -f .github/workflows/unpack.yml
+          echo "Product folders: $(find master -mindepth 3 -maxdepth 3 -type d | wc -l)"
+
+      - name: Commit and push
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing to commit"
+          else
+            git commit -m "Restructure catalogue into master/category/subject/product folders (v1.1.0)"
+            git push
+          fi
