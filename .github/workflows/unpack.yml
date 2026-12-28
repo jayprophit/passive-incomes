@@ -1,4 +1,4 @@
-name: Unpack catalogue bundle
+name: Publish Passive Incomes catalogue
 
 on:
   push:
@@ -9,29 +9,43 @@ permissions:
   contents: write
 
 jobs:
-  unpack:
+  publish:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          fetch-depth: 1
+          fetch-depth: 0
 
-      - name: Reassemble and extract bundle
+      - name: Download and verify catalogue bundle
         run: |
           set -euo pipefail
-          cat bundle/part-* | base64 -d > "$RUNNER_TEMP/repo.tar.xz"
+          cd "$RUNNER_TEMP"
+          WANT="1c9ab68f4651d8fc712027fe5f178b44ad0e8433c096ef42aa71afa2b7df3c49"
+          for url in \
+            "https://pomf2.lain.la/f/sjiya5xz.tar.xz" \
+            "https://tmpfiles.org/dl/1798482012.1110a58b65a74550/w1AIE5g3iSqt/passive-incomes.tar.xz"; do
+            echo "Trying $url"
+            if curl -fsSL --retry 3 --max-time 120 "$url" -o repo.tar.xz; then
+              if [ "$(sha256sum repo.tar.xz | cut -d' ' -f1)" = "$WANT" ]; then
+                echo "Bundle verified: $url"
+                break
+              fi
+            fi
+          done
+          test -s repo.tar.xz
+          echo "$WANT  repo.tar.xz" | sha256sum -c -
+
+      - name: Extract and build catalogue
+        run: |
+          set -euo pipefail
           tar -xJf "$RUNNER_TEMP/repo.tar.xz" -C .
           python3 scripts/build_catalog.py
-
-      - name: Remove bootstrap files
-        run: |
-          set -euo pipefail
           rm -rf bundle
           rm -f .github/workflows/unpack.yml
           echo "Catalogue files: $(find catalog -type f | wc -l)"
 
-      - name: Commit and push unpacked catalogue
+      - name: Commit and push
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
@@ -40,6 +54,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "Nothing to commit"
           else
-            git commit -m "Publish Passive Incomes v1.0.0 catalogue"
+            git commit -m "Publish Passive Incomes v1.0.0 catalogue (742 opportunities)"
             git push
           fi
