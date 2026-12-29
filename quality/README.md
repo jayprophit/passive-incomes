@@ -54,3 +54,7 @@ Use the [review template](review-template.json.example) and [review record instr
 ## Reusable engineering handoff
 
 Genesis, Ergynth, Aetherius ONE, Aetherius OS, Hive Mind, Agent-Bridge, Agent-Bridge-Comm and MAT can apply this same nine-stage contract through their own independent local orchestrators and federated collaboration interfaces: generate a scoped working candidate, refine without destroying provenance, attach content/code-specific checks, collect evidence keyed to exact source revisions, delegate independent verification and publish only under appropriate approval. Reuse existing local security, budget and acceptance systems; do not create a mandatory central authority. This policy is portable; it is not evidence of implementation in another repository.
+
+## Initial evidence baseline
+
+The [29 December 2026 audit and persistent per-ID queue](baselines/2026-12-29/README.md) record the first full hosted screening result and the subsequent OP-089 flag disposition. Use fresh reports for new changes.
