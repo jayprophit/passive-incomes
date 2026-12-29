@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "note": "Example source registry only. No fetcher or network access is enabled in this scaffold. Verify terms/robots/API access and add only authoritative, permitted sources.",
+  "sources": [
+    {"id": "SRC-LIVE-001", "name": "Official platform pricing/terms page", "url": "https://example.invalid/terms", "method": "manual-snapshot", "cadence_days": 30, "monitored_opportunities": ["OP-817", "OP-825"], "allowed_use": "manual verification"},
+    {"id": "SRC-LIVE-002", "name": "Official API status/changelog", "url": "https://example.invalid/changelog", "method": "rss", "cadence_days": 7, "monitored_opportunities": ["OP-819"], "allowed_use": "official feed only"},
+    {"id": "SRC-LIVE-003", "name": "Regulator/standards update feed", "url": "https://example.invalid/regulatory-updates", "method": "manual-snapshot", "cadence_days": 30, "monitored_opportunities": ["OP-835", "OP-834"], "allowed_use": "verify with primary source"}
+  ]
+}

@@ -1,11 +1,11 @@
 {
   "batch": "006",
   "date": "2026-12-29",
-  "registered_opportunities": 815,
-  "prototype_artifacts_reviewed": 110,
+  "registered_opportunities": 835,
+  "prototype_artifacts_reviewed": 130,
   "original_packages_with_embedded_license": 72,
   "delivery_editions": 10,
-  "flagged_products": 6,
+  "flagged_products": 9,
   "scope": "No original artifact bytes or statuses changed. Static syntax/structure and bounded wording scan; not an AI-authorship detector, full security audit, human fact-check or commercial release.",
   "records": [
     {
@@ -2513,6 +2513,443 @@
       "delivery_edition": null,
       "first_use": "Extract the ZIP; copy templates/onboarding_checklist.md and templates/handover_record.md for one client project, use onboarding_checklist.json to track progress and view schematics/onboarding_flow.svg.",
       "example_or_check": "Original planning templates; do not store passwords or unnecessary personal data. Adapt to your client and privacy obligations.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-816",
+      "artifact": "products/OP-816/OP-816_Product_Validation_Sprint_Tracker_App.zip",
+      "sha256": "109f0b3e913161b682b1f63381487dc6f914ca8bad2320223c6b3603c07f240e",
+      "batch": "009",
+      "kind": "ZIP package",
+      "member_count": 12,
+      "file_type_counts": {
+        ".bat": 1,
+        ".css": 1,
+        ".html": 1,
+        ".js": 2,
+        ".md": 1,
+        ".py": 3,
+        ".sh": 1,
+        ".webmanifest": 1,
+        "other": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP, run app/start.sh or app/start.bat (or python3 app/server.py), open http://127.0.0.1:8084, add an opportunity with validation status and log evidence.",
+      "example_or_check": "Database-layer tests pass (2). Local-first prototype without auth/TLS; browser/HTTP routes, scoring formulas and commercial gates remain outstanding.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-817",
+      "artifact": "products/OP-817/OP-817_Commercial_Readiness_Scoring_Template_Pack.zip",
+      "sha256": "215e7da713c21ffaf4f91c35836f6d4ad3899d9a08e1931746b3f06869cde27a",
+      "batch": "009",
+      "kind": "ZIP package",
+      "member_count": 5,
+      "file_type_counts": {
+        ".csv": 1,
+        ".html": 1,
+        ".json": 1,
+        ".md": 2
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP and open html/scorecard.html or scorecard_template.csv; score one idea using evidence, not optimism.",
+      "example_or_check": "Original heuristic template; scores are not market proof. Customer/delivery validation outstanding.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-818",
+      "artifact": "products/OP-818/OP-818_AI_Training_Data_Licensing_Readiness_Pack.zip",
+      "sha256": "5aeef9236b3536fa1b44b8b3ca1e5f8a5a945f112010d0454c8606763c06e60c",
+      "batch": "009",
+      "kind": "ZIP package",
+      "member_count": 6,
+      "file_type_counts": {
+        ".json": 2,
+        ".md": 4
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP and read templates/data-card.md and consent-checklist.md; prepare only original/authorised data and obtain legal/privacy review before any sharing.",
+      "example_or_check": "Templates only; not legal/privacy advice; no dataset included. Qualified review and customer validation outstanding.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-819",
+      "artifact": "products/OP-819/OP-819_Pay_Per_Query_Dataset_API_Starter.zip",
+      "sha256": "0748fd32bc05e1438a65e9f76600c25e1018739c750d48ae0193a83a4b0e57a8",
+      "batch": "009",
+      "kind": "ZIP package",
+      "member_count": 8,
+      "file_type_counts": {
+        ".csv": 1,
+        ".html": 1,
+        ".json": 1,
+        ".md": 2,
+        ".py": 3
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP and read api/README.md; run python3 api/server.py --host 127.0.0.1 --port 8085, then query with the X-API-Key header using the sample CSV.",
+      "example_or_check": "API/SQLite metering prototype; tests included. No production auth/TLS/rate limits/billing and sample data only; security/legal/customer gates outstanding.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-820",
+      "artifact": "products/OP-820/OP-820_DePIN_Hardware_Operations_Blueprint_Pack.zip",
+      "sha256": "b3dc2223bb70cdec3592ead0f5df182715129bdaf211dd1d3878c49c5d7cdc2d",
+      "batch": "009",
+      "kind": "ZIP package",
+      "member_count": 6,
+      "file_type_counts": {
+        ".csv": 1,
+        ".json": 1,
+        ".md": 4
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP and read templates/operations-checklist.md; use the ROI CSV only as an illustrative model, not a yield forecast.",
+      "example_or_check": "Planning templates only; DePIN returns volatile and may be zero. Legal/tax/energy/safety and customer validation outstanding.",
+      "flags": [
+        {
+          "type": "wording review (not proof of unsupported claim)",
+          "file": "op-820-depin-operations/README.md",
+          "line": 13
+        },
+        {
+          "type": "wording review (not proof of unsupported claim)",
+          "file": "op-820-depin-operations/templates/customer-agreement-scope.md",
+          "line": 7
+        }
+      ],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-821",
+      "artifact": "products/OP-821/OP-821_Automation_Template_Marketplace_Starter_Pack.zip",
+      "sha256": "7cfcdd396e5d030810276ce6234f99e544136484832140215be240aec214a914",
+      "batch": "009",
+      "kind": "ZIP package",
+      "member_count": 6,
+      "file_type_counts": {
+        ".json": 2,
+        ".md": 4
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP and review workflow.example.json, listing-copy.md, pricing-and-licence.md and security-checklist.md before adapting to a target automation platform.",
+      "example_or_check": "Not a finished platform workflow; platform terms, compatibility, security and customer validation outstanding.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-822",
+      "artifact": "products/OP-822/OP-822_Voice_and_Activity_Data_Licensing_Rights_Pack.zip",
+      "sha256": "0277520ee9657f613e9c0e1cbef8ae244c4ed3219b546f67c0ec98b0dc23d490",
+      "batch": "009",
+      "kind": "ZIP package",
+      "member_count": 5,
+      "file_type_counts": {
+        ".csv": 1,
+        ".json": 1,
+        ".md": 3
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP and read templates/consent-script.md, then use rights-inventory.csv and data-card.md only for authorised data; obtain privacy/legal review first.",
+      "example_or_check": "Not legal/privacy advice; no personal data included. Consent, retention and licensing rights require qualified review.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-823",
+      "artifact": "products/OP-823/OP-823_Localisation_Readiness_and_Phrase_Pack.zip",
+      "sha256": "68cf3b3ce27f3763acbac5d513e241d0226b2c16d7b5be0f8e6800cf198b7350",
+      "batch": "009",
+      "kind": "ZIP package",
+      "member_count": 5,
+      "file_type_counts": {
+        ".csv": 1,
+        ".json": 2,
+        ".md": 2
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP and review phrase-pack.csv, locale-checklist.md and locale-metadata.json; have a native speaker review every phrase before use.",
+      "example_or_check": "Sample phrases only; native-speaker and legal/date/currency review outstanding; not a full translation service.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-824",
+      "artifact": "products/OP-824/OP-824_Autonomous_Agent_Business_Experiment_Log.zip",
+      "sha256": "2e59608bf317bbc4fdab9dae7bc3eed44d047ca45bb509b32c7b4773d5d94b41",
+      "batch": "009",
+      "kind": "ZIP package",
+      "member_count": 5,
+      "file_type_counts": {
+        ".json": 2,
+        ".md": 3
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP and complete experiment-log.json with explicit permission boundaries for one harmless synthetic workflow.",
+      "example_or_check": "Planning templates only; no autonomous spend/action is authorised. Legal/security review outstanding.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-825",
+      "artifact": "products/OP-825/OP-825_Build_Once_Sell_Many_Product_Playbook.zip",
+      "sha256": "4c870dbc3ab974aa7d72874a913272b664093e85dd48a8b1b40780f34665c47e",
+      "batch": "009",
+      "kind": "ZIP package",
+      "member_count": 5,
+      "file_type_counts": {
+        ".csv": 1,
+        ".json": 2,
+        ".md": 2
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP and read playbook.md, channel-matrix.csv and launch-checklist.json; apply only to one product and record real evidence.",
+      "example_or_check": "Original planning templates; no sales or income guaranteed. Platform terms, fees, tax and rights checks outstanding.",
+      "flags": [
+        {
+          "type": "wording review (not proof of unsupported claim)",
+          "file": "op-825-build-once-playbook/README.md",
+          "line": 13
+        }
+      ],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-826",
+      "artifact": "products/OP-826/OP-826_Short_Form_Video_Hook_Script_and_Caption_Pack.zip",
+      "sha256": "928df62b6692fc295a30859eeb37ec8ea4291ce9d31f4813d8b7712ff393e39b",
+      "batch": "009",
+      "kind": "ZIP package",
+      "member_count": 5,
+      "file_type_counts": {
+        ".csv": 1,
+        ".json": 1,
+        ".md": 3
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP and read hooks.csv, scripts.md and captions.md; adapt one hook/script for a real audience and verify claims/rights.",
+      "example_or_check": "Planning templates only; no reach/virality/revenue guarantee. Platform rules, rights and disclosure checks outstanding.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-827",
+      "artifact": "products/OP-827/OP-827_Audiobook_and_AI_Narration_Release_Checklist_Pack.zip",
+      "sha256": "f8ed7b52d1aae5b0f5d63383226d6347021104d5fa395169dec44e68469857f9",
+      "batch": "009",
+      "kind": "ZIP package",
+      "member_count": 6,
+      "file_type_counts": {
+        ".csv": 1,
+        ".json": 2,
+        ".md": 3
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP and read release-checklist.md, rights-checklist.md, distribution-comparison.csv and metadata-template.json; verify distributor terms and narration rights.",
+      "example_or_check": "Planning templates only; not legal advice. Distributor and synthetic-voice policies vary; qualified review outstanding.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-828",
+      "artifact": "products/OP-828/OP-828_Crypto_Fiat_Portfolio_Ledger_App.zip",
+      "sha256": "b9686d25f29e5e77e51a3683ffd12fd96d9aca9af90c14ff6c8b0f38f2110706",
+      "batch": "010",
+      "kind": "ZIP package",
+      "member_count": 12,
+      "file_type_counts": {
+        ".bat": 1,
+        ".css": 1,
+        ".html": 1,
+        ".js": 2,
+        ".md": 1,
+        ".py": 3,
+        ".sh": 1,
+        ".webmanifest": 1,
+        "other": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP, run app/start.sh or app/start.bat (or python3 app/server.py), open http://127.0.0.1:8086 and record an asset and transaction with manual prices. Recordkeeping only — not financial/tax advice.",
+      "example_or_check": "Database-layer tests pass (2). No live prices, exchange/custody integration, tax filing or auth/TLS; financial/tax/legal and customer gates outstanding.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-829",
+      "artifact": "products/OP-829/OP-829_DeFi_Compounding_and_Yield_Scenario_Calculator.zip",
+      "sha256": "b57a31a7862300905c7c602c6c3345409821f17e7b0edc5c6617502985cb5654",
+      "batch": "010",
+      "kind": "ZIP package",
+      "member_count": 5,
+      "file_type_counts": {
+        ".csv": 1,
+        ".html": 1,
+        ".json": 1,
+        ".md": 2
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP and open html/compounding.html; test assumptions and read assumptions-and-risks.md. Simulation only — not financial advice.",
+      "example_or_check": "Scenario calculator only; no live yields, protocol data, IL/gas/tax modelling; financial/legal review outstanding.",
+      "flags": [
+        {
+          "type": "wording review (not proof of unsupported claim)",
+          "file": "op-829-defi-compounding/html/compounding.html",
+          "line": 2
+        }
+      ],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-830",
+      "artifact": "products/OP-830/OP-830_Staking_Reward_Tracker_and_Validator_Checklist.zip",
+      "sha256": "508944fe7df444005509c46a1e594ada12b30b973b02646d06f34b7ff0aef249",
+      "batch": "010",
+      "kind": "ZIP package",
+      "member_count": 5,
+      "file_type_counts": {
+        ".csv": 2,
+        ".json": 1,
+        ".md": 2
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP and use staking-tracker.csv and validator-due-diligence.md with verified primary-source data.",
+      "example_or_check": "Recordkeeping template only; not financial/tax advice; no yield guarantee; validation outstanding.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-831",
+      "artifact": "products/OP-831/OP-831_NFT_Collection_Launch_Provenance_and_Rights_Pack.zip",
+      "sha256": "4a2450bf24a6fb058c016a654ebe20993613c95c186caa3fc7707748da6d38aa",
+      "batch": "010",
+      "kind": "ZIP package",
+      "member_count": 6,
+      "file_type_counts": {
+        ".csv": 1,
+        ".json": 2,
+        ".md": 3
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP and review schema/nft-metadata.schema.json, mint-planner.csv, rights-checklist.md and launch-checklist.md before any authorised NFT work.",
+      "example_or_check": "Planning templates only; no artwork included; not legal advice; IP/securities/tax review and customer validation outstanding.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-832",
+      "artifact": "products/OP-832/OP-832_Mining_Profitability_and_Energy_Cost_Calculator.zip",
+      "sha256": "e06fe934947358aafe5b8f99ac387f02f9b77b44ae56c1c1f84a39d649164ccc",
+      "batch": "010",
+      "kind": "ZIP package",
+      "member_count": 5,
+      "file_type_counts": {
+        ".csv": 1,
+        ".html": 1,
+        ".json": 1,
+        ".md": 2
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP and open html/mining-calculator.html; enter real measured power/energy costs and read risk-checklist.md. Scenario only, not a profit forecast.",
+      "example_or_check": "No live network/price data; no profit guarantee; energy/regulatory/tax review outstanding.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-833",
+      "artifact": "products/OP-833/OP-833_AI_Trading_and_Scalping_Paper_Backtest_Log.zip",
+      "sha256": "7a7ff29140ebfe1f43ce30506fe7cbab6ad3a9e328b78e23c7b50051df5cf804",
+      "batch": "010",
+      "kind": "ZIP package",
+      "member_count": 6,
+      "file_type_counts": {
+        ".csv": 1,
+        ".json": 2,
+        ".md": 3
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP and use paper-trades.csv, risk-rules.json, backtest-checklist.md and journal.md for paper-only study.",
+      "example_or_check": "Paper templates only; no signals, live data, backtest engine or execution; not financial advice; regulatory review outstanding.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-834",
+      "artifact": "products/OP-834/OP-834_Blockchain_and_Smart_Contract_Audit_Checklist_Pack.zip",
+      "sha256": "527eace5b0b76f18bfe479e17c1433d04399ffec7575caa22d74c4d7c43128a2",
+      "batch": "010",
+      "kind": "ZIP package",
+      "member_count": 6,
+      "file_type_counts": {
+        ".csv": 1,
+        ".json": 2,
+        ".md": 3
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP and use audit-checklist.md, evidence-template.json, threat-model.md and test-evidence.csv to prepare a professional review.",
+      "example_or_check": "Checklist only; not an audit or safety guarantee; qualified auditor and security review outstanding.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-835",
+      "artifact": "products/OP-835/OP-835_Centralised_vs_Decentralised_Finance_Comparison_Pack.zip",
+      "sha256": "bfce85f6513b53b98499ec7da784c56ae08c3c3a0b23b2926af2002009c5ebcc",
+      "batch": "010",
+      "kind": "ZIP package",
+      "member_count": 5,
+      "file_type_counts": {
+        ".csv": 1,
+        ".json": 1,
+        ".md": 3
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP and read comparison.csv, risk-disclosure.md and decision-checklist.md; do not treat as financial/legal advice.",
+      "example_or_check": "Decision aid only; not financial/legal/tax advice; crypto can lose all value; legal/tax review outstanding.",
       "flags": [],
       "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
     }

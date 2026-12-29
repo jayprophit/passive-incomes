@@ -3,8 +3,8 @@
 [← Master index](../../README.md) · [← Business technology](../README.md)
 
 **Category:** [Business technology](../README.md) · **Subject:** Professional administration  
-**Items:** 24 · **Waves:** W1: 15, W4: 9 · **Price span:** £5–£200  
-**Build status:** `idea`: 12, `prototype`: 12
+**Items:** 26 · **Waves:** W1: 17, W4: 9 · **Price span:** £5–£200  
+**Build status:** `idea`: 12, `prototype`: 14
 
 > Ergynth, construction, transport, rail, finance, property, retail, logistics, health administration
 
@@ -36,6 +36,8 @@
 | [OP-801](op-801-privacy-policy-terms-of-service-and-refund-policy-template-pack/README.md) | Privacy policy, terms of service and refund policy template pack | W1 | £9–£29 per pack | 2–4 days | 3–7 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-801) |
 | [OP-812](op-812-business-process-and-sop-blueprint-pack/README.md) | Business process and SOP blueprint pack | W1 | £5–£29 per pack | 1–3 days | 2–7 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-812) |
 | [OP-815](op-815-client-onboarding-and-handover-blueprint-pack/README.md) | Client onboarding and handover blueprint pack | W1 | £5–£29 per pack | 1–3 days | 2–7 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-815) |
+| [OP-818](op-818-ai-training-data-licensing-readiness-pack/README.md) | AI training-data licensing readiness pack | W1 | £19–£79 per pack | 2–5 days | 4–10 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-818) |
+| [OP-822](op-822-voice-and-activity-data-licensing-rights-pack/README.md) | Voice and activity data licensing rights pack | W1 | £19–£79 per pack | 2–4 days | 4–10 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-822) |
 
 ## Files in this folder
 

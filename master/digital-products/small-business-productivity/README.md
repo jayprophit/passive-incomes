@@ -3,8 +3,8 @@
 [← Master index](../../README.md) · [← Digital products](../README.md)
 
 **Category:** [Digital products](../README.md) · **Subject:** Small business productivity  
-**Items:** 63 · **Waves:** W1: 63 · **Price span:** £3–£60  
-**Build status:** `idea`: 49, `prototype`: 14
+**Items:** 68 · **Waves:** W1: 68 · **Price span:** £3–£60  
+**Build status:** `idea`: 49, `prototype`: 19
 
 > Templates, trackers, printable resources, reference packs, original digital assets
 
@@ -75,6 +75,11 @@
 | [OP-802](op-802-freelance-quote-proposal-and-scope-change-template-pack/README.md) | Freelance quote, proposal and scope-change template pack | W1 | £9–£29 per pack | 1–3 days | 2–7 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-802) |
 | [OP-807](op-807-ui-icon-and-dashboard-component-pack/README.md) | UI icon and dashboard component pack | W1 | £5–£29 per pack | 1–3 days | 2–7 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-807) |
 | [OP-811](op-811-product-launch-blueprint-and-checklist-pack/README.md) | Product launch blueprint and checklist pack | W1 | £5–£19 per pack | 1–3 days | 2–7 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-811) |
+| [OP-817](op-817-commercial-readiness-scoring-template-pack/README.md) | Commercial readiness scoring template pack | W1 | £5–£29 per pack | 1–3 days | 2–7 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-817) |
+| [OP-821](op-821-automation-template-marketplace-starter-pack/README.md) | Automation-template marketplace starter pack | W1 | £9–£49 per pack | 2–4 days | 3–10 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-821) |
+| [OP-823](op-823-localisation-readiness-and-phrase-pack/README.md) | Localisation readiness and phrase pack | W1 | £5–£29 per pack | 2–4 days | 3–10 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-823) |
+| [OP-824](op-824-autonomous-agent-business-experiment-log/README.md) | Autonomous agent business experiment log | W1 | £5–£19 per pack | 1–3 days | 2–7 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-824) |
+| [OP-825](op-825-build-once-sell-many-product-playbook/README.md) | Build-once, sell-many product playbook | W1 | £5–£29 per pack | 2–4 days | 3–10 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-825) |
 
 ## Files in this folder
 

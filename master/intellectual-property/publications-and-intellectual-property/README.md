@@ -3,8 +3,8 @@
 [← Master index](../../README.md) · [← Intellectual property](../README.md)
 
 **Category:** [Intellectual property](../README.md) · **Subject:** Publications and intellectual property  
-**Items:** 2 · **Waves:** W1: 2 · **Price span:** £5–£50  
-**Build status:** `idea`: 1, `prototype`: 1
+**Items:** 3 · **Waves:** W1: 3 · **Price span:** £5–£50  
+**Build status:** `idea`: 1, `prototype`: 2
 
 > Publications, original designs, research assets, trade secrets and technology licensing
 
@@ -14,6 +14,7 @@
 |---|---|---|---|---|---|---|---|
 | [OP-014](op-014-original-pdf-guides-and-e-books/README.md) | Original PDF guides and e-books | W1 | £5–£30 per copy | 2–5 days | 3–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-014) |
 | [OP-106](op-106-the-architecture-of-shadows-reference-publication/README.md) | The Architecture of Shadows reference publication | W1 | £10–£50 per copy | Editorial review | Review dependent | `idea` | — |
+| [OP-827](op-827-audiobook-and-ai-narration-release-checklist-pack/README.md) | Audiobook and AI narration release checklist pack | W1 | £9–£39 per pack | 2–4 days | 4–10 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-827) |
 
 ## Files in this folder
 

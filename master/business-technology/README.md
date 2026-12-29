@@ -8,20 +8,22 @@
 
 | Measure | Value |
 |---|---|
-| Opportunities | 204 |
-| Subjects | 5 |
-| Launch phases | W1 (85), W2 (6), W3 (63), W4 (49), W5 (1) |
-| Price span (listed prices) | £4.99–£2,500 |
-| Build status | `idea` (150), `prototype` (54) |
+| Opportunities | 216 |
+| Subjects | 7 |
+| Launch phases | W1 (88), W2 (6), W3 (72), W4 (49), W5 (1) |
+| Price span (listed prices) | £4–£2,500 |
+| Build status | `idea` (150), `prototype` (66) |
 
 ## Subjects in this category
 
 | Subject | Items | Waves | Price span |
 |---|---|---|---|
-| [Small business productivity](small-business-productivity/README.md) | 71 | W1 (13), W2 (6), W3 (15), W4 (36), W5 (1) | £5–£2,500 |
+| [Small business productivity](small-business-productivity/README.md) | 73 | W1 (14), W2 (6), W3 (16), W4 (36), W5 (1) | £5–£2,500 |
 | [Construction and infrastructure](construction-and-infrastructure/README.md) | 69 | W1 (37), W3 (32) | £4.99–£100 |
 | [Financial administration and research](financial-administration-and-research/README.md) | 39 | W1 (20), W3 (16), W4 (3) | £5–£200 |
-| [Professional administration](professional-administration/README.md) | 24 | W1 (15), W4 (9) | £5–£200 |
+| [Professional administration](professional-administration/README.md) | 26 | W1 (17), W4 (9) | £5–£200 |
+| [Digital products](digital-products/README.md) | 4 | W3 (4) | £4–£99 |
+| [Software / Developer tools](software-developer-tools/README.md) | 4 | W3 (4) | £6–£99 |
 | [Sustainability and industrial efficiency](sustainability-and-industrial-efficiency/README.md) | 1 | W4 (1) | £20–£200 |
 
 ## All opportunities in this category
@@ -99,6 +101,8 @@
 | [OP-779](small-business-productivity/op-779-online-community-and-membership-operations-manager/README.md) | Online community and membership operations manager | Small business productivity | W1 | £10–£50 per toolkit / licence | `prototype` |
 | [OP-788](small-business-productivity/op-788-domain-name-and-website-asset-register/README.md) | Domain name and website asset register | Small business productivity | W1 | £5–£30 per toolkit / licence | `prototype` |
 | [OP-803](small-business-productivity/op-803-appointment-and-booking-manager-full-stack/README.md) | Appointment and booking manager (full-stack) | Small business productivity | W3 | £9–£39 per month | `prototype` |
+| [OP-816](small-business-productivity/op-816-product-validation-sprint-tracker-full-stack/README.md) | Product validation sprint tracker (full-stack) | Small business productivity | W3 | £5–£19 per month | `prototype` |
+| [OP-820](small-business-productivity/op-820-depin-hardware-operations-blueprint-pack/README.md) | DePIN hardware operations blueprint pack | Small business productivity | W1 | £19–£59 per pack | `prototype` |
 | [OP-008](construction-and-infrastructure/op-008-construction-administration-templates/README.md) | Construction administration templates | Construction and infrastructure | W1 | £10–£50 per pack | `prototype` |
 | [OP-011](construction-and-infrastructure/op-011-contractor-management-bundle/README.md) | Contractor management bundle | Construction and infrastructure | W1 | £30–£100 per bundle | `prototype` |
 | [OP-101](construction-and-infrastructure/op-101-mileage-fuel-and-vehicle-expense-calculator/README.md) | Mileage, fuel and vehicle expense calculator | Construction and infrastructure | W1 | £5–£20 per licence | `prototype` |
@@ -231,4 +235,14 @@
 | [OP-801](professional-administration/op-801-privacy-policy-terms-of-service-and-refund-policy-template-pack/README.md) | Privacy policy, terms of service and refund policy template pack | Professional administration | W1 | £9–£29 per pack | `prototype` |
 | [OP-812](professional-administration/op-812-business-process-and-sop-blueprint-pack/README.md) | Business process and SOP blueprint pack | Professional administration | W1 | £5–£29 per pack | `prototype` |
 | [OP-815](professional-administration/op-815-client-onboarding-and-handover-blueprint-pack/README.md) | Client onboarding and handover blueprint pack | Professional administration | W1 | £5–£29 per pack | `prototype` |
+| [OP-818](professional-administration/op-818-ai-training-data-licensing-readiness-pack/README.md) | AI training-data licensing readiness pack | Professional administration | W1 | £19–£79 per pack | `prototype` |
+| [OP-822](professional-administration/op-822-voice-and-activity-data-licensing-rights-pack/README.md) | Voice and activity data licensing rights pack | Professional administration | W1 | £19–£79 per pack | `prototype` |
+| [OP-830](digital-products/op-830-staking-reward-tracker-and-validator-checklist/README.md) | Staking reward tracker and validator checklist | Digital products | W3 | £5–£19 per month | `prototype` |
+| [OP-831](digital-products/op-831-nft-collection-launch-provenance-and-rights-pack/README.md) | NFT collection launch, provenance and rights pack | Digital products | W3 | £19–£99 one-off | `prototype` |
+| [OP-832](digital-products/op-832-mining-profitability-and-energy-cost-calculator/README.md) | Mining profitability and energy cost calculator | Digital products | W3 | £9–£39 per month | `prototype` |
+| [OP-835](digital-products/op-835-centralised-vs-decentralised-finance-comparison-and-risk-disclosure-pack/README.md) | Centralised vs decentralised finance comparison and risk disclosure pack | Digital products | W3 | £4–£19 one-off | `prototype` |
+| [OP-828](software-developer-tools/op-828-cryptocurrency-and-fiat-portfolio-ledger-full-stack/README.md) | Cryptocurrency and fiat portfolio ledger (full-stack) | Software / Developer tools | W3 | £6–£19 per month | `prototype` |
+| [OP-829](software-developer-tools/op-829-defi-compounding-and-yield-scenario-calculator/README.md) | DeFi compounding and yield scenario calculator | Software / Developer tools | W3 | £9–£29 one-off | `prototype` |
+| [OP-833](software-developer-tools/op-833-ai-trading-and-scalping-paper-backtest-log/README.md) | AI trading and scalping paper-backtest log | Software / Developer tools | W3 | £9–£49 per month | `prototype` |
+| [OP-834](software-developer-tools/op-834-blockchain-and-smart-contract-audit-checklist-pack/README.md) | Blockchain and smart-contract audit checklist pack | Software / Developer tools | W3 | £19–£99 one-off | `prototype` |
 | [OP-162](sustainability-and-industrial-efficiency/op-162-manufacturing-production-and-quality-management/README.md) | Manufacturing production and quality management | Sustainability and industrial efficiency | W4 | £20–£200 per month | `idea` |

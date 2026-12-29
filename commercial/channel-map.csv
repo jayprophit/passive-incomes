@@ -1,0 +1,12 @@
+product_type,primary_channel,secondary_channel,audience_strength,fee_risk_note,persona_fit,example_catalogue_scope
+Templates and spreadsheets,Etsy,Own store/Gumroad,Search-driven buyers,Marketplace fees and competition; crowded generic category,Manual or AI-assisted,OP-001 OP-816 OP-817
+Notion / import templates,Gumroad,Notion marketplaces,Creator and small-business audience,Platform terms/fees; limited discovery,Solo creator,OP-817 OP-821 OP-825
+CAD / 3D assets,Direct own store,CAD/3D marketplaces,Niche professional buyers,Rights and compatibility checks,Manual / CAD specialist,OP-251
+Code templates / scripts,Own store/GitHub,Code marketplaces,Developers,Marketplace fees/competition; support burden,Manual / AI-assisted,OP-819 OP-834
+Ebooks / guides,Amazon KDP,Own store/Etsy,Search-driven readers,Royalty/fee terms vary,Manual / AI-assisted,OP-825 OP-835
+Audiobooks,ACX/Findaway,Own store,Listeners,Distribution and narration rights rules,Solo creator,OP-827
+Courses,Own school (Kajabi/Teachable/Podia),Udemy/Coursera/Domestika,Learners,Platform pricing/promotion control and production effort,Educator,OP-823 OP-825
+Micro-SaaS / web apps,Own site/Stripe,Marketplaces/integrations,Recurring pain,Hosting/support/security costs,Developer / AI-assisted,OP-043 OP-045 OP-803 OP-804 OP-816 OP-828
+Services / operations,Fiverr/Upwork/LinkedIn,Buyers seeking help,Marketplace fees; linear time,Manual services,OP-820
+Data / API,Direct/RapidAPI-like,Dataset marketplaces,Developers/researchers,Privacy/rights/billing/metering,Developer,OP-819 OP-818
+Creator content / memberships,Own store + discovery platforms,Membership platforms,Audience-dependent,Platform fees and policy changes,Creator,OP-826 plus docs/creator-platforms-and-monetisation.md

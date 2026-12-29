@@ -1,0 +1,4 @@
+captured_at,opportunity_id,source_name,source_url,signal_type,observed_value,observed_at,confidence,notes
+2026-12-29,OP-819,Sample changelog (demo),https://example.invalid/changelog,api_policy,DEMO: example rate-limit note,2026-12-29,sample,Fixture only
+2026-12-29,OP-825,Sample fee page (demo),https://example.invalid/fees,pricing_change,DEMO: example fee update,2026-12-29,sample,Fixture only
+2026-12-29,OP-835,Sample regulator feed (demo),https://example.invalid/regulatory,regulatory,DEMO: review reminder,2026-12-29,sample,Fixture only

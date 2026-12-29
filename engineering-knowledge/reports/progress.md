@@ -6,7 +6,7 @@
 
 | Measure | Numerator | Denominator | Notes |
 |---|---:|---:|---|
-| Sources registered | 10 | 10 | 10 tracked sources including external chat/xlsx references |
+| Sources registered | 13 | 13 | 10 tracked sources including external chat/xlsx references |
 | Building blocks registered | 25 | 25 | Core reusable engineering patterns/assets |
 | Requirements mapped | 25 | 25 | Each requirement linked to a building block and implementation refs |
 | Building blocks with existing implementation | 22 | 25 | Status field distinguishes partial/implemented/specified |
@@ -17,10 +17,10 @@
 
 ## Separate coverage metrics (do not combine into one overall percentage)
 
-- **Catalogue coverage:** 815 live opportunities mapped to catalogue/registry/master records (815/815).
-- **Prototype coverage:** 110 prototypes / 815 opportunities = **13.50%** (structural prototype status only; includes 73 appended opportunities).
-- **Commercial release coverage:** 0 / 815 = **0%**.
-- **Independent verification coverage:** 0 / 110 prototypes independently verified by a named human reviewer = **0%** (automated structural checks are not independent verification).
+- **Catalogue coverage:** 835 live opportunities mapped to catalogue/registry/master records (835/835).
+- **Prototype coverage:** 130 prototypes / 835 opportunities = **15.57%** (structural prototype status only; includes 93 appended opportunities).
+- **Commercial release coverage:** 0 / 835 = **0%**.
+- **Independent verification coverage:** 0 / 130 prototypes independently verified by a named human reviewer = **0%** (automated structural checks are not independent verification).
 - **Customer-validation coverage:** 0 recorded paid customer validations.
 
 ## Lifecycle distribution (building blocks)

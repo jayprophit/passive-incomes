@@ -1,0 +1,56 @@
+{
+  "batch": "010",
+  "date": "2026-12-29",
+  "stage": "prototype",
+  "scope": "Batch 010: blockchain/crypto/fiat/NFT/DeFi/compounding/staking/mining/paper-trading/audit/CeFi-DeFi prototypes. Structural/ZIP/DB checks only; financial, legal, tax, privacy, security and customer gates outstanding.",
+  "files": {
+    "products/OP-828/OP-828_Crypto_Fiat_Portfolio_Ledger_App.zip": {
+      "sha256": "b9686d25f29e5e77e51a3683ffd12fd96d9aca9af90c14ff6c8b0f38f2110706",
+      "bytes": 12290,
+      "member_count": 12,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-829/OP-829_DeFi_Compounding_and_Yield_Scenario_Calculator.zip": {
+      "sha256": "b57a31a7862300905c7c602c6c3345409821f17e7b0edc5c6617502985cb5654",
+      "bytes": 2556,
+      "member_count": 5,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-830/OP-830_Staking_Reward_Tracker_and_Validator_Checklist.zip": {
+      "sha256": "508944fe7df444005509c46a1e594ada12b30b973b02646d06f34b7ff0aef249",
+      "bytes": 1795,
+      "member_count": 5,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-831/OP-831_NFT_Collection_Launch_Provenance_and_Rights_Pack.zip": {
+      "sha256": "4a2450bf24a6fb058c016a654ebe20993613c95c186caa3fc7707748da6d38aa",
+      "bytes": 2365,
+      "member_count": 6,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-832/OP-832_Mining_Profitability_and_Energy_Cost_Calculator.zip": {
+      "sha256": "e06fe934947358aafe5b8f99ac387f02f9b77b44ae56c1c1f84a39d649164ccc",
+      "bytes": 2685,
+      "member_count": 5,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-833/OP-833_AI_Trading_and_Scalping_Paper_Backtest_Log.zip": {
+      "sha256": "7a7ff29140ebfe1f43ce30506fe7cbab6ad3a9e328b78e23c7b50051df5cf804",
+      "bytes": 2247,
+      "member_count": 6,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-834/OP-834_Blockchain_and_Smart_Contract_Audit_Checklist_Pack.zip": {
+      "sha256": "527eace5b0b76f18bfe479e17c1433d04399ffec7575caa22d74c4d7c43128a2",
+      "bytes": 2367,
+      "member_count": 6,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-835/OP-835_Centralised_vs_Decentralised_Finance_Comparison_Pack.zip": {
+      "sha256": "bfce85f6513b53b98499ec7da784c56ae08c3c3a0b23b2926af2002009c5ebcc",
+      "bytes": 2437,
+      "member_count": 5,
+      "zip_integrity": "PASS"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Product validation sprint tracker \u2014 OP-816 prototype",
+  "short_name": "Product vali",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#1f3864",
+  "description": "Local-first full-stack validation sprint tracker PWA prototype."
+}

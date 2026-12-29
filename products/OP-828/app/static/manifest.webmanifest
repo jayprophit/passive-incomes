@@ -1,0 +1,9 @@
+{
+  "name": "Crypto and fiat portfolio ledger \u2014 OP-828 prototype",
+  "short_name": "Crypto and f",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#1f3864",
+  "description": "Local-first crypto and fiat recordkeeping portfolio ledger PWA prototype."
+}

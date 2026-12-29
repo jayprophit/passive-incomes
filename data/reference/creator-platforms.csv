@@ -1,0 +1,99 @@
+platform,mode,category,monetisation_payout_methods,content_formats,notes_due_diligence
+YouTube,Centralised,Mainstream social & discovery,"Ad revenue share, channel memberships, Super Chat/Thanks, YouTube Shopping/affiliate, licensing, brand deals","Long-form video, Shorts, live",Region/eligibility and ad-friendly rules apply; policy changes possible.
+TikTok,Centralised,Mainstream social & discovery,"Creator rewards/LIVE gifts, TikTok Shop/affiliate, brand partnerships","Short video, LIVE",Eligibility/region vary; commerce and disclosure rules apply.
+Instagram,Centralised,Mainstream social & discovery,"Branded content, subscriptions, gifts, affiliate links, bonuses where available","Reels, stories, posts, live",Program availability varies by region/account.
+Snapchat,Centralised,Mainstream social & discovery,"Spotlight/creator rewards, gifts, AR/brand campaigns","Short video, AR lenses",Reward programs and eligibility change frequently.
+X (Twitter),Centralised,Mainstream social & discovery,"Ads revenue share, subscriptions, tips/gifts where available, brand deals","Text, images, video, Spaces",Payout eligibility/regions/terms vary; API and policy changes.
+Kwai / Kuaishou,Centralised,Mainstream social & discovery,"Virtual gifts, livestream commerce, creator incentives, ads","Short video, LIVE",Regional rules and currency/tax considerations.
+Reddit,Centralised,Mainstream social & discovery,"Contributor program, awards, advertising/community projects","Text, images, video, AMAs",Program availability/eligibility varies; community rules.
+Pinterest,Centralised,Mainstream social & discovery,"Affiliate links, sponsored content, traffic to own products","Images, idea pins, video",Mostly traffic/affiliate driven; disclosure required.
+LinkedIn,Centralised,Mainstream social & discovery,"B2B services, lead generation, sponsored content, newsletters, creator programs where available","Text, posts, video, articles, newsletters",Direct creator payout program limited/variable; B2B services often stronger.
+Lemon8,Centralised,Mainstream social & discovery,"Brand partnerships, creator programs where available, traffic to products","Short video, images",Program availability varies; verify region/terms.
+Threads,Centralised,Mainstream social & discovery,"Traffic, brand deals, affiliate links where supported","Text, images, short video",Direct payout program not broadly established; verify current features.
+Quora,Centralised,Mainstream social & discovery,"Partner program where available, subscriptions, services, sponsored answers/content","Answers, Spaces, blogs",Program eligibility and payout terms vary.
+Rednote (Xiaohongshu),Centralised,Mainstream social & discovery,"Brand collaborations, livestream commerce, affiliate, ads","Notes, images, short video, LIVE",Regional registration/payment/compliance rules.
+Fanbase,Centralised,Mainstream social & discovery,"Subscriptions, tips, paid content, live","Posts, video, live, audio","Verify content, payout and compliance terms."
+BeReal,Centralised,Mainstream social & discovery,Brand campaigns where available; mainly audience/traffic,Authentic daily photos/video,No broad direct payout program guaranteed; verify.
+Noplace,Centralised,Mainstream social & discovery,Early social discovery; traffic/brand potential,"Text, community posts",Early-stage platform; no established payout guarantee.
+Twitch,Centralised,"Streaming, specialist & audio","Subscriptions, Bits/cheers, ads, donations, brand deals","Live streaming, video",Partner/affiliate eligibility and fee terms apply.
+Kick,Centralised,"Streaming, specialist & audio","Subscription revenue share, tips, sponsorships",Live streaming,Terms and payout eligibility vary; verify.
+Skillshare,Centralised,"Streaming, specialist & audio",Class royalties/revenue share for teachers,Recorded classes,Revenue share depends on watch time/terms; teacher review.
+Triller,Centralised,"Streaming, specialist & audio","Creator funds/brand deals where available, music promotion","Short video, music",Programs vary; verify current terms.
+Vimeo OTT,Centralised,"Streaming, specialist & audio","Subscription/VOD/rental sales, branded video memberships","Video courses, films, memberships",Fees/processing/terms; audience must be driven by you.
+Spotify for Podcasters,Centralised,"Streaming, specialist & audio","Ads, sponsorships, subscriptions where available",Podcast audio/video,Eligibility/region vary; ad/sponsor terms.
+Substack,Centralised,"Direct-to-fan, blogging & community","Paid newsletter subscriptions, tips, sponsorships","Newsletters, audio/video posts, community",Platform fee/payment processing; own email list and checkout terms.
+Sunroom,Centralised,"Direct-to-fan, blogging & community","Subscriptions, tips, fan payments, paid content","Posts, images, video",Explicit platform positioning/terms; verify payout rules.
+Patreon,Centralised,"Direct-to-fan, blogging & community","Membership tiers, tips, paid posts, commissions","Posts, audio/video, downloads, community",Fees/tiers vary; supporter relations and tax.
+Ko-fi,Centralised,"Direct-to-fan, blogging & community","Tips/donations, memberships, commissions, shop","Posts, digital files, commissions",Fees vary by feature/plan; good lightweight option.
+Uscreen,Centralised,"Direct-to-fan, blogging & community",Video membership/VOD/course subscriptions,"Video, courses, memberships",Monthly/SaaS plus processing; own marketing needed.
+INDIEFLIX,Centralised,"Direct-to-fan, blogging & community",Independent film distribution and viewing revenue share,"Films, series",Licensing/distribution terms and audience reach vary.
+Riverside.fm,Centralised,"Direct-to-fan, blogging & community",Not a payout platform: recording/hosting tool that supports paid content production/services,Podcast/video recording,Monetise via services/sponsorships/paid shows; verify pricing.
+Bandcamp,Centralised,"Direct-to-fan, blogging & community",Music and merch sales (artist share after fees),"Audio downloads, streaming, physical music",Fees/payment terms; artist-fan relationship strong.
+Circle,Centralised,"Direct-to-fan, blogging & community","Paid communities, courses, memberships and events","Community, video, courses, discussions",SaaS fee + payment processing; verify terms.
+Medium,Centralised,"Direct-to-fan, blogging & community","Partner Program/reader revenue, memberships, external products","Articles, newsletters",Eligibility/earnings vary; platform algorithm risk.
+Fansly,Centralised,"Direct-to-fan, blogging & community","Subscriptions, tips, pay-per-view content","Posts, video, images, live",Adult-content focus; strict compliance/payment/age rules; verify.
+Exclu,Centralised,"Direct-to-fan, blogging & community","Subscriptions, tips, paid content","Posts, video, media","Verify platform terms, payout and compliance."
+Fanvue,Centralised,"Direct-to-fan, blogging & community","Subscriptions, tips, fan payments","Posts, video, media",Verify content/verification/payout rules.
+LoyalFans,Centralised,"Direct-to-fan, blogging & community","Subscriptions, tips, paid messaging/content","Posts, video, images",Adult-content platform; strict compliance/verification rules.
+Ghost,Centralised,"Direct-to-fan, blogging & community","Paid newsletter/memberships, own site subscriptions","Newsletter, blog, audio/video",Self-hosted/open-source or hosted plans; payment fees vary.
+Kajabi,Centralised,Educational & business engines,"Courses, memberships, coaching, digital products","Courses, video, memberships, funnels",SaaS fee; payment processing; audience acquisition required.
+Teachable,Centralised,Educational & business engines,"Courses, digital downloads, coaching","Courses, video, downloads",Plan fees/processing; verify.
+EzyCourse,Centralised,Educational & business engines,"Courses, memberships, communities, digital products","Courses, community, video",Plan fees/processing; verify.
+Thinkific,Centralised,Educational & business engines,"Courses, memberships, digital downloads","Courses, video, files",Plan fees/processing; verify.
+Podia,Centralised,Educational & business engines,"Courses, downloads, webinars, coaching","Courses, files, webinars",Plan fees/processing; verify.
+Udemy,Centralised,Educational & business engines,Course marketplace revenue share,Recorded courses,Platform sets pricing/promotions; revenue share/terms.
+Coursera,Centralised,Educational & business engines,"Courses, specialisations, degrees/partner revenue share","Courses, assessments",Application/partner terms; revenue share varies.
+Domestika,Centralised,Educational & business engines,Creative courses marketplace revenue share,Recorded courses,Curated marketplace; revenue share/terms.
+Insight Timer,Centralised,Educational & business engines,Teacher subscriptions/donations/paid courses where available,"Meditation audio/video, courses",Program terms/eligibility.
+MasterClass,Centralised,Educational & business engines,Curated expert courses (contract-based),High-production courses,"Instructor selection/contract based, not open self-serve."
+Gumroad,Centralised,Digital products & content sales,"Digital product sales, memberships, pay-what-you-want","Files, ebooks, templates, courses, audio/video",Fees direct vs Discover vary; merchant-of-record/tax options.
+Fourthwall,Centralised,Digital products & content sales,Creator shop: digital/physical products and memberships,"Merch, digital products, memberships",Fees/fulfilment terms; verify.
+Lemon Squeezy,Centralised,Digital products & content sales,"Digital product/licence checkout, subscriptions, merchant of record","Files, licences, subscriptions",Fees/tax terms vary; verify payout regions.
+Kit (formerly ConvertKit),Centralised,Digital products & content sales,"Paid newsletters, digital products, creator commerce/email","Email, files, subscriptions",Plan/payment fees; email consent required.
+Odysee (LBRY),Decentralised,Decentralised: social & video,"Tips, creator rewards/ads where available, token-related features","Video, posts",Crypto/token and policy/regulatory risk; verify current payout rules.
+Lens Protocol,Decentralised,Decentralised: social & video,"Social graph composability; collectibles, paid follows/apps, tokens","Posts, images, video via apps",Crypto wallet/gas/regulatory risk; ecosystem apps vary.
+Farcaster,Decentralised,Decentralised: social & video,"Tips/zaps via clients, paid channels, collectibles, app subscriptions","Casts, images, video via clients",Crypto/wallet and client-dependent monetisation; verify.
+Chingari,Decentralised,Decentralised: social & video,"Creator rewards, tips, tokens/gifts","Short video, LIVE",Token/rewards volatility and local regulation; verify.
+Theta Network,Decentralised,Decentralised: social & video,"Token rewards for video delivery/bandwidth, NFTs/edge compute","Video, streams",Crypto/token risk; technical setup; verify.
+Bluesky,Decentralised,Decentralised: social & video,No broad direct payout; traffic/affiliate/services/brand deals; third-party apps may add payments,"Text, images, video",Verify current features; own monetisation outside platform.
+Mastodon,Decentralised,Decentralised: social & video,"No central payout; donations, sponsorships, subscriptions via links, community support","Text, images, audio/video",Federated servers have different rules; self-host costs.
+Damus (Nostr Protocol),Decentralised,Decentralised: social & video,"Zaps/tips via Bitcoin Lightning, paid relays/content where supported",Short text/posts,Crypto/wallet/regulatory risk; client-dependent.
+CyberConnect / Cyber,Decentralised,Decentralised: social & video,"Social graph/identity, tokens/NFTs, developer integrations",Posts/social apps,Token/regulatory risk; verify current product.
+MoltBook (AI agents only),Decentralised,Decentralised: social & video,Experimental agents-only network; no established human payout; human viewing only,Agent posts,Do not treat as a reliable income channel; monitor only; ethical/security/legal review.
+Zora,Decentralised,Decentralised: social & video,Creator coins/NFT mints and rewards on posts,"Images, video, posts",Speculative crypto risk; regulatory/tax/gas.
+UXLINK,Decentralised,Decentralised: social & video,Social/community token incentives and Web3 growth tools,Social/community,Token/regulatory risk; verify.
+LimeWire Token (LMWR),Decentralised,Decentralised: social & video,Token/creator monetisation features via platform,Media/content,Crypto/token speculative risk; verify current platform.
+Open Campus (EDU),Decentralised,Decentralised: social & video,Token/education ecosystem incentives and educator/creator programmes,Education content/community,Crypto/token risk; verify programme terms.
+Edufex,Decentralised,Decentralised: social & video,Education/crypto ecosystem; verify current features,Learning content,Early/uncertain; verify before relying.
+BitDegree,Decentralised,Decentralised: social & video,Online courses/missions and crypto-related rewards where available,"Courses, learning tasks",Verify current payout/incentive terms.
+Tutellus,Decentralised,Decentralised: social & video,Tokenised education marketplace/revenue share features,"Courses, learning content",Token/regulatory risk; verify platform status.
+Meta school,Decentralised,Decentralised: social & video,Metaverse/education experiments; verify platform status,Learning content/experiences,Early/uncertain; verify.
+Invictu University,Decentralised,Decentralised: social & video,DAO-led learning experiments; verify current status,Courses/community,Emerging; DAO/token/legal risk; verify.
+Tube,Decentralised,Decentralised: social & video,Video platform/network; verify current payout features,Video,Ambiguous/early platform; verify identity before use.
+Drive,Decentralised,Decentralised: social & video,Storage/data network; verify platform and payout model,Storage/data,Ambiguous platform name; verify before use.
+Livepeer,Decentralised,Decentralised: social & video,Token rewards for video transcoding/compute work,Video infrastructure,Requires technical/operator setup; crypto/token risk.
+Pikcio,Decentralised,Decentralised: social & video,Data/social ecosystem with token features; verify current status,Data/social,Early/uncertain; privacy/token risk; verify.
+Post.tech,Decentralised,Decentralised: social & video,Decentralised social/blogging features; verify current payout model,Posts/articles,Early/uncertain; verify.
+Steemit,Decentralised,Decentralised: blogging & publishing,Posting/curation rewards in STEEM tokens,"Blog posts, comments",Token volatility/regulatory/tax risk; verify.
+Hive,Decentralised,Decentralised: blogging & publishing,Posting/curation rewards in HIVE/HBD tokens,"Blog posts, community",Token volatility/regulatory/tax risk; verify.
+Minds,Decentralised,Decentralised: blogging & publishing,"Subscriptions, tips, post boosts, token features","Posts, video, groups",Token/payment risk; verify current terms.
+Mirror.xyz,Decentralised,Decentralised: blogging & publishing,Writing/collectibles/grants/token features; verify payout options,"Articles, newsletters",Crypto/collectible risk; verify current features.
+Phaver,Decentralised,Decentralised: blogging & publishing,SocialFi content sharing with points/tokens/tips where available,"Posts, images",Token/points speculative risk; verify.
+Audius,Decentralised,Decentralised: niche & utility,Music streaming with artist rewards/tips/token features,Music/audio,Token volatility; rights/distribution terms; verify.
+Diamond app (DeSo),Decentralised,Decentralised: niche & utility,Social tokens/tips/creator coins on DeSo,"Posts, media",Crypto/speculative/tax risk; verify.
+Supernova,Decentralised,Decentralised: niche & utility,SocialFi/creator features; verify current status,Posts/community,Early/uncertain; verify.
+DSCVR,Decentralised,Decentralised: niche & utility,"Web3 social communities, tokens/collectibles where supported","Posts, communities",Crypto/token risk; verify.
+Friend.tech,Decentralised,Decentralised: niche & utility,Social keys/tokens with trading fees,Social tokens/keys,Very high speculative/regulatory risk; do not rely on as income.
+Farcaster,Decentralised,Decentralised: niche & utility,See above: client-dependent tips/paid channels/collectibles,"Casts, media",Crypto risk; verify client features.
+Tune.fm,Decentralised,Decentralised: niche & utility,Music streaming/listening rewards/tips with token features,Music/audio,Token/regulatory risk; verify.
+Showtime,Decentralised,Decentralised: niche & utility,NFT/collectible social features where active,Media/NFTs,Verify platform status; crypto/speculative risk.
+Peepeth,Decentralised,Decentralised: niche & utility,Early blockchain social network; likely low activity; verify,Posts,Legacy/uncertain status; do not build business dependence.
+Subsocial,Decentralised,Decentralised: protocol & infrastructure,Substrate-based social platform/tokens; verify payout features,Posts/community,Token/regulatory risk; verify.
+Nostr Protocol (Damus/Amethyst),Decentralised,Decentralised: protocol & infrastructure,"Zaps via Lightning/tips, paid relays/content; no central payout","Posts, relays",Wallet/crypto/regulatory risk; client/relay dependence.
+Ceramic (3Box Labs),Decentralised,Decentralised: protocol & infrastructure,Decentralised data streams/identity infrastructure; developer integration not direct creator payout,Data/identity apps,Infrastructure; monetise via apps/services; verify.
+Unitt,Decentralised,Decentralised: protocol & infrastructure,Protocol/app; verify current functionality and payout,Unknown/verify,Ambiguous/early; verify identity/status.
+Metricool,Centralised,Multiplex tooling,"Cross-platform scheduling/analytics; monetise through services, sponsorship and content efficiency",Multi-platform content management,"Tool, not a payout platform; verify pricing/API terms."
+Buffer,Centralised,Multiplex tooling,Cross-platform publishing/analytics; supports content workflow,Multi-platform scheduling,"Tool, not a payout platform; verify pricing."
+Repurpose.io,Centralised,Multiplex tooling,Automated content repurposing/distribution across channels; cuts production cost,Video/audio/social repurposing,"Tool, not a payout platform; verify terms."
+Phaver,Decentralised,Multiplex tooling,Cross-posting/social sharing features; verify,Social posts,Early/points/token risk; verify.
+Odysee Sync,Decentralised,Multiplex tooling,Cross-platform video sync/distribution via Odysee ecosystem,Video distribution,Crypto/token/platform risk; verify current features.

@@ -6,27 +6,31 @@
 
 | Measure | Count | Share |
 |---|---:|---:|
-| Products in live catalogue | **815** | 100% |
+| Products in live catalogue | **835** | 100% |
 | — original 742 baseline | 742 | — |
-| — appended opportunities (OP-743–OP-815) | 73 | — |
+| — appended opportunities (OP-743–OP-835) | 93 | — |
 | Registered as `idea` | **703** | 86.26% |
 | Registered as `spec` (external canonical asset linked) | **2** | 0.25% |
-| Working `prototype` records | **110** | **13.50%** |
+| Working `prototype` records | **130** | **15.57%** |
 | `beta` / `built` / `released` | **0 / 0 / 0** | 0% |
-| Implementation coverage (prototype or better) | **110 / 815** | **13.50%** |
-| Commercial-release coverage | **0 / 815** | **0%** |
+| Implementation coverage (prototype or better) | **130 / 835** | **15.57%** |
+| Commercial-release coverage | **0 / 835** | **0%** |
 | Original 742: prototypes / ideas / specs | **37 / 703 / 2** | 4.99% prototype |
-| Appended 73: prototypes | **73 / 73** | 100% prototype |
+| Appended 93: prototypes | **93 / 93** | 100% prototype |
 | Categories with ≥1 prototype | **10 / 14** | 71.4% |
-| Subjects with ≥1 prototype | **13 / 17** | 76.5% |
+| Subjects with ≥1 prototype | **15 / 19** | 78.9% |
 
-**Has every product been built? No.** 110 of 815 product records have prototype artifacts; 703 are ideas and 2 are external canonical specifications; 0 are commercially released. Of the original 742 spreadsheet baseline, 37 are prototypes (4.99%). All 73 appended opportunities (OP-743–OP-815) have prototypes.
+**Has every product been built? No.** 130 of 835 product records have prototype artifacts; 703 are ideas and 2 are external canonical specifications; 0 are commercially released. Of the original 742 spreadsheet baseline, 37 are prototypes (4.99%). All 93 appended opportunities (OP-743–OP-835) have prototypes.
 
 **Has alternatives been built?** No alternative implementations have been built by this repository. Every opportunity records external competitive alternatives in the catalogue.
 
-**Batch 008 additions (20 new appended opportunities):** OP-796–OP-802 contract/policy starter packs; OP-803/OP-804 full-stack booking and expense apps; OP-805–OP-807 construction stock/social/UI visual packs; OP-808/OP-809 audio packs; OP-810 short-form video templates; OP-811–OP-815 product launch, SOP, website wireframe, site inspection and client onboarding blueprint packs. All are **prototypes**, not commercial releases; contract packs are **not legal advice**.
+**Batch 010 additions (8 new appended opportunities OP-828–OP-835):** crypto/fiat portfolio ledger app, DeFi compounding scenario calculator, staking tracker, NFT launch/provenance pack, mining energy calculator, paper-only trading/backtest log, smart-contract audit checklist and CeFi/DeFi comparison pack. All prototypes; financial/legal/tax review and customer gates open; **not financial advice**.
 
-**Engineering knowledge:** `engineering-knowledge/` records 10 sources, 25 building blocks, 25 requirements, 12 gaps and 10 work packages; see [progress report](../engineering-knowledge/reports/progress.md).
+**Batch 009 additions (12 new appended opportunities OP-816–OP-827):** validation sprint tracker app, commercial readiness scoring pack, AI data licensing readiness, dataset API starter, DePIN operations pack, automation marketplace starter, voice/activity rights pack, localisation phrase pack, agent experiment log, build-once playbook, short-form hooks pack and audiobook/narration release pack. All prototypes; legal/privacy/security and customer gates open; not legal or financial advice.
+
+**Batch 008 additions (20 new appended opportunities OP-796–OP-815):** OP-796–OP-802 contract/policy starter packs; OP-803/OP-804 full-stack booking and expense apps; OP-805–OP-807 construction stock/social/UI visual packs; OP-808/OP-809 audio packs; OP-810 short-form video templates; OP-811–OP-815 product launch, SOP, website wireframe, site inspection and client onboarding blueprint packs. All are **prototypes**, not commercial releases; contract packs are **not legal advice**.
+
+**Engineering knowledge:** `engineering-knowledge/` records 13 sources, 25 building blocks, 25 requirements, 12 gaps and 10 work packages; see [progress report](../engineering-knowledge/reports/progress.md).
 
 ---
 
@@ -101,7 +105,7 @@ W2 paid services, W4 scalable platforms and W5 ecosystems remain entirely unbuil
 - **Video:** no encoded MP4/WebM (no video encoder in this environment); HTML/CSS/SVG motion templates and storyboards supplied.
 - **Legal:** contract/policy starter templates require qualified jurisdiction-specific review; not legal advice.
 - **Existing assets:** 24 baseline `Audit required` items; OP-005 and OP-009 are linked specs with AGPL-3.0/provenance obligations to resolve; no rights audit complete.
-- **Data:** market sizing `Missing assumptions` for 815/815; 155 baseline items have no numeric price.
+- **Data:** market sizing `Missing assumptions` for 835/835; 155 baseline items have no numeric price.
 - **Commerce:** no landing pages/checkout/refund/licence/support workflow or real sales evidence.
 
 ---
@@ -110,7 +114,7 @@ W2 paid services, W4 scalable platforms and W5 ecosystems remain entirely unbuil
 
 | Stage | Target | Main gates |
 |---|---|---|
-| Now | 815 catalogued, 110 prototypes, 2 specs | Platform/browser testing, human review, rights, checkout, support |
+| Now | 835 catalogued, 130 prototypes, 2 specs | Platform/browser testing, human review, rights, checkout, support |
 | Next 30 days | 2–4 qualified bundles + one service offer | 5–10 customer interviews per family; native/browser tests; sample delivery |
 | 90 days | 1–3 qualified releases | Real checkout, refund/licence/support, customer acceptance |
 | 3–12 months | Selected W3 micro-SaaS | Auth/TLS, backups, retention, support economics |

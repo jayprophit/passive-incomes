@@ -5,9 +5,9 @@ This folder holds the machine-readable backbone of Passive Incomes.
 | File | Rows | What it is |
 |---|---:|---|
 | [`source/Commercial_Portfolio_All_Entries.csv`](source/Commercial_Portfolio_All_Entries.csv) | 921 | The original attached register, unmodified, exactly as supplied in `Commercial_Portfolio_All_Entries.csv` (UTF-8 with BOM, 35 columns). |
-| [`passive-incomes-catalog.csv`](passive-incomes-catalog.csv) | 742 | The cleaned catalogue: the 742 `Opportunity / component` rows, preserved in source order, plus six build-tracking columns merged from `registry/built-products.csv` and a `Product folder` path column. |
+| [`passive-incomes-catalog.csv`](passive-incomes-catalog.csv) | 835 | The live catalogue: 742 original `Opportunity / component` rows plus 93 appended extension rows, with build-tracking columns merged from `registry/built-products.csv` and a `Product folder` path column. |
 | [`divisions.csv`](divisions.csv) | 14 | Category (division) index: order, name, slug, scope, opportunity count, subjects, wave counts. |
-| [`subjects.csv`](subjects.csv) | 17 | Subject (market segment) index: name, slug, opportunity count, division breakdown. |
+| [`subjects.csv`](subjects.csv) | 19 | Subject (market segment) index: name, slug, opportunity count, division breakdown. |
 
 ## Source integrity and extension
 
@@ -42,6 +42,16 @@ Column definitions, YAML front-matter fields and status values are documented in
 - Waves: W1 184 · W2 14 · W3 287 · W4 177 · W5 80.
 - Licence: MIT (see [`LICENSE`](../LICENSE)).
 
+
+## v2.0.0 commercial and reference files
+
+| File | What it is |
+|---|---|
+| [`commercial-validation-tracker.csv`](commercial-validation-tracker.csv) | 835-row evidence/validation tracker (blank evidence fields — never fabricate) |
+| [`commercial-readiness-tracker.xlsx`](commercial-readiness-tracker.xlsx) | Formula workbook: validation tracker, evidence log, scorecard and decision rules |
+| [`reference/creator-platforms.csv`](reference/creator-platforms.csv) | 98 centralised/decentralised creator payout platforms and multiplex tools |
+| [`reference/blockchain-fiat-monetisation-models.csv`](reference/blockchain-fiat-monetisation-models.csv) | 23 blockchain/crypto/fiat/NFT/DeFi/trading monetisation models with risks |
+| [`live-signals/latest.csv`](live-signals/latest.csv) · [`snapshots.jsonl`](live-signals/snapshots.jsonl) | Offline demo signal snapshot from permitted local JSON (no network/scraping) |
 
 ## Build coverage files
 

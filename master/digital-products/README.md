@@ -8,17 +8,17 @@
 
 | Measure | Value |
 |---|---|
-| Opportunities | 80 |
+| Opportunities | 85 |
 | Subjects | 8 |
-| Launch phases | W1 (80) |
+| Launch phases | W1 (85) |
 | Price span (listed prices) | £3–£60 |
-| Build status | `idea` (54), `prototype` (26) |
+| Build status | `idea` (54), `prototype` (31) |
 
 ## Subjects in this category
 
 | Subject | Items | Waves | Price span |
 |---|---|---|---|
-| [Small business productivity](small-business-productivity/README.md) | 63 | W1 (63) | £3–£60 |
+| [Small business productivity](small-business-productivity/README.md) | 68 | W1 (68) | £3–£60 |
 | [Creative production](creative-production/README.md) | 5 | W1 (5) | £5–£40 |
 | [Professional administration](professional-administration/README.md) | 4 | W1 (4) | £5–£50 |
 | [Publications and intellectual property](publications-and-intellectual-property/README.md) | 4 | W1 (4) | £3–£50 |
@@ -94,6 +94,11 @@
 | [OP-802](small-business-productivity/op-802-freelance-quote-proposal-and-scope-change-template-pack/README.md) | Freelance quote, proposal and scope-change template pack | Small business productivity | W1 | £9–£29 per pack | `prototype` |
 | [OP-807](small-business-productivity/op-807-ui-icon-and-dashboard-component-pack/README.md) | UI icon and dashboard component pack | Small business productivity | W1 | £5–£29 per pack | `prototype` |
 | [OP-811](small-business-productivity/op-811-product-launch-blueprint-and-checklist-pack/README.md) | Product launch blueprint and checklist pack | Small business productivity | W1 | £5–£19 per pack | `prototype` |
+| [OP-817](small-business-productivity/op-817-commercial-readiness-scoring-template-pack/README.md) | Commercial readiness scoring template pack | Small business productivity | W1 | £5–£29 per pack | `prototype` |
+| [OP-821](small-business-productivity/op-821-automation-template-marketplace-starter-pack/README.md) | Automation-template marketplace starter pack | Small business productivity | W1 | £9–£49 per pack | `prototype` |
+| [OP-823](small-business-productivity/op-823-localisation-readiness-and-phrase-pack/README.md) | Localisation readiness and phrase pack | Small business productivity | W1 | £5–£29 per pack | `prototype` |
+| [OP-824](small-business-productivity/op-824-autonomous-agent-business-experiment-log/README.md) | Autonomous agent business experiment log | Small business productivity | W1 | £5–£19 per pack | `prototype` |
+| [OP-825](small-business-productivity/op-825-build-once-sell-many-product-playbook/README.md) | Build-once, sell-many product playbook | Small business productivity | W1 | £5–£29 per pack | `prototype` |
 | [OP-768](creative-production/op-768-content-editorial-calendar-and-production-manager/README.md) | Content editorial calendar and production manager | Creative production | W1 | £5–£30 per toolkit / licence | `prototype` |
 | [OP-769](creative-production/op-769-creator-content-rights-and-licence-inventory/README.md) | Creator content rights and licence inventory | Creative production | W1 | £5–£30 per toolkit / licence | `prototype` |
 | [OP-770](creative-production/op-770-video-publishing-and-channel-performance-analysis-templates/README.md) | Video publishing and channel performance analysis templates | Creative production | W1 | £10–£40 per toolkit / licence | `prototype` |

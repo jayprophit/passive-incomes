@@ -8,18 +8,18 @@
 
 | Measure | Value |
 |---|---|
-| Opportunities | 81 |
+| Opportunities | 82 |
 | Subjects | 3 |
-| Launch phases | W1 (7), W3 (69), W4 (4), W5 (1) |
+| Launch phases | W1 (8), W3 (69), W4 (4), W5 (1) |
 | Price span (listed prices) | £3–£300 |
-| Build status | `idea` (71), `prototype` (9), `spec` (1) |
+| Build status | `idea` (71), `prototype` (10), `spec` (1) |
 
 ## Subjects in this category
 
 | Subject | Items | Waves | Price span |
 |---|---|---|---|
 | [Creative audio](creative-audio/README.md) | 70 | W1 (3), W3 (64), W4 (2), W5 (1) | £5–£300 |
-| [Creative production](creative-production/README.md) | 9 | W1 (4), W3 (3), W4 (2) | £3–£100 |
+| [Creative production](creative-production/README.md) | 10 | W1 (5), W3 (3), W4 (2) | £3–£100 |
 | [Publications and intellectual property](publications-and-intellectual-property/README.md) | 2 | W3 (2) | £5–£100 |
 
 ## All opportunities in this category
@@ -105,5 +105,6 @@
 | [OP-805](creative-production/op-805-construction-and-trade-stock-illustration-pack/README.md) | Construction and trade stock illustration pack | Creative production | W1 | £5–£29 per pack | `prototype` |
 | [OP-806](creative-production/op-806-social-media-and-product-listing-image-template-pack/README.md) | Social media and product listing image template pack | Creative production | W1 | £5–£29 per pack | `prototype` |
 | [OP-810](creative-production/op-810-short-form-video-caption-and-thumbnail-template-pack/README.md) | Short-form video caption and thumbnail template pack | Creative production | W1 | £5–£29 per pack | `prototype` |
+| [OP-826](creative-production/op-826-short-form-video-hook-script-and-caption-pack/README.md) | Short-form video hook, script and caption pack | Creative production | W1 | £5–£29 per pack | `prototype` |
 | [OP-462](publications-and-intellectual-property/op-462-original-magazines/README.md) | Original magazines | Publications and intellectual property | W3 | £5–£100 per asset or licence | `idea` |
 | [OP-463](publications-and-intellectual-property/op-463-interactive-publications/README.md) | Interactive publications | Publications and intellectual property | W3 | £5–£100 per asset or licence | `idea` |

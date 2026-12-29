@@ -1,0 +1,3403 @@
+{
+  "date": "2026-12-29",
+  "compiler": "scripts/compile_build.py",
+  "modes": [
+    "nostr",
+    "blockchain",
+    "both",
+    "other"
+  ],
+  "products": {
+    "OP-001": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "21e7c48d44d92d29ef7c6c076dc652c6757b03447158e323f56cd2b67c51c1a5",
+        "bytes": 21759,
+        "members": 12
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "697684f8c49140a214156303e68b77e30df22053f9b61776d64bb24ac6a9865f",
+        "bytes": 21764,
+        "members": 12
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "7fb5419d7b6c3ba279574bfab30453a03b72cd342f5f78000e39f5be1c39b611",
+        "bytes": 24152,
+        "members": 16
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "76e67731d96c9dd406257d8ffa97d07940ded355f2b93ceb7fe7449c1e021bd6",
+        "bytes": 21517,
+        "members": 12
+      }
+    },
+    "OP-002": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "c62309cc9b29771558da1f1d2e46f2e76ff754a205ac97155984e3ead44c78b2",
+        "bytes": 16059,
+        "members": 12
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "245accefc9d5b1482cb1763affc32f3166aa804fffaef4d2f3962cfbe28236d0",
+        "bytes": 16065,
+        "members": 12
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "981fc3b36ae477305cf32c781e37e616d1f6dbc89aacdd0026129de4876cb73e",
+        "bytes": 18452,
+        "members": 16
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "fbdcfef009018c63c6a581ca103f005d2ca5bf0e1ae01112213c1a24c5de3063",
+        "bytes": 15818,
+        "members": 12
+      }
+    },
+    "OP-003": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "bdde32afc13876a6f31f58f1132a32bfcc442ad559ea6181a59b396477c2bb90",
+        "bytes": 19642,
+        "members": 13
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "7995d75fd7ac16a8efdd5e53123f0cd431913aead4edc1771e89589e7a239495",
+        "bytes": 19646,
+        "members": 13
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "66cfc5a71a560557eb451eb292985fd86b844195294f796da590dc694fe3fe81",
+        "bytes": 22034,
+        "members": 17
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "44111174cc4952ed6738e5db42de49f33961a4e2b1973cb6801bec75b04608f4",
+        "bytes": 19399,
+        "members": 13
+      }
+    },
+    "OP-004": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "1aa48c5cdb32cd7e98bfb92d60193fc11b088bbe15fc10fdf45443b4fde0f55d",
+        "bytes": 8119,
+        "members": 12
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "77facc8fd6fc653d501dd91c9552afc4e085a1e6ad85356eb97407a761b87ef7",
+        "bytes": 8124,
+        "members": 12
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "45e7b7c66cbfa7a0f1ad5c6ce399bfc65a54bb3adcd14559797424d3a7781002",
+        "bytes": 10511,
+        "members": 16
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "f01e6b7b017e4115dff2691adc246945b0bf2c402fad694465e052e655923b7a",
+        "bytes": 7877,
+        "members": 12
+      }
+    },
+    "OP-006": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "03e3bf46f68ace1f0eacf084fb65cf3e4c803d533b25d76f926a50f5126ee412",
+        "bytes": 9974,
+        "members": 19
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "7bbe23f7a8835668bcab0f7e65deaac758ef50cfcd22ff9a2db8a3e5d5f35c52",
+        "bytes": 9979,
+        "members": 19
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "8b7c3b41b9d436f557c6908fdfcf8cf1c1c06f89d19e254d0ffc13498dfc78ab",
+        "bytes": 12367,
+        "members": 23
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "d0b9159c4d353e69cc663fce9de517b49b7d63318fc68b99e3d2b42b404bb83b",
+        "bytes": 9732,
+        "members": 19
+      }
+    },
+    "OP-007": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "c1c68d96eeaa033c29343228843b5fad55cedd8099a066df712b876bd6bf46af",
+        "bytes": 5067,
+        "members": 11
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "3e7e68e9530fc78549a47337f171d4e56a7a48cb5e91a6659e381ec6ad66c1e5",
+        "bytes": 5072,
+        "members": 11
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "fb2185df9917d670760a93d1726bf50030d4510bf8423f8ac77d5320a8d90a89",
+        "bytes": 7460,
+        "members": 15
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "c0ffd1350cbeaae16f35a5faf38494b35e56bd485cfa1c5fda82a146b1d88ece",
+        "bytes": 4825,
+        "members": 11
+      }
+    },
+    "OP-008": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "9a84bf0e812c1953dd4b6c8aee6c3769620cf7254c27efadfb73c0e4e65538e1",
+        "bytes": 38986,
+        "members": 13
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "21ba2fb3ddc7f3e7e4e72496fdb3be5638c6806e71d444056bb05b0be776d037",
+        "bytes": 38991,
+        "members": 13
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "67a89f43fdbfcbfcf0741086386f1fd7dea9348ac6e58ff62a4a407e4e9c69b5",
+        "bytes": 41378,
+        "members": 17
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "55d9398a84efa3a9b008f35788689c8bb1651560d522ecd9083104eca20df736",
+        "bytes": 38743,
+        "members": 13
+      }
+    },
+    "OP-010": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "32fc518d850b928612210413ab1eef4b4a5280ac2c1dfac9b52dfcd658b9a7e0",
+        "bytes": 40580,
+        "members": 9
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "9c8b05f816b4d18aba0eaffeeace37a5aaf568db3d1d9148006bb52890b6427e",
+        "bytes": 40587,
+        "members": 9
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "7ab1afcb23743a9986510095cced45e16f490e4342e5eb63e31b452c5428afcf",
+        "bytes": 42973,
+        "members": 13
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "6f070759114c30adc13ca5d29152388c897781c48c9f2956f580c0b8f0aadfff",
+        "bytes": 40338,
+        "members": 9
+      }
+    },
+    "OP-011": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "347c3a3e9664e4b7912c910c7872d32dd30797f405efb0ac917fc9264f8017c5",
+        "bytes": 73531,
+        "members": 10
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "e11b8f0d8cdd872a90141f80375b7f529048397b3a38f941bc7ec287178c0413",
+        "bytes": 73537,
+        "members": 10
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "3a7f27f8001c36ce42799298acf3ca6003a64dc900f50adbecd73944cc693f01",
+        "bytes": 75923,
+        "members": 14
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "a67ba2064e0a26afc3af7ecbccbd6deddfedfbd37a5f27f8ce8e253dffa60405",
+        "bytes": 73289,
+        "members": 10
+      }
+    },
+    "OP-012": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "0f153f7f78fdf7fa6495a23703545ba9c814184c124a346bc89f6deca6b362b7",
+        "bytes": 5447,
+        "members": 11
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "73ff100656d33cba1bc081b1cb46c22fda8f92cd64f488f59fbfcaee0aee2715",
+        "bytes": 5451,
+        "members": 11
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "7fc3221dd27d768e3157fed4c582c1f9233fdf7255f76532756ab3f6e8dde2bc",
+        "bytes": 7838,
+        "members": 15
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "007ce777c6101a760573f0e533d36e69dc3607f6ac0d065a2cf2263fffc19dd3",
+        "bytes": 5203,
+        "members": 11
+      }
+    },
+    "OP-013": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "4ea58b62982909a874ac1d5fdef3495ea0f2ef2f629faf5355e07d84de5b3d61",
+        "bytes": 6220,
+        "members": 9
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "8509ce60d3232185cf9699460a29dee2e26a4bf874b8eb62087e602b0ad769a2",
+        "bytes": 6225,
+        "members": 9
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "6673d09ee306a57c9067c904be2c3b2279787997c2b6cf085e5cf74aa266bd24",
+        "bytes": 8612,
+        "members": 13
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "e294ad5c6bf9b413cfd6a31efa70d5272d69d183bb58d980d0c9f3eb33b25254",
+        "bytes": 5978,
+        "members": 9
+      }
+    },
+    "OP-014": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "46847043291843d91371e89d0d66605933a2b658a10fb5606c260b0770a8695c",
+        "bytes": 6877,
+        "members": 9
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "1c0400a695c6272c7e3d2e33b8d1ced4e9a68064395743d5d4185d24c848a571",
+        "bytes": 6882,
+        "members": 9
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "3e072ad4ea6a3732dbce04de6d8f3e4e6bd97cd9b7a7f61a9021ba9d566d3de0",
+        "bytes": 9269,
+        "members": 13
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "afb5e7003f2fdf6d47ed01e1503a294395b98067fa4be83f11d94f2790d8935e",
+        "bytes": 6634,
+        "members": 9
+      }
+    },
+    "OP-015": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "a270ab69007f2dc9f09f9193080c3489caf72a079f348b9735a7da1ed76c416e",
+        "bytes": 5209,
+        "members": 14
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "514f19e5ed32a2bfeece749026bb11c0f11d3c508846eaa9d30f7de6b7aba8cc",
+        "bytes": 5214,
+        "members": 14
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "12d5774e5d38937ff4f4afe9ec752cf1a08e7313f3d1185bb182c1eb9fa54583",
+        "bytes": 7601,
+        "members": 18
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "7a5171d98a842211272c6342350e66f328c1eb14a13cb481bc421e81ba971be9",
+        "bytes": 4966,
+        "members": 14
+      }
+    },
+    "OP-016": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "e8ec1722fe108e49c377381ebe39ca98b782d4a61e0f6e0a8e687ecb741851fe",
+        "bytes": 4320,
+        "members": 9
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "f0ab12aec3b2fd0275e8bf73386c83617e05d59fee4b53ae5700f2fdb8dd4531",
+        "bytes": 4324,
+        "members": 9
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "5feec23e62391eb04bf77b71cf1a5dffe82382ec3ac6a74c3e18ccffe26129e1",
+        "bytes": 6713,
+        "members": 13
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "8ec2731c199a91872556efb9a5f4d5a3146e5faab2c48cfb5a39ca5a0f972179",
+        "bytes": 4078,
+        "members": 9
+      }
+    },
+    "OP-017": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "155b25bc5fca0e44a95e203614426a626ad0612a32635a95a450d89a36d1391a",
+        "bytes": 212559,
+        "members": 10
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "3b46863dc281d61ceb77b1c4b1becc2342f95a148b49cd8acf380e8eb1185c15",
+        "bytes": 212563,
+        "members": 10
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "61d1ffdb80ae8ba7e38f2ea95f3abfbfd298c312131de96f90a0fae164cb223d",
+        "bytes": 214950,
+        "members": 14
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "22bb999eb1f708fab614688a19810dc68519e032681e9eece922bf5476c4e5c8",
+        "bytes": 212317,
+        "members": 10
+      }
+    },
+    "OP-018": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "5e77b88382905a2b3a62c21d914a9b6fd6afe4f3eb1d62b375fbaf32cc9758ef",
+        "bytes": 4999,
+        "members": 13
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "6aeefe97851a9fb828d05bcfd147d99d39b8cc979084b1ed270791ff0d36b922",
+        "bytes": 5004,
+        "members": 13
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "c56716c07fc6437293756ab0f4e900925455cec1e3a6b7ba2c37ccde104c771a",
+        "bytes": 7390,
+        "members": 17
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "5f862ff64b5f8dba321b57c3d6730d306c603492f6a486371083c0694b6bea58",
+        "bytes": 4757,
+        "members": 13
+      }
+    },
+    "OP-019": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "a72b6ba3493ee4f07d1b8f2ad94e992aab5a910d0f2685d264e7689858d31083",
+        "bytes": 4054,
+        "members": 8
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "6c90ca3bf7cb212463fd61d6de9ee03b234c09983da22f1b58631d2d391108a0",
+        "bytes": 4059,
+        "members": 8
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "3a7698adec6d307176e6491a4b42ce03ab9e9dddb768e001e9da9713c4e2c692",
+        "bytes": 6446,
+        "members": 12
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "e48199b4d9b9e58d6e8cbf68cd93a7e5f277c0d590302b8b43bf3fa64a4ac459",
+        "bytes": 3812,
+        "members": 8
+      }
+    },
+    "OP-089": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "d1d3cd73e58612a1397ddbb3d5de37a18738b3199975eaae041ee90bf98bcffc",
+        "bytes": 5451,
+        "members": 12
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "bfba2ea1d5797448114dcf97a0f54c2e80c2d75223c1a933e008b67670e571fe",
+        "bytes": 5455,
+        "members": 12
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "6a7aa91771102efff45d12d7525feedcdb855653bf105c449f54e62e2b5034d4",
+        "bytes": 7843,
+        "members": 16
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "a60b2bc21de7bcfc216f4138d217b31d506f7d225f5b3c2928b1394815c1bff2",
+        "bytes": 5209,
+        "members": 12
+      }
+    },
+    "OP-090": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "3c0945f7b740ab83fe374d79e467c075c03d17b9f865fc962bba9907dc442497",
+        "bytes": 5261,
+        "members": 16
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "5f90d22a30b40e0dc4f06a14e0803716d2ae739d4d411c88f4ed342333470057",
+        "bytes": 5265,
+        "members": 16
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "3a2343eff5d5578df9998ea8f4d673aa66bd3223a43c404eb8faf23ede910491",
+        "bytes": 7653,
+        "members": 20
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "5523c3341e1d05dec5cdd3f8c6b02646acac41239f5e19cad66e3f27c7ff3073",
+        "bytes": 5018,
+        "members": 16
+      }
+    },
+    "OP-091": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "bf8a64eb44c506bdb409589b0c2b3d49b298bf6c37fcee3e236f563f6a970f28",
+        "bytes": 4263,
+        "members": 7
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "b318f3346d476cd73de1047fda7a931d209c907fd37896cf7db23be96fe4415e",
+        "bytes": 4268,
+        "members": 7
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "55033e5e24d2e592df11e155e407927da16d3e0cea0f2c5cef4d86785a918505",
+        "bytes": 6655,
+        "members": 11
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "a4bd15f4bf2e9cc6349a7fa01db21340bd39c654afe2c5a67aeaba02b089ec25",
+        "bytes": 4021,
+        "members": 7
+      }
+    },
+    "OP-092": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "5c58b248124cd06cebb9b1ec4f05996d646b6726ba87037a6d9df88746699536",
+        "bytes": 4760,
+        "members": 7
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "557ad8e3ca614631c8372d2b004dc1345da7d3d9adb50c99a7f03b9f02054091",
+        "bytes": 4765,
+        "members": 7
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "f0882176c1e3f9c54050efbde73ed4d21b583fa9215073e3109f2f74183d3e9f",
+        "bytes": 7153,
+        "members": 11
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "1b0333e49c072d99be436accaac5770dad005501603baad03c4cc820c38adb61",
+        "bytes": 4518,
+        "members": 7
+      }
+    },
+    "OP-094": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "b65618b63f811300fc53163e05fbe8a384779737f22f1e750ad87004caa3c53b",
+        "bytes": 5319,
+        "members": 8
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "ce2b4a4b8a0e5154af7ea1989f1c337ed6ddac8368229209c0cceaccfa7ae1fc",
+        "bytes": 5324,
+        "members": 8
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "3e167c4ddcc8c2cdf5a96c3753120c69c2817facf3ed3d6007d2ac155a934f82",
+        "bytes": 7713,
+        "members": 12
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "85b8f9cba68d5c0e6a036c46d99c65a25a0d019971541475614ae468d2e53b3e",
+        "bytes": 5077,
+        "members": 8
+      }
+    },
+    "OP-095": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "9c83a8c6473ae6714c068cf9c65b6de47ea7b141174b02989aee5f6165ecb516",
+        "bytes": 7853,
+        "members": 19
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "fb18c7e0c1101b0bfc2c01b332b109e4abe4573b3ed59d9b5a9f00d9f5c86aca",
+        "bytes": 7857,
+        "members": 19
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "e54fd35283edcb39ffe58ca4e240461d93672b23c943920b61dee98c6ee01728",
+        "bytes": 10245,
+        "members": 23
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "5862a9df1c0502d6bca7560167f531ec205d715ec8b2fc8e7379320d5f8e9f7a",
+        "bytes": 7610,
+        "members": 19
+      }
+    },
+    "OP-097": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "559ec576172cb3c8ab4dba710699d5246608ef84cc7bdd707d58ce40d4fae61c",
+        "bytes": 4313,
+        "members": 11
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "b813bbed9627964cbd086325893990dad80696efa5ebc567b402d9048db472f9",
+        "bytes": 4317,
+        "members": 11
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "a92fe358378a00ee29970f72ebbf6cde91071de44cc1d28c5bd2fc7b15bc6512",
+        "bytes": 6704,
+        "members": 15
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "2228cf5cf3e052f76baaf50e0a68e0b74da4ef73190cacdd78e24e2d38610950",
+        "bytes": 4070,
+        "members": 11
+      }
+    },
+    "OP-098": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "6a78c2a8354464f5787e6f8f50a3902722c128ec00a6a8133655a562c5e624df",
+        "bytes": 4362,
+        "members": 8
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "57e675f0826d20f1882506dc0a80dda224aa40f49d7068b78e449213ae92449b",
+        "bytes": 4367,
+        "members": 8
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "9c56b23a8382673e99304a86837845f39c8df1a10ee763a544cd5334b1e44eeb",
+        "bytes": 6755,
+        "members": 12
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "9dc1da27d4b0b146024fb9210257d337d0c6fa35c7dcabb52223405449460482",
+        "bytes": 4119,
+        "members": 8
+      }
+    },
+    "OP-099": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "fb89bc25845b2b55539e3b5e798fd149714dafa0efc77ad25eb4d00384890147",
+        "bytes": 5938,
+        "members": 10
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "4d8edb1ca48219758eb926bd81f4afbc2533e4c308afad99e53b0e250f25efc4",
+        "bytes": 5944,
+        "members": 10
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "00ca175bfdc03887c6b4ed140499fe5990f85cf9943ec03626d157c88c6a3fc7",
+        "bytes": 8330,
+        "members": 14
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "cb2d76bd84ff293147f8fbb69ff188f17deac4559e59e0fa037107b71c05ba77",
+        "bytes": 5696,
+        "members": 10
+      }
+    },
+    "OP-100": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "225350a169197d17bf395d1445cd13b25528c159768eaf71de0c254db926bb70",
+        "bytes": 13364,
+        "members": 29
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "f8de6b11bb3baf83b9fe311d6fa67d2ef2350ce9358e80685d943d2638bf3550",
+        "bytes": 13368,
+        "members": 29
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "1368b92ef24f47940d189c27f6de8a85e1fa0198baf70863da3b17e9305dbac2",
+        "bytes": 15756,
+        "members": 33
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "3b495203b4d360560e3078fcf81bdbc964a88d5051898a6f623e8b3262dd606d",
+        "bytes": 13122,
+        "members": 29
+      }
+    },
+    "OP-101": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "e69c1c3af00f37e2812d7281cf69a42d830fa8d50ed102ff09c2289d18ab9835",
+        "bytes": 36179,
+        "members": 13
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "32a7068dd3cee7ab61cbdf0a8cc45cf2fd0b77163e51861a3e380e881a8b0211",
+        "bytes": 36183,
+        "members": 13
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "694e402b6ad87745ebe6afbe9979405ff957840042a5b23b93a154be8a950953",
+        "bytes": 38570,
+        "members": 17
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "440d658194189f516c17d531f057a9362bb0ac6c88631c71b213a1d173dc2f8a",
+        "bytes": 35936,
+        "members": 13
+      }
+    },
+    "OP-103": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "8fe43e0f67ccfe465cf848da478d017f986fc51eadcc9d5fd97b1dcae4a74816",
+        "bytes": 24706,
+        "members": 12
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "66fd6dc95901b24e7d1ddf443a4b4aa9930002da88be9c618eba12d8d61c9e31",
+        "bytes": 24711,
+        "members": 12
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "fd1c875b24c54441ff51a9eaf1c86ff403168548d1d654e776d7dcc83e500ae9",
+        "bytes": 27098,
+        "members": 16
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "c2067d1b04ebaec611cf7319169e315ff0cecd65d8d1004df2559d656449d2b9",
+        "bytes": 24464,
+        "members": 12
+      }
+    },
+    "OP-104": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "9aad2f4fd2e6184b25abe700a074ce00f058b2fc360d5fed1de4f84136fc9cd1",
+        "bytes": 21738,
+        "members": 12
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "12885dbe36f310ddfd7dad0a8bea2a59938597a9c26e20464a3c8b4a0f94bd66",
+        "bytes": 21744,
+        "members": 12
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "504c73d372287ede6ac05fa28f76f357ccf540484a874fc62de0b74bade5d731",
+        "bytes": 24130,
+        "members": 16
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "26d5e81072fd4ac1066c95422d1ffde496b0e271af85338ce709a8a3875e7e1d",
+        "bytes": 21495,
+        "members": 12
+      }
+    },
+    "OP-251": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "581e8686eb21cc9a4916ef0d0c4ffef235a55261ba02161d420ab0496cc5bc44",
+        "bytes": 22466,
+        "members": 26
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "e4f40c78f9febde9580af8f6a5534942b3d92576e8d9c1e63b320381e8aab19b",
+        "bytes": 22471,
+        "members": 26
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "9a35f744af58e9acf053658597b19b0767314e5fdec6f88aa7387c6f0363f606",
+        "bytes": 24859,
+        "members": 30
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "d634bfdbf85562ba7ad504589fc239bdc45570894afbfadea5d975691708ee81",
+        "bytes": 22224,
+        "members": 26
+      }
+    },
+    "OP-270": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "06a552d35ab7d8fc98465bb6b047a95d30109dab86d8cee4f37f35eb66f415db",
+        "bytes": 49264,
+        "members": 29
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "735a0b8b0d683158ba1898a65b7c5249b04aebfbb5f66467744768072a45d06b",
+        "bytes": 49269,
+        "members": 29
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "812bf0d8c1b81f1964e392da1318058d2cbbec763091058e8851df55f4112a4c",
+        "bytes": 51656,
+        "members": 33
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "39d7247ca881d790a571adbcc4d5f0331ab295e1551712d1a5a522645744ae8c",
+        "bytes": 49022,
+        "members": 29
+      }
+    },
+    "OP-043": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "fe2df3e20ccca78c1eb499f90f2275e539d430be8cec22ddc1476ccc6ff26912",
+        "bytes": 16902,
+        "members": 16
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "9f472d1e6a084d77f50b0d537b24d79c7242636c54de7502450f11110e6583da",
+        "bytes": 16908,
+        "members": 16
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "60785d0dde76c97e3d2de82d8a5230e3c58b2f5e7ce58fee8b6d79c8ea2f27d8",
+        "bytes": 19296,
+        "members": 20
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "22a11fa6ebd6442ccaaf301212171d6cc635e35690f74bcf9b98ae39d9604bae",
+        "bytes": 16659,
+        "members": 16
+      }
+    },
+    "OP-045": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "5df8d080a86304724192f758e73f48eabd721b48978249e93da84dc65061c829",
+        "bytes": 17689,
+        "members": 16
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "8120cd0dc5ad1044d7d549db9cd59db6a3e8ac451efa7c2e99278ace9e51976c",
+        "bytes": 17694,
+        "members": 16
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "2798611b9bbf911e1007596d24625547a31597c5d63e1858e9a019e95790abbb",
+        "bytes": 20083,
+        "members": 20
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "596bcdf0ac382e5c9ccb016b9dd068491bce336890c23dc7de597e14555cd336",
+        "bytes": 17447,
+        "members": 16
+      }
+    },
+    "OP-052": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "8a9d68c4121cf56c88f29efc0c9ec5e38aa5c14791a4e1532b77efd4f25bdfb1",
+        "bytes": 6413,
+        "members": 10
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "d4b63fcaf89495fe76c41b9ce9185944cbed3696f96e3995bf696fc61fe44a10",
+        "bytes": 6417,
+        "members": 10
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "cb4bdc2e4608f5ccf56b07e5ce66d35fad1a9cb596a09956649f0b0caa898f13",
+        "bytes": 8805,
+        "members": 14
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "3920d830eb1faa32601586f2ffd1a5c8904224bf78d45fd15d5b6f0d2493c9df",
+        "bytes": 6170,
+        "members": 10
+      }
+    },
+    "OP-142": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "14aef763b2906edde1226d7618cc56fda0569a8cb7f0c61015c202f226ea90ec",
+        "bytes": 7594,
+        "members": 14
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "9f3ae6497f8a26ec9403efc12e177fd7651e0c9dcc55d9d329c15fce8ef8cc26",
+        "bytes": 7600,
+        "members": 14
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "e8b69310ba9ef387ce54dc57710f052eea8f610c51277420205f51aeb7b8f8fa",
+        "bytes": 9986,
+        "members": 18
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "1d6f767fd69cc48bcce30080fa3c24aaf46e5352d38c4f3bcdfd65f2f1fabdc4",
+        "bytes": 7350,
+        "members": 14
+      }
+    },
+    "OP-438": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "b9e43db84ac5c4b2ea3fa918d2d88af20671ce1385cae4673b586228f55a34a5",
+        "bytes": 1375805,
+        "members": 26
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "0ecb68c39f56f5f6c420ceb284fd936d4b5f658b97ae3daabb97bc74dcddb06e",
+        "bytes": 1375809,
+        "members": 26
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "7703537bc9facf750712a995403491627150fba0f58c46f886497b5a54c0aebe",
+        "bytes": 1378198,
+        "members": 30
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "032ccecac915fb6e62d1149627f05020209f44c7947356f8d2aed0bce0e856c4",
+        "bytes": 1375563,
+        "members": 26
+      }
+    },
+    "OP-743": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "1c674bfd8867c729e39cb35ae77e69b2171a9cc5844227a9f06f0a9c3eab72a3",
+        "bytes": 6168,
+        "members": 9
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "25c2b5fffcc73d987b49eec9cd451a44179cf53aa237c9769129fc9c4d589c42",
+        "bytes": 6174,
+        "members": 9
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "e0abd9d8e4734a669f46dada97c05b8ff7f3966a15e68deb74673694e20b6314",
+        "bytes": 8560,
+        "members": 13
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "666fcecc655315ce8d779ac93aba233c42757db421aa5f38aceaa8a1d2e10413",
+        "bytes": 5925,
+        "members": 9
+      }
+    },
+    "OP-744": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "31867d6e7f1a24370963da70933aa1eea20ce03cf4dbb6faf78ea39dac87fea7",
+        "bytes": 5130,
+        "members": 10
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "e5d4108f69d3541af3d26434cc94dc17fa03546aebce833e4ab61a5f6a3f2983",
+        "bytes": 5135,
+        "members": 10
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "559402492d569d08c59f266ffd69d4b1364a7eb45bdbe9f6efd006b75c53f583",
+        "bytes": 7521,
+        "members": 14
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "7ead265fb1682dd3bc9a1af0e46adc35b418e8ddb5033134481a3386ed34191b",
+        "bytes": 4888,
+        "members": 10
+      }
+    },
+    "OP-745": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "f51e748eb73793bbdfe0aaa55307f5a65d60ba2733b54b9c72741738dc13b149",
+        "bytes": 6306,
+        "members": 10
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "63f05315950906f0d890a1736a0ff51b455e45ae35e8f96db1d3d80a056494be",
+        "bytes": 6314,
+        "members": 10
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "9b74881e1891a0f4450016cc7f56e4a658e77e1262b888ec5ee352c92eef9f16",
+        "bytes": 8701,
+        "members": 14
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "a4bcf3098ffad888e0b196e09d18325c0f4d99899339d2c2cfa94849f1962351",
+        "bytes": 6067,
+        "members": 10
+      }
+    },
+    "OP-746": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "ed3e21b7d7f04b5ea005ac93b87b9fa4b33ab964f811dc7ec3448122e5f8bdd2",
+        "bytes": 6668,
+        "members": 14
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "f4a4aacc1a273b935bb2d13a0db4cb3379bd6f6ef3da99fe2184c3ab8a20a329",
+        "bytes": 6675,
+        "members": 14
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "a0d26f9084e456d33aab29535d75d4fbb29d465b35e0454d041320942b0db1ae",
+        "bytes": 9061,
+        "members": 18
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "c1d6592b011d964a6e8661dd32fe35bbaa26471d74207dd52312cb1f64266762",
+        "bytes": 6426,
+        "members": 14
+      }
+    },
+    "OP-747": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "49fef3adf90060cc23dc78edceb171d3edbb2cb84c21a7dd39b9e80e5880f1c1",
+        "bytes": 6272,
+        "members": 10
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "bc7e74a6542edddfbd28f8d31131341277933fdc52a64650b312d87550912358",
+        "bytes": 6279,
+        "members": 10
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "b3c044bd21f1801a4a494fe87934d66887f6e3ef74e2320b07e100ea90901168",
+        "bytes": 8665,
+        "members": 14
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "6c6a016ad46684f5a88cdea213f8191f822e2a6cd57c303e978259637a4f37a6",
+        "bytes": 6031,
+        "members": 10
+      }
+    },
+    "OP-748": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "95998ae693b509d88e5f66a3762f30150237cf165687775c5c050fdc0175a1b0",
+        "bytes": 6204,
+        "members": 10
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "ed327a0f934d0d486aa2b97fcdcf44c0d1f34c2561ecd08af61aeac0b03a9728",
+        "bytes": 6209,
+        "members": 10
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "2d27615416b2c25031cec02eb2d9e0b622629061948294302b94049a88a01e80",
+        "bytes": 8597,
+        "members": 14
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "2af7353dfbfd576807ed78c428c259043e519347aa43b440ac76ace28c2a291a",
+        "bytes": 5961,
+        "members": 10
+      }
+    },
+    "OP-749": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "ddd5a7ccfe9fbc0c2153a9709f40dcbea60e8c5139fa2db96a2e89906ca7ab81",
+        "bytes": 6741,
+        "members": 14
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "30d73270fe56f6bf456fabab044ff27fcfb632e6e45505ea17fd99d41936df07",
+        "bytes": 6747,
+        "members": 14
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "b66c0e611397c0bfb0a05b849a26570736bd101fd6db7154e4115d5f0cfc8775",
+        "bytes": 9132,
+        "members": 18
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "63e9dd98943e76b85e46e0a8f44ceb130dc02f52a69336c255b2cdd60cd9d857",
+        "bytes": 6499,
+        "members": 14
+      }
+    },
+    "OP-750": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "1e7eb7e9139a38abd4262e16e21c8af4860a794566670a3d2a79e0a457de962d",
+        "bytes": 6732,
+        "members": 14
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "403bb9b10bf8eff0bec901c0413e8e86cb13e1c8beab76efc9afa380de3f07cb",
+        "bytes": 6738,
+        "members": 14
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "b38f66371d9f777b08a38ace8f01eb13e38b00760e32573985c050a5ff96b1ac",
+        "bytes": 9127,
+        "members": 18
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "1c268b616209d5c595595cd0701288e04ff081ffabe377836264fbf74709c69a",
+        "bytes": 6490,
+        "members": 14
+      }
+    },
+    "OP-751": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "4c56e5de5a161c63b36689a66ac7edb5b3484977e8e3876a9fb2835c2a487a76",
+        "bytes": 6604,
+        "members": 10
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "261a31161c4f6bab34e150fce6c09a714c675f9c17b02086f3c5ea8eec1b1a30",
+        "bytes": 6611,
+        "members": 10
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "1a378b74620a179bf2064019889f4e57ff1d3ccfa02a2e28c90ff60bb9c195dc",
+        "bytes": 8996,
+        "members": 14
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "4e0e84f225cc28f1f6109099d6a02ef6a3e34ef2e7cbc364a2ef24d60583e2af",
+        "bytes": 6362,
+        "members": 10
+      }
+    },
+    "OP-752": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "6fba6e6239482d7971f8f8e84d90f779e4066fd2da34764f28e5c8fad9df15bf",
+        "bytes": 6734,
+        "members": 14
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "daeceef6a3d0ca25203ac7489d90894f7226d7a1a7e63b1e45c87322cc3d799a",
+        "bytes": 6739,
+        "members": 14
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "ca7edd05ab3e687f63ea9fb7769711056f3df1ae12b7d77bdbee21afff21793e",
+        "bytes": 9127,
+        "members": 18
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "fa1232f8de28e28e345e9373c8717d70577fb44abe59c0235cdc670d92877f11",
+        "bytes": 6493,
+        "members": 14
+      }
+    },
+    "OP-753": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "b1319d1c5655a3743f123766c3f4b378201c9e6800e13c29530f2bb9bc3dd4ab",
+        "bytes": 6348,
+        "members": 9
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "4e4fc957c3a7320038186597605237e72636ccad542ed3953fd1a6caee8fb5ee",
+        "bytes": 6353,
+        "members": 9
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "fd69d7943c385a0aa006cece051d80a69326c9f8abd63971b30f8efc59f93850",
+        "bytes": 8741,
+        "members": 13
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "63addba943cdd0807aa3d06649783cf8a4e62bb42ff9052724a5dd2be34dfbf3",
+        "bytes": 6106,
+        "members": 9
+      }
+    },
+    "OP-754": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "982a388c218b821c49bef34e5ffcd4c0b3f0da1638a8529b0de0652d7d85ffa2",
+        "bytes": 6120,
+        "members": 10
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "77f57e7f9cf70f5b6f50e3857a81c33d23b45a0851264ca880cd862803f2c461",
+        "bytes": 6125,
+        "members": 10
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "e2e593542b182b02561f51e3c65d8a53248fd65c7605fcc66cd7912bd8e897f9",
+        "bytes": 8513,
+        "members": 14
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "19d49e5cf4ca6fcf0cbe3c66ee2a996a9dfcedf3ed33f8748cb07ff30588e09d",
+        "bytes": 5878,
+        "members": 10
+      }
+    },
+    "OP-755": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "2bf4f9dafef034dda45bec04b5612386e8f9959d0525df84c2381158d40ce942",
+        "bytes": 6357,
+        "members": 10
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "ff5ed86805ad936a054642fbca311287e0cc162ab41d91f72e48019669c6c6ae",
+        "bytes": 6362,
+        "members": 10
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "bc939177bfac31208d12a495c36bd355fcbe163a6baf03b0c65ebb108274a63e",
+        "bytes": 8749,
+        "members": 14
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "a0c55ae29a139384c1c7237a42b4abfb329b57f84ae587e9e49a63ff4308d973",
+        "bytes": 6114,
+        "members": 10
+      }
+    },
+    "OP-756": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "e67210d84d5ab215a552ef4467ff3aee0ffd5e9dcec5b1caf488413d09c1eaff",
+        "bytes": 6704,
+        "members": 14
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "b0f19ae0be40c5dbbe173a2f56a344d2802ca07d06647bd7f360856cac7d2cc0",
+        "bytes": 6710,
+        "members": 14
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "cbc4ce0fba7cda6d3f742759995231a42dc9a65a081bbf3eba7c232211b1b501",
+        "bytes": 9096,
+        "members": 18
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "7854f093ea9c50f2ffc6e70b840eee5a7a943f0efffc9feb3b86eaa37c412dbc",
+        "bytes": 6461,
+        "members": 14
+      }
+    },
+    "OP-757": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "33b6454c82f8149a6dc731aeeb05e70199b112f0e4d1c142e05016de192ed836",
+        "bytes": 6979,
+        "members": 15
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "dd88661f9bfa6d4782acffd09b3661a2f7f45b8e70d5dd4796a011fa3aec994c",
+        "bytes": 6984,
+        "members": 15
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "f8a6c4afa01a717d6e353955183ad6a66fb18086967d663a452e411ab51c9379",
+        "bytes": 9371,
+        "members": 19
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "5a98d95a90b1252c4ef70d7aa299d1c987290c87264e985fb30bca98bcc47fce",
+        "bytes": 6737,
+        "members": 15
+      }
+    },
+    "OP-758": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "065217025bc12fb70337660edac6ba5d1643ecf0f86cc8e78b75f500188ca21c",
+        "bytes": 6134,
+        "members": 9
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "56e56514dfc48f4eded507259d99ef6f1b296dd50c2eb287be168097b89c2c61",
+        "bytes": 6138,
+        "members": 9
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "69928b5e41556d590b3c5849c165ddb9d199fca93418d760efe05c3701a3638a",
+        "bytes": 8526,
+        "members": 13
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "6bde561e9fab582905d1b57cb0e10660773e5ca233246c15bf88c53421b7a250",
+        "bytes": 5891,
+        "members": 9
+      }
+    },
+    "OP-759": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "4d2d333c6e4c9602d54059c04f25d163f77d59d32b46747360a13714b9582aca",
+        "bytes": 6027,
+        "members": 10
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "426a3664c8db6888710ca7927f964d05e1dcbca174e14797e0a62a2e80bb834b",
+        "bytes": 6032,
+        "members": 10
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "2b2387657a300b26ef05fdc75c738fa90a2547498f16e7bde4f9fb6ac4b7d9f2",
+        "bytes": 8419,
+        "members": 14
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "3607c6e2d19c86194db7d6d5bf6fc93d96dc23f92d85298cf2db915d34b8c06b",
+        "bytes": 5785,
+        "members": 10
+      }
+    },
+    "OP-760": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "e2f9a2ed58ea210877e482d6e17a989c2fb26994b142418fc8364ba5972441b2",
+        "bytes": 6723,
+        "members": 14
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "12c9876a416a24595c4f0243c0f6f47e9c371d1c2f605f5ef2ab313a517ddb10",
+        "bytes": 6729,
+        "members": 14
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "129cc03932fef0bf6addae0d2eb8b0dfafedaf1d748e2ad963e1d40a3420e7ac",
+        "bytes": 9116,
+        "members": 18
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "9a59b6b122afa1248fa68ca9d93b2c0d1e95ed5cbd0eb48c47312985f353b621",
+        "bytes": 6482,
+        "members": 14
+      }
+    },
+    "OP-761": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "a6c9fef27968c251a12aca9c20e0a32a4e87c059e4487e28807a46b25cf66e79",
+        "bytes": 6266,
+        "members": 10
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "fef344078d292b777b4e2c5e9ccfb28622b7bb57090943504a5ff6ff7d61a447",
+        "bytes": 6272,
+        "members": 10
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "144dd5dc10b2e2601faa58a6992edd4e7e1e3cb17cfa33928308c8f36a232e41",
+        "bytes": 8659,
+        "members": 14
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "5a5e29d480f014d1873a56ddf51cffdb15badfd2fcb9064dab816d29cafc6cae",
+        "bytes": 6023,
+        "members": 10
+      }
+    },
+    "OP-762": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "79675c756f2718c6d79a80967728abdd367b50898ddf24c92688782d0d5b80c7",
+        "bytes": 6308,
+        "members": 10
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "844fcb542b35ed615314d3146379b34ac4a0f03cba1ad8185bc4cc476bde8875",
+        "bytes": 6312,
+        "members": 10
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "e4e6a75ed217388ddf03f10ef7389770cccf4023e87399b32449300d16215f84",
+        "bytes": 8699,
+        "members": 14
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "c005aa930df1956d5017e9486ac0512a6ac7f70a26d5267aa163d4177f2e0705",
+        "bytes": 6065,
+        "members": 10
+      }
+    },
+    "OP-763": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "97a1a1cd62313c533bdcbca961131ab611e246792aa1906a6c4ad350fe212336",
+        "bytes": 6433,
+        "members": 10
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "b8cfe67ccd9e762799de96550391998c890fbb2495975352a572dfce565c6819",
+        "bytes": 6437,
+        "members": 10
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "c111c24ff8835afb9652eb12eca30c64c61388437b639b2146b1406560e09770",
+        "bytes": 8825,
+        "members": 14
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "46e8ad412bfd558d7480b02abc45e503628e7821e431b125b46db57bc497d332",
+        "bytes": 6190,
+        "members": 10
+      }
+    },
+    "OP-764": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "5ba52db70c057118e15c18474c7ad3cf04943f6a60838185dee5aa72d8e7013e",
+        "bytes": 6682,
+        "members": 14
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "53bde9eac342b31bf492bdfd534ce48a95fa5f4067bb83ad0420e89075173e1a",
+        "bytes": 6689,
+        "members": 14
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "993aec36159b17a9f31487b4a1fe9e973342e07db8c1067ef4d02472274a1069",
+        "bytes": 9075,
+        "members": 18
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "b3fb12eca874581c2fddb44856967c17a7b7e9af18a365d66d9986ff2191bcb6",
+        "bytes": 6440,
+        "members": 14
+      }
+    },
+    "OP-765": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "d2caa512e0f7d92148d3696926018c4dc75daecacc2f9bbd1bf572bb19a85b4a",
+        "bytes": 6635,
+        "members": 14
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "195900d58e642338d3e3e74731dc87b5b62fff75be31bd29a46d19954c550ca0",
+        "bytes": 6639,
+        "members": 14
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "f47e6e34678a8236de2fc2dee0dd31f195203857227cbf437b3bbef6cd25d225",
+        "bytes": 9026,
+        "members": 18
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "447a1cdaea6d20dd7ad2d27b0e0ac64aefe88c246534d3f626b89947fb4c3bc3",
+        "bytes": 6392,
+        "members": 14
+      }
+    },
+    "OP-766": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "69e5813f31785a23ac35ef7a60c15690008532be3aa3cac5f7ea7734b6ab0a59",
+        "bytes": 6612,
+        "members": 14
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "ef7cb8ec8486647faed6f4383ecc2716de3e9504f2fcccb8436dc15ba1786ea6",
+        "bytes": 6618,
+        "members": 14
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "4e80155b4fa4ddfc687ba405db77214416957e7215daeba6f7b999fb5c47b626",
+        "bytes": 9005,
+        "members": 18
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "08ae0889aaf5e9e983865cd49d368f46f2f38af487ac1e994d487463a2be42f9",
+        "bytes": 6370,
+        "members": 14
+      }
+    },
+    "OP-767": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "b44e7e3e94c32cbcab51b959d5992442403010ae78d9942f188d3b3375d2b853",
+        "bytes": 6801,
+        "members": 14
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "bd3a42bc205f76c30a45d05e2e5b1de0124c622aae3c263e9deb0cc25f0f215a",
+        "bytes": 6807,
+        "members": 14
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "19a6fcd67e330a5d4717f493b63aea0f8838627cdcf827f95e165c0f97bd7c6a",
+        "bytes": 9195,
+        "members": 18
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "291ba44c53d42213d4f62cf5753a77a62acfaeb9e2ea681ae10e36600e2612a0",
+        "bytes": 6559,
+        "members": 14
+      }
+    },
+    "OP-768": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "b988f2a0e22f8326452ba88cbed37075cf30c6ef1cc5f9a25c58eba538eda370",
+        "bytes": 4519,
+        "members": 11
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "439702bbe5c9feeb704f4e70416e00f7612e04b95ea5daaf45d7c138dbdcbc6f",
+        "bytes": 4525,
+        "members": 11
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "8cb4542b98c59ce3819a9680714722b312934206d39c7cb7aa5045e2d5933742",
+        "bytes": 6911,
+        "members": 15
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "cd1f08099111babbbaff04edd3de321e2712f5b027f202f834abdd40f0abee2c",
+        "bytes": 4277,
+        "members": 11
+      }
+    },
+    "OP-769": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "c68880970bb704591eb913c0f8c8b922347f4187f7d7ed19fd378acc6b47c655",
+        "bytes": 5539,
+        "members": 12
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "40e6a17444bcc1270913361dbbee51a2eaa8c97e4ceb019aa22ee9c92b341bc1",
+        "bytes": 5546,
+        "members": 12
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "16f1487d8d9de99f900c574bde70d28dab49bee07da88219a0c7764235ee6c23",
+        "bytes": 7934,
+        "members": 16
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "90a37afa0f35a90498430a3cb02a1e27048860ab179861c16c35257578cc1ef6",
+        "bytes": 5297,
+        "members": 12
+      }
+    },
+    "OP-770": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "8345ad6918fbe3be64d79c8b9c87fb9672731df74946ec56f607d12c82c33211",
+        "bytes": 6476,
+        "members": 11
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "c05dc94869cf6ba95afd30ac2033b66c1f4e3e2e74180ef7f9f8bdb0822ce5fe",
+        "bytes": 6481,
+        "members": 11
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "233d06f9849aaf43f90c5dad2099a469dd7feb893fc6808f594824fea40522d6",
+        "bytes": 8868,
+        "members": 15
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "713d1bd633d7e8ad2187e7cf0d13c13a17bc5dcbf63e1df82f8cd7ba393a411f",
+        "bytes": 6233,
+        "members": 11
+      }
+    },
+    "OP-771": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "28615716204f3dd16d9b29ee2f1e4820d1a26bd1cbaca2df8fd3731b8c1808b2",
+        "bytes": 5726,
+        "members": 13
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "0b27a72bf724ea2a70b0750910ff98386e237e98fc6692bbe8c2cd6cb9131a7c",
+        "bytes": 5731,
+        "members": 13
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "3658f70e6fcd2c521db76cdff8678e18f42941a6d74510bf8aede0b2a80d7079",
+        "bytes": 8118,
+        "members": 17
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "7804cce93afcef5501430f71699f69885c2d9db0640fb39239b08a56a4c23990",
+        "bytes": 5483,
+        "members": 13
+      }
+    },
+    "OP-772": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "6817160c92ef679b02947f98c0d67b49ddf4b47cffb33e16b67fc9c0ce62eaa4",
+        "bytes": 5805,
+        "members": 14
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "04fcaee97eef2a19573f00a5beb4d0050545733d9aa17d1cfc3f7202fbc2a8d6",
+        "bytes": 5811,
+        "members": 14
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "72fddef192645e178acb87249fd2d5459ba501907020a137fec1276065913c1f",
+        "bytes": 8197,
+        "members": 18
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "c2752ac0758b0c24e59198c5c0d0b8be9cb88543685b7e59c2182f2208cc8aed",
+        "bytes": 5563,
+        "members": 14
+      }
+    },
+    "OP-773": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "ff07d96d9cf75780dad2840a198831265a59454ab786a1bb1ddbbd08114a9ed3",
+        "bytes": 4210,
+        "members": 10
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "cfda4ad3800c94730a2331cb28319affecd6a4e4de0e7f5fd7f5a518d5fd8602",
+        "bytes": 4214,
+        "members": 10
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "4ea530ea3de7ea24b00f31d42b07b0668b5cd550b2df178ebe44e5c21e1d0e47",
+        "bytes": 6602,
+        "members": 14
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "2a35c0f302bad4ef51e642ce66b3ea1544a78b76bd902384cef116ea101f54b1",
+        "bytes": 3968,
+        "members": 10
+      }
+    },
+    "OP-774": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "ae5e4d9792d7bfb7062752afd4c7f8e4ec5c3f5d3e8fb624f2969ab734c3255d",
+        "bytes": 5905,
+        "members": 14
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "5fa3f4bfea6500c5aa770ea2852571dacd49328bdb4dd60a97bd4517b26248bc",
+        "bytes": 5909,
+        "members": 14
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "23638ac8f8de85dc4fb37b56fc8b3068e408bbad2cc102d772a867937b45da78",
+        "bytes": 8297,
+        "members": 18
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "796ea059d7d626376aa66a9290184496482d3b9f4f3874fec74962e6cf7ddd60",
+        "bytes": 5662,
+        "members": 14
+      }
+    },
+    "OP-775": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "0739cae0149f03cd80dc09036faac9910377df92f78750c2eb5445579a9ae6ee",
+        "bytes": 5584,
+        "members": 12
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "d0893ea41f815302a9f4be6168b5c14321a354cda2fb51ce15bbef9f62960986",
+        "bytes": 5589,
+        "members": 12
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "4012f747639cfd6b964f003af911f796eb6cca32c13e7d8b004db9ca043ca267",
+        "bytes": 7976,
+        "members": 16
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "ded95623038b200f6e63e1f7ffee9bcc1f37ec332364ca5416865007c695b1b2",
+        "bytes": 5341,
+        "members": 12
+      }
+    },
+    "OP-776": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "b46072e59040c56b2a224bd05cb9db28984ef7f7fbcc821ea6ffa0290d6fa06e",
+        "bytes": 6115,
+        "members": 10
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "94879705afd75db7bd8988f04fec7b5c932d18a9cbee4cb2077331aa10f87d98",
+        "bytes": 6121,
+        "members": 10
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "fbc4e16b472506ae87f11ea11884ff2220ef8e63e4f2b90f7c2c4fc6795b4f3c",
+        "bytes": 8508,
+        "members": 14
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "f37bdeae2296a8ca047bbb47bed404abae918c6c705bb9d9fba11ecfe190cc27",
+        "bytes": 5872,
+        "members": 10
+      }
+    },
+    "OP-777": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "1342873b0052a3de327f7b4397d26ecdd840b22c79956161e99c971ace58c331",
+        "bytes": 6941,
+        "members": 15
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "24c5d110935c52dbabb384edb73f7e0bdf7057dcf40148bce991a23893d5bd8b",
+        "bytes": 6948,
+        "members": 15
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "c18f3e9d915295de4febef4116ff3373286d1c8340e98be786e0204af7f3a772",
+        "bytes": 9334,
+        "members": 19
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "dda301409685ba3d64582910ce1ea7d1664ec66ddd82077075f2be16efb44ca6",
+        "bytes": 6699,
+        "members": 15
+      }
+    },
+    "OP-778": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "5b2043c66cb7b0d3edcf2adc5984faf364b97e23e5ee46b4a27ead9280a45998",
+        "bytes": 7209,
+        "members": 15
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "0745c6fb2dc0501a88db9140e9d26c817be5e1b30e05e8e14df9f3cc79b4200f",
+        "bytes": 7215,
+        "members": 15
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "54e728adbd9c977ed2615cb10e4cd628ad8e92fe8cc818775f23ce14d641b903",
+        "bytes": 9602,
+        "members": 19
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "c04147be2d51073e0c4ebd40bc6cad63fb2f39f5c8a7f3004555bd3c5ebf8e59",
+        "bytes": 6968,
+        "members": 15
+      }
+    },
+    "OP-779": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "74946b5f8b009b3d1b1f7b1f15648b891f0fe60dc49d9eb15e8e580ea284bee9",
+        "bytes": 6638,
+        "members": 14
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "763b4ad42046f803a154217060d985d9045e85f62cf5a233f04af2f8fa67b820",
+        "bytes": 6644,
+        "members": 14
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "c6ed81245df855ecadcad02b16087bed1f4b2c77c048ec19ceb53fef4f9dc6c5",
+        "bytes": 9029,
+        "members": 18
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "7b9de5890bd8bc99b117b071689630d10e12b40d734a26e52cfadcb2d501a65a",
+        "bytes": 6396,
+        "members": 14
+      }
+    },
+    "OP-780": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "35e3a87ce36c8f90c7ed2cdc2a63b18ee02170f86ac440f6057a29af2bf14d79",
+        "bytes": 6226,
+        "members": 9
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "330a3ece1b3e4703582ee684d9ea826d1775b7ce9f5687677dc36ab27793f877",
+        "bytes": 6231,
+        "members": 9
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "47e15946d99cfbf482eeaa3042d37e41ca7b60556d8c026b45316552b84f752c",
+        "bytes": 8618,
+        "members": 13
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "4a6d6e26c848290073e0a16f5cdfbd2edb43af363bfe2efddf76a2ac53c47187",
+        "bytes": 5983,
+        "members": 9
+      }
+    },
+    "OP-781": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "9418c6bcbf05d31d5d98209dfc6f96b78a6a22193fad62b915efc1648d7d5e3a",
+        "bytes": 6966,
+        "members": 15
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "8dd2858e61f95cf4408deb5c14ba12a320084d097559ae6dfb96a122f6dcbc38",
+        "bytes": 6969,
+        "members": 15
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "66715d1be82e53f00413c75cd0f360e5645acb3d8ee02ca68af2f1b72fba1dbc",
+        "bytes": 9357,
+        "members": 19
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "d123736882afa4987a09f573ac3121376f0bb583a3da868363b6e81ef0b6ed33",
+        "bytes": 6724,
+        "members": 15
+      }
+    },
+    "OP-782": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "fce99cbbdeecf27b8bc10e7df333c489858340f4140254237372ccce73179fa6",
+        "bytes": 7024,
+        "members": 15
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "51307bbeee84ffab55a83fd5c3d70dd93a48c5924847473db6f2fd2181226097",
+        "bytes": 7028,
+        "members": 15
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "b1d9d2fd582f2b0b990c95ba0e0ed2fe83104b558cf5a722a5ef6ba8102ee972",
+        "bytes": 9416,
+        "members": 19
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "53d8a7a7cdaddca55d24a131d1f629b6e32e2f6be7f61abb731f0cefd75f9a19",
+        "bytes": 6781,
+        "members": 15
+      }
+    },
+    "OP-783": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "7bf241ea930b881ab9bb7f1bf3c6bd22c5fb9e0186725bb51297b9d88eb463cb",
+        "bytes": 6806,
+        "members": 14
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "6c31fdfcbc4896ce7de86d5239ce415b2bbeffdd3eca3219bb5f3e4025b85b08",
+        "bytes": 6809,
+        "members": 14
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "b9302ea0577f206ff3e67fcd1ee3f1289018eaaa53b6f1c53ee5a4a109a8f28e",
+        "bytes": 9198,
+        "members": 18
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "6a064dc1c622c852e0228a55fc7ea4960f041ddd77c9f5107d814696486c5b86",
+        "bytes": 6563,
+        "members": 14
+      }
+    },
+    "OP-784": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "e68795a4fb0b43bc8ed35fda11a69c0d8d933e0fe346391b99f3a896e4a46d98",
+        "bytes": 4891,
+        "members": 11
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "5d2bd248214f135354172dfb3adae8de5bb0a41328bb6b4d0e6b6b005f277c98",
+        "bytes": 4898,
+        "members": 11
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "acc2f541a7d55fd83de9587960521f2bd108b11329a5c42aa1a12e99cc692db1",
+        "bytes": 7284,
+        "members": 15
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "52be4320fc378fd9a53ad2a93378896195e745faa765adb5577b97f384d3d0f7",
+        "bytes": 4649,
+        "members": 11
+      }
+    },
+    "OP-785": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "da2802ea718b4c656d35741d92b2727ffe8bfbd307994c504652056c65747c9b",
+        "bytes": 6009,
+        "members": 12
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "f0f2df399774c4eb1d15257920d96f9ca0485293ad09643331343db9f0e6e145",
+        "bytes": 6014,
+        "members": 12
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "4c5793c7b72236ae370d3842700ddeea693f9e8580ab434c7a4f020383e700e6",
+        "bytes": 8402,
+        "members": 16
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "2172153e7f2a7a9fd3f474e6f5d4190e2e99736ab30398e51072bc9feda1a22a",
+        "bytes": 5766,
+        "members": 12
+      }
+    },
+    "OP-786": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "b3662ee1666c13246024554ce993087a0ce3cea90529aa4d59363228d901e8d2",
+        "bytes": 4568,
+        "members": 11
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "7cae9725cc49bac68539bbb392075b0a4ac94cc47e0c2bc7de0c27b48c90f79e",
+        "bytes": 4573,
+        "members": 11
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "c976fe9ce80093651a6df439de6c1c825d29c38b6694971d0574a73acbc3ab68",
+        "bytes": 6959,
+        "members": 15
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "307b727344382fe6a0f3af58faabdcef45dd194c427ad64f5b11bbaa6fe8901c",
+        "bytes": 4325,
+        "members": 11
+      }
+    },
+    "OP-787": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "1ab6757a7980c031802406378a8a64080624fd4924728566a0b559de34556045",
+        "bytes": 6008,
+        "members": 10
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "c62c7936c1cfc6e2fde7aa864aeecc248a7b4555ef9b730966d1afefbaabaf52",
+        "bytes": 6013,
+        "members": 10
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "efcd0cf7a21835a3ba5adddb3e815bdfc83d5ced8a05f1d7dce044cd6c46c5c9",
+        "bytes": 8401,
+        "members": 14
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "92987d191d7b2648e7d20d5a57fed701defca3041706e925e1ec5a558e199a80",
+        "bytes": 5765,
+        "members": 10
+      }
+    },
+    "OP-788": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "9f0a7a8406a296b1f857b64ea6458d1b4a9007d841131182fa3f62dddb9c4005",
+        "bytes": 6716,
+        "members": 14
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "c6eb9b26b7530f5ac5ca6a830689dca6ba3c6815998c720dc74063ae04301325",
+        "bytes": 6721,
+        "members": 14
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "81764c40071fc4c912ce76d562caebd511914895af197970eae0e3114534998b",
+        "bytes": 9107,
+        "members": 18
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "d2d29133a383d5247c15e8eba8ba0279434dfc080f1605c42a9b138950c3862a",
+        "bytes": 6474,
+        "members": 14
+      }
+    },
+    "OP-789": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "45c921fa487e41fe3f3fdc79e655fc81c77c3d2a54acad0f592dd7f5654d261f",
+        "bytes": 6769,
+        "members": 14
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "88a9a3a2d9410fa3b359436009f782566f6df8ab1a6595b409b7401cf3934ee4",
+        "bytes": 6774,
+        "members": 14
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "3eed5336baca4e9a8e77cecac153ce4a0f7a5f36f5175d51a430b6eff664c4d5",
+        "bytes": 9161,
+        "members": 18
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "8f7661186bb2b77ff6bca1e65eed608d7f40ec5bd8003b5e8a86310fab1f82e3",
+        "bytes": 6526,
+        "members": 14
+      }
+    },
+    "OP-790": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "02a9b3fe8793df06745ea51a646579733b0164838771b13d8f502d77072481ce",
+        "bytes": 7010,
+        "members": 15
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "2d1363d326c7cb2b5bb06c17e87917f9be22b48a23545f23d9be23984ddd4d72",
+        "bytes": 7015,
+        "members": 15
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "b4c86c51f2d7dae80fae0ef30a286e2a4f08a99d41b5d7f25d791c69f50f486b",
+        "bytes": 9403,
+        "members": 19
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "2e94e5980dcb785b5662dc9c842032a0ec130808b531201c3576e1264868d5fe",
+        "bytes": 6768,
+        "members": 15
+      }
+    },
+    "OP-791": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "04fbbf153f39d6aa0f9709e11402b5d3ee2bb40e6d3b69e110d16e96d505c074",
+        "bytes": 6968,
+        "members": 15
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "ed2a699ebd26d9d9713b2ccafedffafa4b7cf14f94ad6e262104a535af55a628",
+        "bytes": 6975,
+        "members": 15
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "073113b3f938f788fe5a4aea970abd86ec1da522cd03e7334c627fb7cfb73880",
+        "bytes": 9363,
+        "members": 19
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "07a5e27902811fb578a45edb4f0570fd3b1fb4a497726e81483b6735033d226d",
+        "bytes": 6726,
+        "members": 15
+      }
+    },
+    "OP-792": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "f3343e26b85873fa18586f89491869aaebd94d43d4dce4003cfbeeb8105a7b82",
+        "bytes": 6827,
+        "members": 14
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "4874477aabbe5267b67c8e8d260cdcf03c643373939c99a68326048737ee9f15",
+        "bytes": 6832,
+        "members": 14
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "e46bb13254863a5e7954080dad1f4957a280f28164ff0d74f3a0e0e4fc2faf9f",
+        "bytes": 9219,
+        "members": 18
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "f30a7bc765aa8d51d0fc4c49922df34c85f5639b423b44672506b1cdbed01a45",
+        "bytes": 6585,
+        "members": 14
+      }
+    },
+    "OP-793": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "3529a3d6ee00c2ecc9ac92af094c960c9e4d1957e8366715c6a502b2e9d869ab",
+        "bytes": 6969,
+        "members": 15
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "f4e171eb71d2543c098110eed93717a3b18a425567783fba712da2bfbd1651fe",
+        "bytes": 6973,
+        "members": 15
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "c15b8607d0e2c83281ec69a294c17184f0fb0621d79eceab66c17a9d9d144741",
+        "bytes": 9360,
+        "members": 19
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "443f4fe8a7d5ee9fe52fb75e237be8532feb7ddaca0428ec1aa060a68dca5fd2",
+        "bytes": 6726,
+        "members": 15
+      }
+    },
+    "OP-794": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "6d01f29c8cb7fb23c93d5ee58f3d1ccb340cff80ec83dcbc1924ac8ae3984a16",
+        "bytes": 5469,
+        "members": 9
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "eeb0d4b6d16d432bb17dcd6b920ffbde9baa0155e4dd321162e9dad36515ba5a",
+        "bytes": 5474,
+        "members": 9
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "cdfb3f78f5deb4d0d7e7b6a18e2a57416d59bb56aed3dd89b3bd304610167fc4",
+        "bytes": 7861,
+        "members": 13
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "3acdd2a4d3662c60f7d66678306aa43f4698cd60fcb1eb7b376213015a221d5a",
+        "bytes": 5227,
+        "members": 9
+      }
+    },
+    "OP-795": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "82910a414d6fc4f8821da7b86593edc94b7aec5d347b6d09b4bc22e0b16908e9",
+        "bytes": 4935,
+        "members": 10
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "b00d76d22a0b47902b51c3969cd2c77d286fdacb4718747f0f954926602ffb8b",
+        "bytes": 4940,
+        "members": 10
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "b55018efd5638ae527672136b1e82a3e27361d9cb30f188ecc67a4dd1d96ebf4",
+        "bytes": 7328,
+        "members": 14
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "6c1a4337994e218fba041acbbe45d6528871393ebb15c7d297c29084ee30c9b0",
+        "bytes": 4693,
+        "members": 10
+      }
+    },
+    "OP-796": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "968a9171b6ed511efcdaf5620ea9a14a85a53e4d12dbc03536360af9f0c5fcec",
+        "bytes": 6622,
+        "members": 11
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "66e5b441683562b44233da4385f743687b08d613bfc29eece97a712096d8420a",
+        "bytes": 6627,
+        "members": 11
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "a8f83b800feadfb5a37ba375a7d062c79587b636ec34b435779f669c544a7dd3",
+        "bytes": 9015,
+        "members": 15
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "2e42bf8d29362dfb1dcae7cf1ccb48b40632ec97ec4b38fc58a07c2f40979286",
+        "bytes": 6380,
+        "members": 11
+      }
+    },
+    "OP-797": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "3f4db9a63e22fda41c44b9241a4e3d059767c7b21a04aaa684680ace45b75942",
+        "bytes": 6032,
+        "members": 11
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "2e14b49e8345725904ab3fe670d840dd223d07e8ea68280ea99df0238a047b30",
+        "bytes": 6038,
+        "members": 11
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "ffd046e47ee162d631a73f43389a02cd4c5128ff0ada004cfe64d28a08026fb7",
+        "bytes": 8426,
+        "members": 15
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "535e072af01fa7b86a8bf842185599cc5b22b6c81d08c8fc11169a1f731caf24",
+        "bytes": 5790,
+        "members": 11
+      }
+    },
+    "OP-798": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "773619f32248d15aa43ce84641445a569901ae13dad6f3ff537e7848d7786731",
+        "bytes": 6685,
+        "members": 11
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "6b1a8bbacf1fe487f0e8225b682d6dd724c1faa10aa2014e597adbda6f480c62",
+        "bytes": 6690,
+        "members": 11
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "69784cf39b04c2ee3c781e8172e6136cf183b675fd981151c315c3f4f4ecaaef",
+        "bytes": 9077,
+        "members": 15
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "e5e6d7755d66bfd326cbcfc3a16924a81e1a116b81cac37c6e34c66639c1d2a0",
+        "bytes": 6442,
+        "members": 11
+      }
+    },
+    "OP-799": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "9fe21ff4f4631b4cc0adf2b1b02d7612e6dce5cb5b07743c114e696e590028ab",
+        "bytes": 6859,
+        "members": 11
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "3f0198ff4e0ce4cfe0a1f3c2bce83cb9fa6d35789c1a5c9d0b693a7b270e94a8",
+        "bytes": 6865,
+        "members": 11
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "2c548762c919d85c4abcb15b93af23dee456ae27c2b07bfc6baa05e6ae01be3f",
+        "bytes": 9253,
+        "members": 15
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "3b116a0db528994deb47b4f867dc7bff78f82bcfbb31841c994f44a1713e7f7a",
+        "bytes": 6617,
+        "members": 11
+      }
+    },
+    "OP-800": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "b4ac30dc459abbffd7f1998c7f185490fffb393b5d58cd56d0410f909eff476d",
+        "bytes": 6725,
+        "members": 11
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "77c38dbdd52b3b40b10958bb67ba51a8a3dc2cc4a9a7a1a46d42022cccb5c61b",
+        "bytes": 6730,
+        "members": 11
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "abf91c0d1524a11d4fbd56832eb818abcd2e72e83ff11f4851720455f4e1f166",
+        "bytes": 9117,
+        "members": 15
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "a7939bdbad5446c4c07dd4b5c0c8392f1f24e83178e919767cc014979405ced5",
+        "bytes": 6482,
+        "members": 11
+      }
+    },
+    "OP-801": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "34a69a2b60c1f07b4cb3b20dc7bd59da2e5761bdd61c0ba797e3c8c5e9d27001",
+        "bytes": 6260,
+        "members": 11
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "25ebc11a02ecc0a57a03d3db2c00f764ab6ac52275b832ad54e4ac9e5eb3e566",
+        "bytes": 6264,
+        "members": 11
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "5aaf2d39450517963389f9adb9bbd71a7a5dcda909ae2328c110e50deba13fa3",
+        "bytes": 8651,
+        "members": 15
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "b7b26feab487d6a297bc1fb9989d5ae6ce052b146f6f921ea6abe3183eed441f",
+        "bytes": 6017,
+        "members": 11
+      }
+    },
+    "OP-802": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "9a5be64883747326295bf9748699fc04747d34d896c76a28effe5cf317cc5ad0",
+        "bytes": 6130,
+        "members": 11
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "6b941d61cfe8571f21dfda5aa5b13c214d12d401f56403f3022f493705381e7f",
+        "bytes": 6135,
+        "members": 11
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "18b4677c7a2b2e26c5e94c6697bc25281d996d5bad321f49e3f757bef1919d33",
+        "bytes": 8522,
+        "members": 15
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "8d308c305ddb79eb0d46d17aa673a4faa7e1c190f7815252bb22e3d621bf0442",
+        "bytes": 5888,
+        "members": 11
+      }
+    },
+    "OP-803": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "a75eabdfee7a8c09e5b260b685d4cdcf136e908e8b6bae48e21824730bc5c0ee",
+        "bytes": 14250,
+        "members": 16
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "5e3235c3bc0128b367edf2f00ae3e1fdd06e86847878b376750199e2ca9a5294",
+        "bytes": 14255,
+        "members": 16
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "9d91531c5f7cbebda83aa14694dee7f3c0e9e4c3fa326765db889b1401eb9e3c",
+        "bytes": 16642,
+        "members": 20
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "45be7e9429f8015f8edba32f960a877bd8bceba9ca48db370513ed70f3c2cddb",
+        "bytes": 14007,
+        "members": 16
+      }
+    },
+    "OP-804": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "75451d2369b75aebed55db1d27ae5a53c7e4e13f4cac5e90511ac76370b2c1b4",
+        "bytes": 14229,
+        "members": 16
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "1d9cc0d0f97badc0fe36a30255d07939afab663cf822846b85d1af28d3bc6024",
+        "bytes": 14234,
+        "members": 16
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "7c1b310ece714b2db36eb53258daf34da6960019c4343acc53192822e6da1cd0",
+        "bytes": 16622,
+        "members": 20
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "63062e0f01d1fd7a18c5d96a11c346af6de277f521a2937aaa3beb21423a34e0",
+        "bytes": 13986,
+        "members": 16
+      }
+    },
+    "OP-805": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "050eab2d47f693b103ce9b64a31118ae17907ac07232e93b9dbd04d410847b7c",
+        "bytes": 11743,
+        "members": 19
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "c7978e16a2fe743fa7835db531593e4c72f3236fa677f8736327dc89cc069c3a",
+        "bytes": 11749,
+        "members": 19
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "5a20cbfbd9c5b3e8e958809fba73d27d63dd0e7740f1277e4cf06416a8a820eb",
+        "bytes": 14136,
+        "members": 23
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "e0136849d5929b3afe656649cb48a2e47a4ae90d239a1fd11169ae3ecc5e77a7",
+        "bytes": 11501,
+        "members": 19
+      }
+    },
+    "OP-806": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "6971be95937fe1040490694059b6a46d3f58fd94a298b867e06e6c251264ca5a",
+        "bytes": 9397,
+        "members": 15
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "5435c37744b120a2786f27372ee5ddea15b557115ed80399ef4191943bd961a6",
+        "bytes": 9402,
+        "members": 15
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "a984868eca0507ecd6a7a03548008ed21b1afbfad4ac429d4358232e1dd4263f",
+        "bytes": 11788,
+        "members": 19
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "b64773027c450ff3547c6842de62a6f0ed2191a942de404240bd4ffa39bf0de9",
+        "bytes": 9154,
+        "members": 15
+      }
+    },
+    "OP-807": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "0c21fad7a6d247696cca461948cdf301f8110e8c0bd0eea6e9d44680ced722a5",
+        "bytes": 8487,
+        "members": 20
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "b881b82ab001c5b83dfdf14cf321b6b1bcd92ae096addeb48713e825d609b3e3",
+        "bytes": 8492,
+        "members": 20
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "eac24d6bb41ca8fbf0bd9e4e6a0e827fc859546008ac4317121e1fcb80a47ce6",
+        "bytes": 10879,
+        "members": 24
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "98d4d71eef029e6cc35484a9763791cc62df210a8ec9043a6d0bf693b17a7e8c",
+        "bytes": 8245,
+        "members": 20
+      }
+    },
+    "OP-808": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "ba0046cf7b3ed04aa86bfe771af539cf75db48de7fb86eeadd1c6017f6c5cce7",
+        "bytes": 618550,
+        "members": 20
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "bcb5e5610ee68f0ae99cd921620b3184d34be4a5643cca14d676e87e33c1b2da",
+        "bytes": 618556,
+        "members": 20
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "b7e3d110ec08bc83601062145b0867cc2f73cd99620acdab299be8202f1c2cd1",
+        "bytes": 620942,
+        "members": 24
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "f8c4e4cedbdec693d5637753870661006ed2dc01c5fb9146da10cce7f65070cb",
+        "bytes": 618308,
+        "members": 20
+      }
+    },
+    "OP-809": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "a744fb34737f039d5c5ecae2d1fb9eec257d548b2dc4f8bbff85070f4c24eeff",
+        "bytes": 1907985,
+        "members": 12
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "3a28046aa68762923deca1a945e424caf3138032cba44552bd210551a425436c",
+        "bytes": 1907991,
+        "members": 12
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "bf8e501b4b45a664fad4b794849ebbe9eee513bfd096dbf935e76ff0e8ca8307",
+        "bytes": 1910379,
+        "members": 16
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "3ae9c66d288c93a8519165e85dad300f11692e8f4e3e67fa171c4e6f6de6a9ec",
+        "bytes": 1907743,
+        "members": 12
+      }
+    },
+    "OP-810": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "3b2c7c81f205985cac23351c3383f7950a2cc49107fc449a147314e05e48f083",
+        "bytes": 6515,
+        "members": 12
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "956a6223e6726c2f9b3573e31309da3b22eec7539d9dede56c319bfcf09ffcab",
+        "bytes": 6520,
+        "members": 12
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "8bbaaed37e52037a1652fa39e5c157333bd3ad828fc67f8a6f17e913da3d6017",
+        "bytes": 8907,
+        "members": 16
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "8c6f0cecf1426c41118fc6410b32aec956b6feefdd2a4f318a7d7ea5feee6f21",
+        "bytes": 6272,
+        "members": 12
+      }
+    },
+    "OP-811": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "4a1ec65ce193c73b66354b4d90852f7d29a79df49077daf828db74886a0b7e36",
+        "bytes": 4694,
+        "members": 10
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "6c6d7fa7527408e2c3ccf3d33f83cbfc730e5d2c93ded45c6f130a1be2565b06",
+        "bytes": 4699,
+        "members": 10
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "a482a543d2cc30bc21036e68da52fac7a515af114106e0847ffc6d9f92868d5b",
+        "bytes": 7086,
+        "members": 14
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "15651fe9221c4263f3c357a5c4d036a2a81e2b6b38dc6c7ccff9e8821cf79913",
+        "bytes": 4452,
+        "members": 10
+      }
+    },
+    "OP-812": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "cd40dca716d4a44d47fecab42ad40f46d4339c4706418596725cacc696546654",
+        "bytes": 4441,
+        "members": 10
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "4b8c997a46c78235ee57399efc6776060ffa13c63b324ad93ad141bb87c397ca",
+        "bytes": 4447,
+        "members": 10
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "b43d5b3ab3cf4ff8fa950af1c54b18c4c5b70dcd6ee3c1054c02e5a6e13ee0c7",
+        "bytes": 6833,
+        "members": 14
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "0baa409a17cada07f0a624f20b3a030b0139f22718937f7d8ef17491378d4ac3",
+        "bytes": 4199,
+        "members": 10
+      }
+    },
+    "OP-813": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "57c48ed4757636614485493d8ebc1ae0488c041615230ee88c779f31c5c03ed4",
+        "bytes": 5325,
+        "members": 10
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "0364cdca58c006855edc01815b4da7659cf3d10a2fbfd4ed339a263c18e8722b",
+        "bytes": 5331,
+        "members": 10
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "b70b0bd929f0f8f957cc73d6639e0b0252bb0d3a5d554322fe8636321ee8a692",
+        "bytes": 7715,
+        "members": 14
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "e2d452d220c586a225454556abbb4402718a778cb57f31ae0420cb12ecf3472b",
+        "bytes": 5082,
+        "members": 10
+      }
+    },
+    "OP-814": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "32f64b5837a06b7dcc33c2cdfc2856fc64fbd2ee8a1c0dcd6bd3b1d1adbac7a7",
+        "bytes": 5082,
+        "members": 9
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "adbceb5283534426b4d427bed153d8007a5de17bbbe89d1ccc22efc0d24eef90",
+        "bytes": 5087,
+        "members": 9
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "8b8cda27b97f22d45c984071456209b9c828170bc3a152f6e29e0616de840afe",
+        "bytes": 7474,
+        "members": 13
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "c6bc355ea40a561efd671d72a6e123e99ac976103d75f8cb02f580e8cd5e95ed",
+        "bytes": 4840,
+        "members": 9
+      }
+    },
+    "OP-815": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "938147108f53db97ec8f61b459cd804d708d26a813da75c7170769484abc38cf",
+        "bytes": 4915,
+        "members": 10
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "9e70c2b96adc81dcbbcb6cb0d489cf1a218db5a83055fb2fa919de32c23a296a",
+        "bytes": 4921,
+        "members": 10
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "010ecce090aeebe0bb9a274e3fcee7de60891b5810796640bfe45807e6a6d428",
+        "bytes": 7307,
+        "members": 14
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "79d103e6b2f046bd94a726016f307fec32e7e3bea5c0f35bb0a5a7271c38a202",
+        "bytes": 4673,
+        "members": 10
+      }
+    },
+    "OP-816": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "a87cd353438c3429b26c710000fd21ad7f4849910feb42c86d83e22ee7bc6ffa",
+        "bytes": 14670,
+        "members": 16
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "3f50c5948c48daf60b933c75d354adef6d93e5125495bad442f10000bb3e12a2",
+        "bytes": 14675,
+        "members": 16
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "b0577bf013a0232684ae6a63e294718acc3055fda5c3f46ee801c51f1912d9e1",
+        "bytes": 17062,
+        "members": 20
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "8adb8f4f3341ac5851378adca91fd39badcd167b2bde39a516c60c0fb206395c",
+        "bytes": 14426,
+        "members": 16
+      }
+    },
+    "OP-817": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "af43f41ed6c3c32d3735f8bbcb9e5a21955c991d462da705a9ef5882768a70c5",
+        "bytes": 4918,
+        "members": 9
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "4e9108fdaddef69651e398c048990072b7d28936659604b6368f4e4f8c8d1a4d",
+        "bytes": 4923,
+        "members": 9
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "1743e658e483dab7476d6592d23a30cbe7243d70cdeaf647ddb7695b73d15e85",
+        "bytes": 7310,
+        "members": 13
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "0eb203b7ee3f41896798cb7c6edcd205cac4621dcdef55804978902b1660e521",
+        "bytes": 4676,
+        "members": 9
+      }
+    },
+    "OP-818": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "95d0410036550a8a7cb8451bef53678f3e3c840d38353e2d7e8fb967f65849b2",
+        "bytes": 4792,
+        "members": 10
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "2cdd1dea2201b8536febc791e46c125a582b5625802cb3797c1aefc1af7f16c9",
+        "bytes": 4797,
+        "members": 10
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "d90254cb1cfffffb7f3ea52e48e58f3d124f04850fd9ecfdfd1c76ca94522ea4",
+        "bytes": 7184,
+        "members": 14
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "bd590fa10492e9ba97cd79e4af81de89bbfc5c860a886885734c291913d791b8",
+        "bytes": 4550,
+        "members": 10
+      }
+    },
+    "OP-819": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "2d8a37ed91cd6cba769e8a74186ccf318315b19c3b51d02741a53b0c5d3668f6",
+        "bytes": 7237,
+        "members": 12
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "8221b73ddc0ab38db98416fe1bb9542a781a59b938c78d93f638c1d56b179910",
+        "bytes": 7242,
+        "members": 12
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "d67569feb7cf763f4e02542dbb3c0e42ef40e869e030c7aa095e06ccabb1ef09",
+        "bytes": 9628,
+        "members": 16
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "449febbc7c79d477811ddd419c5988b34a8da1d073599c8b2e584a385790c4a0",
+        "bytes": 6994,
+        "members": 12
+      }
+    },
+    "OP-820": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "bf5e5cc400c00a6cf6d30f1a53ce79f0cf81f072894ae963d90a68291a50c908",
+        "bytes": 4882,
+        "members": 10
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "f2065c32ac3555f7d336946909d65b31f73ea2b0c6785e39dcdf43b72e5d0759",
+        "bytes": 4886,
+        "members": 10
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "c9ce98c506fc86eadb756e9edd5e4592fc674a9e08bc89862f4dbb0abd36e891",
+        "bytes": 7273,
+        "members": 14
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "7cd9c8cccf22f28263f3842722d1f71d305e9a961c32697f3432f8797d32570e",
+        "bytes": 4640,
+        "members": 10
+      }
+    },
+    "OP-821": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "df53581fb27cd12a5bb424e029d79738bf16209b8dc94b1d69c92ceabb877158",
+        "bytes": 4848,
+        "members": 10
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "2f8aa10c2c0969ee6166b2df2416da3a12a42b26de5177adcf32dbbfae932bdf",
+        "bytes": 4853,
+        "members": 10
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "3977dddb29496b8dab20d8382fa959479776e2e453a7e9a351898e21f97273e6",
+        "bytes": 7241,
+        "members": 14
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "7335d3a7637ecf7b407d1fe322f4d8f651f8ce8c03ec752bfecbff578f71f934",
+        "bytes": 4606,
+        "members": 10
+      }
+    },
+    "OP-822": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "49e6eb82e0a83e5e18481b2910f988c200b6e3dd62f2bf1b69ed6251341d5085",
+        "bytes": 4265,
+        "members": 9
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "967e46deeaa276c976d50af1ad4c83247db36f12eaf77be069e81fd07ba698fa",
+        "bytes": 4269,
+        "members": 9
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "e4c06e30239f4cc7756f48fd5aaf3c57dd6418d4c8a93639624eca0b438e7715",
+        "bytes": 6656,
+        "members": 13
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "f89c207037a5bb23d910eb8848f4293bc6191b7ed25aee7c3a59643cc0fda84b",
+        "bytes": 4023,
+        "members": 9
+      }
+    },
+    "OP-823": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "08816ed5d814c9bf24b4015e1ff27edf0c58479e9f1242f4fe703e898b4cfefc",
+        "bytes": 4163,
+        "members": 9
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "8664e2f978f5bd2fc6e6fb35dff022e3789aee24dca0f552d2971221600adc55",
+        "bytes": 4169,
+        "members": 9
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "7ebddd64bc4d728d00b3d160a89397f39a65a826cfbd92026e413a6ee77b4a39",
+        "bytes": 6555,
+        "members": 13
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "263eb80beec36f9c607c9326f24c93f61c082bc3bebc6f2bbbd2005485a214d9",
+        "bytes": 3921,
+        "members": 9
+      }
+    },
+    "OP-824": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "2fa8e2f5df6f68a9ff8e890c265e0ec1eb0264bb417d37f5b67441bf74a93b40",
+        "bytes": 4259,
+        "members": 9
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "031d424de75a382f9088a0c1cc312586a83192235d7a7f8f7fb652c9512fa0a4",
+        "bytes": 4264,
+        "members": 9
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "319dee3690af4ab5e60fae13323887fca42e658e2701bae26fee58f3df984822",
+        "bytes": 6651,
+        "members": 13
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "30703b6d9c3b0c44e562bac965e02ef18c84160059af1b2cea0a621ac14dc8cd",
+        "bytes": 4017,
+        "members": 9
+      }
+    },
+    "OP-825": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "97e6532f5d74cc75fe9a09ec2876f0c83370f7b40bed20950e5bb8d19f1d2f6a",
+        "bytes": 4897,
+        "members": 9
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "fb54605c0c115827ae3cb21437468a2d9bcda8e6db9bd661112b573ced445919",
+        "bytes": 4903,
+        "members": 9
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "3607cfd5ce929bd4f904485c5dc6c5d133df36a306f8b676b321137405d6ba09",
+        "bytes": 7289,
+        "members": 13
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "f898898b804784eb84abbb54cb03ab938ca83da112bde202a48dfbb227104edd",
+        "bytes": 4656,
+        "members": 9
+      }
+    },
+    "OP-826": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "801a08f159d08fda38f48df17b25aef95e40e9eae7a3278878154d70c7ae2224",
+        "bytes": 4763,
+        "members": 9
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "046a59c30394686f6c1cf3d64eaad7222667750c1369e2b901e7528f4bd8396a",
+        "bytes": 4768,
+        "members": 9
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "da0443869f3ae431917ea74616d88b4af82a4ed82032a785eba3c433ddce5593",
+        "bytes": 7154,
+        "members": 13
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "1f53a7b0db8b3d31611516c21dd62f442cfec80bd0c9622e8f40c297dfcc7c98",
+        "bytes": 4521,
+        "members": 9
+      }
+    },
+    "OP-827": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "29bafcc4bd45abf2db22b0778cee9af6a24eb06a77fe32f0218fdfa740efbbf5",
+        "bytes": 4710,
+        "members": 10
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "e61a454b17a1027739a6909e36cca49086fa2b802a9bfac4e709e5c42c9e5f07",
+        "bytes": 4715,
+        "members": 10
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "461bf28991f0e6b9f5bf56c61855a7efa44481e7fb72c3926c2b68a8a2d1a9b5",
+        "bytes": 7102,
+        "members": 14
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "ec5750f056218072b661cbfdff542377cbbec29514e4375d73db08483cf1fd14",
+        "bytes": 4468,
+        "members": 10
+      }
+    },
+    "OP-828": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "b1d63cf2a8971f6678399d45b12623f60567b888ebfaf65af6edc6361cbf47b6",
+        "bytes": 14525,
+        "members": 16
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "8d143e2895cc9ce0689f8ece0078eb7882dc71075b05c8428d06ca45fb501006",
+        "bytes": 14528,
+        "members": 16
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "1a7e32cc18e6863a091e585e08e70013c0a9eccd976d1ecc27765d5f48f8f8bf",
+        "bytes": 16916,
+        "members": 20
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "8c8d5892371ef2c573caf61f0500bd68aa7d34d5bca11149f6b207992a97ca2e",
+        "bytes": 14281,
+        "members": 16
+      }
+    },
+    "OP-829": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "08513955e1a968100df7105c88e86b126d634b4775f071aaeeb4e9009cc3cfdb",
+        "bytes": 4802,
+        "members": 9
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "3d6095e1d1f634b2c34d0acc2095e78678e292f140eb52051a0d2c19d8e5803d",
+        "bytes": 4805,
+        "members": 9
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "e182ab79fc89ccb92f886d3b89761b49e47c7c53baab8cb9afa1dda855ae5a2f",
+        "bytes": 7194,
+        "members": 13
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "adad5ab1863b813aab81626f4569fcec176855fea9ab1c49e38905be7bb51ea6",
+        "bytes": 4559,
+        "members": 9
+      }
+    },
+    "OP-830": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "8f10b867daaf3926ffb467454d6b3b1662de911df1516d83c2dd1d7f964bc422",
+        "bytes": 4040,
+        "members": 9
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "12ae10dbabdc442516bb5d4955931a8df4740d7e78f90cbb5cad0cc134f32a4a",
+        "bytes": 4044,
+        "members": 9
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "fd4e374e34a3ad3a8729f12b0cbadce70a7dc6c7c0a13b8ad1f72efd5ed52d9e",
+        "bytes": 6432,
+        "members": 13
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "888d67433d8530a605b59ae9d316f5782d1d37b9a7d542ed425dfa3d8fcf2797",
+        "bytes": 3797,
+        "members": 9
+      }
+    },
+    "OP-831": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "1fa97954446a09421ea5927825a0fd0922913a2321db04a4c4cabff543a6f3b4",
+        "bytes": 4610,
+        "members": 10
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "321683b102970fbc8cffe87266d5e227ec5215486615efbd7e648a8a4894240a",
+        "bytes": 4614,
+        "members": 10
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "9d5dc649cf4f1b4aa23b707e2e83bdd8fbdfe0190d30ba7382a62347975e88fa",
+        "bytes": 7001,
+        "members": 14
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "24e8349044f8cd1b052373846bc2b5bebd12cc877fb25887b0d35e995d8be9a1",
+        "bytes": 4368,
+        "members": 10
+      }
+    },
+    "OP-832": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "c572f1778f7903c33072ebdce17e0e91ae82f1389ef1b047cb5ee57a67e284b3",
+        "bytes": 4929,
+        "members": 9
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "56f29a2f0fbd3705ffcc64c6c35ba8768565a62b5ee78a8c868e3c4a80e22ed5",
+        "bytes": 4933,
+        "members": 9
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "6f34227ee2cf71938fb44836b1eb2df3a5254c23f862df53f6bb3508f0a243a6",
+        "bytes": 7321,
+        "members": 13
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "19d4e59676cae7b55cad44f1b110c7a7b4fccdebc6e2e310cee98d3fe778b997",
+        "bytes": 4686,
+        "members": 9
+      }
+    },
+    "OP-833": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "b960caf4197af1a4dada35015dd27790fe70db261c115502af47ad5d64435f06",
+        "bytes": 4489,
+        "members": 10
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "86c9092e652eef65583ccbf3923c7748f315f40009559175ecd8e8b0399e0ae3",
+        "bytes": 4493,
+        "members": 10
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "389c262130eb441380147a40bdea30c23e299117b041c46829fc86d9a9c244bf",
+        "bytes": 6880,
+        "members": 14
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "0098b77a14b76e34bd30910cb6b5be258c5fedb6c01b017b70ac91d47a52865d",
+        "bytes": 4245,
+        "members": 10
+      }
+    },
+    "OP-834": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "68e7d2b588cab70c89bbc423f6f79a2ba048d96761ac1ec30bab34011c653e57",
+        "bytes": 4613,
+        "members": 10
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "1dc793eb654acd57e5b392c93f5ddc32530c90da442bde316b517301cdabf765",
+        "bytes": 4614,
+        "members": 10
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "0a4491021b2a50194167069a6dc0a48d882ef0f271ccf8d998aef56333e45a9e",
+        "bytes": 7002,
+        "members": 14
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "03bbb432811633f81d7ca0db38538f2afe2a02bfb14b602a090b07a20eb05b0e",
+        "bytes": 4370,
+        "members": 10
+      }
+    },
+    "OP-835": {
+      "nostr": {
+        "status": "PASS",
+        "sha256": "199f98941384f6d78797a48cb92f87b2990c9b9d557a60840f4f3833121edee4",
+        "bytes": 4679,
+        "members": 9
+      },
+      "blockchain": {
+        "status": "PASS",
+        "sha256": "e3d5959781e6d0bae9b51e002dafd5bd1c73ad933d2e1ea92390e5cdcdb9f8ef",
+        "bytes": 4683,
+        "members": 9
+      },
+      "both": {
+        "status": "PASS",
+        "sha256": "5631784fcc1f8a00c00f059fe837b71989f83d67820eed50e0f4f2f504be74bc",
+        "bytes": 7071,
+        "members": 13
+      },
+      "other": {
+        "status": "PASS",
+        "sha256": "eecdcd23f020c90dea7f63b784f9e8c048963dd2ab676a11e73f4283ed331abe",
+        "bytes": 4436,
+        "members": 9
+      }
+    }
+  },
+  "summary": {
+    "products": 130,
+    "compiled": 520,
+    "failed": 0,
+    "by_mode": {
+      "nostr": 130,
+      "blockchain": 130,
+      "both": 130,
+      "other": 130
+    }
+  }
+}

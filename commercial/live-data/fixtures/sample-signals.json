@@ -1,0 +1,10 @@
+{
+  "captured_at": "2026-12-29",
+  "fixture": true,
+  "disclaimer": "Demo data only; not real market facts. Replace with authorised observations.",
+  "signals": [
+    {"opportunity_id": "OP-819", "source_name": "Sample changelog (demo)", "source_url": "https://example.invalid/changelog", "signal_type": "api_policy", "observed_value": "DEMO: example rate-limit note", "observed_at": "2026-12-29", "confidence": "sample", "notes": "Fixture only"},
+    {"opportunity_id": "OP-825", "source_name": "Sample fee page (demo)", "source_url": "https://example.invalid/fees", "signal_type": "pricing_change", "observed_value": "DEMO: example fee update", "observed_at": "2026-12-29", "confidence": "sample", "notes": "Fixture only"},
+    {"opportunity_id": "OP-835", "source_name": "Sample regulator feed (demo)", "source_url": "https://example.invalid/regulatory", "signal_type": "regulatory", "observed_value": "DEMO: review reminder", "observed_at": "2026-12-29", "confidence": "sample", "notes": "Fixture only"}
+  ]
+}

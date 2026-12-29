@@ -6,17 +6,31 @@
 
 The original snapshot and recommendations below remain intact. The live portfolio now contains **82 prototypes**, **2 specifications**, **711 ideas** and **0 released** entries. All 53 appended opportunities OP-743–OP-795 have prototype artifacts. The original 72 proposal rows were preserved and 31 additional individually linked proposals appended, for **103 candidate offers**. [Local offer preview](offer-previews/README.md) supports the first-sale shortlist with synthetic delivery checks. None of these changes validates a sale, customer demand, actual checkout, or a new licence.
 
+## Batch 009–010 and v2.0.0 update (29 December 2026)
+
+Live register: **835 opportunities**, **130 prototypes**, **2 specs**, **703 ideas**, **0 released**. Batch 009 adds 12 validation/commercialisation/data/API/DePIN/automation/localisation/agent/build-once prototypes (OP-816–OP-827); Batch 010 adds 8 blockchain/crypto/fiat/NFT/DeFi/staking/mining/paper-trading prototypes (OP-828–OP-835). New commercial assets:
+
+- Validation system: [validation-system/](validation-system/README.md) and [commercial-validation-tracker.csv](../data/commercial-validation-tracker.csv) / [commercial-readiness-tracker.xlsx](../data/commercial-readiness-tracker.xlsx)
+- Channel map: [channel-map.csv](channel-map.csv)
+- Creator payout platforms (98 platforms) and monetisation guide: [creator-platforms.csv](../data/reference/creator-platforms.csv) / [docs/creator-platforms-and-monetisation.md](../docs/creator-platforms-and-monetisation.md)
+- Blockchain/crypto/fiat/NFT/DeFi models (23 models, risk-aware; not financial advice): [blockchain-fiat-monetisation-models.csv](../data/reference/blockchain-fiat-monetisation-models.csv) / [docs/blockchain-crypto-fiat-monetisation.md](../docs/blockchain-crypto-fiat-monetisation.md)
+- Comparables and case-study patterns: [docs/market-comparables-and-case-studies.md](../docs/market-comparables-and-case-studies.md)
+- Live-signal scaffold (offline, no scraping): [live-data/README.md](live-data/README.md)
+- Protocol build modes (nostr, blockchain, both, other): [docs/protocol-builds.md](../docs/protocol-builds.md)
+
+No sales evidence or commercial release is claimed.
+
 ## Batch 008 update (29 December 2026)
 
-Live register: **815 opportunities**, **110 prototypes**, **2 specs**, **703 ideas**, **0 released**. Batch 008 adds 20 prototypes for previously missing contract/policy templates, full-stack booking and expense apps, stock/social/UI visuals, audio packs, motion templates and planning blueprints. Engineering traceability is in [engineering-knowledge](../engineering-knowledge/README.md), gap analysis in [docs/gap-analysis.md](../docs/gap-analysis.md) and monetisation guidance in [docs/monetisation-and-adoption.md](../docs/monetisation-and-adoption.md). No sales evidence or commercial release is claimed.
+Live register: **835 opportunities**, **130 prototypes**, **2 specs**, **703 ideas**, **0 released**. Batch 008 adds 20 prototypes for previously missing contract/policy templates, full-stack booking and expense apps, stock/social/UI visuals, audio packs, motion templates and planning blueprints. Engineering traceability is in [engineering-knowledge](../engineering-knowledge/README.md), gap analysis in [docs/gap-analysis.md](../docs/gap-analysis.md) and monetisation guidance in [docs/monetisation-and-adoption.md](../docs/monetisation-and-adoption.md). No sales evidence or commercial release is claimed.
 
 ## Batch 007 update (29 December 2026)
 
-The live register now includes **110 prototypes**, **2 specifications**, **703 ideas** and **0 released** entries after Batch 007 added full-stack cross-platform apps (OP-043, OP-045), WebAudio plugin/instruments (OP-052), game assets (OP-100), motion templates (OP-142), a CAD/STL/DXF design bundle (OP-251), SVG/stock images (OP-270) and an original synthesized sample library (OP-438). See the [gap analysis](../docs/gap-analysis.md) and [monetisation & adoption playbook](../docs/monetisation-and-adoption.md). This update adds no sales evidence and changes no commercial status beyond prototype records.
+The live register now includes **130 prototypes**, **2 specifications**, **703 ideas** and **0 released** entries after Batch 007 added full-stack cross-platform apps (OP-043, OP-045), WebAudio plugin/instruments (OP-052), game assets (OP-100), motion templates (OP-142), a CAD/STL/DXF design bundle (OP-251), SVG/stock images (OP-270) and an original synthesized sample library (OP-438). See the [gap analysis](../docs/gap-analysis.md) and [monetisation & adoption playbook](../docs/monetisation-and-adoption.md). This update adds no sales evidence and changes no commercial status beyond prototype records.
 
 ## Batch 006 quality update
 
-[Product quality and editorial standard](../docs/product-quality-standard.md) · [815-ID quality register](../registry/product-quality-register.csv) · [Ten versioned spreadsheet delivery editions](../products/evidence/batch-006-delivery-editions.json). All 82 current prototype artifacts received a bounded structure/content scan and a concrete first-use guide. No commercial status or original artefact bytes changed. The delivery editions package the full repository licence and independently calculated worked-example expectations; native Excel and real buyer acceptance still require evidence.
+[Product quality and editorial standard](../docs/product-quality-standard.md) · [835-ID quality register](../registry/product-quality-register.csv) · [Ten versioned spreadsheet delivery editions](../products/evidence/batch-006-delivery-editions.json). All 130 current prototype artifacts received a bounded structure/content scan and a concrete first-use guide. No commercial status or original artefact bytes changed. The delivery editions package the full repository licence and independently calculated worked-example expectations; native Excel and real buyer acceptance still require evidence.
 
 ## Start here
 

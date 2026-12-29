@@ -1,0 +1,19 @@
+{
+  "version": "1.0.0",
+  "purpose": "Evidence-first validation rules for passive-incomes opportunities",
+  "defaults": {
+    "sprint_days": 14,
+    "outreach_messages": 20,
+    "buyer_conversations": 10,
+    "paid_commitment_threshold": 1,
+    "no_paid_signal_kill_conversations": 15,
+    "evidence_types": ["Conversation", "Landing page", "Pre-order / deposit", "LOI", "Paid pilot", "Sale", "Refund", "Other"],
+    "decisions": ["Continue", "Fix", "Park", "Kill"]
+  },
+  "evidence_integrity": {
+    "fabricated_evidence_allowed": false,
+    "unverified_claims_allowed": false,
+    "promotion_to_released_requires_real_evidence": true
+  },
+  "disclaimer": "Heuristics only; not financial, legal or tax advice. Never fabricate customer evidence."
+}

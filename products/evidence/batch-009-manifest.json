@@ -1,0 +1,80 @@
+{
+  "batch": "009",
+  "date": "2026-12-29",
+  "stage": "prototype",
+  "scope": "Batch 009: validation/commercialisation tracker, scoring material, data/API and AI-data licensing templates, DePIN ops, automation templates, localisation, agent experiment logs, build-once playbook, short-form hooks and audiobook release pack. Structural/ZIP/DB tests only; legal/privacy/security/customer/native gates outstanding.",
+  "files": {
+    "products/OP-816/OP-816_Product_Validation_Sprint_Tracker_App.zip": {
+      "sha256": "109f0b3e913161b682b1f63381487dc6f914ca8bad2320223c6b3603c07f240e",
+      "bytes": 12434,
+      "member_count": 12,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-817/OP-817_Commercial_Readiness_Scoring_Template_Pack.zip": {
+      "sha256": "215e7da713c21ffaf4f91c35836f6d4ad3899d9a08e1931746b3f06869cde27a",
+      "bytes": 2678,
+      "member_count": 5,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-818/OP-818_AI_Training_Data_Licensing_Readiness_Pack.zip": {
+      "sha256": "5aeef9236b3536fa1b44b8b3ca1e5f8a5a945f112010d0454c8606763c06e60c",
+      "bytes": 2553,
+      "member_count": 6,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-819/OP-819_Pay_Per_Query_Dataset_API_Starter.zip": {
+      "sha256": "0748fd32bc05e1438a65e9f76600c25e1018739c750d48ae0193a83a4b0e57a8",
+      "bytes": 5002,
+      "member_count": 8,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-820/OP-820_DePIN_Hardware_Operations_Blueprint_Pack.zip": {
+      "sha256": "b3dc2223bb70cdec3592ead0f5df182715129bdaf211dd1d3878c49c5d7cdc2d",
+      "bytes": 2644,
+      "member_count": 6,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-821/OP-821_Automation_Template_Marketplace_Starter_Pack.zip": {
+      "sha256": "7cfcdd396e5d030810276ce6234f99e544136484832140215be240aec214a914",
+      "bytes": 2608,
+      "member_count": 6,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-822/OP-822_Voice_and_Activity_Data_Licensing_Rights_Pack.zip": {
+      "sha256": "0277520ee9657f613e9c0e1cbef8ae244c4ed3219b546f67c0ec98b0dc23d490",
+      "bytes": 2023,
+      "member_count": 5,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-823/OP-823_Localisation_Readiness_and_Phrase_Pack.zip": {
+      "sha256": "68cf3b3ce27f3763acbac5d513e241d0226b2c16d7b5be0f8e6800cf198b7350",
+      "bytes": 1927,
+      "member_count": 5,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-824/OP-824_Autonomous_Agent_Business_Experiment_Log.zip": {
+      "sha256": "2e59608bf317bbc4fdab9dae7bc3eed44d047ca45bb509b32c7b4773d5d94b41",
+      "bytes": 2020,
+      "member_count": 5,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-825/OP-825_Build_Once_Sell_Many_Product_Playbook.zip": {
+      "sha256": "4c870dbc3ab974aa7d72874a913272b664093e85dd48a8b1b40780f34665c47e",
+      "bytes": 2662,
+      "member_count": 5,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-826/OP-826_Short_Form_Video_Hook_Script_and_Caption_Pack.zip": {
+      "sha256": "928df62b6692fc295a30859eeb37ec8ea4291ce9d31f4813d8b7712ff393e39b",
+      "bytes": 2519,
+      "member_count": 5,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-827/OP-827_Audiobook_and_AI_Narration_Release_Checklist_Pack.zip": {
+      "sha256": "f8ed7b52d1aae5b0f5d63383226d6347021104d5fa395169dec44e68469857f9",
+      "bytes": 2464,
+      "member_count": 6,
+      "zip_integrity": "PASS"
+    }
+  }
+}

@@ -38,8 +38,8 @@ BLK-000013,Data management,MAPPED,Catalog generator + freshness checks pass; 815
 BLK-000013,Developer tools,MAPPED,Catalog generator + freshness checks pass; 815 products reconciled
 BLK-000013,Automation,MAPPED,Catalog generator + freshness checks pass; 815 products reconciled
 BLK-000013,Documentation,MAPPED,Catalog generator + freshness checks pass; 815 products reconciled
-BLK-000014,Testing and verification,MAPPED,"815 quality rows, 110 artifacts screened, 0 structural blockers on 2026-12-29"
-BLK-000014,Governance and compliance,MAPPED,"815 quality rows, 110 artifacts screened, 0 structural blockers on 2026-12-29"
+BLK-000014,Testing and verification,MAPPED,"835 quality rows, 130 artifacts screened, 0 structural blockers on 2026-12-29"
+BLK-000014,Governance and compliance,MAPPED,"835 quality rows, 130 artifacts screened, 0 structural blockers on 2026-12-29"
 BLK-000015,Governance and compliance,MAPPED,Generated matrix check passes; no platform qualification claims promoted
 BLK-000015,Deployment and distribution,MAPPED,Generated matrix check passes; no platform qualification claims promoted
 BLK-000015,Education and documentation,MAPPED,Generated matrix check passes; no platform qualification claims promoted

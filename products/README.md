@@ -142,7 +142,7 @@ All 82 current product READMEs now give product-specific first-use guidance; eve
 | [OP-270](OP-270/README.md) | [Original SVG icons, backgrounds and stock images](OP-270/OP-270_Original_SVG_Icons_and_Stock_Images.zip) | 12 SVG icons, 6 SVG backgrounds, 4 procedural PNG backgrounds (960×540) | Prototype |
 | [OP-438](OP-438/README.md) | [Original synthesized starter sample library](OP-438/OP-438_Original_Starter_Sound_Bank.zip) | 14 WAV SFX + 6 WAV loops, 44.1 kHz 16-bit mono | Prototype |
 
-Batch 007 adds 8 prototype artifacts (90 prototypes through Batch 007; 110 after Batch 008). Structural, ZIP/JSON/XML/WAV/PNG and database-layer checks pass in [the Batch 007 manifest](evidence/batch-007-manifest.json). Apps include Windows/macOS/Linux launchers and optional Docker blueprint. **Not** browser-tested or native-platform tested here; **not** commercially released. The quality register/audit now covers all 110 prototype artifacts (structure/content scan and first-use guidance); independent human review remains outstanding. See [platform compatibility](../docs/platform-compatibility.md), [full-stack architecture](../docs/fullstack-architecture.md) and [gap analysis](../docs/gap-analysis.md).
+Batch 007 adds 8 prototype artifacts (90 prototypes through Batch 007; 130 after Batch 010). Structural, ZIP/JSON/XML/WAV/PNG and database-layer checks pass in [the Batch 007 manifest](evidence/batch-007-manifest.json). Apps include Windows/macOS/Linux launchers and optional Docker blueprint. **Not** browser-tested or native-platform tested here; **not** commercially released. The quality register/audit now covers all 130 prototype artifacts (structure/content scan and first-use guidance); independent human review remains outstanding. See [platform compatibility](../docs/platform-compatibility.md), [full-stack architecture](../docs/fullstack-architecture.md) and [gap analysis](../docs/gap-analysis.md).
 
 ## Batch 008 — contracts, full-stack apps, asset packs and blueprints (OP-796–OP-815)
 
@@ -155,7 +155,42 @@ Batch 007 adds 8 prototype artifacts (90 prototypes through Batch 007; 110 after
 | OP-810 | Short-form video caption/thumbnail templates (HTML/CSS/SVG; no encoded MP4) | Prototype |
 | OP-811–OP-815 | Product launch, SOP, website wireframe, site inspection and client onboarding blueprint packs | Prototype |
 
-Manifest: [`evidence/batch-008-manifest.json`](evidence/batch-008-manifest.json) · Generator: [`../scripts/build_batch008.py`](../scripts/build_batch008.py). All 20 are prototypes, not commercial releases; legal, native-platform, browser/audio/design and customer gates remain open. Batch 008 includes 20 new products for **110 prototypes total** across 815 live opportunities.
+Manifest: [`evidence/batch-008-manifest.json`](evidence/batch-008-manifest.json) · Generator: [`../scripts/build_batch008.py`](../scripts/build_batch008.py). All 20 are prototypes, not commercial releases; legal, native-platform, browser/audio/design and customer gates remain open. Batch 008 includes 20 new products for **130 prototypes total** across 835 live opportunities.
+
+
+## Batch 009 — validation, data/API, DePIN, automation, localisation, agents and build-once (OP-816–OP-827)
+
+| IDs | Artifacts | Stage |
+|---|---|---|
+| OP-816 | Product validation sprint tracker — full-stack PWA (Python API + SQLite; 2 DB tests) | Prototype |
+| OP-817 | Commercial readiness scoring template pack (CSV + offline HTML scorecard) | Prototype |
+| OP-818 | AI training-data licensing readiness pack (data card, consent, outreach, schema) | Prototype |
+| OP-819 | Pay-per-query dataset API starter (Python API + SQLite metering + DB test) | Prototype |
+| OP-820 | DePIN hardware operations blueprint pack | Prototype |
+| OP-821 | Automation-template marketplace starter pack | Prototype |
+| OP-822 | Voice and activity data licensing rights pack | Prototype |
+| OP-823 | Localisation readiness and phrase pack (EN/ES/FR starter) | Prototype |
+| OP-824 | Autonomous agent business experiment log | Prototype |
+| OP-825 | Build-once, sell-many product playbook | Prototype |
+| OP-826 | Short-form video hook, script and caption pack | Prototype |
+| OP-827 | Audiobook and AI narration release checklist pack | Prototype |
+
+Manifest: [`evidence/batch-009-manifest.json`](evidence/batch-009-manifest.json) · Generator: [`../scripts/build_batch009.py`](../scripts/build_batch009.py). Legal/privacy/security/rights and customer gates remain open.
+
+## Batch 010 — blockchain, crypto, fiat, NFT, DeFi, staking, mining and paper trading (OP-828–OP-835)
+
+| IDs | Artifacts | Stage |
+|---|---|---|
+| OP-828 | Crypto and fiat portfolio ledger — full-stack PWA recordkeeping (2 DB tests) | Prototype |
+| OP-829 | DeFi compounding and yield scenario calculator (simulation only) | Prototype |
+| OP-830 | Staking reward tracker and validator checklist | Prototype |
+| OP-831 | NFT collection launch, provenance and rights pack | Prototype |
+| OP-832 | Mining profitability and energy cost calculator (scenario only) | Prototype |
+| OP-833 | AI trading and scalping paper-backtest log (paper only) | Prototype |
+| OP-834 | Blockchain and smart-contract audit checklist pack | Prototype |
+| OP-835 | Centralised vs decentralised finance comparison and risk disclosure pack | Prototype |
+
+Manifest: [`evidence/batch-010-manifest.json`](evidence/batch-010-manifest.json) · Generator: [`../scripts/build_batch010.py`](../scripts/build_batch010.py). **Not financial/legal/tax advice; no yield or profit guarantee.** All 130 prototypes can be compiled with `nostr`, `blockchain`, `both` or `other` protocol overlays via [`../scripts/compile_build.py`](../scripts/compile_build.py) — matrix: [`evidence/protocol-build-matrix.json`](evidence/protocol-build-matrix.json).
 
 ### Storage and build rules
 

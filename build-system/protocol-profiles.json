@@ -1,0 +1,36 @@
+{
+  "version": "1.0.0",
+  "description": "Compile-time protocol build profiles. Every prototype can be compiled in nostr, blockchain, both or other mode by scripts/compile_build.py. Adapters are inert/read-only by default and never embed private keys.",
+  "modes": {
+    "nostr": {
+      "adapters": ["nostr"],
+      "config": "nostr/config.example.json",
+      "script": "nostr/nostr-adapter.js",
+      "summary": "Nostr event/signing adapter using a user-controlled NIP-07 signer or external signer at runtime; no embedded keys, no automatic publishing or payments."
+    },
+    "blockchain": {
+      "adapters": ["blockchain"],
+      "config": "blockchain/config.example.json",
+      "script": "blockchain/blockchain-adapter.js",
+      "summary": "Read-only EVM-compatible chain config (chain ID, RPC env placeholder) with optional user-approved wallet access; no embedded keys, no automatic transactions."
+    },
+    "both": {
+      "adapters": ["nostr", "blockchain"],
+      "config": "both/config.example.json",
+      "script": "both/both-adapter.js",
+      "summary": "Combined Nostr + blockchain profile; either adapter is optional and disabled unless explicitly enabled at runtime by the user/integrator."
+    },
+    "other": {
+      "adapters": ["other"],
+      "config": "other/config.example.json",
+      "script": "other/other-adapter.js",
+      "summary": "Custom adapter hook contract for REST, WebSocket, local or custom protocols; endpoint/auth values come from environment/secrets at runtime."
+    }
+  },
+  "security_invariants": [
+    "No private keys, seed phrases or API secrets embedded in compiled output",
+    "No automatic transactions, signing, publishing or payments",
+    "Network features disabled by default; integrator must opt in with user consent",
+    "Template only — not audited, not financial advice, no protocol feature is guaranteed"
+  ]
+}

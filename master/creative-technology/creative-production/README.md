@@ -3,8 +3,8 @@
 [← Master index](../../README.md) · [← Creative technology](../README.md)
 
 **Category:** [Creative technology](../README.md) · **Subject:** Creative production  
-**Items:** 9 · **Waves:** W1: 4, W3: 3, W4: 2 · **Price span:** £3–£100  
-**Build status:** `idea`: 4, `prototype`: 5
+**Items:** 10 · **Waves:** W1: 5, W3: 3, W4: 2 · **Price span:** £3–£100  
+**Build status:** `idea`: 4, `prototype`: 6
 
 > Poietek, Universal-Bridge, music, audio, graphics, photography, video, animation, AR/VR
 
@@ -21,6 +21,7 @@
 | [OP-805](op-805-construction-and-trade-stock-illustration-pack/README.md) | Construction and trade stock illustration pack | W1 | £5–£29 per pack | 1–3 days | 2–7 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-805) |
 | [OP-806](op-806-social-media-and-product-listing-image-template-pack/README.md) | Social media and product listing image template pack | W1 | £5–£29 per pack | 1–3 days | 2–7 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-806) |
 | [OP-810](op-810-short-form-video-caption-and-thumbnail-template-pack/README.md) | Short-form video caption and thumbnail template pack | W1 | £5–£29 per pack | 1–3 days | 2–7 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-810) |
+| [OP-826](op-826-short-form-video-hook-script-and-caption-pack/README.md) | Short-form video hook, script and caption pack | W1 | £5–£29 per pack | 1–3 days | 2–7 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-826) |
 
 ## Files in this folder
 

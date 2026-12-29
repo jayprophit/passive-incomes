@@ -3,8 +3,8 @@
 [← Master index](../../README.md) · [← Business technology](../README.md)
 
 **Category:** [Business technology](../README.md) · **Subject:** Small business productivity  
-**Items:** 71 · **Waves:** W1: 13, W2: 6, W3: 15, W4: 36, W5: 1 · **Price span:** £5–£2,500  
-**Build status:** `idea`: 59, `prototype`: 12
+**Items:** 73 · **Waves:** W1: 14, W2: 6, W3: 16, W4: 36, W5: 1 · **Price span:** £5–£2,500  
+**Build status:** `idea`: 59, `prototype`: 14
 
 > Ergynth, construction, transport, rail, finance, property, retail, logistics, health administration
 
@@ -83,6 +83,8 @@
 | [OP-779](op-779-online-community-and-membership-operations-manager/README.md) | Online community and membership operations manager | W1 | £10–£50 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-779) |
 | [OP-788](op-788-domain-name-and-website-asset-register/README.md) | Domain name and website asset register | W1 | £5–£30 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-788) |
 | [OP-803](op-803-appointment-and-booking-manager-full-stack/README.md) | Appointment and booking manager (full-stack) | W3 | £9–£39 per month | 1–2 weeks | 2–4 weeks after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-803) |
+| [OP-816](op-816-product-validation-sprint-tracker-full-stack/README.md) | Product validation sprint tracker (full-stack) | W3 | £5–£19 per month | 3–7 days | 1–2 weeks after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-816) |
+| [OP-820](op-820-depin-hardware-operations-blueprint-pack/README.md) | DePIN hardware operations blueprint pack | W1 | £19–£59 per pack | 2–4 days | 4–10 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-820) |
 
 ## Files in this folder
 

@@ -312,6 +312,7 @@ from pathlib import Path
 TABLES = {tables!r}
 REQUIRED = {required!r}
 NUMERIC = {numeric!r}
+FLOATS = {floats!r}
 SCHEMA = {schema!r}
 
 class AppDB:
@@ -344,7 +345,7 @@ class AppDB:
             if col in data and data[col] not in (None, ""):
                 val = data[col]
                 if col in NUMERIC[table]:
-                    try: val = float(val) if col in {{"price", "amount"}} else int(float(val))
+                    try: val = float(val) if col in FLOATS else int(float(val))
                     except (TypeError, ValueError): raise ValueError(f"{{col}} must be numeric")
                 out[col] = val
         for req in REQUIRED[table]:
@@ -363,7 +364,7 @@ class AppDB:
         if not fields: raise ValueError("no valid fields to update")
         for col in NUMERIC[table]:
             if col in fields and fields[col] not in (None, ""):
-                try: fields[col] = float(fields[col]) if col in {{"price", "amount"}} else int(float(fields[col]))
+                try: fields[col] = float(fields[col]) if col in FLOATS else int(float(fields[col]))
                 except (TypeError, ValueError): raise ValueError(f"{{col}} must be numeric")
         for req in REQUIRED[table]:
             if req in fields and fields[req] in (None, ""): raise ValueError(f"{{req}} is required")
@@ -498,7 +499,7 @@ def build_app(op, cfg):
     (app / "static").mkdir(parents=True, exist_ok=True)
     (app / "tests").mkdir(parents=True, exist_ok=True)
     # db.py
-    db = APP_DB_TEMPLATE.format(op=op, title=cfg['title'], tables=cfg['tables'], required=cfg['required'], numeric=cfg['numeric'], schema=cfg['schema'], dbfile=cfg['db_file'], summary_body=cfg['summary_body'])
+    db = APP_DB_TEMPLATE.format(op=op, title=cfg['title'], tables=cfg['tables'], required=cfg['required'], numeric=cfg['numeric'], floats=cfg.get('float_fields', {'price', 'amount'}), schema=cfg['schema'], dbfile=cfg['db_file'], summary_body=cfg['summary_body'])
     (app / "db.py").write_text(db, encoding="utf-8")
     # server.py adapted from OP-045 reference in repository
     src = (PRODUCTS / "OP-045" / "app" / "server.py").read_text(encoding="utf-8")
