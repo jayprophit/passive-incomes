@@ -21,18 +21,20 @@ jobs:
         run: |
           set -euo pipefail
           sudo apt-get update -qq
-          sudo apt-get install -y blender python3-numpy
+          sudo apt-get install -y blender
           blender --version
+      - name: Install numpy for Blender Python
+        run: python3 -m pip install --quiet --target /opt/blender-numpy numpy
       - name: Import actual product samples
+        env:
+          PYTHONPATH: /opt/blender-numpy
         run: blender --background --factory-startup --python-exit-code 1 --python scripts/qualify_native_3d.py
-      - name: Commit evidence (pass or fail)
-        if: always()
+      - name: Verify qualification result
         run: |
-          set -e
-          if [ ! -f native-3d-evidence.json ]; then echo "No evidence produced"; exit 1; fi
-          git add native-3d-evidence.json
-          git config user.name "bot"
-          git config user.email "bot@example.com"
-          git commit -m "Record native Blender 3D import qualification evidence" || true
-          git pull --rebase origin main || true
-          git push origin HEAD:main
+          python3 - <<'PY'
+          import json, sys
+          d = json.load(open('native-3d-evidence.json'))
+          ok = all(r.get('pass') for r in d.get('results', [])) and len(d.get('results', [])) == 3
+          print(json.dumps(d, indent=2))
+          sys.exit(0 if ok ise 1)
+          PY"
