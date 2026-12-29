@@ -7,14 +7,15 @@ abstract: >-
   opportunities, grouped into 14 commercial divisions (categories) and 17
   market segments (subjects), with proposed pricing, commercial assessment,
   validation actions, release gates, provenance and a register linking each
-  item to the repository built for it.
+  item to the repository built for it. Includes a product library with
+  locally tested prototype workbooks (Batch 001) and a live build dashboard.
 authors:
   - family-names: Powell
     given-names: Jonathan
     alias: jayprophit
 repository-code: "https://github.com/jayprophit/passive-incomes"
 url: "https://github.com/jayprophit/passive-incomes"
-version: "1.1.0"
+version: "1.2.0"
 date-released: "2026-12-28"
 license: MIT
 keywords:

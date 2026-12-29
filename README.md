@@ -17,7 +17,8 @@
 - **A public report** ([`REPORT.md`](REPORT.md)) summarising the portfolio, its structure, the delivery waves, the evidence and the caveats.
 - **A browsable master library** under [`master/`](master/README.md) — a **master** folder containing one folder per **category** (commercial division), one folder per **subject** (market segment) inside that, and one folder per **product** inside that. Each product folder holds its own `README.md` record.
 - **Machine-readable data** under [`data/`](data/README.md) — the original 921-row register, a 742-row cleaned catalogue and category/subject indexes.
-- **A build register** ([`registry/built-products.csv`](registry/built-products.csv)) — the place to record the repository or app that implements each item, so every entry can cite the repo that was built for it.
+- **A product library** under [`products/`](products/README.md) — published build artifacts keyed by permanent opportunity ID. Batch 001 contains five locally tested workbook prototypes (`OP-001`–`OP-004`, `OP-010`) with evidence.
+- **A build register** ([`registry/built-products.csv`](registry/built-products.csv)) — the place to record the repository or app that implements each item, so every entry can cite the repo that was built for it — with a [live build dashboard](registry/BUILD_STATUS.md) and an [existing-asset audit queue](registry/asset-audit-queue.csv).
 - **Reference registers** under [`docs/`](docs/) — market evidence, revenue models, repository lineage, methodology and a build guide.
 
 Every opportunity has a permanent ID, `OP-001` through `OP-742`, so it can be referenced, discussed, built and cited without ambiguity.
@@ -254,7 +255,7 @@ This reads `data/source/Commercial_Portfolio_All_Entries.csv` and `registry/buil
 
 See [`CITATION.cff`](CITATION.cff). Plain-text form:
 
-> Powell, Jonathan. *Passive Incomes: public report and buildable catalogue of 742 income-generating opportunities* (v1.0.0, 2026). https://github.com/jayprophit/passive-incomes
+> Powell, Jonathan. *Passive Incomes: public report and buildable catalogue of 742 income-generating opportunities* (v1.2.0, 2026). https://github.com/jayprophit/passive-incomes
 
 ## Acknowledgements and provenance
 

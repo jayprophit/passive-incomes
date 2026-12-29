@@ -20,7 +20,8 @@
 
 The headline position is deliberately honest:
 
-- There are **742 opportunities/components**, but **none is launched**. the original source snapshot has 718 `Not started` and 24 `Audit required` (existing assets or repository capabilities that still need auditing).
+- There are **742 opportunities/components**, but **none is commercially released**. The original source snapshot has 718 `Not started` and 24 `Audit required` (existing assets or repository capabilities that still need auditing). The live build register now records **5 prototypes**, **737 ideas**, **0 beta/built/released**.
+- **Batch 001 is published as prototypes.** Five locally tested workbook artifacts (`OP-001` timesheet and gross pay tracker, `OP-002` income and expenditure tracker, `OP-003` invoice draft and payment tracker, `OP-004` cash flow and profit calculator, and `OP-010` the finance starter bundle) live in [`products/`](products/README.md) with validation evidence and are linked from the [live build dashboard](registry/BUILD_STATUS.md). They have not yet passed native Excel compatibility testing, customer validation, rights review or checkout/delivery qualification.
 - The value is not in the number. The value is in **narrowing**: every item now has a stable ID, a category and subject, a proposed price range, a first revenue route, a market thesis, pros and cons, competitors, a validation action, a next action and a release gate.
 - The items are grouped inside one **master** folder (`master/`): **14 category folders** (divisions), then **17 subject folders** (market segments) within them, then **one folder per product** — 742 product folders, each holding its own `README.md` record. Each subject folder also holds a list and a CSV.
 - A **build register** (`registry/built-products.csv`) links each catalogue item to the repository or app built for it — so the list can be used to make things, store them digitally, and cite the repo that was built for it.
@@ -350,14 +351,19 @@ The register originally started with all items at `idea`. See the [live build da
 | [`docs/methodology.md`](docs/methodology.md) | Ingestion, reconciliation, maintenance and provenance |
 | [`docs/build-guide.md`](docs/build-guide.md) | How to turn an item into a product and register it |
 | [`docs/data-dictionary.md`](docs/data-dictionary.md) | Every column, status and field explained |
-| [`registry/built-products.csv`](registry/built-products.csv) | Build register — repository per item |
-| [`scripts/build_catalog.py`](scripts/build_catalog.py) | Reproducible generator (Python standard library only) |
+| [`products/`](products/README.md) | Product library keyed by permanent ID — Batch 001 prototypes (`OP-001`–`OP-004`, `OP-010`) and test evidence |
+| [`registry/built-products.csv`](registry/built-products.csv) | Build register — implementation repository, artifact and status per item |
+| [`registry/BUILD_STATUS.md`](registry/BUILD_STATUS.md) | Live build dashboard — status counts and artifact links |
+| [`registry/asset-audit-queue.csv`](registry/asset-audit-queue.csv) | Existing-asset audit candidates and candidate canonical repositories |
+| [`tests/test_catalog_safety.py`](tests/test_catalog_safety.py) | Regression tests for non-destructive regeneration and ID safety |
+| [`scripts/build_catalog.py`](scripts/build_catalog.py) | Reproducible catalogue generator (Python standard library only) |
+| [`scripts/build_starter_workbooks.mjs`](scripts/build_starter_workbooks.mjs) | Batch 001 workbook generator (requires the external `@oai/artifact-tool` runtime) |
 | [`LICENSE`](LICENSE) | MIT licence |
 
 ### Folder shape
 
 ```text
-master/
+master/                      catalogue: category → subject → product record
   README.md
   <category>/
     README.md
@@ -366,6 +372,14 @@ master/
       entries.csv
       <product-folder>/
         README.md
+
+products/                    published build artifacts keyed by permanent ID
+  README.md
+  OP-001/
+    README.md
+    OP-001_Timesheet_and_Gross_Pay.xlsx
+  ...
+  evidence/                  batch manifests and test evidence
 ```
 
 ---
@@ -381,9 +395,10 @@ master/
 
 **Next steps for this repository:**
 
-- [ ] Build and register the first item (`OP-001` or `OP-005` are the most self-contained starting points).
-- [ ] Set `Audit required` items to `spec` or `building` only after their audit is done.
-- [ ] When an item is built, add its repository URL to `registry/built-products.csv` and open a pull request.
+- [x] Publish and register Batch 001 prototypes (`OP-001`–`OP-004`, `OP-010`) with test evidence and a live build dashboard.
+- [ ] Complete native Excel compatibility testing, customer validation, rights checks and checkout/delivery qualification for Batch 001 before any commercial release.
+- [ ] Build and register the next priority batch (mileage/fuel/vehicle expense calculator, equipment and asset register, training and certification tracker, contractor administration toolkit).
+- [ ] Set `Audit required` items to `spec` or `building` only after their audit is done; record candidate repositories in `registry/asset-audit-queue.csv`.
 - [ ] Replace `Missing assumptions` with documented TAM/SAM/SOM workings for the top-priority items.
 - [ ] Add repository URLs to the lineage register only where a real, public repository exists.
 
@@ -393,7 +408,7 @@ master/
 
 **Cite this report / catalogue:**
 
-> Powell, Jonathan. *Passive Incomes: public report and buildable catalogue of 742 income-generating opportunities* (v1.0.0, 28 December 2026). https://github.com/jayprophit/passive-incomes
+> Powell, Jonathan. *Passive Incomes: public report and buildable catalogue of 742 income-generating opportunities* (v1.2.0, 28 December 2026). https://github.com/jayprophit/passive-incomes
 
 Machine-readable metadata: [`CITATION.cff`](CITATION.cff).
 
