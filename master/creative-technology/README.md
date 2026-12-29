@@ -12,7 +12,7 @@
 | Subjects | 3 |
 | Launch phases | W1 (2), W3 (69), W4 (4), W5 (1) |
 | Price span (listed prices) | £3–£300 |
-| Build status | `idea` (75), `prototype` (1) |
+| Build status | `idea` (74), `prototype` (1), `spec` (1) |
 
 ## Subjects in this category
 
@@ -26,7 +26,7 @@
 
 | ID | Opportunity | Subject | Wave | Proposed price | Build status |
 |---|---|---|---|---|---|
-| [OP-009](creative-audio/op-009-original-poietek-sound-packs/README.md) | Original Poietek sound packs | Creative audio | W1 | £5–£50 per pack | `idea` |
+| [OP-009](creative-audio/op-009-original-poietek-sound-packs/README.md) | Original Poietek sound packs | Creative audio | W1 | £5–£50 per pack | `spec` |
 | [OP-036](creative-audio/op-036-music-project-health-checker/README.md) | Music project health checker | Creative audio | W3 | £10–£40 per licence | `idea` |
 | [OP-037](creative-audio/op-037-audio-sample-management-utility/README.md) | Audio sample management utility | Creative audio | W3 | £10–£40 per licence | `idea` |
 | [OP-038](creative-audio/op-038-music-project-archive-utility/README.md) | Music project archive utility | Creative audio | W3 | £15–£50 per licence | `idea` |

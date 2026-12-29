@@ -27,12 +27,12 @@ source_entry_id: "SRC-0005"
 provenance: "Original 88-opportunity catalogue"
 trace_resolution: "Preserved original row"
 product_folder: "master/scientific-intelligence/publications-and-intellectual-property/op-005-mat-digital-reference-book/"
-build_status: "idea"
-repository_built: null
-artifact_url: null
+build_status: "spec"
+repository_built: "https://github.com/jayprophit/Materials-Atlas-Table-Codex---MAT/tree/3b68842f993a31f8385579b47ad3f1d800c8e669"
+artifact_url: "https://github.com/jayprophit/Materials-Atlas-Table-Codex---MAT/blob/3b68842f993a31f8385579b47ad3f1d800c8e669/book/index.html"
 built_by: null
 built_at: null
-build_notes: null
+build_notes: "Existing canonical MAT book HTML and README observed at exact revision, AGPL-3.0 licence file. Source readiness checklist has open scientific accuracy, record-review and clean-rebuild gates. Not run or commercially qualified. No copied content."
 ---
 
 # OP-005 — MAT digital reference book
@@ -101,12 +101,12 @@ build_notes: null
 
 | Field | Value |
 |---|---|
-| Build status | `idea` |
-| Repository built | _not yet built_ |
-| Artifact / app URL | _none_ |
+| Build status | `spec` |
+| Repository built | <https://github.com/jayprophit/Materials-Atlas-Table-Codex---MAT/tree/3b68842f993a31f8385579b47ad3f1d800c8e669> |
+| Artifact / app URL | <https://github.com/jayprophit/Materials-Atlas-Table-Codex---MAT/blob/3b68842f993a31f8385579b47ad3f1d800c8e669/book/index.html> |
 | Built by | — |
 | Built at | — |
-| Notes | — |
+| Notes | Existing canonical MAT book HTML and README observed at exact revision, AGPL-3.0 licence file. Source readiness checklist has open scientific accuracy, record-review and clean-rebuild gates. Not run or commercially qualified. No copied content. |
 
 **Is this built?** Add the repository URL (and optional app URL) to
 [`registry/built-products.csv`](../../../../registry/built-products.csv) and open a pull request,

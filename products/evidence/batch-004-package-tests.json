@@ -1,0 +1,819 @@
+{
+  "batch": "004",
+  "check_count": 202,
+  "checks": [
+    {
+      "name": "OP-013 deterministic archive",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-013 ZIP integrity and exact members",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-013 safe paths and exact licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-013 HTML semantics answer-key.html",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-013 HTML semantics worksheets.html",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-014 deterministic archive",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-014 ZIP integrity and exact members",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-014 safe paths and exact licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-014 HTML semantics guide.html",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-016 deterministic archive",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-016 ZIP integrity and exact members",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-016 safe paths and exact licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-019 deterministic archive",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-019 ZIP integrity and exact members",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-019 safe paths and exact licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-089 deterministic archive",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-089 ZIP integrity and exact members",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-089 safe paths and exact licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-089 Python syntax validate.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-089 record schema exact",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-089 valid linked examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-089 sample row counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-089 blank records",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-089 blank data counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-089 duplicate ID rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-089 unresolved link rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-091 deterministic archive",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-091 ZIP integrity and exact members",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-091 safe paths and exact licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-091 HTML semantics planner.html",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-092 deterministic archive",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-092 ZIP integrity and exact members",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-092 safe paths and exact licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-092 HTML semantics index.html",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-094 deterministic archive",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-094 ZIP integrity and exact members",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-094 safe paths and exact licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-094 HTML semantics demo.html",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-094 inline JS syntax demo.html",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-099 deterministic archive",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-099 ZIP integrity and exact members",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-099 safe paths and exact licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-099 HTML semantics index.html",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-099 inline JS syntax index.html",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-099 browser and Node model parity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-099 scenario tests",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-099 scenario assertion 1",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-099 scenario assertion 2",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-099 scenario assertion 3",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-769 deterministic archive",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-769 ZIP integrity and exact members",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-769 safe paths and exact licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-769 Python syntax validate.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-769 record schema exact",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-769 valid linked examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-769 sample row counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-769 blank records",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-769 blank data counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-769 duplicate ID rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-769 unresolved link rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-770 deterministic archive",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-770 ZIP integrity and exact members",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-770 safe paths and exact licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-770 HTML semantics index.html",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-770 inline JS syntax index.html",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-770 browser and Node model parity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-770 scenario tests",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-770 scenario assertion 1",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-770 scenario assertion 2",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-770 scenario assertion 3",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-771 deterministic archive",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-771 ZIP integrity and exact members",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-771 safe paths and exact licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-771 Python syntax validate.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-771 record schema exact",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-771 valid linked examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-771 sample row counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-771 blank records",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-771 blank data counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-771 duplicate ID rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-771 unresolved link rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-772 deterministic archive",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-772 ZIP integrity and exact members",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-772 safe paths and exact licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-772 Python syntax validate.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-772 record schema exact",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-772 valid linked examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-772 sample row counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-772 blank records",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-772 blank data counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-772 duplicate ID rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-772 unresolved link rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-772 negative numeric field rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-774 deterministic archive",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-774 ZIP integrity and exact members",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-774 safe paths and exact licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-774 Python syntax validate.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-774 record schema exact",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-774 valid linked examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-774 sample row counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-774 blank records",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-774 blank data counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-774 duplicate ID rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-774 unresolved link rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-774 negative numeric field rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-775 deterministic archive",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-775 ZIP integrity and exact members",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-775 safe paths and exact licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-775 Python syntax validate.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-775 record schema exact",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-775 valid linked examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-775 sample row counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-775 blank records",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-775 blank data counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-775 duplicate ID rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-775 unresolved link rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-775 negative numeric field rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-776 deterministic archive",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-776 ZIP integrity and exact members",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-776 safe paths and exact licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-776 HTML semantics index.html",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-776 inline JS syntax index.html",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-776 browser and Node model parity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-776 scenario tests",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-776 scenario assertion 1",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-776 scenario assertion 2",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-776 scenario assertion 3",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-784 deterministic archive",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-784 ZIP integrity and exact members",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-784 safe paths and exact licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-784 Python syntax host.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-784 Python syntax test_plugin.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-784 Python syntax tidy_plugin.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-794 deterministic archive",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-794 ZIP integrity and exact members",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-794 safe paths and exact licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-794 HTML semantics index.html",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-794 inline JS syntax index.html",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-748 deterministic archive",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-748 ZIP integrity and exact members",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-748 safe paths and exact licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-748 HTML semantics index.html",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-748 inline JS syntax index.html",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-748 browser and Node model parity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-748 scenario tests",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-748 scenario assertion 1",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-748 scenario assertion 2",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-748 scenario assertion 3",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-754 deterministic archive",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-754 ZIP integrity and exact members",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-754 safe paths and exact licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-754 HTML semantics index.html",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-754 inline JS syntax index.html",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-754 browser and Node model parity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-754 scenario tests",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-754 scenario assertion 1",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-754 scenario assertion 2",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-754 scenario assertion 3",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-759 deterministic archive",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-759 ZIP integrity and exact members",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-759 safe paths and exact licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-759 HTML semantics index.html",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-759 inline JS syntax index.html",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-759 browser and Node model parity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-759 scenario tests",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-759 scenario assertion 1",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-759 scenario assertion 2",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-759 scenario assertion 3",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-787 deterministic archive",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-787 ZIP integrity and exact members",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-787 safe paths and exact licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-787 HTML semantics index.html",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-787 inline JS syntax index.html",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-787 browser and Node model parity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-787 scenario tests",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-787 scenario assertion 1",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-787 scenario assertion 2",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-787 scenario assertion 3",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-013 twelve correct worked answers",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-013 separate answer key",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-014 guide eight chapters",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-016 ten reference expected results",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-019 git init",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-019 local identity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-019 local email",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-019 stage first file",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-019 initial commit",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-019 create review branch",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-019 switch review branch",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-019 inspect diff",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-019 stage and commit",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-019 second commit",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-019 revision difference",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-091 seven distinct daily blocks",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-092 preview link",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-094 safe DOM output",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-784 plugin four unit tests",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-784 render original article",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-784 transformed output",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-784 reject source overwrite",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-794 search browser and Node model parity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-794 four search assertions",
+      "result": "PASS"
+    }
+  ],
+  "qualification_limitations": [
+    "Native Chrome smoke tests are separate optional environment-qualified tests. No full browser/device compatibility claim.",
+    "No customer demand, native spreadsheet execution, commercial delivery, property acquisition or financial transactions validated.",
+    "Original examples, neutral illustrative administration/calculation tools and templates. No external CMS or platform integration validated."
+  ]
+}

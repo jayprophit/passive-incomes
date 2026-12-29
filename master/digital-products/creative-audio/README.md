@@ -4,7 +4,7 @@
 
 **Category:** [Digital products](../README.md) · **Subject:** Creative audio  
 **Items:** 1 · **Waves:** W1: 1 · **Price span:** £5–£30  
-**Build status:** `idea`: 1
+**Build status:** `prototype`: 1
 
 > Templates, trackers, printable resources, reference packs, original digital assets
 
@@ -12,7 +12,7 @@
 
 | ID | Opportunity | Wave | Proposed price | Development | Launch | Build status | Built repo |
 |---|---|---|---|---|---|---|---|
-| [OP-771](op-771-podcast-production-and-episode-asset-workflow-pack/README.md) | Podcast production and episode asset workflow pack | W1 | £5–£30 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `idea` | — |
+| [OP-771](op-771-podcast-production-and-episode-asset-workflow-pack/README.md) | Podcast production and episode asset workflow pack | W1 | £5–£30 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-771) |
 
 ## Files in this folder
 

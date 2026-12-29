@@ -12,7 +12,7 @@
 | Subjects | 8 |
 | Launch phases | W1 (77) |
 | Price span (listed prices) | £3–£60 |
-| Build status | `idea` (70), `prototype` (7) |
+| Build status | `idea` (63), `prototype` (14) |
 
 ## Subjects in this category
 
@@ -33,7 +33,7 @@
 |---|---|---|---|---|---|
 | [OP-007](small-business-productivity/op-007-autonomous-development-workflow-templates/README.md) | Autonomous development workflow templates | Small business productivity | W1 | £15–£50 per pack | `prototype` |
 | [OP-015](small-business-productivity/op-015-business-document-template-bundles/README.md) | Business document template bundles | Small business productivity | W1 | £10–£50 per bundle | `prototype` |
-| [OP-089](small-business-productivity/op-089-notion-business-and-project-templates/README.md) | Notion business and project templates | Small business productivity | W1 | £5–£50 per pack | `idea` |
+| [OP-089](small-business-productivity/op-089-notion-business-and-project-templates/README.md) | Notion business and project templates | Small business productivity | W1 | £5–£50 per pack | `prototype` |
 | [OP-090](small-business-productivity/op-090-obsidian-research-vault-templates/README.md) | Obsidian research vault templates | Small business productivity | W1 | £5–£50 per pack | `prototype` |
 | [OP-093](small-business-productivity/op-093-presentation-templates/README.md) | Presentation templates | Small business productivity | W1 | £5–£50 per pack | `idea` |
 | [OP-206](small-business-productivity/op-206-excel-functions-az-reference/README.md) | Excel functions A–Z reference | Small business productivity | W1 | £5–£30 per pack | `idea` |
@@ -85,26 +85,26 @@
 | [OP-288](small-business-productivity/op-288-math-calculation-tools/README.md) | Math calculation tools | Small business productivity | W1 | £3–£50 per download or pack | `idea` |
 | [OP-289](small-business-productivity/op-289-physics-calculation-tools/README.md) | Physics calculation tools | Small business productivity | W1 | £3–£50 per download or pack | `idea` |
 | [OP-290](small-business-productivity/op-290-engineering-calculation-tools/README.md) | Engineering calculation tools | Small business productivity | W1 | £3–£50 per download or pack | `idea` |
-| [OP-772](small-business-productivity/op-772-newsletter-editorial-and-subscriber-operations-toolkit/README.md) | Newsletter editorial and subscriber operations toolkit | Small business productivity | W1 | £10–£40 per toolkit / licence | `idea` |
+| [OP-772](small-business-productivity/op-772-newsletter-editorial-and-subscriber-operations-toolkit/README.md) | Newsletter editorial and subscriber operations toolkit | Small business productivity | W1 | £10–£40 per toolkit / licence | `prototype` |
 | [OP-773](small-business-productivity/op-773-affiliate-link-and-disclosure-management-toolkit/README.md) | Affiliate link and disclosure management toolkit | Small business productivity | W1 | £5–£30 per toolkit / licence | `prototype` |
 | [OP-778](small-business-productivity/op-778-permission-based-email-campaign-operations-toolkit/README.md) | Permission-based email campaign operations toolkit | Small business productivity | W1 | £10–£50 per toolkit / licence | `idea` |
-| [OP-787](small-business-productivity/op-787-website-monetisation-and-conversion-experiment-tracker/README.md) | Website monetisation and conversion experiment tracker | Small business productivity | W1 | £10–£40 per toolkit / licence | `idea` |
+| [OP-787](small-business-productivity/op-787-website-monetisation-and-conversion-experiment-tracker/README.md) | Website monetisation and conversion experiment tracker | Small business productivity | W1 | £10–£40 per toolkit / licence | `prototype` |
 | [OP-791](small-business-productivity/op-791-online-business-operating-procedures-and-delegation-library/README.md) | Online business operating procedures and delegation library | Small business productivity | W1 | £15–£60 per toolkit / licence | `idea` |
 | [OP-792](small-business-productivity/op-792-online-product-validation-and-launch-experiment-manager/README.md) | Online product validation and launch experiment manager | Small business productivity | W1 | £10–£40 per toolkit / licence | `idea` |
 | [OP-768](creative-production/op-768-content-editorial-calendar-and-production-manager/README.md) | Content editorial calendar and production manager | Creative production | W1 | £5–£30 per toolkit / licence | `prototype` |
-| [OP-769](creative-production/op-769-creator-content-rights-and-licence-inventory/README.md) | Creator content rights and licence inventory | Creative production | W1 | £5–£30 per toolkit / licence | `idea` |
-| [OP-770](creative-production/op-770-video-publishing-and-channel-performance-analysis-templates/README.md) | Video publishing and channel performance analysis templates | Creative production | W1 | £10–£40 per toolkit / licence | `idea` |
+| [OP-769](creative-production/op-769-creator-content-rights-and-licence-inventory/README.md) | Creator content rights and licence inventory | Creative production | W1 | £5–£30 per toolkit / licence | `prototype` |
+| [OP-770](creative-production/op-770-video-publishing-and-channel-performance-analysis-templates/README.md) | Video publishing and channel performance analysis templates | Creative production | W1 | £10–£40 per toolkit / licence | `prototype` |
 | [OP-777](creative-production/op-777-search-and-evergreen-content-brief-templates/README.md) | Search and evergreen content brief templates | Creative production | W1 | £5–£30 per toolkit / licence | `idea` |
 | [OP-795](creative-production/op-795-local-content-repurposing-and-publishing-checklist-pack/README.md) | Local content repurposing and publishing checklist pack | Creative production | W1 | £5–£30 per toolkit / licence | `idea` |
 | [OP-213](professional-administration/op-213-property-condition-checklist/README.md) | Property condition checklist | Professional administration | W1 | £5–£30 per pack | `idea` |
 | [OP-220](professional-administration/op-220-abandoned-belongings-administrative-checklist/README.md) | Abandoned belongings administrative checklist | Professional administration | W1 | £5–£30 per pack | `idea` |
 | [OP-790](professional-administration/op-790-digital-agency-service-catalogue-and-delivery-pack/README.md) | Digital agency service catalogue and delivery pack | Professional administration | W1 | £10–£50 per toolkit / licence | `idea` |
 | [OP-793](professional-administration/op-793-digital-asset-licensing-and-commercial-rights-review-pack/README.md) | Digital asset licensing and commercial rights review pack | Professional administration | W1 | £10–£50 per toolkit / licence | `idea` |
-| [OP-091](publications-and-intellectual-property/op-091-digital-planners-and-printable-reference-cards/README.md) | Digital planners and printable reference cards | Publications and intellectual property | W1 | £3–£30 per pack | `idea` |
+| [OP-091](publications-and-intellectual-property/op-091-digital-planners-and-printable-reference-cards/README.md) | Digital planners and printable reference cards | Publications and intellectual property | W1 | £3–£30 per pack | `prototype` |
 | [OP-259](publications-and-intellectual-property/op-259-printable-posters/README.md) | Printable posters | Publications and intellectual property | W1 | £3–£50 per download or pack | `idea` |
 | [OP-260](publications-and-intellectual-property/op-260-printable-charts/README.md) | Printable charts | Publications and intellectual property | W1 | £3–£50 per download or pack | `idea` |
 | [OP-261](publications-and-intellectual-property/op-261-printable-reference-cards/README.md) | Printable reference cards | Publications and intellectual property | W1 | £3–£50 per download or pack | `idea` |
 | [OP-001](construction-and-infrastructure/op-001-timesheet-and-pay-tracker/README.md) | Timesheet and pay tracker | Construction and infrastructure | W1 | £5–£20 per licence | `prototype` |
-| [OP-771](creative-audio/op-771-podcast-production-and-episode-asset-workflow-pack/README.md) | Podcast production and episode asset workflow pack | Creative audio | W1 | £5–£30 per toolkit / licence | `idea` |
+| [OP-771](creative-audio/op-771-podcast-production-and-episode-asset-workflow-pack/README.md) | Podcast production and episode asset workflow pack | Creative audio | W1 | £5–£30 per toolkit / licence | `prototype` |
 | [OP-006](developer-tools/op-006-ai-engineering-prompt-packs/README.md) | AI engineering prompt packs | Developer tools | W1 | £10–£30 per pack | `prototype` |
 | [OP-781](education/op-781-online-course-production-and-licensing-manager/README.md) | Online course production and licensing manager | Education | W1 | £10–£50 per toolkit / licence | `idea` |

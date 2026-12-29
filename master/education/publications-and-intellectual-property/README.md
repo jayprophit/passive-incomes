@@ -4,7 +4,7 @@
 
 **Category:** [Education](../README.md) · **Subject:** Publications and intellectual property  
 **Items:** 1 · **Waves:** W1: 1 · **Price span:** £5–£25  
-**Build status:** `idea`: 1
+**Build status:** `prototype`: 1
 
 > Children, adults, STEM, programming, construction revision, language, financial literacy
 
@@ -12,7 +12,7 @@
 
 | ID | Opportunity | Wave | Proposed price | Development | Launch | Build status | Built repo |
 |---|---|---|---|---|---|---|---|
-| [OP-019](op-019-github-and-engineering-reference-guides/README.md) | GitHub and engineering reference guides | W1 | £5–£25 per copy | 2–4 days | 3–7 days | `idea` | — |
+| [OP-019](op-019-github-and-engineering-reference-guides/README.md) | GitHub and engineering reference guides | W1 | £5–£25 per copy | 2–4 days | 3–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-019) |
 
 ## Files in this folder
 

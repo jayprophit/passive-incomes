@@ -27,12 +27,12 @@ source_entry_id: "SRC-0014"
 provenance: "Original 88-opportunity catalogue"
 trace_resolution: "Preserved original row"
 product_folder: "master/intellectual-property/publications-and-intellectual-property/op-014-original-pdf-guides-and-e-books/"
-build_status: "idea"
-repository_built: null
-artifact_url: null
-built_by: null
-built_at: null
-build_notes: null
+build_status: "prototype"
+repository_built: "https://github.com/jayprophit/passive-incomes/tree/main/products/OP-014"
+artifact_url: "https://github.com/jayprophit/passive-incomes/blob/main/products/OP-014/OP-014_Small_Digital_Product_Field_Guide.zip"
+built_by: "Kai (AI-assisted)"
+built_at: "2026-12-29"
+build_notes: "Original package and applicable deterministic/functional checks passed; customer, rights, compatibility and delivery gates outstanding."
 ---
 
 # OP-014 — Original PDF guides and e-books
@@ -101,12 +101,12 @@ build_notes: null
 
 | Field | Value |
 |---|---|
-| Build status | `idea` |
-| Repository built | _not yet built_ |
-| Artifact / app URL | _none_ |
-| Built by | — |
-| Built at | — |
-| Notes | — |
+| Build status | `prototype` |
+| Repository built | <https://github.com/jayprophit/passive-incomes/tree/main/products/OP-014> |
+| Artifact / app URL | <https://github.com/jayprophit/passive-incomes/blob/main/products/OP-014/OP-014_Small_Digital_Product_Field_Guide.zip> |
+| Built by | Kai (AI-assisted) |
+| Built at | 2026-12-29 |
+| Notes | Original package and applicable deterministic/functional checks passed; customer, rights, compatibility and delivery gates outstanding. |
 
 **Is this built?** Add the repository URL (and optional app URL) to
 [`registry/built-products.csv`](../../../../registry/built-products.csv) and open a pull request,

@@ -27,12 +27,12 @@ source_entry_id: "SRC-0009"
 provenance: "Original 88-opportunity catalogue"
 trace_resolution: "Preserved original row"
 product_folder: "master/creative-technology/creative-audio/op-009-original-poietek-sound-packs/"
-build_status: "idea"
-repository_built: null
-artifact_url: null
+build_status: "spec"
+repository_built: "https://github.com/jayprophit/Aetherius-OS/tree/b05a44c9e4ab6f9282535ecac344c1b239c44feb"
+artifact_url: "https://github.com/jayprophit/Aetherius-OS/blob/b05a44c9e4ab6f9282535ecac344c1b239c44feb/absorbed/poietek/PROVENANCE.md"
 built_by: null
 built_at: null
-build_notes: null
+build_notes: "Canonical absorbed Poietek sound recipe code and qualification workflow paths observed; provenance identifies AGPL-3.0 and no commercial recording/preset data. Sound pack itself not audited/exported. Legacy repo still exists; do not duplicate or retire here."
 ---
 
 # OP-009 — Original Poietek sound packs
@@ -101,12 +101,12 @@ build_notes: null
 
 | Field | Value |
 |---|---|
-| Build status | `idea` |
-| Repository built | _not yet built_ |
-| Artifact / app URL | _none_ |
+| Build status | `spec` |
+| Repository built | <https://github.com/jayprophit/Aetherius-OS/tree/b05a44c9e4ab6f9282535ecac344c1b239c44feb> |
+| Artifact / app URL | <https://github.com/jayprophit/Aetherius-OS/blob/b05a44c9e4ab6f9282535ecac344c1b239c44feb/absorbed/poietek/PROVENANCE.md> |
 | Built by | — |
 | Built at | — |
-| Notes | — |
+| Notes | Canonical absorbed Poietek sound recipe code and qualification workflow paths observed; provenance identifies AGPL-3.0 and no commercial recording/preset data. Sound pack itself not audited/exported. Legacy repo still exists; do not duplicate or retire here. |
 
 **Is this built?** Add the repository URL (and optional app URL) to
 [`registry/built-products.csv`](../../../../registry/built-products.csv) and open a pull request,

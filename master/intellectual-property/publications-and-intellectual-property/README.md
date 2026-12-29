@@ -4,7 +4,7 @@
 
 **Category:** [Intellectual property](../README.md) · **Subject:** Publications and intellectual property  
 **Items:** 2 · **Waves:** W1: 2 · **Price span:** £5–£50  
-**Build status:** `idea`: 2
+**Build status:** `idea`: 1, `prototype`: 1
 
 > Publications, original designs, research assets, trade secrets and technology licensing
 
@@ -12,7 +12,7 @@
 
 | ID | Opportunity | Wave | Proposed price | Development | Launch | Build status | Built repo |
 |---|---|---|---|---|---|---|---|
-| [OP-014](op-014-original-pdf-guides-and-e-books/README.md) | Original PDF guides and e-books | W1 | £5–£30 per copy | 2–5 days | 3–7 days | `idea` | — |
+| [OP-014](op-014-original-pdf-guides-and-e-books/README.md) | Original PDF guides and e-books | W1 | £5–£30 per copy | 2–5 days | 3–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-014) |
 | [OP-106](op-106-the-architecture-of-shadows-reference-publication/README.md) | The Architecture of Shadows reference publication | W1 | £10–£50 per copy | Editorial review | Review dependent | `idea` | — |
 
 ## Files in this folder

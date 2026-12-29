@@ -54,6 +54,38 @@ Four new workbooks and one bundle that reuses OP-001 and those four workbooks. [
 
 19 original packages; 198 local checks. [Manifest](evidence/batch-003-manifest.json) · [Tests](evidence/batch-003-package-tests.json) · [Rebuild script](../scripts/build_batch003.py) · [Verifier](../scripts/verify_batch003.py). No commercial qualification or native browser install claim.
 
+
+## Batch 004 — education, web, creator and financial tools
+
+| ID | Artifact | Stage |
+|---|---|---|
+| [OP-013](OP-013/README.md) | [OP-013_Everyday_Maths_Workbook.zip](OP-013/OP-013_Everyday_Maths_Workbook.zip) — Twelve original, printable maths problems and answer key. | Prototype |
+| [OP-014](OP-014/README.md) | [OP-014_Small_Digital_Product_Field_Guide.zip](OP-014/OP-014_Small_Digital_Product_Field_Guide.zip) — Original eight-section printable field guide with a validation worksheet. | Prototype |
+| [OP-016](OP-016/README.md) | [OP-016_Spreadsheet_Formula_Reference.zip](OP-016/OP-016_Spreadsheet_Formula_Reference.zip) — Ten formula examples, reusable sample data and expected results. | Prototype |
+| [OP-019](OP-019/README.md) | [OP-019_Git_Engineering_Reference.zip](OP-019/OP-019_Git_Engineering_Reference.zip) — Original local Git workflow guide and review record. | Prototype |
+| [OP-089](OP-089/README.md) | [OP-089_Business_Project_Import_Templates.zip](OP-089/OP-089_Business_Project_Import_Templates.zip) — Linked project and task records for import into a compatible workspace. | Prototype |
+| [OP-091](OP-091/README.md) | [OP-091_Weekly_Printable_Planner.zip](OP-091/OP-091_Weekly_Printable_Planner.zip) — Original printable weekly planner with outcome and review pages. | Prototype |
+| [OP-092](OP-092/README.md) | [OP-092_Original_Landing_Page_Kit.zip](OP-092/OP-092_Original_Landing_Page_Kit.zip) — Responsive, standalone original landing page with accessible navigation. | Prototype |
+| [OP-094](OP-094/README.md) | [OP-094_Original_UI_Component_Starter.zip](OP-094/OP-094_Original_UI_Component_Starter.zip) — Original CSS cards, grid, form, disclosure and definition list examples. | Prototype |
+| [OP-099](OP-099/README.md) | [OP-099_Engineering_Unit_Conversion.zip](OP-099/OP-099_Engineering_Unit_Conversion.zip) — Offline length, area and volume conversion calculator. | Prototype |
+| [OP-769](OP-769/README.md) | [OP-769_Creator_Rights_Inventory.zip](OP-769/OP-769_Creator_Rights_Inventory.zip) — Asset rights, permission evidence and publishing-use records. | Prototype |
+| [OP-770](OP-770/README.md) | [OP-770_Video_Performance_Scenario.zip](OP-770/OP-770_Video_Performance_Scenario.zip) — Offline video metric calculator with original publishing checklist. | Prototype |
+| [OP-771](OP-771/README.md) | [OP-771_Podcast_Production_Workflow.zip](OP-771/OP-771_Podcast_Production_Workflow.zip) — Episode, recording and production asset register with release checklist. | Prototype |
+| [OP-772](OP-772/README.md) | [OP-772_Newsletter_Editorial_Operations.zip](OP-772/OP-772_Newsletter_Editorial_Operations.zip) — Newsletter issue, story and audience-metric tracker. | Prototype |
+| [OP-774](OP-774/README.md) | [OP-774_Sponsorship_Deliverables_Manager.zip](OP-774/OP-774_Sponsorship_Deliverables_Manager.zip) — Sponsorship offer, deliverable and payment-evidence records. | Prototype |
+| [OP-775](OP-775/README.md) | [OP-775_Digital_SKU_Fulfilment_Register.zip](OP-775/OP-775_Digital_SKU_Fulfilment_Register.zip) — Product version, distribution and fulfilment test records. | Prototype |
+| [OP-776](OP-776/README.md) | [OP-776_Creator_Advertising_Reconciliation.zip](OP-776/OP-776_Creator_Advertising_Reconciliation.zip) — Offline aggregate advertising income and fee reconciliation calculator. | Prototype |
+| [OP-784](OP-784/README.md) | [OP-784_Local_CMS_Plugin_Starter.zip](OP-784/OP-784_Local_CMS_Plugin_Starter.zip) — Original local static-content host with explicit plugin allowlist, text hook and tests. | Prototype |
+| [OP-794](OP-794/README.md) | [OP-794_Local_Searchable_Knowledge_Base.zip](OP-794/OP-794_Local_Searchable_Knowledge_Base.zip) — Offline search UI with original sample articles and unit-tested matching. | Prototype |
+| [OP-748](OP-748/README.md) | [OP-748_Savings_Deposit_Scenario.zip](OP-748/OP-748_Savings_Deposit_Scenario.zip) — Offline monthly savings contribution and interest scenario model. | Prototype |
+| [OP-754](OP-754/README.md) | [OP-754_Mortgage_Repayment_Scenario.zip](OP-754/OP-754_Mortgage_Repayment_Scenario.zip) — Offline fixed-rate illustrative amortisation and repayment calculator. | Prototype |
+| [OP-759](OP-759/README.md) | [OP-759_Startup_Runway_Scenario.zip](OP-759/OP-759_Startup_Runway_Scenario.zip) — Offline simple startup cash burn and runway scenario calculator. | Prototype |
+| [OP-787](OP-787/README.md) | [OP-787_Conversion_Experiment_Scenario.zip](OP-787/OP-787_Conversion_Experiment_Scenario.zip) — Offline two-variant conversion comparison calculator. | Prototype |
+
+22 packages; 202 local checks. [Manifest](evidence/batch-004-manifest.json) · [Tests](evidence/batch-004-package-tests.json) · [Generator](../scripts/build_batch004.py) · [Verifier](../scripts/verify_batch004.py).
+
+[Canonical asset audit: OP-005 and OP-009](../docs/batch-004-asset-audit.md). Those entries are not included in the prototype total.
+
 ### Storage and build rules
 
 - Store standalone public artifacts and their evidence at `products/OP-NNN/`; use one permanent ID and link any shared components.

@@ -27,12 +27,12 @@ source_entry_id: "SRC-0016"
 provenance: "Original 88-opportunity catalogue"
 trace_resolution: "Preserved original row"
 product_folder: "master/education/education/op-016-excel-formula-and-reference-toolkit/"
-build_status: "idea"
-repository_built: null
-artifact_url: null
-built_by: null
-built_at: null
-build_notes: null
+build_status: "prototype"
+repository_built: "https://github.com/jayprophit/passive-incomes/tree/main/products/OP-016"
+artifact_url: "https://github.com/jayprophit/passive-incomes/blob/main/products/OP-016/OP-016_Spreadsheet_Formula_Reference.zip"
+built_by: "Kai (AI-assisted)"
+built_at: "2026-12-29"
+build_notes: "Original package and applicable deterministic/functional checks passed; customer, rights, compatibility and delivery gates outstanding. Native spreadsheet formula execution not qualified."
 ---
 
 # OP-016 — Excel formula and reference toolkit
@@ -101,12 +101,12 @@ build_notes: null
 
 | Field | Value |
 |---|---|
-| Build status | `idea` |
-| Repository built | _not yet built_ |
-| Artifact / app URL | _none_ |
-| Built by | — |
-| Built at | — |
-| Notes | — |
+| Build status | `prototype` |
+| Repository built | <https://github.com/jayprophit/passive-incomes/tree/main/products/OP-016> |
+| Artifact / app URL | <https://github.com/jayprophit/passive-incomes/blob/main/products/OP-016/OP-016_Spreadsheet_Formula_Reference.zip> |
+| Built by | Kai (AI-assisted) |
+| Built at | 2026-12-29 |
+| Notes | Original package and applicable deterministic/functional checks passed; customer, rights, compatibility and delivery gates outstanding. Native spreadsheet formula execution not qualified. |
 
 **Is this built?** Add the repository URL (and optional app URL) to
 [`registry/built-products.csv`](../../../../registry/built-products.csv) and open a pull request,

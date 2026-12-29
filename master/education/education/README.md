@@ -4,7 +4,7 @@
 
 **Category:** [Education](../README.md) · **Subject:** Education  
 **Items:** 38 · **Waves:** W1: 33, W3: 4, W4: 1 · **Price span:** £3–£100  
-**Build status:** `idea`: 38
+**Build status:** `idea`: 36, `prototype`: 2
 
 > Children, adults, STEM, programming, construction revision, language, financial literacy
 
@@ -12,8 +12,8 @@
 
 | ID | Opportunity | Wave | Proposed price | Development | Launch | Build status | Built repo |
 |---|---|---|---|---|---|---|---|
-| [OP-013](op-013-educational-worksheets-and-workbooks/README.md) | Educational worksheets and workbooks | W1 | £3–£30 per pack | 1–4 days | 2–7 days | `idea` | — |
-| [OP-016](op-016-excel-formula-and-reference-toolkit/README.md) | Excel formula and reference toolkit | W1 | £10–£30 per pack | 2–5 days | 3–7 days | `idea` | — |
+| [OP-013](op-013-educational-worksheets-and-workbooks/README.md) | Educational worksheets and workbooks | W1 | £3–£30 per pack | 1–4 days | 2–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-013) |
+| [OP-016](op-016-excel-formula-and-reference-toolkit/README.md) | Excel formula and reference toolkit | W1 | £10–£30 per pack | 2–5 days | 3–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-016) |
 | [OP-105](op-105-stem-experiment-guides-and-revision-packs/README.md) | STEM experiment guides and revision packs | W1 | £3–£30 per pack | 2–5 days | 3–7 days | `idea` | — |
 | [OP-521](op-521-primary-reading-workbook/README.md) | Primary reading workbook | W1 | £3–£50 per resource or course pack | 1–7 days | 2–14 days | `idea` | — |
 | [OP-522](op-522-primary-writing-workbook/README.md) | Primary writing workbook | W1 | £3–£50 per resource or course pack | 1–7 days | 2–14 days | `idea` | — |

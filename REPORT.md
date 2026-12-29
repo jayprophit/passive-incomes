@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Author** | Jonathan Powell ([@jayprophit](https://github.com/jayprophit)) |
-| **Version** | 1.4.0 |
+| **Version** | 1.5.0 |
 | **Date** | 29 December 2026 |
 | **Repository** | <https://github.com/jayprophit/passive-incomes> |
 | **Licence** | [MIT](LICENSE) |
@@ -16,7 +16,7 @@
 
 ## Operational system
 
-Current work is tracked in the [live build status](registry/BUILD_STATUS.md), [development queue](registry/BUILD_QUEUE.md) and [public product library](products/README.md). The [system architecture](docs/architecture.md) defines ownership, source integrity, artifact evidence, repository citations and release stages. The current register includes 795 opportunities (742 original plus 53 append-only additions) and 29 prototypes. Batch 003 contains 19 locally checked prompt, document, design, software, financial scenario and creator-operations packages. See the [commercial coverage index](docs/asset-and-online-business-coverage.md). The source analysis below remains the original portfolio baseline, not actual sales evidence.
+Current work is tracked in the [live build status](registry/BUILD_STATUS.md), [development queue](registry/BUILD_QUEUE.md) and [public product library](products/README.md). The [system architecture](docs/architecture.md) defines ownership, source integrity, artifact evidence, repository citations and release stages. The current register includes 795 opportunities (742 original plus 53 append-only additions) and 51 prototypes, with two existing canonical assets linked at specification stage. Batch 003 contains 19 locally checked packages; Batch 004 adds 22 original education, web, creator-management, plugin, financial scenario and documentation packages. See the [commercial coverage index](docs/asset-and-online-business-coverage.md). The source analysis below remains the original portfolio baseline, not actual sales evidence.
 
 ## 1. Executive summary
 
@@ -24,7 +24,7 @@ Current work is tracked in the [live build status](registry/BUILD_STATUS.md), [d
 
 The headline position is deliberately honest:
 
-- There are **742 opportunities/components**, but **none is commercially released**. The original source snapshot has 718 `Not started` and 24 `Audit required` (existing assets or repository capabilities that still need auditing). Across the expanded live register, there are **29 prototypes**, **766 ideas**, **0 beta/built/released**. The 742 counts in baseline tables describe the unmodified source.
+- There are **742 opportunities/components**, but **none is commercially released**. The original source snapshot has 718 `Not started` and 24 `Audit required` (existing assets or repository capabilities that still need auditing). Across the expanded live register, there are **51 prototypes**, **2 specifications**, **742 ideas**, **0 beta/built/released**. The 742 counts in baseline tables describe the unmodified source.
 - **Batch 001 is published as prototypes.** Four locally tested workbooks and a bundle (`OP-001` timesheet and gross pay tracker, `OP-002` income and expenditure tracker, `OP-003` invoice draft and payment tracker, `OP-004` cash flow and profit calculator, and `OP-010` the finance starter bundle) live in [`products/`](products/README.md) with validation evidence and are linked from the [live build dashboard](registry/BUILD_STATUS.md). They have not yet passed native Excel compatibility testing, customer validation, rights review or checkout/delivery qualification.
 - **Batch 002 is published as prototypes.** Four contractor administration workbooks (OP-008, OP-101, OP-103, OP-104) and one contractor starter bundle (OP-011) were locally tested and packaged. Blank-input workbooks also opened and re-saved in LibreOffice; native Excel compatibility, customer validation, applicable rights and delivery gates remain outstanding.
 - The value is not in the number. The value is in **narrowing**: every item now has a stable ID, a category and subject, a proposed price range, a first revenue route, a market thesis, pros and cons, competitors, a validation action, a next action and a release gate.
@@ -356,7 +356,7 @@ The register originally started with all items at `idea`. See the [live build da
 | [`docs/methodology.md`](docs/methodology.md) | Ingestion, reconciliation, maintenance and provenance |
 | [`docs/build-guide.md`](docs/build-guide.md) | How to turn an item into a product and register it |
 | [`docs/data-dictionary.md`](docs/data-dictionary.md) | Every column, status and field explained |
-| [`products/`](products/README.md) | Product library keyed by permanent ID — Batches 001–002: eight workbooks, two bundles and test evidence |
+| [`products/`](products/README.md) | Product library keyed by permanent ID — Batches 001–004: eight workbooks, two bundles, 41 original source/design packages and test evidence |
 | [`registry/built-products.csv`](registry/built-products.csv) | Build register — implementation repository, artifact and status per item |
 | [`registry/BUILD_STATUS.md`](registry/BUILD_STATUS.md) | Live build dashboard — status counts and artifact links |
 | [`registry/asset-audit-queue.csv`](registry/asset-audit-queue.csv) | Existing-asset audit candidates and candidate canonical repositories |

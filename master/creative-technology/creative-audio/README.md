@@ -4,7 +4,7 @@
 
 **Category:** [Creative technology](../README.md) · **Subject:** Creative audio  
 **Items:** 68 · **Waves:** W1: 1, W3: 64, W4: 2, W5: 1 · **Price span:** £5–£300  
-**Build status:** `idea`: 68
+**Build status:** `idea`: 67, `spec`: 1
 
 > Poietek, Universal-Bridge, music, audio, graphics, photography, video, animation, AR/VR
 
@@ -12,7 +12,7 @@
 
 | ID | Opportunity | Wave | Proposed price | Development | Launch | Build status | Built repo |
 |---|---|---|---|---|---|---|---|
-| [OP-009](op-009-original-poietek-sound-packs/README.md) | Original Poietek sound packs | W1 | £5–£50 per pack | 1–3 days | 2–5 days | `idea` | — |
+| [OP-009](op-009-original-poietek-sound-packs/README.md) | Original Poietek sound packs | W1 | £5–£50 per pack | 1–3 days | 2–5 days | `spec` | [repository](https://github.com/jayprophit/Aetherius-OS/tree/b05a44c9e4ab6f9282535ecac344c1b239c44feb) |
 | [OP-036](op-036-music-project-health-checker/README.md) | Music project health checker | W3 | £10–£40 per licence | 1–2 weeks | 1–2 weeks | `idea` | — |
 | [OP-037](op-037-audio-sample-management-utility/README.md) | Audio sample management utility | W3 | £10–£40 per licence | 1–3 weeks | 1–3 weeks | `idea` | — |
 | [OP-038](op-038-music-project-archive-utility/README.md) | Music project archive utility | W3 | £15–£50 per licence | 1–3 weeks | 1–3 weeks | `idea` | — |

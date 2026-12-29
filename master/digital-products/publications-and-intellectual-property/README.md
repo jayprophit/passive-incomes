@@ -4,7 +4,7 @@
 
 **Category:** [Digital products](../README.md) · **Subject:** Publications and intellectual property  
 **Items:** 4 · **Waves:** W1: 4 · **Price span:** £3–£50  
-**Build status:** `idea`: 4
+**Build status:** `idea`: 3, `prototype`: 1
 
 > Templates, trackers, printable resources, reference packs, original digital assets
 
@@ -12,7 +12,7 @@
 
 | ID | Opportunity | Wave | Proposed price | Development | Launch | Build status | Built repo |
 |---|---|---|---|---|---|---|---|
-| [OP-091](op-091-digital-planners-and-printable-reference-cards/README.md) | Digital planners and printable reference cards | W1 | £3–£30 per pack | 1–3 days | 2–7 days | `idea` | — |
+| [OP-091](op-091-digital-planners-and-printable-reference-cards/README.md) | Digital planners and printable reference cards | W1 | £3–£30 per pack | 1–3 days | 2–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-091) |
 | [OP-259](op-259-printable-posters/README.md) | Printable posters | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `idea` | — |
 | [OP-260](op-260-printable-charts/README.md) | Printable charts | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `idea` | — |
 | [OP-261](op-261-printable-reference-cards/README.md) | Printable reference cards | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `idea` | — |

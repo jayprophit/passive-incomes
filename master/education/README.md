@@ -12,7 +12,7 @@
 | Subjects | 3 |
 | Launch phases | W1 (36), W3 (4), W4 (1) |
 | Price span (listed prices) | £3–£100 |
-| Build status | `idea` (41) |
+| Build status | `idea` (38), `prototype` (3) |
 
 ## Subjects in this category
 
@@ -26,8 +26,8 @@
 
 | ID | Opportunity | Subject | Wave | Proposed price | Build status |
 |---|---|---|---|---|---|
-| [OP-013](education/op-013-educational-worksheets-and-workbooks/README.md) | Educational worksheets and workbooks | Education | W1 | £3–£30 per pack | `idea` |
-| [OP-016](education/op-016-excel-formula-and-reference-toolkit/README.md) | Excel formula and reference toolkit | Education | W1 | £10–£30 per pack | `idea` |
+| [OP-013](education/op-013-educational-worksheets-and-workbooks/README.md) | Educational worksheets and workbooks | Education | W1 | £3–£30 per pack | `prototype` |
+| [OP-016](education/op-016-excel-formula-and-reference-toolkit/README.md) | Excel formula and reference toolkit | Education | W1 | £10–£30 per pack | `prototype` |
 | [OP-105](education/op-105-stem-experiment-guides-and-revision-packs/README.md) | STEM experiment guides and revision packs | Education | W1 | £3–£30 per pack | `idea` |
 | [OP-521](education/op-521-primary-reading-workbook/README.md) | Primary reading workbook | Education | W1 | £3–£50 per resource or course pack | `idea` |
 | [OP-522](education/op-522-primary-writing-workbook/README.md) | Primary writing workbook | Education | W1 | £3–£50 per resource or course pack | `idea` |
@@ -66,4 +66,4 @@
 | [OP-062](education/op-062-digital-educational-platform/README.md) | Digital educational platform | Education | W4 | £5–£30 per month | `idea` |
 | [OP-531](construction-and-infrastructure/op-531-construction-training-revision/README.md) | Construction training revision | Construction and infrastructure | W1 | £3–£50 per resource or course pack | `idea` |
 | [OP-532](construction-and-infrastructure/op-532-construction-knowledge-resources/README.md) | Construction knowledge resources | Construction and infrastructure | W1 | £3–£50 per resource or course pack | `idea` |
-| [OP-019](publications-and-intellectual-property/op-019-github-and-engineering-reference-guides/README.md) | GitHub and engineering reference guides | Publications and intellectual property | W1 | £5–£25 per copy | `idea` |
+| [OP-019](publications-and-intellectual-property/op-019-github-and-engineering-reference-guides/README.md) | GitHub and engineering reference guides | Publications and intellectual property | W1 | £5–£25 per copy | `prototype` |

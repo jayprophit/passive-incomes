@@ -4,7 +4,7 @@
 
 **Category:** [Business technology](../README.md) · **Subject:** Professional administration  
 **Items:** 17 · **Waves:** W1: 8, W4: 9 · **Price span:** £5–£200  
-**Build status:** `idea`: 16, `prototype`: 1
+**Build status:** `idea`: 15, `prototype`: 2
 
 > Ergynth, construction, transport, rail, finance, property, retail, logistics, health administration
 
@@ -25,7 +25,7 @@
 | [OP-569](op-569-healthcare-records-administration/README.md) | Healthcare records administration | W4 | £10–£200 per month (illustrative) | 1–9 months | 2–9 months | `idea` | — |
 | [OP-577](op-577-insurance-claims-administration/README.md) | Insurance claims administration | W4 | £10–£200 per month (illustrative) | 1–9 months | 2–9 months | `idea` | — |
 | [OP-753](op-753-property-acquisition-and-rental-cash-flow-scenario-calculator/README.md) | Property acquisition and rental cash-flow scenario calculator | W1 | £10–£50 per toolkit / licence | 1–5 days | 3–10 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-753) |
-| [OP-754](op-754-mortgage-amortisation-and-repayment-scenario-explorer/README.md) | Mortgage amortisation and repayment scenario explorer | W1 | £5–£30 per toolkit / licence | 1–5 days | 3–10 days after validation | `idea` | — |
+| [OP-754](op-754-mortgage-amortisation-and-repayment-scenario-explorer/README.md) | Mortgage amortisation and repayment scenario explorer | W1 | £5–£30 per toolkit / licence | 1–5 days | 3–10 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-754) |
 | [OP-755](op-755-rental-void-operating-cost-and-occupancy-scenario-planner/README.md) | Rental void, operating cost and occupancy scenario planner | W1 | £10–£30 per toolkit / licence | 1–5 days | 3–10 days after validation | `idea` | — |
 | [OP-756](op-756-property-refurbishment-budget-and-staged-cash-tracker/README.md) | Property refurbishment budget and staged cash tracker | W1 | £10–£50 per toolkit / licence | 1–5 days | 3–10 days after validation | `idea` | — |
 | [OP-757](op-757-property-acquisition-evidence-and-due-diligence-checklist/README.md) | Property acquisition evidence and due-diligence checklist | W1 | £10–£35 per toolkit / licence | 1–5 days | 3–10 days after validation | `idea` | — |

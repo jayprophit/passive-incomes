@@ -1,0 +1,26 @@
+# First commercial offer candidates
+
+These are proposed offers using existing prototype artifacts. The ranges and launch estimates are the original planning assumptions, **not verified prices, demand, revenue predictions or release dates**. Because the prototype source files are published under the repository's MIT licence, a paid package should compete on convenience, documentation, support, specialised variants or useful additional services, not imply exclusive access to the existing public files. No checkout, orders, customer acquisition or paid spending has been performed.
+
+| ID | Candidate offer | Proposed range | Original launch estimate | Delivery evidence still needed |
+|---|---|---:|---|---|
+| [OP-010](../products/OP-010/README.md) | Small business finance starter bundle | £20–50 | 3–5 days | Native Excel formula test, sample usage, customer feedback and fulfilment check |
+| [OP-011](../products/OP-011/README.md) | Contractor-administration starter bundle | £30–100 | 3–7 days | Confirm actual construction workflow fit, Excel compatibility and bundle delivery; not a safety/compliance product |
+| [OP-006](../products/OP-006/README.md) | AI engineering prompt pack and guided setup | £10–30 | 2–3 days | Use case demonstration, human review across target tools, feedback and delivery |
+| [OP-768](../products/OP-768/README.md) | Creator editorial calendar and management kit | £5–30 | 3–14 days after validation | Demonstrate linked content records, customer test, rights and checkout/delivery |
+| [OP-092](../products/OP-092/README.md) | Original landing page template plus customisation | £10–100 | 3–7 days | Actual target browser/viewport tests, accessible interactions, buyer feedback and edited demo |
+| [OP-784](../products/OP-784/README.md) | Local CMS plugin starter for developers | £10–60 | 3–14 days after validation | Specific host compatibility and security review; no WordPress or proprietary CMS compatibility claim |
+| [OP-794](../products/OP-794/README.md) | Searchable offline documentation kit | £10–50 | 3–14 days after validation | Native browser and accessibility checks, real documentation use case and delivery |
+
+## Required gates for each offer
+
+1. Record permanent ID, version, immutable artifact hash and source revision.
+2. Demonstrate on a clean supported target environment with synthetic data. Document failed or untested targets.
+3. Confirm distribution rights, exact licence, security, privacy, accurate compatibility claims and support scope.
+4. Show a sample to relevant buyers; record feedback, actual willingness to pay and acquisition time. Do not invent testimonials, customers or sales.
+5. Test actual approved fulfilment process and refund/support route. Never use live payment details for a simulated test; use approved test environment.
+6. Record actual authorisation, launch URL, payment/fulfilment evidence and operating costs before marking an item **released** or recognising revenue.
+
+## Next actions
+
+Start with one contractor or small-business offer, one creator offer and one reusable developer tool. Reuse public artifacts and collect evidence rather than creating duplicate products. An owner-approved paid sale, store or external marketing action still requires the actual distribution/payment setup and applicable approvals. No new business brand is assumed, and Sifdat remains retired.

@@ -12,7 +12,7 @@
 | Subjects | 3 |
 | Launch phases | W1 (1), W3 (64), W4 (5) |
 | Price span (listed prices) | £5–£200 |
-| Build status | `idea` (70) |
+| Build status | `idea` (69), `spec` (1) |
 
 ## Subjects in this category
 
@@ -95,4 +95,4 @@
 | [OP-121](scientific-intelligence/op-121-nanotechnology-literature-and-discovery-maps/README.md) | Nanotechnology literature and discovery maps | Scientific intelligence | W4 | £10–£100 per month | `idea` |
 | [OP-123](scientific-intelligence/op-123-quantum-education-simulators/README.md) | Quantum education simulators | Scientific intelligence | W4 | £5–£50 per month | `idea` |
 | [OP-114](construction-and-infrastructure/op-114-rail-incident-research-and-pattern-tracker/README.md) | Rail incident research and pattern tracker | Construction and infrastructure | W3 | £10–£75 per licence | `idea` |
-| [OP-005](publications-and-intellectual-property/op-005-mat-digital-reference-book/README.md) | MAT digital reference book | Publications and intellectual property | W1 | £10–£30 per copy | `idea` |
+| [OP-005](publications-and-intellectual-property/op-005-mat-digital-reference-book/README.md) | MAT digital reference book | Publications and intellectual property | W1 | £10–£30 per copy | `spec` |

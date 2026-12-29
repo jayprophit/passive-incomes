@@ -4,7 +4,7 @@
 
 **Category:** [Scientific intelligence](../README.md) · **Subject:** Publications and intellectual property  
 **Items:** 1 · **Waves:** W1: 1 · **Price span:** £10–£30  
-**Build status:** `idea`: 1
+**Build status:** `spec`: 1
 
 > MAT, chemistry, physics, biology, materials, astronomy, archaeology, geology, nanotech
 
@@ -12,7 +12,7 @@
 
 | ID | Opportunity | Wave | Proposed price | Development | Launch | Build status | Built repo |
 |---|---|---|---|---|---|---|---|
-| [OP-005](op-005-mat-digital-reference-book/README.md) | MAT digital reference book | W1 | £10–£30 per copy | 1–3 days | 2–5 days | `idea` | — |
+| [OP-005](op-005-mat-digital-reference-book/README.md) | MAT digital reference book | W1 | £10–£30 per copy | 1–3 days | 2–5 days | `spec` | [repository](https://github.com/jayprophit/Materials-Atlas-Table-Codex---MAT/tree/3b68842f993a31f8385579b47ad3f1d800c8e669) |
 
 ## Files in this folder
 

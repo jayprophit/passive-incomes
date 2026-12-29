@@ -1,0 +1,141 @@
+{
+  "batch": "004",
+  "date": "2026-12-29",
+  "stage": "prototype",
+  "check_count": 202,
+  "validation": "Local package, structural, deterministic, code and workflow checks; no commercial qualification.",
+  "files": {
+    "products/OP-013/OP-013_Everyday_Maths_Workbook.zip": {
+      "sha256": "091ff514d343a31f422d24b8c3cd932155eb797728fd3a0089cfc23d8bf1f9c6",
+      "bytes": 3990,
+      "member_count": 5,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-014/OP-014_Small_Digital_Product_Field_Guide.zip": {
+      "sha256": "432695de070b3804c454979e2fa3482aa463e74cbc349870cb9cd0664affa490",
+      "bytes": 4643,
+      "member_count": 5,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-016/OP-016_Spreadsheet_Formula_Reference.zip": {
+      "sha256": "9492798b8c138541ce85e51acab65b05d2e9478a980dcaacc1a0f30ac1d072ae",
+      "bytes": 2090,
+      "member_count": 5,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-019/OP-019_Git_Engineering_Reference.zip": {
+      "sha256": "38c01ec4f87f80122d89eba8b4dd969fa177abf464bec362f547d5fd542fc0ae",
+      "bytes": 1825,
+      "member_count": 4,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-089/OP-089_Business_Project_Import_Templates.zip": {
+      "sha256": "bc9f726a80ec25941ab214afdceab8f9c1cdaad37cfbe9af2463bfb5a2fb658e",
+      "bytes": 3217,
+      "member_count": 8,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-091/OP-091_Weekly_Printable_Planner.zip": {
+      "sha256": "6e2a15ced034bd91beb01022c17c2c56632c77951368b0b8f0fa9d0a43b43783",
+      "bytes": 2032,
+      "member_count": 3,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-092/OP-092_Original_Landing_Page_Kit.zip": {
+      "sha256": "e26842fefec634d22c5ccc8290e3830772286cb87bc9257639182bd088dfa033",
+      "bytes": 2530,
+      "member_count": 3,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-094/OP-094_Original_UI_Component_Starter.zip": {
+      "sha256": "2b8588198c9fc5e55a61cd8e7150116841b89cf6e4b4d4940615da43f10f45b1",
+      "bytes": 3087,
+      "member_count": 4,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-099/OP-099_Engineering_Unit_Conversion.zip": {
+      "sha256": "96117cd408b2d4c1e0d252de4b1feb74dbdfbc4b000cf68a7570ab53e56bfcbf",
+      "bytes": 3711,
+      "member_count": 6,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-769/OP-769_Creator_Rights_Inventory.zip": {
+      "sha256": "99a1bc5776b35bd0d596d5ba7c01e100644022d727882e33f2f7aa903a0d3e9d",
+      "bytes": 3310,
+      "member_count": 8,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-770/OP-770_Video_Performance_Scenario.zip": {
+      "sha256": "9d3a760fa7dd9668b17dcc4520637f0e12be3dbf569c8dcd7062de2ea98302c6",
+      "bytes": 4249,
+      "member_count": 7,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-771/OP-771_Podcast_Production_Workflow.zip": {
+      "sha256": "1ce68203b7f3b21ecc91cf8eada052881d25cd4d4ab065fe05ca3acd8a7e0ca1",
+      "bytes": 3499,
+      "member_count": 9,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-772/OP-772_Newsletter_Editorial_Operations.zip": {
+      "sha256": "135103dc2285dec63b3d309a65795dcf240a2f44a37deba6b8a9ab1c33d096f0",
+      "bytes": 3574,
+      "member_count": 10,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-774/OP-774_Sponsorship_Deliverables_Manager.zip": {
+      "sha256": "5a164e117982914b06a14c711adc67408208961f16cf46b30ede7c744b2da544",
+      "bytes": 3670,
+      "member_count": 10,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-775/OP-775_Digital_SKU_Fulfilment_Register.zip": {
+      "sha256": "1dff38025f619f33ddf72a617659dc91581924223cdbca60d9110ba38437ab7b",
+      "bytes": 3347,
+      "member_count": 8,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-776/OP-776_Creator_Advertising_Reconciliation.zip": {
+      "sha256": "fce9b47e645000ca4a7b203474bba37ada9749e5a0fc630d5546a7a636e37c36",
+      "bytes": 3883,
+      "member_count": 6,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-784/OP-784_Local_CMS_Plugin_Starter.zip": {
+      "sha256": "8acfad7e825c4dd6591f3e4d8e43c8c18c00d0db439c8ad5f11373ce407396a4",
+      "bytes": 2664,
+      "member_count": 7,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-794/OP-794_Local_Searchable_Knowledge_Base.zip": {
+      "sha256": "74d25979913084df4691e80c5afcc828d199120a286d01c6f58397b1f9b00d9e",
+      "bytes": 3235,
+      "member_count": 5,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-748/OP-748_Savings_Deposit_Scenario.zip": {
+      "sha256": "735bb86f25c790a98304dad66a64a099c491e6705e47bd310a956018667756ee",
+      "bytes": 3975,
+      "member_count": 6,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-754/OP-754_Mortgage_Repayment_Scenario.zip": {
+      "sha256": "2b5f7fe677dd748813281c1f8543e147177b1c01f4c80b9d4c808134111e17cc",
+      "bytes": 3893,
+      "member_count": 6,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-759/OP-759_Startup_Runway_Scenario.zip": {
+      "sha256": "312a67447dd69b1b789929b1bfe3a28f9f592692c49b186264257603015769a3",
+      "bytes": 3800,
+      "member_count": 6,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-787/OP-787_Conversion_Experiment_Scenario.zip": {
+      "sha256": "d46a18918d2f7d2e4610782eed4e2da0789262ac91d7909ebbf36c1e03d40d0c",
+      "bytes": 3779,
+      "member_count": 6,
+      "zip_integrity": "PASS"
+    }
+  }
+}
