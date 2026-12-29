@@ -2,8 +2,8 @@
   "batch": "006",
   "date": "2026-12-29",
   "registered_opportunities": 882,
-  "prototype_artifacts_reviewed": 170,
-  "original_packages_with_embedded_license": 100,
+  "prototype_artifacts_reviewed": 172,
+  "original_packages_with_embedded_license": 102,
   "delivery_editions": 10,
   "flagged_products": 11,
   "scope": "Current artifacts checked without changing artifact bytes or registry statuses. Static syntax/structure and bounded wording scan; not an AI-authorship detector, full security audit, human fact-check or commercial release.",
@@ -1074,6 +1074,25 @@
       "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
     },
     {
+      "id": "OP-195",
+      "artifact": "products/OP-195/OP-195_Site_Diary.zip",
+      "sha256": "b7393f459f358549041b512953f341432df8354f31070890a013fcdd2083a9e6",
+      "batch": "site",
+      "kind": "ZIP package",
+      "member_count": 3,
+      "file_type_counts": {
+        ".html": 1,
+        ".txt": 2
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Extract ZIP and open `SiteDiary.html` in an actual browser. Fill date, site/job reference and work progress; save JSON backup before closing.",
+      "example_or_check": "Reopen backup, export CSV or print/PDF draft. No autosave, attachments, sensitive records or safety/compliance claims; use the organisation’s approved records separately. Physical device and buyer validation remain open.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
       "id": "OP-197",
       "artifact": "products/OP-197/OP-197_Shiftbook_Report_v0.1.0.zip",
       "sha256": "67c74ac435d32bf49cc15860f36c8f4bf21fd4ccd771635db8ca9867d04071cc",
@@ -1567,6 +1586,25 @@
           "file": "op-142-motion-templates/html/title_card.html"
         }
       ],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-307",
+      "artifact": "products/OP-307/OP-307_Equipment_Hire_Board.zip",
+      "sha256": "abb510725656059c94421815f50f6282b70de770f00b6c9113630f7dee532464",
+      "batch": "equipment",
+      "kind": "ZIP package",
+      "member_count": 3,
+      "file_type_counts": {
+        ".html": 1,
+        ".txt": 2
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Extract ZIP and open `EquipmentHire.html` in an actual browser. Add a planned hire reference, equipment, job, quantity and dates. Edit when issued or returned.",
+      "example_or_check": "Choose review date for return reminders. Save JSON backup manually; reopen to resume, export CSV or print visible records. No booking, cost, equipment availability or safety claim. Device and buyer validation remain open.",
+      "flags": [],
       "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
     },
     {

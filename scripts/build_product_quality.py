@@ -176,6 +176,8 @@ def audit_one(path):
                         if HYPE.search(line):flags.append({"type":"wording review (not proof of unsupported claim)","file":n,"line":i})
     return {"kind":kind,"members":names,"types":dict(sorted(counts.items())),"embedded_exact_mit_license":license_inside,"workbooks":workbooks,"readme":readme,"schema":schema,"report_specs":reports,"cases":cases,"flags":flags}
 def first_use(oid,a):
+    if oid=="OP-307":return ("Extract ZIP and open `EquipmentHire.html` in an actual browser. Add a planned hire reference, equipment, job, quantity and dates. Edit when issued or returned.", "Choose review date for return reminders. Save JSON backup manually; reopen to resume, export CSV or print visible records. No booking, cost, equipment availability or safety claim. Device and buyer validation remain open.")
+    if oid=="OP-195":return ("Extract ZIP and open `SiteDiary.html` in an actual browser. Fill date, site/job reference and work progress; save JSON backup before closing.", "Reopen backup, export CSV or print/PDF draft. No autosave, attachments, sensitive records or safety/compliance claims; use the organisation’s approved records separately. Physical device and buyer validation remain open.")
     if {"example.json", "ledger.py", "reports.py"}.issubset(a["members"]):
         from build_shiftbook import instructions
         return instructions(int(oid[3:]))
@@ -200,6 +202,8 @@ def first_use(oid,a):
         return ("Open `index.html` locally. "+details[oid],"Run `node test.cjs` against the included model. No live prices, tax, trading or external execution.")
     raise ValueError("Missing first-use review for "+oid)
 def description(a,oid,registry):
+    if oid=="OP-307":return "Portable offline multi-record hire board for planned issue and return dates, factual status, review-date reminders and record export."
+    if oid=="OP-195":return "Portable single-day offline diary for factual work progress, observed conditions, resource references, delays and handover."
     if oid=="OP-096": return "Plotmarks includes three plant marker shapes, a six-piece sheet, editable lettering and matched SVG and DXF drawings."
     if oid=="OP-105": return "Paper Bridge Lab compares three paper shapes across nine trials. It includes a printable investigation and a recorder for mean drop, range and CSV export."
     if oid == "OP-849": return "Illustrative lifetime cost and global allocation scenario workbook."
@@ -242,6 +246,8 @@ def build():
         if oid in creative_supplements:
             filename, summary = creative_supplements[oid]
             output += ["## Additional native-tested edition", "", f"[{filename}]({filename}) — {summary}", "", "[Native tests](../evidence/batch-creative012-native-tests.json) · [Exact artifact manifest](../evidence/batch-creative012-manifest.json)", ""]
+        if oid == "OP-092":
+            output += ["## Free customization edition 0.2", "", "[Download the offline customizer](delivery/OP-092_Customization_Edition_v0.2.zip). Original MIT starter ZIP preserved byte-for-byte, editable local draft and fixed palettes, sandboxed preview and script-free static HTML export with exact MIT licence. Use the fictional sample and local JSON draft backup; no account, data collection, publishing, payment or sales.", "", "[Exact edition manifest](../evidence/batch-landing-customizer-manifest.json) · [Local tests](../evidence/batch-landing-customizer-local-tests.json) · [Hosted browser test](../../tests/test_landing_customizer.py). Physical devices, full accessibility, independent, buyer and commercial qualification remain open.", ""]
         (ROOT/"products"/oid/"README.md").write_text("\n".join(output),encoding="utf-8")
         # Exclude raw prose and underlying sensitive/local data from quality evidence.
         records.append({"id":oid,"artifact":rel,"sha256":sha,"batch":batch,"kind":a["kind"],"member_count":len(a["members"]),"file_type_counts":a["types"],"workbooks":a["workbooks"],"embedded_exact_mit_license":a["embedded_exact_mit_license"],"delivery_edition":editions.get(oid,{}).get("path"),"first_use":first,"example_or_check":check,"flags":a["flags"],"review_limit":"bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"})
