@@ -1,0 +1,31 @@
+name: Native 3D import qualification
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/qualify_native_3d.py'
+      - '.github/workflows/native-3d-qualification.yml'
+      - 'products/OP-100/**'
+permissions:
+  contents: read
+jobs:
+  blender:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Blender
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y blender
+          blender --version
+      - name: Import actual product samples
+        run: blender --background --factory-startup --python-exit-code 1 --python scripts/qualify_native_3d.py
+      - name: Retain evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: native-3d-evidence
+          path: native-3d-evidence.json
+          if-no-files-found: error
