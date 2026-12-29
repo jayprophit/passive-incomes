@@ -40,6 +40,8 @@ jobs:
           python3 scripts/build_catalog.py
           python3 scripts/build_coverage.py
           python3 scripts/build_coverage_register.py
+          python3 scripts/build_quality_delivery.py
+          python3 scripts/build_product_quality.py
           python3 scripts/verify_portfolio.py
       - name: Commit results
         run: |
@@ -48,6 +50,6 @@ jobs:
           git add -A
           git config user.name "bot"
           git config user.email "bot@example.com"
-          git commit -m "Qualify native MP4/WebM encoding, record security scans and refresh coverage register" || true
+          git commit -m "Refresh quality delivery records after native video qualification" || true
           git pull --rebase origin main
           git push origin HEAD:main
