@@ -8,7 +8,7 @@ on:
       - 'products/OP-043/**'
       - 'products/OP-045/**'
 permissions:
-  contents: read
+  contents: write
 jobs:
   browser:
     strategy:
@@ -21,6 +21,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -30,6 +31,23 @@ jobs:
       - if: runner.os != 'Linux'
         run: python -m playwright install chromium firefox webkit
       - run: python scripts/browser_device_qualification.py
+      - name: Print failed browser checks
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import json
+          d = json.load(open('browser-device-evidence.json'))
+          print(json.dumps([r for r in d.get('results', []) if not r.get('passed')], indent=2))
+          PY
+      - name: Commit browser evidence
+        if: always() && matrix.os == 'ubuntu-24.04'
+        run: |
+          git add browser-device-evidence.json
+          git config user.name bot
+          git config user.email bot@example.com
+          git commit -m "Record browser device qualification evidence" || true
+          git pull --rebase origin main || true
+          git push origin HEAD:main || true
       - if: always()
         uses: actions/upload-artifact@v4
         with:
