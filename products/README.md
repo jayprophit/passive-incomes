@@ -261,3 +261,13 @@ Six actual downloadable packages, four newly prototyped opportunity IDs and two 
 | [OP-471](OP-471/README.md) | [Waveform Workbench](OP-471/OP-471_Waveform_Workbench.zip) | Responsive local-first WAV analysis app with real HTTP API, PCM16 analysis, SQLite reports and CSV export. |
 
 Five new prototype IDs; [exact artifact manifest](evidence/batch-design014-manifest.json) · [native evidence](evidence/batch-design014-native-tests.json) · [build sources](../scripts/design014/README.md). No independent or commercial acceptance.
+
+## Batch design017 — robotics, sustainable concepts and animated characters
+
+| ID | Artifact | Scope |
+|---|---|---|
+| [OP-248](OP-248/README.md) | [FieldMotion Robotics Component Choices](OP-248/OP-248_FieldMotion_Robotics_Component_Choices.zip) | Two unpowered robotics mounting-plate concepts with separate L-brackets; compact and extended sizes. |
+| [OP-249](OP-249/README.md) | [FieldGrow Nursery Tray Choices](OP-249/OP-249_FieldGrow_Nursery_Tray_Choices.zip) | Two original nested plant nursery tray concepts with drain apertures and an open collection reservoir. |
+| [OP-285](OP-285/README.md) | [FieldKin Articulated Robot Characters](OP-285/OP-285_FieldKin_Articulated_Robot_Characters.zip) | Two original stylised rigid robot characters, Moss Scout and Dune Courier, with one synchronized scan clip per GLB. |
+
+[Exact artifact manifest](evidence/batch-design017-manifest.json) · [native evidence](evidence/batch-design017-native-tests.json) · [build sources](../scripts/design017/README.md). No independent or commercial acceptance.

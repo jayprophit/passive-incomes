@@ -97,5 +97,20 @@
         "sha256": "0aacffc4f5fe379f8bf8b4c79d5d62c839239140eae7cb240af395b61233d63b"
       }
     ]
+  },
+  "native_design_batch017": {
+    "ids": [
+      "OP-248",
+      "OP-249",
+      "OP-285"
+    ],
+    "observed": "Linux-hosted native CadQuery solid re-import and closed STL checks, hole-volume and nominal geometry checks; Blender and Godot imports of original articulated characters; Godot Scan clip motion on three pivots per character.",
+    "limitations": "No hardware fabrication, plant/material testing, other engines or devices; no independent acceptance.",
+    "evidence": [
+      {
+        "path": "products/evidence/batch-design017-native-tests.json",
+        "sha256": "88aba00e4cec0b411ff673b589d6ae44a8fd7732c83a5d1bf95f57b3df11fd1c"
+      }
+    ]
   }
 }

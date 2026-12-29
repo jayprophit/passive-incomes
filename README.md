@@ -4,9 +4,9 @@ Browse income ideas, download prototypes and see which checks each product still
 
 <!-- live-portfolio:start -->
 [![Catalogue](https://img.shields.io/badge/catalogue-882_opportunities-green)](master/README.md)
-[![Prototypes](https://img.shields.io/badge/prototypes-165%2F882-orange)](registry/BUILD_STATUS.md)
+[![Prototypes](https://img.shields.io/badge/prototypes-168%2F882-orange)](registry/BUILD_STATUS.md)
 
-**165 prototype entries out of 882 opportunities** (18.71%). The catalogue also tracks 2 specifications, 715 ideas and 0 commercial releases.
+**168 prototype entries out of 882 opportunities** (19.05%). The catalogue also tracks 2 specifications, 712 ideas and 0 commercial releases.
 
 [Browse 14 categories and 19 subjects](master/README.md) or [check each build](registry/BUILD_STATUS.md). Several entries share an implementation.
 <!-- live-portfolio:end -->

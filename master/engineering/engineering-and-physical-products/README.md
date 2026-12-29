@@ -4,7 +4,7 @@
 
 **Category:** [Engineering](../README.md) · **Subject:** Engineering and physical products  
 **Items:** 68 · **Waves:** W1: 18, W2: 1, W3: 25, W4: 24 · **Price span:** £3–£500  
-**Build status:** `idea`: 61, `prototype`: 7
+**Build status:** `idea`: 59, `prototype`: 9
 
 > CAD, CNC, electronics, robotics, digital twins, manufacturing, IoT, STEM kits
 
@@ -26,8 +26,8 @@
 | [OP-244](op-244-modular-storage-designs/README.md) | Modular storage designs | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-244) |
 | [OP-245](op-245-electronics-enclosure-designs/README.md) | Electronics enclosure designs | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-245) |
 | [OP-247](op-247-educational-model-designs/README.md) | Educational model designs | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `idea` | — |
-| [OP-248](op-248-robotics-component-designs/README.md) | Robotics component designs | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `idea` | — |
-| [OP-249](op-249-sustainable-technology-designs/README.md) | Sustainable technology designs | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `idea` | — |
+| [OP-248](op-248-robotics-component-designs/README.md) | Robotics component designs | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-248) |
+| [OP-249](op-249-sustainable-technology-designs/README.md) | Sustainable technology designs | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-249) |
 | [OP-250](op-250-commercial-manufacturing-design-licences/README.md) | Commercial manufacturing design licences | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `idea` | — |
 | [OP-251](op-251-design-bundles/README.md) | Design bundles | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-251) |
 | [OP-029](op-029-custom-cad-design/README.md) | Custom CAD design | W2 | £50–£500 per project | 2–10 days | 1–7 days to offer | `idea` | — |

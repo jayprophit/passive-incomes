@@ -108,8 +108,8 @@ OP-244,Modular storage designs,prototype,58d4c3050875c8b45b2c56df9e65e34d9cd38cd
 OP-245,Electronics enclosure designs,prototype,191562fdca13562d9abb953d9212000a05037e8b10fff3c9782aa0741f3c3737,artifact structure/content scan; concise first-use guide,products/OP-245/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-246,Construction accessory designs,idea,,planned; no artifact to review,,,,not established
 OP-247,Educational model designs,idea,,planned; no artifact to review,,,,not established
-OP-248,Robotics component designs,idea,,planned; no artifact to review,,,,not established
-OP-249,Sustainable technology designs,idea,,planned; no artifact to review,,,,not established
+OP-248,Robotics component designs,prototype,b09047a49e8f4ec1abf45d1d3c8b5dc2a2ad2d5b27c96d608f3cc3eb7ece026d,artifact structure/content scan; concise first-use guide,products/OP-248/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-249,Sustainable technology designs,prototype,dbd67c9ea2e48f86bb373243f22402cfb6754de337feee2a2c3b812ac0e402ec,artifact structure/content scan; concise first-use guide,products/OP-249/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-250,Commercial manufacturing design licences,idea,,planned; no artifact to review,,,,not established
 OP-251,Design bundles,prototype,f35850abece5226d8193c9c8ca7dbfcdbd666c8dcac4d1d3179e7297fe992b82,artifact structure/content scan; concise first-use guide,products/OP-251/README.md,review required,wording review (not proof of unsupported claim): cad/samples/README.txt; wording review (not proof of unsupported claim): op-251-design-bundles/README.md,not established
 OP-252,Notion templates,idea,,planned; no artifact to review,,,,not established
@@ -145,7 +145,7 @@ OP-281,JavaScript automation scripts,idea,,planned; no artifact to review,,,,not
 OP-282,Shell automation scripts,idea,,planned; no artifact to review,,,,not established
 OP-283,Software boilerplates,idea,,planned; no artifact to review,,,,not established
 OP-284,Web app starter kits,idea,,planned; no artifact to review,,,,not established
-OP-285,Original game characters,idea,,planned; no artifact to review,,,,not established
+OP-285,Original game characters,prototype,867ecb178bd5d9ec1f8371ef6098007818ce89a0be0844c47d96113c1e5f15e3,artifact structure/content scan; concise first-use guide,products/OP-285/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-286,Original game environments,prototype,4ea1e78e9af68280b46e38c3573dd549290cdc86edeaf0356005b2bb08e1b187,artifact structure/content scan; concise first-use guide,products/OP-286/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-287,Original game UI assets,idea,,planned; no artifact to review,,,,not established
 OP-288,Math calculation tools,idea,,planned; no artifact to review,,,,not established
