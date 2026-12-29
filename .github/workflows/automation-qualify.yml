@@ -1,5 +1,6 @@
 name: Install automation and qualify video/security
 on:
+  workflow_dispatch:
   push:
     paths:
       - '.sync/TRIGGER'
@@ -45,10 +46,11 @@ jobs:
       - name: Commit results
         run: |
           set -e
-          rm -f .sync/TRIGGER .github/workflows/automation-qualify.yml
+          rm -f .sync/TRIGGER .github/workflows/native-video-encoding.yml .github/workflows/native-security-scan.yml
           git add -A
+          git status --short
           git config user.name "bot"
           git config user.email "bot@example.com"
           git commit -m "Qualify native MP4/WebM encoding and record automated security scans" || true
-          git pull --rebase origin main || true
+          git pull --rebase origin main
           git push origin HEAD:main
