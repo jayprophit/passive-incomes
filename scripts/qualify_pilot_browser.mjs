@@ -160,16 +160,29 @@ async function main() {
       // Select exact href via the actual link attribute, normalized from the page.
       const href=await evalJs('document.querySelectorAll("article a.download")['+linkIndex+'].getAttribute("href")');
       const selector='article a.download[href='+JSON.stringify(href)+']';
-      const from=client.events.length;await click(selector);
+      const from=client.events.length;const before=new Set(await fs.readdir(downloads));await click(selector);
       let began;
       for(let i=0;i<120;i++){
         const event=client.events.slice(from).find(e=>['Browser.downloadWillBegin','Page.downloadWillBegin'].includes(e.method)&&e.params.url===uri);
         if(event){began=event.params;break}await sleep(100);
       }
       invariant(began,'Missing actual Chrome download start event for '+offer.id);
-      await client.waitEvent('Browser.downloadProgress',from,e=>e.guid===began.guid&&e.state==='completed');
-      const downloaded=await fs.readFile(path.join(downloads,began.guid));
-      check(rows,'preview actual download '+offer.id,sha(downloaded)===expected&&downloaded.length===size,{sha256:sha(downloaded),bytes:downloaded.length,expected_sha256:expected});
+      // Different Chrome releases route progress via Page or Browser events.
+      // Accept only a newly created, complete file in the isolated download directory
+      // with the exact expected bytes, after a real browser download-start event.
+      let downloaded, progressEvent=false;
+      for(let i=0;i<200;i++){
+        const progress=client.events.slice(from).find(e=>['Browser.downloadProgress','Page.downloadProgress'].includes(e.method)&&e.params.guid===began.guid&&e.params.state==='completed');
+        if(progress)progressEvent=true;
+        for(const name of await fs.readdir(downloads)){
+          if(before.has(name)||name.endsWith('.crdownload')||name.endsWith('.tmp'))continue;
+          const bytes=await fs.readFile(path.join(downloads,name)).catch(()=>null);
+          if(bytes&&bytes.length===size&&sha(bytes)===expected){downloaded=bytes;break;}
+        }
+        if(downloaded)break;await sleep(100);
+      }
+      invariant(downloaded,'No completed exact-byte browser download for '+offer.id);
+      check(rows,'preview actual download '+offer.id,true,{sha256:sha(downloaded),bytes:downloaded.length,expected_sha256:expected,progress_event_observed:progressEvent});
     }
     check(rows,'preview no payment capture form',await evalJs('document.querySelectorAll("form,input[type=password],iframe").length')===0);
     // Export only the exact HTML member from each pinned ZIP via stdlib Python.
