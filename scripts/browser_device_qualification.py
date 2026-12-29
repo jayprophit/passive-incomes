@@ -25,7 +25,8 @@ with sync_playwright() as p:
                 raise RuntimeError(f"{product}: expected one server")
             server = servers[0]
             url = f"http://127.0.0.1:{port}"
-            proc = subprocess.Popen([sys.executable, str(server), "--port", str(port)], cwd=server.parent)
+            import os
+            proc = subprocess.Popen([sys.executable, str(server), "--port", str(port)], cwd=server.parent, env={**os.environ, "APP_RATE_LIMIT_PER_MIN": "10000"})
             try:
                 for _ in range(60):
                     if proc.poll() is not None:

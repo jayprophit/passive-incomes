@@ -151,7 +151,7 @@
       "metrics": {
         "width": 320,
         "scroll": 320,
-        "text": 375
+        "text": 493
       },
       "errors": []
     },
@@ -161,8 +161,13 @@
       "profile": "large-display",
       "width": 1920,
       "height": 1080,
-      "passed": false,
-      "error": "HTTP navigation failed"
+      "passed": true,
+      "metrics": {
+        "width": 1920,
+        "scroll": 1920,
+        "text": 493
+      },
+      "errors": []
     },
     {
       "product": "OP-043",
@@ -170,8 +175,13 @@
       "profile": "desktop",
       "width": 1440,
       "height": 900,
-      "passed": false,
-      "error": "HTTP navigation failed"
+      "passed": true,
+      "metrics": {
+        "width": 1440,
+        "scroll": 1440,
+        "text": 495
+      },
+      "errors": []
     },
     {
       "product": "OP-043",
@@ -179,8 +189,13 @@
       "profile": "phone",
       "width": 390,
       "height": 844,
-      "passed": false,
-      "error": "HTTP navigation failed"
+      "passed": true,
+      "metrics": {
+        "width": 390,
+        "scroll": 390,
+        "text": 495
+      },
+      "errors": []
     },
     {
       "product": "OP-043",
@@ -188,8 +203,13 @@
       "profile": "tablet",
       "width": 768,
       "height": 1024,
-      "passed": false,
-      "error": "HTTP navigation failed"
+      "passed": true,
+      "metrics": {
+        "width": 768,
+        "scroll": 768,
+        "text": 495
+      },
+      "errors": []
     },
     {
       "product": "OP-043",
@@ -197,8 +217,13 @@
       "profile": "tablet-landscape",
       "width": 1024,
       "height": 768,
-      "passed": false,
-      "error": "HTTP navigation failed"
+      "passed": true,
+      "metrics": {
+        "width": 1024,
+        "scroll": 1024,
+        "text": 495
+      },
+      "errors": []
     },
     {
       "product": "OP-043",
@@ -206,8 +231,13 @@
       "profile": "small-phone",
       "width": 320,
       "height": 640,
-      "passed": false,
-      "error": "HTTP navigation failed"
+      "passed": true,
+      "metrics": {
+        "width": 320,
+        "scroll": 320,
+        "text": 495
+      },
+      "errors": []
     },
     {
       "product": "OP-043",
@@ -373,7 +403,7 @@
       "metrics": {
         "width": 320,
         "scroll": 320,
-        "text": 447
+        "text": 548
       },
       "errors": []
     },
@@ -383,8 +413,13 @@
       "profile": "large-display",
       "width": 1920,
       "height": 1080,
-      "passed": false,
-      "error": "HTTP navigation failed"
+      "passed": true,
+      "metrics": {
+        "width": 1920,
+        "scroll": 1920,
+        "text": 548
+      },
+      "errors": []
     },
     {
       "product": "OP-045",
@@ -392,8 +427,13 @@
       "profile": "desktop",
       "width": 1440,
       "height": 900,
-      "passed": false,
-      "error": "HTTP navigation failed"
+      "passed": true,
+      "metrics": {
+        "width": 1440,
+        "scroll": 1440,
+        "text": 550
+      },
+      "errors": []
     },
     {
       "product": "OP-045",
@@ -401,8 +441,13 @@
       "profile": "phone",
       "width": 390,
       "height": 844,
-      "passed": false,
-      "error": "HTTP navigation failed"
+      "passed": true,
+      "metrics": {
+        "width": 390,
+        "scroll": 390,
+        "text": 550
+      },
+      "errors": []
     },
     {
       "product": "OP-045",
@@ -410,8 +455,13 @@
       "profile": "tablet",
       "width": 768,
       "height": 1024,
-      "passed": false,
-      "error": "HTTP navigation failed"
+      "passed": true,
+      "metrics": {
+        "width": 768,
+        "scroll": 768,
+        "text": 550
+      },
+      "errors": []
     },
     {
       "product": "OP-045",
@@ -419,8 +469,13 @@
       "profile": "tablet-landscape",
       "width": 1024,
       "height": 768,
-      "passed": false,
-      "error": "HTTP navigation failed"
+      "passed": true,
+      "metrics": {
+        "width": 1024,
+        "scroll": 1024,
+        "text": 550
+      },
+      "errors": []
     },
     {
       "product": "OP-045",
@@ -428,8 +483,13 @@
       "profile": "small-phone",
       "width": 320,
       "height": 640,
-      "passed": false,
-      "error": "HTTP navigation failed"
+      "passed": true,
+      "metrics": {
+        "width": 320,
+        "scroll": 320,
+        "text": 550
+      },
+      "errors": []
     },
     {
       "product": "OP-045",
@@ -437,8 +497,13 @@
       "profile": "large-display",
       "width": 1920,
       "height": 1080,
-      "passed": false,
-      "error": "HTTP navigation failed"
+      "passed": true,
+      "metrics": {
+        "width": 1920,
+        "scroll": 1920,
+        "text": 550
+      },
+      "errors": []
     }
   ]
 }
