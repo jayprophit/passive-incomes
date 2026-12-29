@@ -33,7 +33,7 @@ This is practical guidance, not a guarantee or financial advice. Validate every 
 
 | Strength | Evidence | Gap to close |
 |---|---|---|
-| Broad, organised product catalogue | 835 live products, 14 categories, 36 category × subject folders, 17 subjects | 703 ideas + 2 specs remain unbuilt; no focus chosen yet |
+| Broad, organised product catalogue | 835 live products, 14 categories, 19 subjects, all 14 categories and 19 subjects with ≥1 prototype | 695 ideas + 2 specs remain unbuilt; no focus chosen yet |
 | Practical, niche digital assets | 130 prototype records: workbooks/bundles, ZIP templates, full-stack apps, CAD/SVG/PNG/WAV/WebAudio/motion packs | Native platform testing, browser tests, UX polish, screenshots, checkout |
 | Clear pricing hypotheses | 587 priced items, median high £100; services up to £2,500 | Price ranges are estimates; need paid tests |
 | Segment-specific positioning | Target customers and competitive alternatives on every record | No customer interviews, no testimonials, no case studies |
@@ -289,7 +289,7 @@ For developer/AI packs (OP-006/007/012), swap the channel mix: GitHub repo, Prod
 
 ## 12. Bottom line
 
-- The live catalogue's 835 products are **not all built**: 130 prototype records exist (15.57%), 703 remain ideas and 2 are external specs, 0 are commercially released. Of the original 742 baseline, 37 are prototypes (4.99%).
+- The live catalogue's 835 products are **not all built**: 130 prototype records exist (16.53%), 695 remain ideas and 2 are external specs, 0 are commercially released. Of the original 742 baseline, 45 are prototypes (6.06%).
 - **No alternative products have been built** in the repo; every product names existing external alternatives.
 - The most realistic monetisation is **services first → productised bundles → chosen micro-SaaS → licensing**.
 - The best initial sales channels are **Etsy/Gumroad for templates, LinkedIn/local/trade groups for services, GitHub/Product Hunt for dev/AI packs**, supported by a simple owned landing page and email capture.

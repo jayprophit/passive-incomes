@@ -5,9 +5,9 @@
   "scope": "Batch 009: validation/commercialisation tracker, scoring material, data/API and AI-data licensing templates, DePIN ops, automation templates, localisation, agent experiment logs, build-once playbook, short-form hooks and audiobook release pack. Structural/ZIP/DB tests only; legal/privacy/security/customer/native gates outstanding.",
   "files": {
     "products/OP-816/OP-816_Product_Validation_Sprint_Tracker_App.zip": {
-      "sha256": "109f0b3e913161b682b1f63381487dc6f914ca8bad2320223c6b3603c07f240e",
-      "bytes": 12434,
-      "member_count": 12,
+      "sha256": "8bc348c11f0bee6c43adfc85a764dd26885a650f266ee5b63be1af14ce38fad3",
+      "bytes": 18765,
+      "member_count": 15,
       "zip_integrity": "PASS"
     },
     "products/OP-817/OP-817_Commercial_Readiness_Scoring_Template_Pack.zip": {
@@ -23,9 +23,9 @@
       "zip_integrity": "PASS"
     },
     "products/OP-819/OP-819_Pay_Per_Query_Dataset_API_Starter.zip": {
-      "sha256": "0748fd32bc05e1438a65e9f76600c25e1018739c750d48ae0193a83a4b0e57a8",
-      "bytes": 5002,
-      "member_count": 8,
+      "sha256": "939587a0b6d10e7e9000470e08f3f91c6cff004be0b5a61b0d914a668e9ef9b9",
+      "bytes": 8862,
+      "member_count": 10,
       "zip_integrity": "PASS"
     },
     "products/OP-820/OP-820_DePIN_Hardware_Operations_Blueprint_Pack.zip": {

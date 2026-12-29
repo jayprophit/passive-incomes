@@ -4,7 +4,7 @@
 
 **Category:** [Sustainability](../README.md) · **Subject:** Sustainability and industrial efficiency  
 **Items:** 29 · **Waves:** W2: 1, W3: 26, W4: 2 · **Price span:** £5–£750  
-**Build status:** `idea`: 29
+**Build status:** `idea`: 27, `prototype`: 2
 
 > SURPLUSFORGE, circular economy, waste, energy, water, resource efficiency
 
@@ -13,8 +13,8 @@
 | ID | Opportunity | Wave | Proposed price | Development | Launch | Build status | Built repo |
 |---|---|---|---|---|---|---|---|
 | [OP-031](op-031-resource-efficiency-assessment/README.md) | Resource-efficiency assessment | W2 | £150–£750 per assessment | 3–10 days | 1–7 days to offer | `idea` | — |
-| [OP-054](op-054-resource-efficiency-diagnostics-software/README.md) | Resource-efficiency diagnostics software | W3 | £20–£200 per month | 3–12 weeks | 3–12 weeks | `idea` | — |
-| [OP-124](op-124-waste-and-resource-reduction-dashboard/README.md) | Waste and resource reduction dashboard | W3 | £10–£100 per month | 2–8 weeks | 2–8 weeks | `idea` | — |
+| [OP-054](op-054-resource-efficiency-diagnostics-software/README.md) | Resource-efficiency diagnostics software | W3 | £20–£200 per month | 3–12 weeks | 3–12 weeks | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-054) |
+| [OP-124](op-124-waste-and-resource-reduction-dashboard/README.md) | Waste and resource reduction dashboard | W3 | £10–£100 per month | 2–8 weeks | 2–8 weeks | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-124) |
 | [OP-126](op-126-energy-use-and-solar-assessment-calculators/README.md) | Energy use and solar assessment calculators | W3 | £5–£50 per licence | 2–8 weeks | 2–8 weeks | `idea` | — |
 | [OP-127](op-127-battery-storage-and-water-monitoring-dashboard/README.md) | Battery storage and water monitoring dashboard | W3 | £10–£50 per month | 3–12 weeks | 3–12 weeks | `idea` | — |
 | [OP-373](op-373-waste-reduction-assessment-tools/README.md) | Waste reduction assessment tools | W3 | £5–£200 per licence, assessment or month | 1–12 weeks | 1–12 weeks | `idea` | — |

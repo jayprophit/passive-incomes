@@ -32,7 +32,7 @@ repository_built: "https://github.com/jayprophit/passive-incomes/tree/main/produ
 artifact_url: "https://github.com/jayprophit/passive-incomes/blob/main/products/OP-828/OP-828_Crypto_Fiat_Portfolio_Ledger_App.zip"
 built_by: "Pi (AI-assisted)"
 built_at: "2026-12-29"
-build_notes: "Full-stack cross-platform PWA recordkeeping prototype: assets/transactions, manual price/cost basis, summary/export, launchers, optional Docker blueprint; 2 DB-layer tests pass. Not financial/tax advice; no live data/custody/auth/TLS; customer and compliance gates outstanding."
+build_notes: "Full-stack cross-platform PWA recordkeeping prototype: assets/transactions, manual price/cost basis, summary/export, launchers, optional Docker blueprint; 2 DB-layer tests pass. Not financial/tax advice; no live data/custody/auth/TLS; customer and compliance gates outstanding. v3.0.0 local production hardening added (optional Basic/Bearer auth, in-memory rate limit, security headers/CSP, TLS option, fail-closed startup validation, JSON restore CLI, production tests); external pen test/compliance/customer gates outstanding."
 ---
 
 # OP-828 — Cryptocurrency and fiat portfolio ledger (full-stack)
@@ -106,7 +106,7 @@ build_notes: "Full-stack cross-platform PWA recordkeeping prototype: assets/tran
 | Artifact / app URL | <https://github.com/jayprophit/passive-incomes/blob/main/products/OP-828/OP-828_Crypto_Fiat_Portfolio_Ledger_App.zip> |
 | Built by | Pi (AI-assisted) |
 | Built at | 2026-12-29 |
-| Notes | Full-stack cross-platform PWA recordkeeping prototype: assets/transactions, manual price/cost basis, summary/export, launchers, optional Docker blueprint; 2 DB-layer tests pass. Not financial/tax advice; no live data/custody/auth/TLS; customer and compliance gates outstanding. |
+| Notes | Full-stack cross-platform PWA recordkeeping prototype: assets/transactions, manual price/cost basis, summary/export, launchers, optional Docker blueprint; 2 DB-layer tests pass. Not financial/tax advice; no live data/custody/auth/TLS; customer and compliance gates outstanding. v3.0.0 local production hardening added (optional Basic/Bearer auth, in-memory rate limit, security headers/CSP, TLS option, fail-closed startup validation, JSON restore CLI, production tests); external pen test/compliance/customer gates outstanding. |
 
 **Is this built?** Add the repository URL (and optional app URL) to
 [`registry/built-products.csv`](../../../../registry/built-products.csv) and open a pull request,

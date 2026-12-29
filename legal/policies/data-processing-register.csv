@@ -1,0 +1,5 @@
+activity_id,activity,purpose,data_subjects,personal_data_categories,lawful_basis,systems_or_processors,international_transfers,retention_rule,status,notes
+DP-001,Newsletter/e-mail list,Send updates/products,Subscribers,Email; name,Consent or contract (seek advice),Email provider (TBD),Verify provider region,Until unsubscribe + [X],OPEN,TBD
+DP-002,Orders and delivery,Fulfil digital purchase,Customers,Name; email; order metadata,Contract,Payment processor/storefront (TBD),Verify region,Tax/accounting retention [X],OPEN,TBD
+DP-003,Support requests,Answer support and refunds,Requesters,Email; message content,Legitimate interests/contract (seek advice),Email/helpdesk (TBD),Verify region,[X] months,OPEN,TBD
+DP-004,Website analytics,Understand aggregate usage,Visitors,IP/device/events (avoid if possible),Consent or legitimate interests (seek advice),Privacy-friendly analytics (TBD),Verify region,[X] months,OPEN,TBD

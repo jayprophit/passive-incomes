@@ -28,9 +28,9 @@ Compiled output is written to `build-out/<mode>/<OP>_<mode>.zip` and is **not co
 - injects `_protocol/` files and a `PROTOCOL_BUILD.json` manifest containing source SHA-256 and mode;
 - validates ZIP integrity and JSON after compilation;
 - scans text files for embedded private-key patterns and fails if found;
-- records per-product SHA-256, size and member count in `products/evidence/protocol-build-matrix.json`.
+- records per-product SHA-256, size and member count in `products/evidence/protocol-build-matrix.json`. See also [`protocol-security-review.md`](protocol-security-review.md) for outstanding runtime/audit gates.
 
-**Status:** structural compile checks pass for all 130 prototypes × 4 modes (520 compiled builds). Adapters are templates and have **not** been security-audited. No live network calls, transactions, signing, publishing or payments occur automatically.
+**Status:** structural compile checks pass for all 138 prototypes × 4 modes (552 compiled builds). Adapters are templates and have **not** been security-audited. No live network calls, transactions, signing, publishing or payments occur automatically.
 
 ## Security and scope boundaries
 

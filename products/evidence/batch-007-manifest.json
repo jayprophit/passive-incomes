@@ -5,15 +5,15 @@
   "scope": "Batch 007: full-stack cross-platform PWA apps (OP-043, OP-045) and original asset packs (OP-052, OP-100, OP-142, OP-251, OP-270, OP-438). Structural/ZIP/JSON/XML/DB-layer checks only; native platform, browser, CAD/audio and commercial gates outstanding.",
   "files": {
     "products/OP-045/OP-045_Contractor_Management_App.zip": {
-      "sha256": "2fa2d444ac88def82e2ee83afa857fca9cb1ed5a09f305ee443fb677687f8e15",
-      "bytes": 15462,
-      "member_count": 12,
+      "sha256": "56c05dba232d723218ded7761c2f28fb6c5e388afa08d563b7f3e63ff3d027b0",
+      "bytes": 19853,
+      "member_count": 15,
       "zip_integrity": "PASS"
     },
     "products/OP-043/OP-043_Online_Invoice_Management_App.zip": {
-      "sha256": "6eba2b23368af651a7259f49059a2f5f388e511e199f16a7b63ce9486bce22ad",
-      "bytes": 14671,
-      "member_count": 12,
+      "sha256": "13ef94278859fe3027fec74c021ed428c62692adf69352db7bb708eaab0552f5",
+      "bytes": 19206,
+      "member_count": 15,
       "zip_integrity": "PASS"
     },
     "products/OP-052/OP-052_WebAudio_Instrument_and_Effect_Plugin_Pack.zip": {

@@ -1,0 +1,2 @@
+decision_id,date,topic,proposal,method,participants,objections,decision,owner,review_date,evidence_link
+GOV-001,2026-12-29,Governance baseline,Adopt charter and consensus template for repository planning,Lazy consensus documented,Repository owner,None,Adopted as template,owner,2027-03-31,legal/governance/consensus-model.md

@@ -142,7 +142,7 @@ All 82 current product READMEs now give product-specific first-use guidance; eve
 | [OP-270](OP-270/README.md) | [Original SVG icons, backgrounds and stock images](OP-270/OP-270_Original_SVG_Icons_and_Stock_Images.zip) | 12 SVG icons, 6 SVG backgrounds, 4 procedural PNG backgrounds (960×540) | Prototype |
 | [OP-438](OP-438/README.md) | [Original synthesized starter sample library](OP-438/OP-438_Original_Starter_Sound_Bank.zip) | 14 WAV SFX + 6 WAV loops, 44.1 kHz 16-bit mono | Prototype |
 
-Batch 007 adds 8 prototype artifacts (90 prototypes through Batch 007; 130 after Batch 010). Structural, ZIP/JSON/XML/WAV/PNG and database-layer checks pass in [the Batch 007 manifest](evidence/batch-007-manifest.json). Apps include Windows/macOS/Linux launchers and optional Docker blueprint. **Not** browser-tested or native-platform tested here; **not** commercially released. The quality register/audit now covers all 130 prototype artifacts (structure/content scan and first-use guidance); independent human review remains outstanding. See [platform compatibility](../docs/platform-compatibility.md), [full-stack architecture](../docs/fullstack-architecture.md) and [gap analysis](../docs/gap-analysis.md).
+Batch 007 adds 8 prototype artifacts (90 prototypes through Batch 007; 138 after Batch 011). Structural, ZIP/JSON/XML/WAV/PNG and database-layer checks pass in [the Batch 007 manifest](evidence/batch-007-manifest.json). Apps include Windows/macOS/Linux launchers and optional Docker blueprint. **Not** browser-tested or native-platform tested here; **not** commercially released. The quality register/audit now covers all 130 prototype artifacts (structure/content scan and first-use guidance); independent human review remains outstanding. See [platform compatibility](../docs/platform-compatibility.md), [full-stack architecture](../docs/fullstack-architecture.md) and [gap analysis](../docs/gap-analysis.md).
 
 ## Batch 008 — contracts, full-stack apps, asset packs and blueprints (OP-796–OP-815)
 
@@ -155,7 +155,7 @@ Batch 007 adds 8 prototype artifacts (90 prototypes through Batch 007; 130 after
 | OP-810 | Short-form video caption/thumbnail templates (HTML/CSS/SVG; no encoded MP4) | Prototype |
 | OP-811–OP-815 | Product launch, SOP, website wireframe, site inspection and client onboarding blueprint packs | Prototype |
 
-Manifest: [`evidence/batch-008-manifest.json`](evidence/batch-008-manifest.json) · Generator: [`../scripts/build_batch008.py`](../scripts/build_batch008.py). All 20 are prototypes, not commercial releases; legal, native-platform, browser/audio/design and customer gates remain open. Batch 008 includes 20 new products for **130 prototypes total** across 835 live opportunities.
+Manifest: [`evidence/batch-008-manifest.json`](evidence/batch-008-manifest.json) · Generator: [`../scripts/build_batch008.py`](../scripts/build_batch008.py). All 20 are prototypes, not commercial releases; legal, native-platform, browser/audio/design and customer gates remain open. Batch 008 includes 20 new products for **138 prototypes total** across 835 live opportunities.
 
 
 ## Batch 009 — validation, data/API, DePIN, automation, localisation, agents and build-once (OP-816–OP-827)
@@ -190,7 +190,27 @@ Manifest: [`evidence/batch-009-manifest.json`](evidence/batch-009-manifest.json)
 | OP-834 | Blockchain and smart-contract audit checklist pack | Prototype |
 | OP-835 | Centralised vs decentralised finance comparison and risk disclosure pack | Prototype |
 
-Manifest: [`evidence/batch-010-manifest.json`](evidence/batch-010-manifest.json) · Generator: [`../scripts/build_batch010.py`](../scripts/build_batch010.py). **Not financial/legal/tax advice; no yield or profit guarantee.** All 130 prototypes can be compiled with `nostr`, `blockchain`, `both` or `other` protocol overlays via [`../scripts/compile_build.py`](../scripts/compile_build.py) — matrix: [`evidence/protocol-build-matrix.json`](evidence/protocol-build-matrix.json).
+Manifest: [`evidence/batch-010-manifest.json`](evidence/batch-010-manifest.json) · Generator: [`../scripts/build_batch010.py`](../scripts/build_batch010.py). **Not financial/legal/tax advice; no yield or profit guarantee.** All 138 prototypes can be compiled with `nostr`, `blockchain`, `both` or `other` protocol overlays via [`../scripts/compile_build.py`](../scripts/compile_build.py) — matrix: [`evidence/protocol-build-matrix.json`](evidence/protocol-build-matrix.json).
+
+
+## Batch 011 — zero-coverage gap closure (OP-034, OP-048, OP-054, OP-055, OP-085, OP-088, OP-124, OP-136)
+
+| ID | Artifact | Category / subject | Stage |
+|---|---|---|---|
+| OP-054 | Resource-efficiency diagnostics checklist, baseline CSV and offline calculator | Sustainability | Prototype |
+| OP-124 | Waste and resource reduction dashboard template and KPI guide | Sustainability | Prototype |
+| OP-034 | Materials comparison CSV, offline index calculator and source checklist | Scientific intelligence | Prototype |
+| OP-055 | Scientific reference API OpenAPI contract and sample CSV | Scientific intelligence | Prototype |
+| OP-048 | Agent communication JSON envelope schema and protocol checklist | Infrastructure | Prototype |
+| OP-136 | IoT sensor dashboard template, alert rules and safety checklist | Infrastructure | Prototype |
+| OP-085 | Autonomous financial research paper-only templates | Research and development | Prototype |
+| OP-088 | Binary, ternary and quantum architecture educational reference pack | Research and development | Prototype |
+
+Manifest: [`evidence/batch-011-manifest.json`](evidence/batch-011-manifest.json) · Generator: [`../scripts/build_batch011.py`](../scripts/build_batch011.py). These use existing catalogue IDs (no new opportunities). **Not engineering/scientific/financial advice; templates only; domain and customer review outstanding.** All 14 categories and 19 subjects now have ≥1 prototype.
+
+## v3.0.0 production hardening (7 apps)
+
+OP-043, OP-045, OP-803, OP-804, OP-816, OP-819 and OP-828 were rebuilt with optional auth, security headers/CSP, rate limiting, TLS option, fail-closed startup validation, validated JSON restore and production tests. See [`docs/production-hardening.md`](../docs/production-hardening.md) and [`quality/hardening-review.md`](../quality/hardening-review.md). These are hardened **prototypes**, not externally audited or commercially released.
 
 ### Storage and build rules
 

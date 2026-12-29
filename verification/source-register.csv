@@ -1,0 +1,8 @@
+source_id,source_name,official_url_or_location,what_it_supports,verification_method,last_checked,verified_by,status,notes
+VER-001,Creator payout platform official terms/pricing pages,https://example.invalid/replace-with-official-url,Per-platform payout/fees/eligibility,Manual primary-source check + saved evidence,Not checked,pending,pending,98 platforms pending
+VER-002,Official crypto/DeFi protocol documentation,https://example.invalid/replace-with-official-url,DeFi/staking/mining protocol mechanics,Manual technical/legal review,Not checked,pending,pending,No live yield/legal verification
+VER-003,Financial regulator guidance (FCA/SEC/state etc),https://example.invalid/replace-with-official-url,Financial promotion/custody/trading rules,Qualified counsel review,Not checked,pending,pending,Not financial/legal advice
+VER-004,Data protection authority guidance (ICO/EDPB/FTC etc),https://example.invalid/replace-with-official-url,Privacy/cookies/rights,Qualified privacy review,Not checked,pending,pending,Get counsel
+VER-005,Scientific/engineering standards or primary papers,https://example.invalid/replace-with-official-url,Materials/quantum/IoT/resource claims,Expert/primary literature check,Not checked,pending,pending,Educational only
+VER-006,Open-source licence texts,in-repo LICENSE and dependency licences,Licence obligations,Legal/licence review,2026-12-29,pending,structural-only,Verify dependencies per product
+VER-007,Market/comparable fee figures,docs/market-comparables-and-case-studies.md references,Channel economics estimates,Replace secondary summary with primary source,Not checked,pending,pending,Research chat summary is not verified

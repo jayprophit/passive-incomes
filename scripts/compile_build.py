@@ -223,9 +223,23 @@ def compile_artifact(op: str, source_path: Path, mode: str, out_dir: Path):
         for required in ("PROTOCOL_BUILD.json", "_protocol/README.md"):
             if required not in names:
                 raise RuntimeError("missing %s" % required)
-        if mode in ("nostr", "both") and "_protocol/nostr/nostr-adapter.js" not in names and "_protocol/nostr/nostr-adapter.js".replace("/nostr", "/nostr") not in names:
-            # note: nostr layer path uses _protocol/nostr/nostr-adapter.js
-            pass
+        required = ["PROTOCOL_BUILD.json", "_protocol/README.md"]
+        if mode in ("nostr", "both"):
+            required += ["_protocol/nostr/config.example.json", "_protocol/nostr/nostr-adapter.js"]
+        if mode in ("blockchain", "both"):
+            required += ["_protocol/blockchain/config.example.json", "_protocol/blockchain/blockchain-adapter.js"]
+        if mode == "other":
+            required += ["_protocol/other/config.example.json", "_protocol/other/other-adapter.js"]
+        if mode == "both":
+            required += ["_protocol/both/config.example.json", "_protocol/both/both-adapter.js"]
+        for req in required:
+            if req not in names:
+                raise RuntimeError("missing required protocol file: " + req)
+        if mode in ("nostr", "blockchain", "both"):
+            # verify the mode config markers are present
+            expected = {"nostr": b"nostr", "blockchain": b"blockchain", "both": b"both"}[mode]
+            if expected not in check.read("_protocol/README.md").lower():
+                raise RuntimeError("protocol README mismatch")
         for name in names:
             text = check.read(name)
             if name.endswith((".js", ".json", ".md", ".txt", ".html", ".py")):

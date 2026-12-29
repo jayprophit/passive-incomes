@@ -12,7 +12,7 @@
 | Subjects | 1 |
 | Launch phases | W5 (45) |
 | Price span (listed prices) | £10–£100 |
-| Build status | `idea` (45) |
+| Build status | `idea` (43), `prototype` (2) |
 
 ## Subjects in this category
 
@@ -24,9 +24,9 @@
 
 | ID | Opportunity | Subject | Wave | Proposed price | Build status |
 |---|---|---|---|---|---|
-| [OP-085](experimental-research-and-strategic-computing/op-085-autonomous-financial-research-tools/README.md) | Autonomous financial research tools | Experimental research and strategic computing | W5 | £10–£100 per month research | `idea` |
+| [OP-085](experimental-research-and-strategic-computing/op-085-autonomous-financial-research-tools/README.md) | Autonomous financial research tools | Experimental research and strategic computing | W5 | £10–£100 per month research | `prototype` |
 | [OP-087](experimental-research-and-strategic-computing/op-087-persistent-digital-organism/README.md) | Persistent digital organism | Experimental research and strategic computing | W5 | — | `idea` |
-| [OP-088](experimental-research-and-strategic-computing/op-088-binary-ternary-and-quantum-architecture/README.md) | Binary, ternary and quantum architecture | Experimental research and strategic computing | W5 | — | `idea` |
+| [OP-088](experimental-research-and-strategic-computing/op-088-binary-ternary-and-quantum-architecture/README.md) | Binary, ternary and quantum architecture | Experimental research and strategic computing | W5 | — | `prototype` |
 | [OP-174](experimental-research-and-strategic-computing/op-174-virtual-low-bit-hardware-and-accelerated-computation-research/README.md) | Virtual low-bit hardware and accelerated computation research | Experimental research and strategic computing | W5 | — | `idea` |
 | [OP-175](experimental-research-and-strategic-computing/op-175-independent-simulation-and-experimental-research-platform/README.md) | Independent simulation and experimental research platform | Experimental research and strategic computing | W5 | — | `idea` |
 | [OP-610](experimental-research-and-strategic-computing/op-610-algorithmic-trading-research/README.md) | Algorithmic trading research | Experimental research and strategic computing | W5 | — | `idea` |

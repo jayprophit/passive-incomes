@@ -4,7 +4,7 @@
 
 **Category:** [Scientific intelligence](../README.md) · **Subject:** Scientific intelligence  
 **Items:** 68 · **Waves:** W3: 63, W4: 5 · **Price span:** £5–£200  
-**Build status:** `idea`: 68
+**Build status:** `idea`: 66, `prototype`: 2
 
 > MAT, chemistry, physics, biology, materials, astronomy, archaeology, geology, nanotech
 
@@ -12,9 +12,9 @@
 
 | ID | Opportunity | Wave | Proposed price | Development | Launch | Build status | Built repo |
 |---|---|---|---|---|---|---|---|
-| [OP-034](op-034-materials-comparison-tool/README.md) | Materials comparison tool | W3 | £5–£20 per month | 1–3 weeks | 1–3 weeks | `idea` | — |
+| [OP-034](op-034-materials-comparison-tool/README.md) | Materials comparison tool | W3 | £5–£20 per month | 1–3 weeks | 1–3 weeks | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-034) |
 | [OP-035](op-035-materials-database-downloads/README.md) | Materials database downloads | W3 | £10–£100 per dataset | 1–2 weeks | 1–2 weeks | `idea` | — |
-| [OP-055](op-055-scientific-reference-api/README.md) | Scientific reference API | W3 | £10–£100 per month | 3–12 weeks | 3–12 weeks | `idea` | — |
+| [OP-055](op-055-scientific-reference-api/README.md) | Scientific reference API | W3 | £10–£100 per month | 3–12 weeks | 3–12 weeks | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-055) |
 | [OP-116](op-116-chemistry-and-chemical-properties-reference/README.md) | Chemistry and chemical properties reference | W3 | £5–£50 per copy or month | 2–8 weeks | 2–8 weeks | `idea` | — |
 | [OP-117](op-117-physics-and-mathematics-simulators/README.md) | Physics and mathematics simulators | W3 | £5–£30 per licence or month | 2–8 weeks | 2–8 weeks | `idea` | — |
 | [OP-118](op-118-mineral-geology-and-astronomy-reference-tools/README.md) | Mineral, geology and astronomy reference tools | W3 | £5–£50 per copy or month | 2–8 weeks | 2–8 weeks | `idea` | — |

@@ -18,9 +18,9 @@
 ## Separate coverage metrics (do not combine into one overall percentage)
 
 - **Catalogue coverage:** 835 live opportunities mapped to catalogue/registry/master records (835/835).
-- **Prototype coverage:** 130 prototypes / 835 opportunities = **15.57%** (structural prototype status only; includes 93 appended opportunities).
+- **Prototype coverage:** 138 prototypes / 835 opportunities = **16.53%** (structural prototype status only; includes 93 appended opportunities).
 - **Commercial release coverage:** 0 / 835 = **0%**.
-- **Independent verification coverage:** 0 / 130 prototypes independently verified by a named human reviewer = **0%** (automated structural checks are not independent verification).
+- **Independent verification coverage:** 0 / 138 prototypes independently verified by a named human reviewer = **0%** (automated structural checks are not independent verification).
 - **Customer-validation coverage:** 0 recorded paid customer validations.
 
 ## Lifecycle distribution (building blocks)

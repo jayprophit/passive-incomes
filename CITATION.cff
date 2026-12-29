@@ -8,7 +8,7 @@ abstract: >-
   market segments (subjects), with proposed pricing, commercial assessment,
   validation actions, release gates, provenance and a register linking each
   item to the repository built for it. Includes a product library with
-  locally tested workbooks, bundles, designs, full-stack cross-platform PWA prototypes and asset packs (Batches 001–010), a live build dashboard, product-quality register, gap analysis, monetisation playbook, platform compatibility notes, full-stack architecture and a design library,
+  locally tested workbooks, bundles, designs, full-stack cross-platform PWA prototypes and asset packs (Batches 001–011), a live build dashboard, product-quality register, gap analysis, monetisation playbook, platform compatibility notes, full-stack architecture and a design library,
   a generated development queue and an append-only opportunity intake, creator payout and blockchain/fiat monetisation registers, a validation tracker system and protocol build profiles (nostr, blockchain, both, other).
 authors:
   - family-names: Powell
@@ -16,7 +16,7 @@ authors:
     alias: jayprophit
 repository-code: "https://github.com/jayprophit/passive-incomes"
 url: "https://github.com/jayprophit/passive-incomes"
-version: "2.0.0"
+version: "3.0.0"
 date-released: "2026-12-29"
 license: MIT
 keywords:

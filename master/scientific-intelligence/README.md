@@ -12,7 +12,7 @@
 | Subjects | 3 |
 | Launch phases | W1 (1), W3 (64), W4 (5) |
 | Price span (listed prices) | £5–£200 |
-| Build status | `idea` (69), `spec` (1) |
+| Build status | `idea` (67), `prototype` (2), `spec` (1) |
 
 ## Subjects in this category
 
@@ -26,9 +26,9 @@
 
 | ID | Opportunity | Subject | Wave | Proposed price | Build status |
 |---|---|---|---|---|---|
-| [OP-034](scientific-intelligence/op-034-materials-comparison-tool/README.md) | Materials comparison tool | Scientific intelligence | W3 | £5–£20 per month | `idea` |
+| [OP-034](scientific-intelligence/op-034-materials-comparison-tool/README.md) | Materials comparison tool | Scientific intelligence | W3 | £5–£20 per month | `prototype` |
 | [OP-035](scientific-intelligence/op-035-materials-database-downloads/README.md) | Materials database downloads | Scientific intelligence | W3 | £10–£100 per dataset | `idea` |
-| [OP-055](scientific-intelligence/op-055-scientific-reference-api/README.md) | Scientific reference API | Scientific intelligence | W3 | £10–£100 per month | `idea` |
+| [OP-055](scientific-intelligence/op-055-scientific-reference-api/README.md) | Scientific reference API | Scientific intelligence | W3 | £10–£100 per month | `prototype` |
 | [OP-116](scientific-intelligence/op-116-chemistry-and-chemical-properties-reference/README.md) | Chemistry and chemical properties reference | Scientific intelligence | W3 | £5–£50 per copy or month | `idea` |
 | [OP-117](scientific-intelligence/op-117-physics-and-mathematics-simulators/README.md) | Physics and mathematics simulators | Scientific intelligence | W3 | £5–£30 per licence or month | `idea` |
 | [OP-118](scientific-intelligence/op-118-mineral-geology-and-astronomy-reference-tools/README.md) | Mineral, geology and astronomy reference tools | Scientific intelligence | W3 | £5–£50 per copy or month | `idea` |

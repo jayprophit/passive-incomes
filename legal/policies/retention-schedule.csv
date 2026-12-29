@@ -1,0 +1,6 @@
+record_type,purpose,maximum_retention,disposal_method,legal_basis_basis_note,owner,review_date
+Tax/order records,Tax/accounting legal obligations,As required by local law (advice needed),Secure deletion,Legal obligation (verify),TBD,
+Support messages,Resolve support issues,Set period when policy written,Secure deletion,Contract/legitimate interests (verify),TBD,
+Marketing consents,Evidence of consent,Until withdrawn + period,Secure deletion,Legal/consent evidence (verify),TBD,
+Analytics aggregates,Product improvement,Shortest useful period,Deletion,Consent/legitimate interests (verify),TBD,
+Backups,Disaster recovery,Defined cycle,Encrypted deletion,Depends on data type (verify),TBD,

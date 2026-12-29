@@ -1,6 +1,6 @@
 # Commercial field and business-model coverage
 
-The current catalogue contains **835 permanent opportunities**. The immutable source has 742 opportunities; append-only intake adds 25 investment/property/business, 28 online/creator, 20 contract/full-stack/creative and 20 validation/blockchain opportunities (OP-796–OP-835). The coverage index has **240 references**; these are taxonomy links, not extra products. Current yield: 130 prototypes, 2 specs, 703 ideas, 0 released.
+The current catalogue contains **835 permanent opportunities**. The immutable source has 742 opportunities; append-only intake adds 25 investment/property/business, 28 online/creator, 20 contract/full-stack/creative and 20 validation/blockchain opportunities (OP-796–OP-835). The coverage index has **240 references**; these are taxonomy links, not extra products. Current yield: 138 prototypes, 2 specs, 695 ideas, 0 released.
 
 [Full machine-readable coverage index](../registry/commercial-coverage.csv) · [Live catalogue](../master/README.md) · [Build status](../registry/BUILD_STATUS.md) · [Product library](../products/README.md)
 

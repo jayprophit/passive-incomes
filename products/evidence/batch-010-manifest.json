@@ -5,9 +5,9 @@
   "scope": "Batch 010: blockchain/crypto/fiat/NFT/DeFi/compounding/staking/mining/paper-trading/audit/CeFi-DeFi prototypes. Structural/ZIP/DB checks only; financial, legal, tax, privacy, security and customer gates outstanding.",
   "files": {
     "products/OP-828/OP-828_Crypto_Fiat_Portfolio_Ledger_App.zip": {
-      "sha256": "b9686d25f29e5e77e51a3683ffd12fd96d9aca9af90c14ff6c8b0f38f2110706",
-      "bytes": 12290,
-      "member_count": 12,
+      "sha256": "b587e4da71b1b0123fc88444c79a55a79bde50e1cc3ca25e7190d1ae34cd3f84",
+      "bytes": 18618,
+      "member_count": 15,
       "zip_integrity": "PASS"
     },
     "products/OP-829/OP-829_DeFi_Compounding_and_Yield_Scenario_Calculator.zip": {

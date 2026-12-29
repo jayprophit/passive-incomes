@@ -12,7 +12,7 @@
 | Subjects | 1 |
 | Launch phases | W2 (1), W3 (26), W4 (2) |
 | Price span (listed prices) | £5–£750 |
-| Build status | `idea` (29) |
+| Build status | `idea` (27), `prototype` (2) |
 
 ## Subjects in this category
 
@@ -25,8 +25,8 @@
 | ID | Opportunity | Subject | Wave | Proposed price | Build status |
 |---|---|---|---|---|---|
 | [OP-031](sustainability-and-industrial-efficiency/op-031-resource-efficiency-assessment/README.md) | Resource-efficiency assessment | Sustainability and industrial efficiency | W2 | £150–£750 per assessment | `idea` |
-| [OP-054](sustainability-and-industrial-efficiency/op-054-resource-efficiency-diagnostics-software/README.md) | Resource-efficiency diagnostics software | Sustainability and industrial efficiency | W3 | £20–£200 per month | `idea` |
-| [OP-124](sustainability-and-industrial-efficiency/op-124-waste-and-resource-reduction-dashboard/README.md) | Waste and resource reduction dashboard | Sustainability and industrial efficiency | W3 | £10–£100 per month | `idea` |
+| [OP-054](sustainability-and-industrial-efficiency/op-054-resource-efficiency-diagnostics-software/README.md) | Resource-efficiency diagnostics software | Sustainability and industrial efficiency | W3 | £20–£200 per month | `prototype` |
+| [OP-124](sustainability-and-industrial-efficiency/op-124-waste-and-resource-reduction-dashboard/README.md) | Waste and resource reduction dashboard | Sustainability and industrial efficiency | W3 | £10–£100 per month | `prototype` |
 | [OP-126](sustainability-and-industrial-efficiency/op-126-energy-use-and-solar-assessment-calculators/README.md) | Energy use and solar assessment calculators | Sustainability and industrial efficiency | W3 | £5–£50 per licence | `idea` |
 | [OP-127](sustainability-and-industrial-efficiency/op-127-battery-storage-and-water-monitoring-dashboard/README.md) | Battery storage and water monitoring dashboard | Sustainability and industrial efficiency | W3 | £10–£50 per month | `idea` |
 | [OP-373](sustainability-and-industrial-efficiency/op-373-waste-reduction-assessment-tools/README.md) | Waste reduction assessment tools | Sustainability and industrial efficiency | W3 | £5–£200 per licence, assessment or month | `idea` |

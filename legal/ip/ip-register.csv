@@ -1,0 +1,4 @@
+asset_id,asset_type,title_or_product_id,creator_or_source,ownership_or_licence,third_party_components,evidence_link,verified_by,status,notes
+IP-001,Repository code,Passive Incomes prototypes,Jonathan Powell / contributors,MIT licence where applicable,See repo licence files,LICENSE,owner,OPEN — per-asset rights review,Templates not legal clearance
+IP-002,Contract templates,OP-796–OP-802,Original templates,Original text (not legal advice),None,products/,owner,OPEN — lawyer review,No legal advice
+IP-003,Creator/blockchain registers,data/reference/*.csv,Research synthesis,Original descriptions; verify platform terms,Third-party names/nominative use,data/reference/,owner,OPEN — verify sources,No affiliation claimed

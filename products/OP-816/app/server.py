@@ -14,6 +14,7 @@ import argparse
 import json
 import mimetypes
 import os
+import ssl
 import sys
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -24,6 +25,7 @@ APP_DIR = Path(__file__).resolve().parent
 STATIC_DIR = APP_DIR / "static"
 sys.path.insert(0, str(APP_DIR))
 from db import AppDB, TABLES  # noqa: E402
+import production as prod  # v3 production hardening
 
 DB_PATH = os.environ.get("APP_DB", str(APP_DIR / "data" / "validation.db"))
 
@@ -40,8 +42,8 @@ class Handler(BaseHTTPRequestHandler):
         self.send_response(status)
         self.send_header("Content-Type", content_type)
         self.send_header("Content-Length", str(len(body)))
-        self.send_header("X-Content-Type-Options", "nosniff")
-        self.send_header("Cache-Control", "no-store")
+        for k, v in prod.SECURITY_HEADERS.items():
+            self.send_header(k, v)
         for k, v in (extra_headers or {}).items():
             self.send_header(k, v)
         self.end_headers()
@@ -49,6 +51,21 @@ class Handler(BaseHTTPRequestHandler):
 
     def _json(self, status, data):
         self._send(status, json.dumps(data).encode("utf-8"))
+
+    def _guard(self):
+        if not prod.rate_limit_ok(self.client_address[0]):
+            self._json(429, {"error": "rate limit exceeded"})
+            return False
+        ok, challenge = prod.check_auth(self.headers)
+        if not ok:
+            self._send(401, json.dumps({"error": "authentication required"}).encode("utf-8"), extra_headers=challenge)
+            return False
+        return True
+
+    def do_OPTIONS(self):
+        if not self._guard():
+            return
+        self._send(204, b"", "text/plain")
 
     def _error(self, status, message):
         self._json(status, {"error": message})
@@ -95,6 +112,8 @@ class Handler(BaseHTTPRequestHandler):
 
     # ---------- HTTP verbs ----------
     def do_GET(self):
+        if not self._guard():
+            return
         parsed = urlparse(self.path)
         path = unquote(parsed.path)
         if path == "/api/health":
@@ -138,6 +157,8 @@ class Handler(BaseHTTPRequestHandler):
         self._serve_static(path)
 
     def do_POST(self):
+        if not self._guard():
+            return
         path = urlparse(self.path).path
         if not path.startswith("/api/") or path in ("/api/summary", "/api/export"):
             self._error(404, "unknown API endpoint"); return
@@ -154,6 +175,8 @@ class Handler(BaseHTTPRequestHandler):
             self._error(500, str(exc))
 
     def do_PUT(self):
+        if not self._guard():
+            return
         path = urlparse(self.path).path
         parts = path.split("/")
         if len(parts) != 4 or parts[1] != "api" or parts[2] not in TABLES:
@@ -171,6 +194,8 @@ class Handler(BaseHTTPRequestHandler):
             self._error(500, str(exc))
 
     def do_DELETE(self):
+        if not self._guard():
+            return
         path = urlparse(self.path).path
         parts = path.split("/")
         if len(parts) != 4 or parts[1] != "api" or parts[2] not in TABLES:
@@ -187,20 +212,38 @@ class Handler(BaseHTTPRequestHandler):
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description="OP-816 Product validation sprint tracker (prototype)")
-    parser.add_argument("--host", default="127.0.0.1", help="Bind address (default: localhost only)")
-    parser.add_argument("--port", type=int, default=8080)
+    parser = argparse.ArgumentParser(description="OP-816 local-first app (v3 production-hardened prototype)")
+    parser.add_argument("--host", default=os.environ.get("APP_HOST", "127.0.0.1"), help="Bind address (default: loopback only)")
+    parser.add_argument("--port", type=int, default=int(os.environ.get("APP_PORT", "8080")))
+    parser.add_argument("--certfile", default=None, help="TLS certificate PEM (optional; enables HTTPS)")
+    parser.add_argument("--keyfile", default=None, help="TLS private key PEM (optional; required with --certfile)")
     args = parser.parse_args(argv)
+    tls = bool(args.certfile and args.keyfile)
+    if bool(args.certfile) != bool(args.keyfile):
+        parser.error("both --certfile and --keyfile are required for TLS")
+    problems = prod.validate_startup(args.host, tls)
+    if problems:
+        for p in problems:
+            print("STARTUP BLOCKED:", p, file=sys.stderr)
+        print("Set required environment variables or use loopback-only development defaults.", file=sys.stderr)
+        return 2
     httpd = ThreadingHTTPServer((args.host, args.port), Handler)
-    print(f"OP-816 prototype running at http://{args.host}:{args.port}")
-    print("Press Ctrl+C to stop. Data file:", DB_PATH)
+    if tls:
+        ctx = ssl.SSLContext(ssl.PROTOCOL_TLS_SERVER)
+        ctx.minimum_version = ssl.TLSVersion.TLSv1_2
+        ctx.load_cert_chain(args.certfile, args.keyfile)
+        httpd.socket = ctx.wrap_socket(httpd.socket, server_side=True)
+    scheme = "https" if tls else "http"
+    print(f"OP-816 production-hardened prototype running at {scheme}://{args.host}:{args.port}")
+    print("Auth required:", prod.REQUIRE_AUTH, "| rate limit/min:", prod.RATE_LIMIT_PER_MIN, "| data:", DB_PATH)
+    print("Press Ctrl+C to stop.")
     try:
         httpd.serve_forever()
     except KeyboardInterrupt:
-        print("\nStopped.")
+        print("Stopped.")
     finally:
         httpd.server_close()
-
+    return 0
 
 if __name__ == "__main__":
     main()

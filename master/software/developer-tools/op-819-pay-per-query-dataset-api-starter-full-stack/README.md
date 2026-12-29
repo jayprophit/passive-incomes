@@ -32,7 +32,7 @@ repository_built: "https://github.com/jayprophit/passive-incomes/tree/main/produ
 artifact_url: "https://github.com/jayprophit/passive-incomes/blob/main/products/OP-819/OP-819_Pay_Per_Query_Dataset_API_Starter.zip"
 built_by: "Pi (AI-assisted)"
 built_at: "2026-12-29"
-build_notes: "Full-stack API starter prototype: Python stdlib HTTP server, SQLite API-key metering, sample CSV, static docs and DB tests. No production auth/TLS/rate limits/billing; no real dataset; security/legal/customer gates outstanding."
+build_notes: "Full-stack API starter prototype: Python stdlib HTTP server, SQLite API-key metering, sample CSV, static docs and DB tests. No production auth/TLS/rate limits/billing; no real dataset; security/legal/customer gates outstanding. v3.0.0 local production hardening added (optional Basic/Bearer auth, in-memory rate limit, security headers/CSP, TLS option, fail-closed startup validation, JSON restore CLI, production tests); external pen test/compliance/customer gates outstanding."
 ---
 
 # OP-819 — Pay-per-query dataset API starter (full-stack)
@@ -106,7 +106,7 @@ build_notes: "Full-stack API starter prototype: Python stdlib HTTP server, SQLit
 | Artifact / app URL | <https://github.com/jayprophit/passive-incomes/blob/main/products/OP-819/OP-819_Pay_Per_Query_Dataset_API_Starter.zip> |
 | Built by | Pi (AI-assisted) |
 | Built at | 2026-12-29 |
-| Notes | Full-stack API starter prototype: Python stdlib HTTP server, SQLite API-key metering, sample CSV, static docs and DB tests. No production auth/TLS/rate limits/billing; no real dataset; security/legal/customer gates outstanding. |
+| Notes | Full-stack API starter prototype: Python stdlib HTTP server, SQLite API-key metering, sample CSV, static docs and DB tests. No production auth/TLS/rate limits/billing; no real dataset; security/legal/customer gates outstanding. v3.0.0 local production hardening added (optional Basic/Bearer auth, in-memory rate limit, security headers/CSP, TLS option, fail-closed startup validation, JSON restore CLI, production tests); external pen test/compliance/customer gates outstanding. |
 
 **Is this built?** Add the repository URL (and optional app URL) to
 [`registry/built-products.csv`](../../../../registry/built-products.csv) and open a pull request,

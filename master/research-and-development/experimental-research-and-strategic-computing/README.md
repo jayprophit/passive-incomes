@@ -4,7 +4,7 @@
 
 **Category:** [Research and development](../README.md) · **Subject:** Experimental research and strategic computing  
 **Items:** 45 · **Waves:** W5: 45 · **Price span:** £10–£100  
-**Build status:** `idea`: 45
+**Build status:** `idea`: 43, `prototype`: 2
 
 > Low-bit, binary/ternary/quantum computing, scientific simulation, experimental systems
 
@@ -12,9 +12,9 @@
 
 | ID | Opportunity | Wave | Proposed price | Development | Launch | Build status | Built repo |
 |---|---|---|---|---|---|---|---|
-| [OP-085](op-085-autonomous-financial-research-tools/README.md) | Autonomous financial research tools | W5 | £10–£100 per month research | 6–24 months | 6–24 months | `idea` | — |
+| [OP-085](op-085-autonomous-financial-research-tools/README.md) | Autonomous financial research tools | W5 | £10–£100 per month research | 6–24 months | 6–24 months | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-085) |
 | [OP-087](op-087-persistent-digital-organism/README.md) | Persistent digital organism | W5 | — | 12–36+ months | 12–36+ months | `idea` | — |
-| [OP-088](op-088-binary-ternary-and-quantum-architecture/README.md) | Binary, ternary and quantum architecture | W5 | — | Multi-year R&D | Qualification dependent | `idea` | — |
+| [OP-088](op-088-binary-ternary-and-quantum-architecture/README.md) | Binary, ternary and quantum architecture | W5 | — | Multi-year R&D | Qualification dependent | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-088) |
 | [OP-174](op-174-virtual-low-bit-hardware-and-accelerated-computation-research/README.md) | Virtual low-bit hardware and accelerated computation research | W5 | — | Multi-year R&D | Qualification dependent | `idea` | — |
 | [OP-175](op-175-independent-simulation-and-experimental-research-platform/README.md) | Independent simulation and experimental research platform | W5 | — | 6–24 months | 6–24 months | `idea` | — |
 | [OP-610](op-610-algorithmic-trading-research/README.md) | Algorithmic trading research | W5 | — | Research and validation dependent | Qualification dependent | `idea` | — |

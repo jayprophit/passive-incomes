@@ -36,7 +36,7 @@ def main():
         ("SRC-000002", "Commercial_Portfolio_All_Entries.csv", "csv_source_register", "data/source/Commercial_Portfolio_All_Entries.csv", "921 rows × 35 columns; immutable original snapshot", "Original commercial register; preserved unchanged.", "REGISTERED"),
         ("SRC-000003", "Commercial_Portfolio_Master.xlsx", "xlsx_source_workbook", "attachment reference; not stored in this repository", "11 worksheets, v1, attached to original conversation", "Overview, evidence, revenue models and division scopes; evidence later reproduced in docs/register.", "EXTRACTED_EXTERNAL"),
         ("SRC-000004", "Append-only extension CSVs", "csv_extensions", "data/extensions/*.csv", "93 appended opportunities OP-743–OP-835 across 5 extension files", "Extends live catalogue without modifying original snapshot.", "REGISTERED"),
-        ("SRC-000005", "Build register", "csv_registry", "registry/built-products.csv", "835 opportunities; status, repository/artifact URLs, notes", "Authoritative build-status and artifact-link register.", "REGISTERED"),
+        ("SRC-000005", "Build register", "csv_registry", "registry/built-products.csv", "835 opportunities; status, repository/artifact URLs, notes (138 prototypes at v3.0.0)", "Authoritative build-status and artifact-link register.", "REGISTERED"),
         ("SRC-000006", "Live catalogue export", "csv_generated", "data/passive-incomes-catalog.csv", "835 rows", "Generated join of source/extensions and registry tracking.", "GENERATED"),
         ("SRC-000007", "Batch 007 manifest", "json_evidence", "products/evidence/batch-007-manifest.json", "Full-stack apps + creative/CAD/audio asset packs", "Hash and structural checks for Batch 007.", "VERIFIED_STRUCTURE"),
         ("SRC-000008", "Batch 008 manifest", "json_evidence", "products/evidence/batch-008-manifest.json", "20 new contract/full-stack/asset/blueprint prototypes", "Hash and ZIP checks for Batch 008.", "VERIFIED_STRUCTURE"),
@@ -78,7 +78,7 @@ def main():
         ("BLK-000011", "CSS/SVG motion template generation", "Audio and video", "Mechanism", "Animated SVG loops and CSS/HTML title, lower-third, caption and thumbnail templates.", "SRC-000007;SRC-000008", "Existing implementation", "Graphics and rendering;Audio and video;User interfaces", "REQ-000011", "products/OP-142;products/OP-810;scripts/build_creative_assets.py;scripts/build_batch008.py", "BLK-000001", "IMPLEMENTED_PARTIAL", "SVG/HTML parsed; no encoded MP4/WebM; browser tests outstanding", "MEDIUM", "MEDIUM"),
         ("BLK-000012", "Contract and policy starter template packs", "Governance and compliance", "Document template mechanism", "General-start template packs with placeholder clauses, checklists and explicit not-legal-advice disclaimers.", "SRC-000008", "Existing implementation", "Governance and compliance;Education and documentation;Applications", "REQ-000012", "products/OP-796;products/OP-797;products/OP-798;products/OP-799;products/OP-800;products/OP-801;products/OP-802;scripts/build_batch008.py", "None", "IMPLEMENTED_PARTIAL", "Structure checked; qualified legal/privacy review outstanding", "MEDIUM", "MEDIUM"),
         ("BLK-000013", "Registry-driven catalogue generator", "Data management", "Tooling", "Generates master/category/subject/product records, combined CSVs, dashboard and build queue from immutable source + extensions + registry.", "SRC-000002;SRC-000004;SRC-000005", "Existing implementation", "Data management;Developer tools;Automation;Documentation", "REQ-000013", "scripts/build_catalog.py;master/;data/passive-incomes-catalog.csv;registry/BUILD_STATUS.md", "BLK-000014", "IMPLEMENTED", "Catalog generator + freshness checks pass; 815 products reconciled", "HIGH", "HIGH"),
-        ("BLK-000014", "Quality audit and evidence hashing", "Testing and verification", "Verification gate", "Static structure/content screening, artifact manifest hash verification, first-use guidance and quality register.", "SRC-000005;SRC-000007;SRC-000008", "Existing implementation", "Testing and verification;Governance and compliance", "REQ-000014", "scripts/verify_portfolio.py;scripts/audit_product_quality.py;scripts/build_product_quality.py;registry/product-quality-register.csv", "BLK-000006", "IMPLEMENTED", "835 quality rows, 130 artifacts screened, 0 structural blockers on 2026-12-29", "HIGH", "HIGH"),
+        ("BLK-000014", "Quality audit and evidence hashing", "Testing and verification", "Verification gate", "Static structure/content screening, artifact manifest hash verification, first-use guidance and quality register.", "SRC-000005;SRC-000007;SRC-000008", "Existing implementation", "Testing and verification;Governance and compliance", "REQ-000014", "scripts/verify_portfolio.py;scripts/audit_product_quality.py;scripts/build_product_quality.py;registry/product-quality-register.csv", "BLK-000006", "IMPLEMENTED", "835 quality rows, 138 artifacts screened, 0 structural blockers on 2026-12-29", "HIGH", "HIGH"),
         ("BLK-000015", "Platform/stack matrix generator", "Governance and compliance", "Planning gate", "Maps every opportunity to target/format/architecture profiles with evidence status and gates for built/released claims.", "SRC-000010", "Existing implementation", "Governance and compliance;Deployment and distribution;Education and documentation", "REQ-000015", "scripts/build_platform_stack_register.py;registry/platform-stack-matrix.csv;quality/platform-support/profiles.json", "BLK-000013", "IMPLEMENTED_PARTIAL", "Generated matrix check passes; no platform qualification claims promoted", "HIGH", "HIGH"),
         ("BLK-000016", "Design library (templates/blueprints/schematics/designs/choices)", "Education and documentation", "Knowledge asset", "Reusable planning templates, architecture blueprints, SVG schematics, wireframes/tokens and multiple-choice matrices.", "SRC-000009;SRC-000010", "Existing implementation", "Education and documentation;User interfaces;Governance and compliance", "REQ-000016", "design-library/", "BLK-000017", "IMPLEMENTED", "Link check 0 broken links; human usability review outstanding", "MEDIUM", "MEDIUM"),
         ("BLK-000017", "Engineering knowledge registries and traceability", "Knowledge management", "Knowledge mechanism", "Source, building-block, requirement, gap, relationship, work-package, decision and verification registries with traceability matrix.", "SRC-000001;SRC-000002;SRC-000004;SRC-000005;SRC-000009;SRC-000010", "Proposed implementation", "Data management;Governance and compliance;Documentation;Developer tools", "REQ-000017", "engineering-knowledge/;scripts/build_engineering_knowledge.py", "BLK-000013;BLK-000014", "IMPLEMENTED_PARTIAL", "Generated and linkable; adoption by future batches not yet automated", "MEDIUM", "HIGH"),
@@ -279,9 +279,9 @@ def main():
 ## Separate coverage metrics (do not combine into one overall percentage)
 
 - **Catalogue coverage:** 835 live opportunities mapped to catalogue/registry/master records (835/835).
-- **Prototype coverage:** 130 prototypes / 835 opportunities = **15.57%** (structural prototype status only; includes 93 appended opportunities).
+- **Prototype coverage:** 138 prototypes / 835 opportunities = **16.53%** (structural prototype status only; includes 93 appended opportunities).
 - **Commercial release coverage:** 0 / 835 = **0%**.
-- **Independent verification coverage:** 0 / 130 prototypes independently verified by a named human reviewer = **0%** (automated structural checks are not independent verification).
+- **Independent verification coverage:** 0 / 138 prototypes independently verified by a named human reviewer = **0%** (automated structural checks are not independent verification).
 - **Customer-validation coverage:** 0 recorded paid customer validations.
 
 ## Lifecycle distribution (building blocks)
@@ -305,11 +305,11 @@ def main():
 
     # checkpoint JSON
     checkpoint = {
-        "date": "2026-12-29", "catalogue_opportunities": 835, "prototypes": 130, "specs": 2, "ideas": 703, "released": 0,
+        "date": "2026-12-29", "catalogue_opportunities": 835, "prototypes": 138, "specs": 2, "ideas": 695, "released": 0,
         "sources": n_src, "building_blocks": n_bb, "requirements": n_req, "gaps": n_gap, "work_packages": n_wp,
         "building_block_status": dict(status_counts), "note": "Automated knowledge snapshot; no independent verification or commercial release claimed."
     }
-    (EK / "checkpoints/2026-12-29-v2.0.0.json").write_text(json.dumps(checkpoint, indent=2), encoding="utf-8")
+    (EK / "checkpoints/2026-12-29-v3.0.0.json").write_text(json.dumps(checkpoint, indent=2), encoding="utf-8")
 
     # learning doc for BLK-000004
     (EK / "learning/fullstack-pwa-building-block.md").write_text("""# Learning pathway — Full-stack PWA building block (BLK-000004)
@@ -363,7 +363,7 @@ This folder is an adapted, lightweight implementation of the **Universal Documen
 | `schemas/building-block.schema.json` | JSON Schema for building-block records |
 | `learning/fullstack-pwa-building-block.md` | Beginner → expert learning pathway for BLK-000004 |
 | `reports/progress.md` | Measured progress and separate coverage metrics |
-| `checkpoints/2026-12-29-v2.0.0.json` | Machine-readable snapshot |
+| `checkpoints/2026-12-29-v3.0.0.json` | Machine-readable snapshot |
 
 Generated by `python3 scripts/build_engineering_knowledge.py` (stdlib only).
 

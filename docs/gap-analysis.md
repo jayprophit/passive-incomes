@@ -9,20 +9,22 @@
 | Products in live catalogue | **835** | 100% |
 | — original 742 baseline | 742 | — |
 | — appended opportunities (OP-743–OP-835) | 93 | — |
-| Registered as `idea` | **703** | 86.26% |
+| Registered as `idea` | **695** | 83.23% |
 | Registered as `spec` (external canonical asset linked) | **2** | 0.25% |
-| Working `prototype` records | **130** | **15.57%** |
+| Working `prototype` records | **138** | **16.53%** |
 | `beta` / `built` / `released` | **0 / 0 / 0** | 0% |
-| Implementation coverage (prototype or better) | **130 / 835** | **15.57%** |
+| Implementation coverage (prototype or better) | **138 / 835** | **16.53%** |
 | Commercial-release coverage | **0 / 835** | **0%** |
-| Original 742: prototypes / ideas / specs | **37 / 703 / 2** | 4.99% prototype |
+| Original 742: prototypes / ideas / specs | **45 / 695 / 2** | 6.06% prototype |
 | Appended 93: prototypes | **93 / 93** | 100% prototype |
-| Categories with ≥1 prototype | **10 / 14** | 71.4% |
-| Subjects with ≥1 prototype | **15 / 19** | 78.9% |
+| Categories with ≥1 prototype | **14 / 14** | 100% |
+| Subjects with ≥1 prototype | **19 / 19** | 100% |
 
-**Has every product been built? No.** 130 of 835 product records have prototype artifacts; 703 are ideas and 2 are external canonical specifications; 0 are commercially released. Of the original 742 spreadsheet baseline, 37 are prototypes (4.99%). All 93 appended opportunities (OP-743–OP-835) have prototypes.
+**Has every product been built? No.** 138 of 835 product records have prototype artifacts; 695 are ideas and 2 are external canonical specifications; 0 are commercially released. Of the original 742 spreadsheet baseline, 45 are prototypes (6.06%). All 93 appended opportunities (OP-743–OP-835) have prototypes.
 
 **Has alternatives been built?** No alternative implementations have been built by this repository. Every opportunity records external competitive alternatives in the catalogue.
+
+**Batch 011 additions (8 existing opportunities; zero-coverage closure):** OP-054 and OP-124 (Sustainability), OP-034 and OP-055 (Scientific intelligence), OP-048 and OP-136 (Infrastructure / cybersecurity & digital infrastructure), OP-085 and OP-088 (Research and development / experimental research & strategic computing). All 14 categories and 19 subjects now have ≥1 prototype. Templates/contracts/calculators only; scientific, engineering, safety, financial, legal and customer review outstanding.
 
 **Batch 010 additions (8 new appended opportunities OP-828–OP-835):** crypto/fiat portfolio ledger app, DeFi compounding scenario calculator, staking tracker, NFT launch/provenance pack, mining energy calculator, paper-only trading/backtest log, smart-contract audit checklist and CeFi/DeFi comparison pack. All prototypes; financial/legal/tax review and customer gates open; **not financial advice**.
 
@@ -114,7 +116,7 @@ W2 paid services, W4 scalable platforms and W5 ecosystems remain entirely unbuil
 
 | Stage | Target | Main gates |
 |---|---|---|
-| Now | 835 catalogued, 130 prototypes, 2 specs | Platform/browser testing, human review, rights, checkout, support |
+| Now | 835 catalogued, 138 prototypes, 2 specs | Platform/browser testing, human review, rights, checkout, support |
 | Next 30 days | 2–4 qualified bundles + one service offer | 5–10 customer interviews per family; native/browser tests; sample delivery |
 | 90 days | 1–3 qualified releases | Real checkout, refund/licence/support, customer acceptance |
 | 3–12 months | Selected W3 micro-SaaS | Auth/TLS, backups, retention, support economics |

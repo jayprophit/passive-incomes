@@ -47,15 +47,15 @@
       "zip_integrity": "PASS"
     },
     "products/OP-803/OP-803_Appointment_and_Booking_Manager_App.zip": {
-      "sha256": "3e562c6442a06523f988721ae9ab7720df460f23c6e3b9081460557ca3833282",
-      "bytes": 12015,
-      "member_count": 12,
+      "sha256": "8d32d0c7018672ce23614e57ecfeb2a9b65162d430df20e29c2904c655445f1e",
+      "bytes": 18379,
+      "member_count": 15,
       "zip_integrity": "PASS"
     },
     "products/OP-804/OP-804_Expense_Claims_and_Receipt_Register_App.zip": {
-      "sha256": "10f8a7661040c842e8e979a8a37d31f5528f7b18a871ff80511e971e2386a4b7",
-      "bytes": 11991,
-      "member_count": 12,
+      "sha256": "f61ba1434772e799e2b7a7f8b6c7cae5a0d7f230250ad9e548c16f15cae7f860",
+      "bytes": 18352,
+      "member_count": 15,
       "zip_integrity": "PASS"
     },
     "products/OP-805/OP-805_Construction_and_Trade_Stock_Pack.zip": {

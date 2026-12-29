@@ -1,0 +1,9 @@
+input,value,notes
+List price £,29,Your hypothesis — validate with buyers
+Payment/platform fee %,5,Verify current provider fee
+Fixed fee per sale £,0.30,Verify current provider fee
+Refund rate %,5,Estimate; replace with actuals
+Support minutes per sale,10,Estimate; replace with actuals
+Your hourly cost £,25,Opportunity cost
+Delivery cost per sale £,0,Digital marginal cost
+Tax/VAT treatment,Unset,Qualified tax advice required

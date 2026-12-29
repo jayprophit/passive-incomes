@@ -1,0 +1,1 @@
+date,order_id,product_id,gross_amount,currency,platform_fee,tax_amount,refund_amount,net_payout,payment_provider_reference,payout_date,reconciled,evidence_link,notes

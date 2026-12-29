@@ -1,0 +1,5 @@
+event_name,purpose,data_fields,personal_data_minimised,consent_or_basis,provider,status,notes
+page_view,Measure aggregate page usage,path; referrer domain; coarse country,Yes — no full IP stored,Check privacy/cookie rules,TBD,pending,Do not add trackers before review
+checkout_start,Measure purchase funnel step,product id; coarse timestamp,Yes,Check privacy/cookie rules,TBD,pending,No card data
+purchase_complete,Count sales,order id; product; amount; currency,Contract/tax requirement,Payment provider/TBD,pending,Reconcile with provider
+support_request,Measure support load,ticket id; product; category,Contract/legitimate interest,Helpdesk/TBD,pending,Do not paste personal data into public repo

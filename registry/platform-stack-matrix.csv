@@ -32,7 +32,7 @@ OP-030,idea,web_app,title_plan,unqualified,unqualified,unqualified
 OP-031,idea,scientific_reference,division_plan,unqualified,unqualified,unqualified
 OP-032,idea,local_software,title_plan,unqualified,unqualified,unqualified
 OP-033,idea,ai_agent_workflow,division_plan,unqualified,unqualified,unqualified
-OP-034,idea,scientific_reference,division_plan,unqualified,unqualified,unqualified
+OP-034,prototype,scientific_reference,division_plan,unqualified,unqualified,unqualified
 OP-035,idea,data_toolkit,title_plan,unqualified,unqualified,unqualified
 OP-036,idea,visual_stock,division_plan,unqualified,unqualified,unqualified
 OP-037,idea,audio_sound,title_plan,unqualified,unqualified,unqualified
@@ -46,14 +46,14 @@ OP-044,idea,financial_research,title_plan,unqualified,unqualified,unqualified
 OP-045,prototype,web_app,title_plan,unqualified,unqualified,unqualified
 OP-046,idea,business_service,division_plan,unqualified,unqualified,unqualified
 OP-047,idea,ai_agent_workflow,division_plan,unqualified,unqualified,unqualified
-OP-048,idea,local_software,title_plan,unqualified,unqualified,unqualified
+OP-048,prototype,local_software,title_plan,unqualified,unqualified,unqualified
 OP-049,idea,platform_infrastructure,title_plan,unqualified,unqualified,unqualified
 OP-050,idea,local_software,division_plan,unqualified,unqualified,unqualified
 OP-051,idea,audio_sound,title_plan,unqualified,unqualified,unqualified
 OP-052,prototype,plugin_extension,title_plan,unqualified,unqualified,unqualified
 OP-053,idea,local_software,title_plan,unqualified,unqualified,unqualified
-OP-054,idea,local_software,title_plan,unqualified,unqualified,unqualified
-OP-055,idea,platform_infrastructure,title_plan,unqualified,unqualified,unqualified
+OP-054,prototype,local_software,title_plan,unqualified,unqualified,unqualified
+OP-055,prototype,platform_infrastructure,title_plan,unqualified,unqualified,unqualified
 OP-056,idea,ai_agent_workflow,division_plan,unqualified,unqualified,unqualified
 OP-057,idea,local_software,division_plan,unqualified,unqualified,unqualified
 OP-058,idea,local_software,title_plan,unqualified,unqualified,unqualified
@@ -83,10 +83,10 @@ OP-081,idea,platform_infrastructure,title_plan,unqualified,unqualified,unqualifi
 OP-082,idea,platform_infrastructure,division_plan,unqualified,unqualified,unqualified
 OP-083,idea,platform_infrastructure,division_plan,unqualified,unqualified,unqualified
 OP-084,idea,audio_sound,title_plan,unqualified,unqualified,unqualified
-OP-085,idea,financial_research,title_plan,unqualified,unqualified,unqualified
+OP-085,prototype,financial_research,title_plan,unqualified,unqualified,unqualified
 OP-086,idea,platform_infrastructure,title_plan,unqualified,unqualified,unqualified
 OP-087,idea,scientific_reference,division_plan,unqualified,unqualified,unqualified
-OP-088,idea,scientific_reference,division_plan,unqualified,unqualified,unqualified
+OP-088,prototype,scientific_reference,division_plan,unqualified,unqualified,unqualified
 OP-089,prototype,data_toolkit,curated,unqualified,unqualified,unqualified
 OP-090,prototype,document_template,curated,unqualified,unqualified,unqualified
 OP-091,prototype,document_template,curated,unqualified,unqualified,unqualified
@@ -122,7 +122,7 @@ OP-120,idea,scientific_reference,division_plan,unqualified,unqualified,unqualifi
 OP-121,idea,scientific_reference,division_plan,unqualified,unqualified,unqualified
 OP-122,idea,scientific_reference,division_plan,unqualified,unqualified,unqualified
 OP-123,idea,scientific_reference,division_plan,unqualified,unqualified,unqualified
-OP-124,idea,web_app,title_plan,unqualified,unqualified,unqualified
+OP-124,prototype,web_app,title_plan,unqualified,unqualified,unqualified
 OP-125,idea,scientific_reference,division_plan,unqualified,unqualified,unqualified
 OP-126,idea,scientific_reference,division_plan,unqualified,unqualified,unqualified
 OP-127,idea,web_app,title_plan,unqualified,unqualified,unqualified
@@ -134,7 +134,7 @@ OP-132,idea,physical_product,title_plan,unqualified,unqualified,unqualified
 OP-133,idea,physical_product,division_plan,unqualified,unqualified,unqualified
 OP-134,idea,physical_product,division_plan,unqualified,unqualified,unqualified
 OP-135,idea,audio_sound,title_plan,unqualified,unqualified,unqualified
-OP-136,idea,physical_product,title_plan,unqualified,unqualified,unqualified
+OP-136,prototype,physical_product,title_plan,unqualified,unqualified,unqualified
 OP-137,idea,physical_product,title_plan,unqualified,unqualified,unqualified
 OP-138,idea,physical_product,title_plan,unqualified,unqualified,unqualified
 OP-139,idea,physical_product,division_plan,unqualified,unqualified,unqualified

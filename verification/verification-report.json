@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-29",
+  "scope": "Offline structural validation of verification registers; NOT primary-source or independent verification",
+  "files": {
+    "claims-register.csv": {
+      "rows": 10,
+      "status_counts": {
+        "educational_only": 2,
+        "template_not_legal_advice": 1,
+        "unverified_secondary_source": 3,
+        "verified_absence_of_evidence": 1,
+        "verified_internal_check": 2,
+        "verified_structural_check": 1
+      }
+    },
+    "creator-platform-source-register.csv": {
+      "rows": 98,
+      "status_counts": {
+        "pending_primary_source_verification": 98
+      }
+    },
+    "blockchain-model-source-register.csv": {
+      "rows": 23,
+      "status_counts": {
+        "pending_primary_and_legal_review": 23
+      }
+    },
+    "source-register.csv": {
+      "rows": 7,
+      "status_counts": {
+        "pending": 6,
+        "structural-only": 1
+      }
+    }
+  },
+  "errors": [],
+  "result": "PASS_STRUCTURAL"
+}

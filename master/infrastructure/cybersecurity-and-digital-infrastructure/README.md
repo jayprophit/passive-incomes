@@ -4,7 +4,7 @@
 
 **Category:** [Infrastructure](../README.md) · **Subject:** Cybersecurity and digital infrastructure  
 **Items:** 37 · **Waves:** W3: 28, W4: 6, W5: 3 · **Price span:** £5–£200  
-**Build status:** `idea`: 37
+**Build status:** `idea`: 35, `prototype`: 2
 
 > Cloud, cybersecurity, privacy, identity, IoT, agent communication, managed execution
 
@@ -12,9 +12,9 @@
 
 | ID | Opportunity | Wave | Proposed price | Development | Launch | Build status | Built repo |
 |---|---|---|---|---|---|---|---|
-| [OP-048](op-048-agent-communication-toolkit/README.md) | Agent communication toolkit | W3 | £10–£50 per month managed | 2–6 weeks | 2–6 weeks | `idea` | — |
+| [OP-048](op-048-agent-communication-toolkit/README.md) | Agent communication toolkit | W3 | £10–£50 per month managed | 2–6 weeks | 2–6 weeks | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-048) |
 | [OP-113](op-113-delivery-route-planning-and-dispatch/README.md) | Delivery route planning and dispatch | W3 | £10–£50 per month | 3–8 weeks | 3–8 weeks | `idea` | — |
-| [OP-136](op-136-iot-sensor-monitoring-dashboards/README.md) | IoT sensor monitoring dashboards | W3 | £10–£50 per month | 3–12 weeks | 3–12 weeks | `idea` | — |
+| [OP-136](op-136-iot-sensor-monitoring-dashboards/README.md) | IoT sensor monitoring dashboards | W3 | £10–£50 per month | 3–12 weeks | 3–12 weeks | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-136) |
 | [OP-146](op-146-personal-data-vault-and-privacy-focused-local-ai-tool/README.md) | Personal data vault and privacy-focused local AI tool | W3 | £5–£30 per month | 3–12 weeks | 3–12 weeks | `idea` | — |
 | [OP-147](op-147-software-dependency-and-security-auditing-dashboard/README.md) | Software dependency and security auditing dashboard | W3 | £10–£100 per month | 3–12 weeks | 3–12 weeks | `idea` | — |
 | [OP-498](op-498-personal-data-vault/README.md) | Personal data vault | W3 | £5–£200 per month or managed licence | 2–12 weeks | 2–12 weeks | `idea` | — |

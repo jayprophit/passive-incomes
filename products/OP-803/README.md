@@ -14,8 +14,8 @@ Database-layer tests pass (2). Local-first prototype without auth/TLS; browser/H
 
 ## Evidence and boundaries
 
-Full-stack cross-platform PWA prototype: responsive HTML/CSS/JS frontend, Python stdlib JSON API, SQLite database, summary/export, Windows/macOS/Linux launchers, optional Docker blueprint; 2 DB-layer tests pass. HTTP/browser, auth/TLS, receipt attachments where applicable and commercial gates outstanding.
+Full-stack cross-platform PWA prototype: responsive HTML/CSS/JS frontend, Python stdlib JSON API, SQLite database, summary/export, Windows/macOS/Linux launchers, optional Docker blueprint; 2 DB-layer tests pass. HTTP/browser, auth/TLS, receipt attachments where applicable and commercial gates outstanding. v3.0.0 local production hardening added (optional Basic/Bearer auth, in-memory rate limit, security headers/CSP, TLS option, fail-closed startup validation, JSON restore CLI, production tests); external pen test/compliance/customer gates outstanding.
 
-Original SHA-256: `3e562c6442a06523f988721ae9ab7720df460f23c6e3b9081460557ca3833282`
+Original SHA-256: `8d32d0c7018672ce23614e57ecfeb2a9b65162d430df20e29c2904c655445f1e`
 
 [Artifact manifest](../evidence/batch-008-manifest.json) · [MIT licence](../../LICENSE) · [Quality standard](../../docs/product-quality-standard.md)

@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-29",
+  "catalogue_opportunities": 835,
+  "prototypes": 138,
+  "specs": 2,
+  "ideas": 695,
+  "released": 0,
+  "sources": 13,
+  "building_blocks": 25,
+  "requirements": 25,
+  "gaps": 12,
+  "work_packages": 10,
+  "building_block_status": {
+    "IMPLEMENTED": 15,
+    "IMPLEMENTED_PARTIAL": 7,
+    "SPECIFIED": 3
+  },
+  "note": "Automated knowledge snapshot; no independent verification or commercial release claimed."
+}

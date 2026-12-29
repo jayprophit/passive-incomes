@@ -12,7 +12,7 @@
 | Subjects | 1 |
 | Launch phases | W3 (28), W4 (6), W5 (3) |
 | Price span (listed prices) | £5–£200 |
-| Build status | `idea` (37) |
+| Build status | `idea` (35), `prototype` (2) |
 
 ## Subjects in this category
 
@@ -24,9 +24,9 @@
 
 | ID | Opportunity | Subject | Wave | Proposed price | Build status |
 |---|---|---|---|---|---|
-| [OP-048](cybersecurity-and-digital-infrastructure/op-048-agent-communication-toolkit/README.md) | Agent communication toolkit | Cybersecurity and digital infrastructure | W3 | £10–£50 per month managed | `idea` |
+| [OP-048](cybersecurity-and-digital-infrastructure/op-048-agent-communication-toolkit/README.md) | Agent communication toolkit | Cybersecurity and digital infrastructure | W3 | £10–£50 per month managed | `prototype` |
 | [OP-113](cybersecurity-and-digital-infrastructure/op-113-delivery-route-planning-and-dispatch/README.md) | Delivery route planning and dispatch | Cybersecurity and digital infrastructure | W3 | £10–£50 per month | `idea` |
-| [OP-136](cybersecurity-and-digital-infrastructure/op-136-iot-sensor-monitoring-dashboards/README.md) | IoT sensor monitoring dashboards | Cybersecurity and digital infrastructure | W3 | £10–£50 per month | `idea` |
+| [OP-136](cybersecurity-and-digital-infrastructure/op-136-iot-sensor-monitoring-dashboards/README.md) | IoT sensor monitoring dashboards | Cybersecurity and digital infrastructure | W3 | £10–£50 per month | `prototype` |
 | [OP-146](cybersecurity-and-digital-infrastructure/op-146-personal-data-vault-and-privacy-focused-local-ai-tool/README.md) | Personal data vault and privacy-focused local AI tool | Cybersecurity and digital infrastructure | W3 | £5–£30 per month | `idea` |
 | [OP-147](cybersecurity-and-digital-infrastructure/op-147-software-dependency-and-security-auditing-dashboard/README.md) | Software dependency and security auditing dashboard | Cybersecurity and digital infrastructure | W3 | £10–£100 per month | `idea` |
 | [OP-498](cybersecurity-and-digital-infrastructure/op-498-personal-data-vault/README.md) | Personal data vault | Cybersecurity and digital infrastructure | W3 | £5–£200 per month or managed licence | `idea` |
