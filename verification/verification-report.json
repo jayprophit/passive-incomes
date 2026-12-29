@@ -3,13 +3,13 @@
   "scope": "Offline structural validation of verification registers; NOT primary-source or independent verification",
   "files": {
     "claims-register.csv": {
-      "rows": 10,
+      "rows": 11,
       "status_counts": {
         "educational_only": 2,
         "template_not_legal_advice": 1,
         "unverified_secondary_source": 3,
         "verified_absence_of_evidence": 1,
-        "verified_internal_check": 2,
+        "verified_internal_check": 3,
         "verified_structural_check": 1
       }
     },

@@ -32,7 +32,7 @@ repository_built: "https://github.com/jayprophit/passive-incomes/tree/main/produ
 artifact_url: "https://github.com/jayprophit/passive-incomes/blob/main/products/OP-100/OP-100_Original_Game_Asset_Pack.zip"
 built_by: "Pi (AI-assisted)"
 built_at: "2026-12-29"
-build_notes: "Original game asset pack: 8 SVG sprites, 4 SVG tiles, 4 static + 1 animated SVG background, 5 SVG UI elements; ZIP/SVG/JSON checks pass. Not tested in a game engine."
+build_notes: "Original game asset pack: 8 SVG sprites, 4 SVG tiles, 4 static + 1 animated SVG background, 5 SVG UI elements; ZIP/SVG/JSON checks pass. Not tested in a game engine. v3.1.0 format additions: GLB/GLTF/OBJ (OP-100) and 3MF (OP-251) unit-cube samples; parse/container checks only, engine/slicer validation outstanding."
 ---
 
 # OP-100 — Original game asset packs
@@ -106,7 +106,7 @@ build_notes: "Original game asset pack: 8 SVG sprites, 4 SVG tiles, 4 static + 1
 | Artifact / app URL | <https://github.com/jayprophit/passive-incomes/blob/main/products/OP-100/OP-100_Original_Game_Asset_Pack.zip> |
 | Built by | Pi (AI-assisted) |
 | Built at | 2026-12-29 |
-| Notes | Original game asset pack: 8 SVG sprites, 4 SVG tiles, 4 static + 1 animated SVG background, 5 SVG UI elements; ZIP/SVG/JSON checks pass. Not tested in a game engine. |
+| Notes | Original game asset pack: 8 SVG sprites, 4 SVG tiles, 4 static + 1 animated SVG background, 5 SVG UI elements; ZIP/SVG/JSON checks pass. Not tested in a game engine. v3.1.0 format additions: GLB/GLTF/OBJ (OP-100) and 3MF (OP-251) unit-cube samples; parse/container checks only, engine/slicer validation outstanding. |
 
 **Is this built?** Add the repository URL (and optional app URL) to
 [`registry/built-products.csv`](../../../../registry/built-products.csv) and open a pull request,

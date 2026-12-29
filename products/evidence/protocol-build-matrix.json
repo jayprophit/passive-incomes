@@ -687,27 +687,27 @@
     "OP-100": {
       "nostr": {
         "status": "PASS",
-        "sha256": "225350a169197d17bf395d1445cd13b25528c159768eaf71de0c254db926bb70",
-        "bytes": 13364,
-        "members": 29
+        "sha256": "00c1ce27e583f88e54331c45491e389c49efaee510933ed373159b2ad0b7473a",
+        "bytes": 15031,
+        "members": 33
       },
       "blockchain": {
         "status": "PASS",
-        "sha256": "f8de6b11bb3baf83b9fe311d6fa67d2ef2350ce9358e80685d943d2638bf3550",
-        "bytes": 13368,
-        "members": 29
+        "sha256": "cbbe47c164289f1783936602246e4a6b72eb44049a3fe7db8ced02a3a714962c",
+        "bytes": 15036,
+        "members": 33
       },
       "both": {
         "status": "PASS",
-        "sha256": "1368b92ef24f47940d189c27f6de8a85e1fa0198baf70863da3b17e9305dbac2",
-        "bytes": 15756,
-        "members": 33
+        "sha256": "8a9e7622160485e82982ec203bd958255e6b2ec06523c0fc1a10472e8ce3b580",
+        "bytes": 17424,
+        "members": 37
       },
       "other": {
         "status": "PASS",
-        "sha256": "3b495203b4d360560e3078fcf81bdbc964a88d5051898a6f623e8b3262dd606d",
-        "bytes": 13122,
-        "members": 29
+        "sha256": "b42a44a189c33f6732cde4bd1d3c35e9f48e721b89c8077f9083585960de44a6",
+        "bytes": 14789,
+        "members": 33
       }
     },
     "OP-101": {
@@ -791,27 +791,27 @@
     "OP-251": {
       "nostr": {
         "status": "PASS",
-        "sha256": "581e8686eb21cc9a4916ef0d0c4ffef235a55261ba02161d420ab0496cc5bc44",
-        "bytes": 22466,
-        "members": 26
+        "sha256": "7c444f7dcfe962406a74181c07e63d0ace59ba51d2740ac84214816065969dce",
+        "bytes": 23757,
+        "members": 28
       },
       "blockchain": {
         "status": "PASS",
-        "sha256": "e4f40c78f9febde9580af8f6a5534942b3d92576e8d9c1e63b320381e8aab19b",
-        "bytes": 22471,
-        "members": 26
+        "sha256": "a9d41a1730ba758d67c8cc29f64c692694e325d92e4de1e49520be14defdb335",
+        "bytes": 23763,
+        "members": 28
       },
       "both": {
         "status": "PASS",
-        "sha256": "9a35f744af58e9acf053658597b19b0767314e5fdec6f88aa7387c6f0363f606",
-        "bytes": 24859,
-        "members": 30
+        "sha256": "b29ce9a0ac134e342a2381734152da83d39262f64f73546bbd1f69829c02a6db",
+        "bytes": 26150,
+        "members": 32
       },
       "other": {
         "status": "PASS",
-        "sha256": "d634bfdbf85562ba7ad504589fc239bdc45570894afbfadea5d975691708ee81",
-        "bytes": 22224,
-        "members": 26
+        "sha256": "9c61ca5e3f9073eb4a31288553261a17438ef4d28dd08045ff08a9d20b34a30d",
+        "bytes": 23514,
+        "members": 28
       }
     },
     "OP-270": {

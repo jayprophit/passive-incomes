@@ -55,6 +55,14 @@ It is **not** a claim that 835 products are launched, ready or validated. Nothin
 
 The original 921-row Excel/CSV snapshot is unchanged. The append-only intake adds 25 investment/property/entrepreneurship opportunities (OP-743–OP-767), 28 content/online-business/plugin opportunities (OP-768–OP-795), 20 contract/full-stack/creative/blueprint opportunities (OP-796–OP-815), 12 validation/commercialisation/data/API/DePIN/automation/localisation/agent/build-once opportunities (OP-816–OP-827) and 8 blockchain/crypto/fiat/NFT/DeFi/staking/mining/paper-trading opportunities (OP-828–OP-835). The [240-reference coverage index](registry/commercial-coverage.csv) separates asset classes and business-model families from concrete product builds; [coverage overview](docs/asset-and-online-business-coverage.md). All remaining descriptive statistics about 742 entries refer to the original portfolio baseline. All 93 appended opportunities (OP-743–OP-835) have prototypes.
 
+### v3.1.0 additions — blocker reduction and native evidence
+
+- **Stable LibreOffice Calc qualified (scoped):** GitHub Actions runner executed `LibreOffice 26.2.7.3 620(Build:3)` on the 10 licensed delivery editions / 8 workbooks: **140/140 checks, 0 formula errors** across documented + adverse scenarios. Evidence: `quality/dispositions/spreadsheet-native/stable-libreoffice-rehearsal.json`. Microsoft Excel/iPad and GUI/device qualification remain open (protocol: `quality/dispositions/spreadsheet-native/excel-ipad-qualification-protocol.md`).
+- **Original 3D interchange samples added:** OP-100 now contains GLB, GLTF and OBJ unit-cube models; OP-251 contains a 3MF unit-cube model. Parse/container checks: `quality/format-samples-validation.json` (4/4 structural PASS). Engine/slicer/manufacturing qualification is still outstanding.
+- **Security baseline self-check:** `scripts/security_self_check.py` reports 0 secret-pattern findings and all 7 hardened apps have baseline controls; report `quality/security-self-check.json` (not an external audit).
+- **External-review packs:** `legal/counsel-review-brief.md` and `quality/security-review-brief.md` make the remaining legal and penetration-test blockers actionable.
+- **Still human/external blockers:** real customer evidence/sales, Microsoft Excel/iPad and physical-device tests, external penetration test/security audit, qualified legal/tax/privacy review, primary-source verification of platform/crypto terms, hosted checkout, native VST3/AU/CLAP/LV2 builds, encoded MP4/WebM production assets and independent product acceptance. These cannot be truthfully removed by repository edits.
+
 ### v3.0.0 additions — product-business foundations, hardening and gap closure
 
 - **Production hardening:** all 7 built full-stack apps (OP-043, OP-045, OP-803, OP-804, OP-816, OP-819, OP-828) gained optional auth, security headers/CSP, rate limiting, TLS option, fail-closed startup validation, validated JSON restore and production tests. Not externally audited or penetration-tested — see [`docs/production-hardening.md`](docs/production-hardening.md).
@@ -315,7 +323,7 @@ This reads the immutable `data/source/Commercial_Portfolio_All_Entries.csv`, opt
 
 See [`CITATION.cff`](CITATION.cff). Plain-text form:
 
-> Powell, Jonathan. *Passive Incomes: public report and buildable catalogue of 835 income-generating opportunities* (v3.0.0, 2026). https://github.com/jayprophit/passive-incomes
+> Powell, Jonathan. *Passive Incomes: public report and buildable catalogue of 835 income-generating opportunities* (v3.1.0, 2026). https://github.com/jayprophit/passive-incomes
 
 ## Acknowledgements and provenance
 

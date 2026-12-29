@@ -634,15 +634,19 @@
     {
       "id": "OP-100",
       "artifact": "products/OP-100/OP-100_Original_Game_Asset_Pack.zip",
-      "sha256": "e57e8c1f78ddfc9e38bffb01d2606df3ca8c38c769d1e649a8272faebae03ddf",
+      "sha256": "7bcb93be5bc5c2ee8e5837d25f7e6b39572b8671575160e8a3e02949abf84fc2",
       "batch": "007",
       "kind": "ZIP package",
-      "member_count": 25,
+      "member_count": 29,
       "file_type_counts": {
+        ".glb": 1,
+        ".gltf": 1,
         ".html": 1,
         ".json": 1,
         ".md": 1,
-        ".svg": 22
+        ".obj": 1,
+        ".svg": 22,
+        ".txt": 1
       },
       "workbooks": [],
       "embedded_exact_mit_license": false,
@@ -738,15 +742,17 @@
     {
       "id": "OP-251",
       "artifact": "products/OP-251/OP-251_CAD_STL_and_DXF_Design_Bundle.zip",
-      "sha256": "77c7dab128118489727c10c7c909b73c7c37ae7d114255ca1946148c79aa2709",
+      "sha256": "f35850abece5226d8193c9c8ca7dbfcdbd666c8dcac4d1d3179e7297fe992b82",
       "batch": "007",
       "kind": "ZIP package",
-      "member_count": 22,
+      "member_count": 24,
       "file_type_counts": {
+        ".3mf": 1,
         ".dxf": 8,
         ".md": 1,
         ".stl": 9,
-        ".svg": 4
+        ".svg": 4,
+        ".txt": 1
       },
       "workbooks": [],
       "embedded_exact_mit_license": false,
@@ -754,6 +760,11 @@
       "first_use": "Extract the ZIP and read `README.md`; inspect STL in a slicer or DXF in CAD/laser software, and check dimensions before fabrication.",
       "example_or_check": "STL/DXF/SVG structural checks passed; not tested in CAD, slicer, printer or CNC and not certified or load-tested.",
       "flags": [
+        {
+          "type": "wording review (not proof of unsupported claim)",
+          "file": "cad/samples/README.txt",
+          "line": 1
+        },
         {
           "type": "wording review (not proof of unsupported claim)",
           "file": "op-251-design-bundles/README.md",

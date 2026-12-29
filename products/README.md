@@ -224,3 +224,10 @@ OP-043, OP-045, OP-803, OP-804, OP-816, OP-819 and OP-828 were rebuilt with opti
 
 The workbook generator is [scripts/build_starter_workbooks.mjs](../scripts/build_starter_workbooks.mjs), requiring the `@oai/artifact-tool` runtime. Run it with an output directory; it generates the XLSX files and local calculation evidence. The Batch 001 bundle uses the four exact exported files. Batch 002: [contractor workbook generator](../scripts/build_contractor_workbooks.mjs); [bundle packager](../scripts/package_contractor_bundle.py).
 
+
+
+## v3.1.0 format additions
+
+- **OP-100** game asset pack now includes original unit-cube `cube.glb`, `cube.gltf` and `cube.obj` under `game-assets/models/`.
+- **OP-251** CAD bundle now includes an original unit-cube `cube.3mf` under `cad/samples/`.
+- Structural container/parse checks pass 4/4 (`quality/format-samples-validation.json`). These samples are **not** engine-imported, slicer-tested, fabricated or engineering-qualified.

@@ -35,4 +35,14 @@ python3 -m unittest discover -s tests -p test_native_spreadsheet_qualification.p
 
 The harness's automated tests validate edition/component identity, fixture typing, preservation, formula-cache removal and comparison correctness; those tests do not require a spreadsheet engine and therefore are not native execution evidence. The native command fails if Calc is unavailable or individual calculations fail. The adverse scenarios cover an impossible break, negative cash entry, overpaid invoice, a valid zero quantity, a missing forecast receipt, an unresolved job link, backwards mileage/zero fuel volume, evidence marked checked without evidence ID and duplicate asset IDs.
 
-Still required: stable supported engines and Microsoft Excel on target devices, visual layout and data-validation behaviour, user workflow feedback, appropriate factual/rights review, independent reproduction, actual provider test-mode checkout and commercial approval. This is not payroll, accounting, tax or safety certification.
+## Stable LibreOffice qualification (v3.1.0)
+
+[stable-libreoffice-rehearsal.json](stable-libreoffice-rehearsal.json) records an actual GitHub Actions Ubuntu runner execution on **LibreOffice 26.2.7.3 620(Build:3)** (stable package `libreoffice-calc`), run 2026-12-29 against the same manifest-pinned editions and workbooks:
+
+- 10/10 editions; 8/8 unique workbooks; 16 scenarios; **140/140 cell checks passed**; 0 formula-error cells.
+- Covers both documented-example and adverse-boundary scenarios.
+- Reproduce via `.github/workflows/native-stable-calc.yml` (`workflow_dispatch`) or locally: `python3 scripts/native_spreadsheet_qualification.py --scenario both --output stable-libreoffice-rehearsal.json`.
+
+This narrows the stable LibreOffice blocker for these scenarios. **Microsoft Excel, Excel for iPad, GUI/visual layout, data-validation UI, touch/mobile and independent reproduction remain outstanding.** See [Excel/iPad qualification protocol](excel-ipad-qualification-protocol.md).
+
+Still required: Microsoft Excel and iPad on target devices, visual layout and data-validation behaviour, user workflow feedback, appropriate factual/rights review, independent reproduction, actual provider test-mode checkout and commercial approval. This is not payroll, accounting, tax or safety certification.

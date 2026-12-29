@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-29",
+  "scope": "Offline static baseline scan + hardened app feature presence. NOT an external penetration test, vulnerability assessment or certification.",
+  "secret_pattern_findings": [],
+  "hardened_app_checks": {
+    "OP-043": {
+      "optional_auth": true,
+      "security_headers": true,
+      "rate_limit": true,
+      "startup_validation": true,
+      "restore_cli": true
+    },
+    "OP-045": {
+      "optional_auth": true,
+      "security_headers": true,
+      "rate_limit": true,
+      "startup_validation": true,
+      "restore_cli": true
+    },
+    "OP-803": {
+      "optional_auth": true,
+      "security_headers": true,
+      "rate_limit": true,
+      "startup_validation": true,
+      "restore_cli": true
+    },
+    "OP-804": {
+      "optional_auth": true,
+      "security_headers": true,
+      "rate_limit": true,
+      "startup_validation": true,
+      "restore_cli": true
+    },
+    "OP-816": {
+      "optional_auth": true,
+      "security_headers": true,
+      "rate_limit": true,
+      "startup_validation": true,
+      "restore_cli": true
+    },
+    "OP-819": {
+      "optional_auth": true,
+      "security_headers": true,
+      "rate_limit": true,
+      "startup_validation": true,
+      "restore_cli": true
+    },
+    "OP-828": {
+      "optional_auth": true,
+      "security_headers": true,
+      "rate_limit": true,
+      "startup_validation": true,
+      "restore_cli": true
+    }
+  },
+  "blockers": [],
+  "result": "PASS_BASELINE"
+}

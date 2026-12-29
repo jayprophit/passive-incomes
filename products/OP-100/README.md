@@ -14,9 +14,9 @@ Original SVG starter assets; not tested in a game engine. Review tile seams, sca
 
 ## Evidence and boundaries
 
-Original game asset pack: 8 SVG sprites, 4 SVG tiles, 4 static + 1 animated SVG background, 5 SVG UI elements; ZIP/SVG/JSON checks pass. Not tested in a game engine.
+Original game asset pack: 8 SVG sprites, 4 SVG tiles, 4 static + 1 animated SVG background, 5 SVG UI elements; ZIP/SVG/JSON checks pass. Not tested in a game engine. v3.1.0 format additions: GLB/GLTF/OBJ (OP-100) and 3MF (OP-251) unit-cube samples; parse/container checks only, engine/slicer validation outstanding.
 
-Original SHA-256: `e57e8c1f78ddfc9e38bffb01d2606df3ca8c38c769d1e649a8272faebae03ddf`
+Original SHA-256: `7bcb93be5bc5c2ee8e5837d25f7e6b39572b8671575160e8a3e02949abf84fc2`
 
 [Artifact manifest](../evidence/batch-007-manifest.json) · [MIT licence](../../LICENSE) · [Quality standard](../../docs/product-quality-standard.md)
 

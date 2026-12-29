@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-29",
+  "scope": "Offline structural/format-container checks only; NOT engine import, slicer, fabrication, visual or native-platform qualification",
+  "results": [
+    {
+      "file": "products/OP-100/OP-100_Original_Game_Asset_Pack.zip::game-assets/models/cube.glb",
+      "check": "glTF 2.0 binary header/JSON/BIN accessors/indices",
+      "result": "PASS",
+      "bytes": 816
+    },
+    {
+      "file": "products/OP-100/OP-100_Original_Game_Asset_Pack.zip::game-assets/models/cube.gltf",
+      "check": "glTF JSON + embedded base64 buffer length",
+      "result": "PASS",
+      "bytes": 168
+    },
+    {
+      "file": "products/OP-100/OP-100_Original_Game_Asset_Pack.zip::game-assets/models/cube.obj",
+      "check": "OBJ 8 vertices / 12 triangle faces",
+      "result": "PASS",
+      "bytes": 418
+    },
+    {
+      "file": "products/OP-251/OP-251_CAD_STL_and_DXF_Design_Bundle.zip::cad/samples/cube.3mf",
+      "check": "3MF ZIP container + content types/rels/model XML + 8 vertices / 12 triangles",
+      "result": "PASS",
+      "bytes": 1116
+    }
+  ],
+  "summary": {
+    "checks": 4,
+    "passed": 4,
+    "failed": 0
+  }
+}

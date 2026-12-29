@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Author** | Jonathan Powell ([@jayprophit](https://github.com/jayprophit)) |
-| **Version** | 3.0.0 |
+| **Version** | 3.1.0 |
 | **Date** | 29 December 2026 |
 | **Repository** | <https://github.com/jayprophit/passive-incomes> |
 | **Licence** | [MIT](LICENSE) |
@@ -19,6 +19,14 @@
 ## Operational system
 
 Current work is tracked in the [live build status](registry/BUILD_STATUS.md), [development queue](registry/BUILD_QUEUE.md) and [public product library](products/README.md). The [system architecture](docs/architecture.md) defines ownership, source integrity, artifact evidence, repository citations and release stages. The current register includes 835 opportunities (742 original plus 93 append-only additions) and **138 prototypes** across Batches 001–011 (8 in Batch 007, 20 in Batch 008, 12 in Batch 009, 8 in Batch 010 and 8 gap-closure prototypes in Batch 011), with two existing canonical assets linked at specification stage. Batch 003 contains 19 locally checked packages; Batch 004 adds 22; Batch 005 adds the remaining 31 asset-administration and online-business packages, completing prototype coverage of the first 53 append-only opportunities; Batch 008 adds OP-796–OP-815 (contracts, full-stack apps, creative/audio/video assets and blueprints), bringing appended coverage to all 93 appended opportunities. Eight candidate offers have a local preview and simulated delivery test. See the [commercial coverage index](docs/asset-and-online-business-coverage.md). Batch 006 added a bounded quality audit of all 82 then-current artifacts, product-specific first-use guides, 835 quality records and ten versioned licensed spreadsheet delivery editions. Original artifact bytes and commercial build stages are unchanged. The source analysis below remains the original portfolio baseline, not actual sales evidence.
+
+## v3.1.0 — native evidence, 3D interchange samples and baseline security checks
+
+- **Stable LibreOffice 26.2.7.3 native run:** 10/10 licensed editions, 8/8 workbooks, 16 scenarios, **140/140 cell checks, 0 formula errors**. Evidence: `quality/dispositions/spreadsheet-native/stable-libreoffice-rehearsal.json`. Microsoft Excel/iPad and GUI/device checks remain open.
+- **3D format samples:** OP-100 adds GLB/GLTF/OBJ unit cube; OP-251 adds 3MF unit cube; local structural checks 4/4 PASS (`quality/format-samples-validation.json`). Not engine-, slicer- or manufacturing-tested.
+- **Security baseline:** `quality/security-self-check.json` — 0 secret-pattern findings; 7/7 hardened apps retain auth/header/rate-limit/startup controls (not an external audit).
+- **Review briefs:** `legal/counsel-review-brief.md` and `quality/security-review-brief.md` for qualified external reviews.
+- **Counts unchanged:** 835 opportunities, 138 prototypes, 2 specs, 695 ideas, 0 commercial releases.
 
 ## v3.0.0 — production hardening, gap closure, verification, legal/governance and commercial infrastructure
 
@@ -503,7 +511,7 @@ products/                    published build artifacts keyed by permanent ID
 
 **Cite this report / catalogue:**
 
-> Powell, Jonathan. *Passive Incomes: public report and buildable catalogue of 835 income-generating opportunities* (v3.0.0, 29 December 2026). https://github.com/jayprophit/passive-incomes
+> Powell, Jonathan. *Passive Incomes: public report and buildable catalogue of 835 income-generating opportunities* (v3.1.0, 29 December 2026). https://github.com/jayprophit/passive-incomes
 
 Machine-readable metadata: [`CITATION.cff`](CITATION.cff).
 
