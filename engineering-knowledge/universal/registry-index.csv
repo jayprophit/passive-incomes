@@ -1,0 +1,51 @@
+registry_prefix,registry_name,authoritative_or_mapped_location,status
+SRC,Source Registry,engineering-knowledge/universal/source-registry.csv,IMPLEMENTED_UNIVERSAL
+DOC,Document Registry,engineering-knowledge/universal/source-registry.csv (documents subset),PARTIAL
+RES,Research Registry,AGENTS.md / project sources,EXISTING_OR_PLANNED
+KNW,Knowledge Registry,engineering-knowledge/universal/building-blocks.csv,IMPLEMENTED_UNIVERSAL
+BLK,Building Block Registry,engineering-knowledge/universal/building-blocks.csv + engineering-knowledge/registries/building-blocks.csv,IMPLEMENTED
+REQ,Requirements Registry,engineering-knowledge/universal/requirements.csv + engineering-knowledge/registries/requirements.csv,IMPLEMENTED
+CAP,Capability Registry,engineering-knowledge/universal/building-blocks.csv (category extracted_income_ideas),PARTIAL
+FTR,Feature Registry,engineering-knowledge/universal/product-opportunities.csv,PARTIAL
+FNC,Function Registry,engineering-knowledge/universal/building-blocks.csv (functional subset),PARTIAL
+MEC,Mechanism Registry,engineering-knowledge/universal/building-blocks.csv (mechanism subset),PARTIAL
+ARC,Architecture Registry,engineering-knowledge/universal/architecture-layers.csv + architecture-map.csv,IMPLEMENTED_UNIVERSAL
+SYS,Subsystem Registry,engineering-knowledge/registries/building-blocks.csv,PARTIAL
+MOD,Module Registry,engineering-knowledge/universal/building-blocks.csv + ORG/IP/SUS/STC/LFC modules,IMPLEMENTED
+CMP,Component Registry,engineering-knowledge/universal/building-blocks.csv,PARTIAL
+APP,Application Registry,products/*/README.md + engineering-knowledge/universal/product-opportunities.csv,PARTIAL
+SVC,Service Registry,scripts/* and product app server.py references,PARTIAL
+API,API Registry,engineering-knowledge/universal/building-blocks.csv + product APIs,PARTIAL
+INT,Interface Registry,engineering-knowledge/universal/architecture-map.csv,PARTIAL
+PRT,Protocol Registry,protocol build docs/build-system/protocol-profiles.json,PARTIAL
+ALG,Algorithm Registry,engineering-knowledge/universal/building-blocks.csv (algorithm subset),PARTIAL
+DAT,Data Registry,data/reference/income-ideas-list/ + data/*.csv,IMPLEMENTED
+SCH,Schema Registry,engineering-knowledge/schemas/ + product schemas,PARTIAL
+CFG,Configuration Registry,build-system/protocol-profiles.json + manifests,PARTIAL
+DEP,Dependency Registry,engineering-knowledge/universal/knowledge-graph.jsonl (DEPENDS_ON none inferred) + manifests,PARTIAL
+ING,Integration Registry,engineering-knowledge/universal/sustainable-ecosystem-integration.csv + source,PARTIAL
+HDW,Hardware Registry,engineering-knowledge/universal/building-blocks.csv (hardware subset),PARTIAL
+PLT,Platform Registry,registry/platform-stack-matrix.csv,EXISTING
+DEV,Device Registry,quality/platform-support/profiles.json,EXISTING
+AIM,AI Model Registry,engineering-knowledge/universal/building-blocks.csv (AI subset),PARTIAL
+AGT,Agent Registry,engineering-knowledge/universal/building-blocks.csv (agent subset),PARTIAL
+TOL,Tool Registry,scripts/ + build-system/,EXISTING
+SEC,Security Registry,"security_self_check.py, quality/security-self-check.json, protocol security review",PARTIAL
+PER,Permission Registry,security self-check/protocol scopes,PARTIAL
+WFL,Workflow Registry,engineering-knowledge/universal/work-packages.csv,IMPLEMENTED_UNIVERSAL
+UIX,User Interface Registry,design-library/ + product static UIs,PARTIAL
+TST,Test Registry,tests/ + product tests + quality audits,PARTIAL
+SIM,Simulation Registry,no standalone simulation registry; proposals only,PLANNED
+BEN,Benchmark Registry,no benchmark dataset yet,PLANNED
+EVD,Evidence Registry,engineering-knowledge/registries/verification.csv + products/evidence/,EXISTING
+RSK,Risk Registry,engineering-knowledge/risks/risks.csv,EXISTING
+ISS,Issue Registry,no GitHub issue sync implemented,PLANNED
+GAP,Gap Registry,engineering-knowledge/gaps/gaps.csv,EXISTING
+ADR,Decision Registry,engineering-knowledge/decisions/decisions.csv,EXISTING
+EXP,Experiment Registry,proposals only,PLANNED
+FLR,Failure Registry,test/CI failures retained in workflow records/reports,PARTIAL
+LIC,Licence Registry,"LICENSE, legal/ip/ip-register.csv, product licence notes",PARTIAL
+DPL,Deployment Registry,product Dockerfiles/launchers + deployment docs,PARTIAL
+WPK,Work Package Registry,engineering-knowledge/universal/work-packages.csv,IMPLEMENTED_UNIVERSAL
+VRF,Verification Registry,engineering-knowledge/registries/verification.csv + evidence manifests,EXISTING
+LRN,Learning Registry,engineering-knowledge/learning/fullstack-pwa-building-block.md + docs,PARTIAL

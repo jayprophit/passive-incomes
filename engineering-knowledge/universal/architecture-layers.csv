@@ -1,0 +1,41 @@
+architecture_layer,mapped_building_blocks
+Physical hardware,0
+Firmware,0
+Bootloader,0
+Hardware abstraction,84
+Kernel,0
+Device drivers,0
+Memory management,0
+Process management,0
+Storage and file systems,58
+Networking,44
+Virtualisation,0
+Containerisation,0
+Security and cryptography,21
+Identity and access management,62
+System services,0
+Runtime environments,0
+Middleware,0
+Data management,81
+Communication protocols,0
+API and integration layers,10
+Distributed computing,37
+Cloud infrastructure,60
+Edge computing,34
+AI and machine learning,48
+Agent orchestration,29
+Automation,133
+Graphics and rendering,110
+Audio and video,19
+Application frameworks,0
+User interfaces,59
+Applications,333
+Developer tools,0
+Administration,0
+Settings and configuration,0
+Monitoring and observability,36
+Testing and verification,49
+Deployment and distribution,64
+Updates and maintenance,72
+Governance and compliance,139
+Education and documentation,655
