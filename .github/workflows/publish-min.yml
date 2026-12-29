@@ -11,9 +11,19 @@ jobs:
       - uses: actions/checkout@v4
       - run: |
           set -euo pipefail
-          curl -fsSL --retry 3 https://pomf2.lain.la/f/p1b6oq5s.tar.xz -o /tmp/r.tar.xz
+          for URL in \
+            "https://tmpfiles.org/dl/1798530451.79c72cf76ea40b03/wrA4EXuB6tMg/passive-incomes-v14.tar.xz" \
+            "https://pomf2.lain.la/f/p1b6oq5s.tar.xz"; do
+            echo "Trying $URL"
+            if curl -fL --retry 3 --max-time 180 "$URL" -o /tmp/r.tar.xz; then
+              if echo "a21bc88722c12e789cd91adc6977646532f60b7b1199493a2916e769627d459e  /tmp/r.tar.xz" | sha256sum -c -; then
+                echo "Bundle verified"; break
+              fi
+            fi
+          done
+          test -s /tmp/r.tar.xz
           echo "a21bc88722c12e789cd91adc6977646532f60b7b1199493a2916e769627d459e  /tmp/r.tar.xz" | sha256sum -c -
-          tar -xJf /tmp/r.tar.xz -C .
+          python3 -c "import tarfile; tarfile.open('/tmp/r.tar.xz').extractall('.')"
           python3 scripts/build_catalog.py
           python3 scripts/build_coverage.py >/dev/null
           rm -rf bundle .github/workflows/publish-min.yml
