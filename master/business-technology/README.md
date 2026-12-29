@@ -8,11 +8,11 @@
 
 | Measure | Value |
 |---|---|
-| Opportunities | 238 |
+| Opportunities | 240 |
 | Subjects | 7 |
-| Launch phases | W1 (100), W2 (6), W3 (82), W4 (49), W5 (1) |
+| Launch phases | W1 (100), W2 (6), W3 (84), W4 (49), W5 (1) |
 | Price span (listed prices) | £4–£2,500 |
-| Build status | `idea` (156), `prototype` (82) |
+| Build status | `idea` (156), `prototype` (84) |
 
 ## Subjects in this category
 
@@ -20,7 +20,7 @@
 |---|---|---|---|
 | [Small business productivity](small-business-productivity/README.md) | 73 | W1 (14), W2 (6), W3 (16), W4 (36), W5 (1) | £5–£2,500 |
 | [Construction and infrastructure](construction-and-infrastructure/README.md) | 69 | W1 (37), W3 (32) | £4.99–£100 |
-| [Financial administration and research](financial-administration-and-research/README.md) | 55 | W1 (30), W3 (22), W4 (3) | £5–£200 |
+| [Financial administration and research](financial-administration-and-research/README.md) | 57 | W1 (30), W3 (24), W4 (3) | £5–£200 |
 | [Professional administration](professional-administration/README.md) | 32 | W1 (19), W3 (4), W4 (9) | £5–£200 |
 | [Digital products](digital-products/README.md) | 4 | W3 (4) | £4–£99 |
 | [Software / Developer tools](software-developer-tools/README.md) | 4 | W3 (4) | £6–£99 |
@@ -227,6 +227,8 @@
 | [OP-868](financial-administration-and-research/op-868-points-to-token-conversion-controls-checklist/README.md) | Points-to-token conversion controls checklist | Financial administration and research | W1 | £5–£30 per toolkit / licence | `idea` |
 | [OP-873](financial-administration-and-research/op-873-subscription-tier-and-no-pay-to-win-policy-pack/README.md) | Subscription tier and no-pay-to-win policy pack | Financial administration and research | W1 | £5–£30 per toolkit / licence | `idea` |
 | [OP-879](financial-administration-and-research/op-879-ai-trading-bot-reward-and-risk-boundary-checklist/README.md) | AI trading-bot reward and risk boundary checklist | Financial administration and research | W1 | £5–£30 per toolkit / licence | `idea` |
+| [OP-881](financial-administration-and-research/op-881-impact-funding-and-governance-platform-full-stack/README.md) | Impact funding and governance platform (full-stack) | Financial administration and research | W3 | £19–£99 per seat / licence | `prototype` |
+| [OP-882](financial-administration-and-research/op-882-rewards-allocation-and-compliance-console-full-stack/README.md) | Rewards, allocation and compliance console (full-stack) | Financial administration and research | W3 | £19–£99 per seat / licence | `prototype` |
 | [OP-221](professional-administration/op-221-notice-terminating-permission-to-occupy/README.md) | Notice terminating permission to occupy | Professional administration | W1 | £5–£30 per template pack | `idea` |
 | [OP-222](professional-administration/op-222-occupancy-termination-record/README.md) | Occupancy termination record | Professional administration | W1 | £5–£30 per template pack | `idea` |
 | [OP-224](professional-administration/op-224-abandoned-belongings-notice/README.md) | Abandoned belongings notice | Professional administration | W1 | £5–£30 per template pack | `idea` |

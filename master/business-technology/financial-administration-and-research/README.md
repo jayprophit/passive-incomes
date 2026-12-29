@@ -3,8 +3,8 @@
 [← Master index](../../README.md) · [← Business technology](../README.md)
 
 **Category:** [Business technology](../README.md) · **Subject:** Financial administration and research  
-**Items:** 55 · **Waves:** W1: 30, W3: 22, W4: 3 · **Price span:** £5–£200  
-**Build status:** `idea`: 31, `prototype`: 24
+**Items:** 57 · **Waves:** W1: 30, W3: 24, W4: 3 · **Price span:** £5–£200  
+**Build status:** `idea`: 31, `prototype`: 26
 
 > Ergynth, construction, transport, rail, finance, property, retail, logistics, health administration
 
@@ -67,6 +67,8 @@
 | [OP-868](op-868-points-to-token-conversion-controls-checklist/README.md) | Points-to-token conversion controls checklist | W1 | £5–£30 per toolkit / licence | 1–5 days | 3–14 days after validation | `idea` | — |
 | [OP-873](op-873-subscription-tier-and-no-pay-to-win-policy-pack/README.md) | Subscription tier and no-pay-to-win policy pack | W1 | £5–£30 per toolkit / licence | 1–5 days | 3–14 days after validation | `idea` | — |
 | [OP-879](op-879-ai-trading-bot-reward-and-risk-boundary-checklist/README.md) | AI trading-bot reward and risk boundary checklist | W1 | £5–£30 per toolkit / licence | 1–5 days | 3–14 days after validation | `idea` | — |
+| [OP-881](op-881-impact-funding-and-governance-platform-full-stack/README.md) | Impact funding and governance platform (full-stack) | W3 | £19–£99 per seat / licence | Built prototype; qualification outstanding | Immediate local prototype; production 3–12 months after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-881) |
+| [OP-882](op-882-rewards-allocation-and-compliance-console-full-stack/README.md) | Rewards, allocation and compliance console (full-stack) | W3 | £19–£99 per seat / licence | Built prototype; qualification outstanding | Immediate local prototype; production 3–12 months after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-882) |
 
 ## Files in this folder
 

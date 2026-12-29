@@ -1,0 +1,37 @@
+openapi: 3.1.0
+info:
+  title: "[PLACEHOLDER: app] API"
+  version: "0.1.0"
+  description: "Local-first prototype. No real funds, tokens, custody or advice."
+servers:
+  - url: "http://127.0.0.1:8080"
+paths:
+  /api/health:
+    get:
+      summary: Health check
+      responses: {"200": {description: OK}}
+  /api/meta:
+    get:
+      summary: App metadata and editable modules
+      responses: {"200": {description: OK}}
+  /api/summary:
+    get:
+      summary: Summary arithmetic
+      responses: {"200": {description: OK}}
+  /api/export:
+    get:
+      summary: JSON export of all records
+      responses: {"200": {description: OK}}
+  /api/{table}:
+    get:
+      summary: List records
+      parameters: [{name: table, in: path, required: true, schema: {type: string}}]
+      responses: {"200": {description: OK}}
+    post:
+      summary: Create record
+      parameters: [{name: table, in: path, required: true, schema: {type: string}}]
+      responses: {"201": {description: Created}, "400": {description: Validation error}}
+components:
+  securitySchemes:
+    basicAuth: {type: http, scheme: basic}
+    bearerAuth: {type: http, scheme: bearer}

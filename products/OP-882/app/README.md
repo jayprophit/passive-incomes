@@ -1,0 +1,26 @@
+# OP-882 — Rewards, Allocation and Compliance Console
+
+Dependency-free local-first full-stack prototype: responsive PWA frontend + Python 3 standard-library JSON API + SQLite database + JSON export/restore + optional auth/rate-limit/security headers/TLS baseline.
+
+**Not** financial, investment, legal, tax, charity, compliance or security advice. No custody, payments, tokens, wallets, payouts, live data, identity collection or binding governance.
+
+## Run locally
+- macOS/Linux: `./start.sh` (or `PORT=8082 ./start.sh`)
+- Windows: `start.bat`
+- Any: `python3 server.py --port 8082 --host 127.0.0.1`
+- Open `http://127.0.0.1:8082`
+
+## Production-hardening baseline
+Defaults bind to loopback. For non-loopback use, set `APP_REQUIRE_AUTH=1` with `APP_AUTH_USER`/`APP_AUTH_PASSWORD` or `APP_AUTH_TOKEN`; `APP_ENV=production` requires auth and TLS (`--certfile`/`--keyfile`) or a reviewed TLS proxy (`APP_TLS_TERMINATED=1`). See `production.py`.
+
+## Modules
+assumptions, cost_stages, reward_rules, ledger_events, risk_items
+
+## Tests
+`cd app && python3 tests/test_db.py && python3 tests/test_production.py`
+
+## Backup and restore
+`GET /api/export` downloads JSON. Restore with `python3 restore.py backup.json --yes` (replaces current tables; back up first).
+
+## Limits
+Prototype recordkeeping/simulation only. Browser/HTTP route coverage, accessibility, independent security/pen test, native packaging, legal/regulatory review and real customer validation remain outstanding.

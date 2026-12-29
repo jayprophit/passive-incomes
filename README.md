@@ -10,6 +10,8 @@
 
 ## Start here
 
+**New:** see [`PLATFORM.md`](PLATFORM.md) for the full-stack platform prototypes (OP-881, OP-882), reusable templates, requirement traceability and repository reorganisation notes.
+
 | I want to… | Open |
 |---|---|
 | Record shifts, compare overtime and export reports | [Shiftbook and 13 report components](docs/shiftbook.md) |

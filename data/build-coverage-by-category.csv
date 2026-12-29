@@ -1,6 +1,6 @@
 name,products,prototype,beta,built,released,idea,spec,any_implementation,implementation_coverage_pct,audit_required
 Artificial intelligence,12,1,0,0,0,11,0,1,8.33,1
-Business technology,238,82,0,0,0,156,0,82,34.45,2
+Business technology,240,84,0,0,0,156,0,84,35.0,2
 Commerce,71,2,0,0,0,69,0,2,2.82,0
 Creative technology,82,12,0,0,0,69,1,12,14.63,8
 Digital products,85,32,0,0,0,53,0,32,37.65,1

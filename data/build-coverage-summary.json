@@ -1,16 +1,16 @@
 {
   "as_of": "2026-12-29",
-  "products": 880,
+  "products": 882,
   "build_status_counts": {
-    "prototype": 158,
+    "prototype": 160,
     "spec": 2,
     "idea": 720
   },
-  "prototype_count": 158,
+  "prototype_count": 160,
   "spec_count": 2,
-  "any_implementation": 158,
+  "any_implementation": 160,
   "released": 0,
-  "implementation_coverage_pct": 17.95,
+  "implementation_coverage_pct": 18.14,
   "release_coverage_pct": 0.0,
   "unbuilt_ideas": 720,
   "unimplemented_total": 722,
@@ -22,5 +22,5 @@
   "subjects_with_zero_implementation": [],
   "audit_required_source_status": 24,
   "no_price_items": 155,
-  "market_sizing_missing": 880
+  "market_sizing_missing": 882
 }

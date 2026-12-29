@@ -1,6 +1,6 @@
 # Passive Incomes — Master Index
 
-**880 products · 14 categories (divisions) · 19 subjects (market segments)**
+**882 products · 14 categories (divisions) · 19 subjects (market segments)**
 
 Part of the [Passive Incomes](../README.md) public catalogue. This is the **master** folder:
 category folders → subject folders → one folder per product.
@@ -30,7 +30,7 @@ master/
 | 6 | [Sustainability](sustainability/README.md) | SURPLUSFORGE, circular economy, waste, energy, water, resource efficiency | [Sustainability and industrial efficiency](sustainability/sustainability-and-industrial-efficiency/README.md) (29) | 29 |
 | 7 | [Creative technology](creative-technology/README.md) | Poietek, Universal-Bridge, music, audio, graphics, photography, video, animation, AR/VR | [Creative audio](creative-technology/creative-audio/README.md) (70), [Creative production](creative-technology/creative-production/README.md) (10), [Publications and intellectual property](creative-technology/publications-and-intellectual-property/README.md) (2) | 82 |
 | 8 | [Education](education/README.md) | Children, adults, STEM, programming, construction revision, language, financial literacy | [Education](education/education/README.md) (42), [Construction and infrastructure](education/construction-and-infrastructure/README.md) (2), [Publications and intellectual property](education/publications-and-intellectual-property/README.md) (1) | 45 |
-| 9 | [Business technology](business-technology/README.md) | Ergynth, construction, transport, rail, finance, property, retail, logistics, health administration | [Small business productivity](business-technology/small-business-productivity/README.md) (73), [Construction and infrastructure](business-technology/construction-and-infrastructure/README.md) (69), [Financial administration and research](business-technology/financial-administration-and-research/README.md) (55), [Professional administration](business-technology/professional-administration/README.md) (32), [Digital products](business-technology/digital-products/README.md) (4), [Software / Developer tools](business-technology/software-developer-tools/README.md) (4), [Sustainability and industrial efficiency](business-technology/sustainability-and-industrial-efficiency/README.md) (1) | 238 |
+| 9 | [Business technology](business-technology/README.md) | Ergynth, construction, transport, rail, finance, property, retail, logistics, health administration | [Small business productivity](business-technology/small-business-productivity/README.md) (73), [Construction and infrastructure](business-technology/construction-and-infrastructure/README.md) (69), [Financial administration and research](business-technology/financial-administration-and-research/README.md) (57), [Professional administration](business-technology/professional-administration/README.md) (32), [Digital products](business-technology/digital-products/README.md) (4), [Software / Developer tools](business-technology/software-developer-tools/README.md) (4), [Sustainability and industrial efficiency](business-technology/sustainability-and-industrial-efficiency/README.md) (1) | 240 |
 | 10 | [Infrastructure](infrastructure/README.md) | Cloud, cybersecurity, privacy, identity, IoT, agent communication, managed execution | [Cybersecurity and digital infrastructure](infrastructure/cybersecurity-and-digital-infrastructure/README.md) (37) | 37 |
 | 11 | [Gaming](gaming/README.md) | Original games, educational finance games, football strategy, original game assets | [Original games](gaming/original-games/README.md) (3) | 3 |
 | 12 | [Commerce](commerce/README.md) | E-commerce, stores, directories, job listings, industrial surplus, creative and knowledge marketplaces | [Commerce and marketplaces](commerce/commerce-and-marketplaces/README.md) (64), [Creative audio](commerce/creative-audio/README.md) (2), [Financial administration and research](commerce/financial-administration-and-research/README.md) (2), [Publications and intellectual property](commerce/publications-and-intellectual-property/README.md) (2), [Sustainability and industrial efficiency](commerce/sustainability-and-industrial-efficiency/README.md) (1) | 71 |
@@ -47,8 +47,8 @@ master/
 | Creative audio | 76 | Commerce, Creative technology, Digital products, Engineering |
 | Scientific intelligence | 68 | Scientific intelligence |
 | Engineering and physical products | 68 | Engineering |
+| Financial administration and research | 64 | Business technology, Commerce, Software |
 | Commerce and marketplaces | 64 | Commerce |
-| Financial administration and research | 62 | Business technology, Commerce, Software |
 | Experimental research and strategic computing | 48 | Research and development |
 | Education | 43 | Digital products, Education |
 | Cybersecurity and digital infrastructure | 37 | Infrastructure |
@@ -67,7 +67,7 @@ master/
 |---|---|---|---|
 | W1 | Digital products | Reusable digital assets; 1–14 days (editorial review excepted) | 281 |
 | W2 | Paid services | Advertise in 1–7 days; deliver to agreed scope | 14 |
-| W3 | Standalone software | Micro-SaaS, apps, plugins and developer tools; 1–12 weeks | 328 |
+| W3 | Standalone software | Micro-SaaS, apps, plugins and developer tools; 1–12 weeks | 330 |
 | W4 | Scalable platforms | Platform businesses; 1–12 months | 177 |
 | W5 | Major ecosystems | Strategic technology and R&D; 6 months to multi-year | 80 |
 

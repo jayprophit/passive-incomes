@@ -1,0 +1,2 @@
+risk_id,area,risk_description,likelihood,impact,severity,owner,mitigation,residual_risk,status,review_date
+R-001,[PLACEHOLDER],[PLACEHOLDER],Low/Medium/High,Low/Medium/High,Critical/High/Medium/Low,[PLACEHOLDER],[PLACEHOLDER],[PLACEHOLDER],Open,[PLACEHOLDER]

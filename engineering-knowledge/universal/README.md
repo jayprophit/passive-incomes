@@ -4,24 +4,24 @@ Applied from **Universal Document-to-Architecture Engineering Protocol v1.0**.
 
 | Register | Rows/purpose |
 |---|---:|
-| `source-registry.csv` | 87 sources with hashes/provenance |
+| `source-registry.csv` | 88 sources with hashes/provenance |
 | `building-blocks.csv` | 1516 deduplicated BLK records extracted from ingested data |
 | `requirements.csv` | 1516 proposed requirements tied to building blocks |
 | `architecture-map.csv` | 2237 building-block/layer mappings (40 layers) |
 | `registry-index.csv` | 50 protocol registries mapped to existing/new locations |
-| `product-opportunities.csv` | 880 catalogue opportunities classified into buildable deliverable types/formats |
+| `product-opportunities.csv` | 882 catalogue opportunities classified into buildable deliverable types/formats |
 | `work-packages.csv` | 722 proposed build work packages for unbuilt ideas |
 | `knowledge-graph.jsonl` | 5269 relationship edges |
 | `architecture-layers.csv` | 40 layers with mapped counts |
 
 ## Current coverage (separate metrics — never combined)
-- Sources processed: **87/87** local discovered sources.
+- Sources processed: **88/88** local discovered sources.
 - Unique extracted building blocks: **1516** (proposals; unverified).
 - Proposed requirements: **1516**.
-- Product opportunities classified: **880/880**.
-- Existing prototypes: **158/880**.
+- Product opportunities classified: **882/882**.
+- Existing prototypes: **160/882**.
 - Existing specs: **2**; unbuilt ideas/work packages: **720**.
-- Independent verification: **0/158** (no named independent verifier evidence).
+- Independent verification: **0/160** (no named independent verifier evidence).
 - No new prototypes built by this mapping run.
 
 Completed prototype work packages (not independent acceptance) retain their original IDs in [completed-work-packages.csv](completed-work-packages.csv).
