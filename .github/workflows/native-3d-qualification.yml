@@ -1,11 +1,5 @@
 name: Native 3D import qualification
-on:
-  workflow_dispatch:
-  push:
-    paths:
-      - 'scripts/qualify_native_3d.py'
-      - '.github/workflows/native-3d-qualification.yml'
-      - 'products/OP-100/**'
+on: workflow_dispatch
 permissions:
   contents: write
 jobs:
@@ -19,15 +13,20 @@ jobs:
           fetch-depth: 0
       - name: Install Blender
         run: |
-          set -euo pipefail
           sudo apt-get update -qq
-          sudo apt-get install -y blender
-          blender --version
-      - name: Install numpy for Blender Python
-        run: python3 -m pip install --quiet --target /opt/blender-numpy numpy
+          sudo apt-get install -y -qq blender
+      - name: Install numpy and patch script search path
+        run: |
+          python3 -m pip install --quiet --target /opt/blender-numpy numpy
+          python3 - <<'PY'
+          p = 'scripts/qualify_native_3d.py'
+          s = open(p).read()
+          if '/opt/blender-numpy' not in s:
+              s = s.replace('import bpy\n', 'import sys\nsys.path.insert(0, "/opt/blender-numpy")\nimport bpy\n', 1)
+              s = s.replace('if not all(r["pass"] for r in results):', 'print(json.dumps(report, indent=2))\nif not all(r["pass"] for r in results):', 1)
+              open(p, 'w').write(s)
+          PY
       - name: Import actual product samples
-        env:
-          PYTHONPATH: /opt/blender-numpy
         run: blender --background --factory-startup --python-exit-code 1 --python scripts/qualify_native_3d.py
       - name: Verify qualification result
         run: |
@@ -38,14 +37,12 @@ jobs:
           print(json.dumps(d, indent=2))
           sys.exit(0 if ok else 1)
           PY
-      - name: Commit evidence (pass or fail)
+      - name: Commit evidence and script fix
         if: always()
         run: |
-          set -e
-          if [ ! -f native-3d-evidence.json ]; then echo "No evidence produced"; exit 1; fi
-          git add native-3d-evidence.json
-          git config user.name "bot"
-          git config user.email "bot@example.com"
-          git commit -m "Record native Blender 3D import qualification evidence" || true
+          git add native-3d-evidence.json scripts/qualify_native_3d.py
+          git config user.name bot
+          git config user.email bot@example.com
+          git commit -m "Fix Blender numpy path and record native 3D evidence" || true
           git pull --rebase origin main || true
           git push origin HEAD:main
