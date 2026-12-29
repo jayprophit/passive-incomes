@@ -1,0 +1,27 @@
+name: Publish Passive Incomes v1.9.0
+on:
+  push:
+    paths: ['.sync/TRIGGER']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: |
+          set -euo pipefail
+          curl -fsSL --retry 3 --max-time 300 "https://pomf2.lain.la/f/myyrv99i.tar.xz" -o /tmp/r.tar.xz
+          echo "3676fcc46dd78e1f5e97f7d9bf690d16fe5d5500ff41f83bda07338377e2a4af  /tmp/r.tar.xz" | sha256sum -c -
+          python3 -c "import tarfile; tarfile.open('/tmp/r.tar.xz').extractall('.')"
+          python3 scripts/build_catalog.py
+          python3 scripts/build_coverage.py >/dev/null
+          python3 scripts/build_platform_stack_register.py >/dev/null
+          rm -rf bundle .sync .github/workflows/publish-v19.yml
+          git config user.name bot
+          git config user.email bot@example.com
+          git add -A
+          git commit -m "Publish Passive Incomes v1.9.0: Batch 008 contracts, full-stack apps, visual/audio/video assets, blueprints and engineering knowledge"
+          git push
