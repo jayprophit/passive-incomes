@@ -10,7 +10,7 @@ Applied from **Universal Document-to-Architecture Engineering Protocol v1.0**.
 | `architecture-map.csv` | 2237 building-block/layer mappings (40 layers) |
 | `registry-index.csv` | 50 protocol registries mapped to existing/new locations |
 | `product-opportunities.csv` | 835 catalogue opportunities classified into buildable deliverable types/formats |
-| `work-packages.csv` | 679 proposed build work packages for unbuilt ideas |
+| `work-packages.csv` | 674 proposed build work packages for unbuilt ideas and specs |
 | `knowledge-graph.jsonl` | 5269 relationship edges |
 | `architecture-layers.csv` | 40 layers with mapped counts |
 
@@ -19,9 +19,9 @@ Applied from **Universal Document-to-Architecture Engineering Protocol v1.0**.
 - Unique extracted building blocks: **1516** (proposals; unverified).
 - Proposed requirements: **1516**.
 - Product opportunities classified: **835/835**.
-- Existing prototypes: **156/835**.
-- Existing specs: **2**; unbuilt ideas/work packages: **677**.
-- Independent verification: **0/156** (no named independent verifier evidence).
+- Existing prototypes: **161/835**.
+- Existing specs: **2**; unbuilt ideas: **672**; open work packages (including specs): **674**.
+- Independent verification: **0/161** (no named independent verifier evidence).
 - No new prototypes built by this mapping run.
 
 ## Limits and rules

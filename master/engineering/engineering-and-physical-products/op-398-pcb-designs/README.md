@@ -27,12 +27,12 @@ source_entry_id: "SRC-0411"
 provenance: "Physical manufacturing designs; Detailed feed ingestion"
 trace_resolution: "New granular opportunity"
 product_folder: "master/engineering/engineering-and-physical-products/op-398-pcb-designs/"
-build_status: "idea"
-repository_built: null
-artifact_url: null
-built_by: null
-built_at: null
-build_notes: null
+build_status: "prototype"
+repository_built: "https://github.com/jayprophit/passive-incomes/tree/main/products/OP-398"
+artifact_url: "https://github.com/jayprophit/passive-incomes/blob/main/products/OP-398/OP-398_FieldLab_Passive_Divider_PCB.zip"
+built_by: "Kai (AI-assisted)"
+built_at: "2026-12-29"
+build_notes: "KiCad 10 native DRC reports zero errors, warnings and unconnected items under its configured rules; conceptual SVG schematic, no editable KiCad schematic or schematic parity. Not fabricated or powered; educational only. Product-specific rights, customer and commercial-delivery qualification outstanding."
 ---
 
 # OP-398 — PCB designs
@@ -101,12 +101,12 @@ build_notes: null
 
 | Field | Value |
 |---|---|
-| Build status | `idea` |
-| Repository built | _not yet built_ |
-| Artifact / app URL | _none_ |
-| Built by | — |
-| Built at | — |
-| Notes | — |
+| Build status | `prototype` |
+| Repository built | <https://github.com/jayprophit/passive-incomes/tree/main/products/OP-398> |
+| Artifact / app URL | <https://github.com/jayprophit/passive-incomes/blob/main/products/OP-398/OP-398_FieldLab_Passive_Divider_PCB.zip> |
+| Built by | Kai (AI-assisted) |
+| Built at | 2026-12-29 |
+| Notes | KiCad 10 native DRC reports zero errors, warnings and unconnected items under its configured rules; conceptual SVG schematic, no editable KiCad schematic or schematic parity. Not fabricated or powered; educational only. Product-specific rights, customer and commercial-delivery qualification outstanding. |
 
 **Is this built?** Add the repository URL (and optional app URL) to
 [`registry/built-products.csv`](../../../../registry/built-products.csv) and open a pull request,

@@ -1,0 +1,38 @@
+{
+  "batch": "design014",
+  "date": "2026-12-29",
+  "stage": "prototype",
+  "validation": "Native tools and local synthetic fixtures; no physical manufacture, full device compatibility, customer, independent or commercial acceptance.",
+  "files": {
+    "products/OP-245/OP-245_FieldCase_Enclosure_Choices.zip": {
+      "sha256": "191562fdca13562d9abb953d9212000a05037e8b10fff3c9782aa0741f3c3737",
+      "bytes": 106595,
+      "member_count": 15,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-398/OP-398_FieldLab_Passive_Divider_PCB.zip": {
+      "sha256": "1d38a59b9cd546fdb5f648a944f6b42b60696637ae9f282db096e96ad2de2b2d",
+      "bytes": 16511,
+      "member_count": 19,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-286/OP-286_Rain_Court_Modular_Environment.zip": {
+      "sha256": "4ea1e78e9af68280b46e38c3573dd549290cdc86edeaf0356005b2bb08e1b187",
+      "bytes": 838000,
+      "member_count": 14,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-459/OP-459_Field_Surface_PBR_Choices.zip": {
+      "sha256": "2a7e517163cd8317aa05add42aa1222b68b837f9eda1fd5fe02642316f3ae79c",
+      "bytes": 423058,
+      "member_count": 17,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-471/OP-471_Waveform_Workbench.zip": {
+      "sha256": "49e8a4757cedea6fcdf2dcdc25fad9eb2d9eb09281c54676aa2b970a0331c2e0",
+      "bytes": 9884,
+      "member_count": 8,
+      "zip_integrity": "PASS"
+    }
+  }
+}

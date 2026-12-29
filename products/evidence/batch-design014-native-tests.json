@@ -1,0 +1,255 @@
+{
+  "batch": "design014",
+  "date": "2026-12-29",
+  "environment": {
+    "platform": "Linux x86_64 workspace",
+    "CadQuery": "2.7.0",
+    "Blender": "4.3.2",
+    "Godot": "4.8.stable.official.6b1d9928d",
+    "KiCad": "10.0.8",
+    "Python": "3.12.16"
+  },
+  "scope": "Actual native export/import, image decode, geometry, PCB DRC and real HTTP tests; no independent review.",
+  "checks": {
+    "OP-245": {
+      "compact": {
+        "drawing_svg_valid": true,
+        "nominal_overlap_mm3": 0,
+        "parts": {
+          "body": {
+            "bounds_mm": [
+              70.0,
+              50.0,
+              22.0
+            ],
+            "solid_volume_mm3": 19629.2743,
+            "triangles": 908,
+            "closed_edge_incidence": true,
+            "step_reimport_valid": true
+          },
+          "lid": {
+            "bounds_mm": [
+              70.0,
+              50.0,
+              5.5
+            ],
+            "solid_volume_mm3": 9674.0377,
+            "triangles": 1340,
+            "closed_edge_incidence": true,
+            "step_reimport_valid": true
+          }
+        }
+      },
+      "wide": {
+        "drawing_svg_valid": true,
+        "nominal_overlap_mm3": 0,
+        "parts": {
+          "body": {
+            "bounds_mm": [
+              100.0,
+              65.0,
+              26.0
+            ],
+            "solid_volume_mm3": 34689.3053,
+            "triangles": 908,
+            "closed_edge_incidence": true,
+            "step_reimport_valid": true
+          },
+          "lid": {
+            "bounds_mm": [
+              100.0,
+              65.0,
+              5.5
+            ],
+            "solid_volume_mm3": 17579.0377,
+            "triangles": 1340,
+            "closed_edge_incidence": true,
+            "step_reimport_valid": true
+          }
+        }
+      }
+    },
+    "OP-398": {
+      "kicad": "10.0.8",
+      "footprints": 5,
+      "tracks": 4,
+      "drc_errors": 0,
+      "drc_warnings": 0,
+      "unconnected_items": 0,
+      "schematic_parity": "not run; editable SVG conceptual schematic",
+      "limits": "Unpowered educational design only; no manufacture or electrical safety verification.",
+      "export_files": [
+        "field-lab-divider-B_Cu.gbl",
+        "field-lab-divider-B_Mask.gbs",
+        "field-lab-divider-Edge_Cuts.gm1",
+        "field-lab-divider-F_Cu.gtl",
+        "field-lab-divider-F_Mask.gts",
+        "field-lab-divider-F_Silkscreen.gto",
+        "field-lab-divider-NPTH.drl",
+        "field-lab-divider-PTH.drl",
+        "field-lab-divider-job.gbrjob"
+      ],
+      "native_drc_report": true
+    },
+    "OP-286": {
+      "tile": {
+        "mesh_parts": 3,
+        "triangles": 132,
+        "unit": "metre",
+        "blender_glb_reimport": true,
+        "godot_glb_instantiation": true
+      },
+      "louvre_wall": {
+        "mesh_parts": 11,
+        "triangles": 484,
+        "unit": "metre",
+        "blender_glb_reimport": true,
+        "godot_glb_instantiation": true
+      },
+      "shade_frame": {
+        "mesh_parts": 10,
+        "triangles": 440,
+        "unit": "metre",
+        "blender_glb_reimport": true,
+        "godot_glb_instantiation": true
+      },
+      "garden_bed": {
+        "mesh_parts": 15,
+        "triangles": 708,
+        "unit": "metre",
+        "blender_glb_reimport": true,
+        "godot_glb_instantiation": true
+      },
+      "rain_tank": {
+        "mesh_parts": 8,
+        "triangles": 464,
+        "unit": "metre",
+        "blender_glb_reimport": true,
+        "godot_glb_instantiation": true
+      },
+      "bench": {
+        "mesh_parts": 5,
+        "triangles": 220,
+        "unit": "metre",
+        "blender_glb_reimport": true,
+        "godot_glb_instantiation": true
+      },
+      "rain-court": {
+        "mesh_parts": 133,
+        "unit": "metre",
+        "blender_glb_reimport": true,
+        "godot_glb_instantiation": true
+      },
+      "render": {
+        "dimensions": [
+          900,
+          600
+        ],
+        "png_decode": true
+      }
+    },
+    "OP-459": {
+      "kiln-ochre": {
+        "size": [
+          320,
+          320
+        ],
+        "periodic_error": 7.882583474838611e-15,
+        "maps": [
+          "basecolor",
+          "roughness",
+          "normal",
+          "metalness"
+        ],
+        "basecolor_space": "sRGB",
+        "other_maps": "linear data",
+        "normal": "OpenGL +Y",
+        "design": "original procedural approximation, not a calibrated measured material",
+        "png_decoded": 4
+      },
+      "river-slate": {
+        "size": [
+          320,
+          320
+        ],
+        "periodic_error": 1.4689638394571602e-14,
+        "maps": [
+          "basecolor",
+          "roughness",
+          "normal",
+          "metalness"
+        ],
+        "basecolor_space": "sRGB",
+        "other_maps": "linear data",
+        "normal": "OpenGL +Y",
+        "design": "original procedural approximation, not a calibrated measured material",
+        "png_decoded": 4
+      },
+      "brushed-copper": {
+        "size": [
+          320,
+          320
+        ],
+        "periodic_error": 1.0116907311896739e-13,
+        "maps": [
+          "basecolor",
+          "roughness",
+          "normal",
+          "metalness"
+        ],
+        "basecolor_space": "sRGB",
+        "other_maps": "linear data",
+        "normal": "OpenGL +Y",
+        "design": "original procedural approximation, not a calibrated measured material",
+        "png_decoded": 4
+      }
+    },
+    "OP-471": {
+      "http_tests": 8,
+      "failed": 0,
+      "suite": [
+        "test_bad_audio",
+        "test_csv_and_delete",
+        "test_list_detail_and_duplicate",
+        "test_measurements",
+        "test_mono",
+        "test_origin_host_and_type",
+        "test_restart",
+        "test_static"
+      ],
+      "browser": "not yet qualified"
+    }
+  },
+  "artifacts": {
+    "products/OP-245/OP-245_FieldCase_Enclosure_Choices.zip": {
+      "sha256": "191562fdca13562d9abb953d9212000a05037e8b10fff3c9782aa0741f3c3737",
+      "bytes": 106595,
+      "member_count": 15,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-398/OP-398_FieldLab_Passive_Divider_PCB.zip": {
+      "sha256": "1d38a59b9cd546fdb5f648a944f6b42b60696637ae9f282db096e96ad2de2b2d",
+      "bytes": 16511,
+      "member_count": 19,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-286/OP-286_Rain_Court_Modular_Environment.zip": {
+      "sha256": "4ea1e78e9af68280b46e38c3573dd549290cdc86edeaf0356005b2bb08e1b187",
+      "bytes": 838000,
+      "member_count": 14,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-459/OP-459_Field_Surface_PBR_Choices.zip": {
+      "sha256": "2a7e517163cd8317aa05add42aa1222b68b837f9eda1fd5fe02642316f3ae79c",
+      "bytes": 423058,
+      "member_count": 17,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-471/OP-471_Waveform_Workbench.zip": {
+      "sha256": "49e8a4757cedea6fcdf2dcdc25fad9eb2d9eb09281c54676aa2b970a0331c2e0",
+      "bytes": 9884,
+      "member_count": 8,
+      "zip_integrity": "PASS"
+    }
+  }
+}

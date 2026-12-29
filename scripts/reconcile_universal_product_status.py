@@ -54,7 +54,7 @@ def reconcile(root=ROOT):
     readme=ek/"README.md";s=readme.read_text()
     s=re.sub(r"(\| `work-packages.csv` \| )\d+",rf"\g<1>{len(by_id)}",s)
     s=re.sub(r"Existing prototypes: \*\*\d+/\d+\*\*",f"Existing prototypes: **{prototypes}/{len(build)}**",s)
-    s=re.sub(r"Existing specs: \*\*\d+\*\*; unbuilt ideas/work packages: \*\*\d+\*\*",f"Existing specs: **{specs}**; unbuilt ideas/work packages: **{ideas}**",s)
+    s=re.sub(r"Existing specs: \*\*\d+\*\*; (?:unbuilt ideas/work packages: \*\*\d+\*\*|unbuilt ideas: \*\*\d+\*\*; open work packages \(including specs\): \*\*\d+\*\*)",f"Existing specs: **{specs}**; unbuilt ideas: **{ideas}**; open work packages (including specs): **{len(by_id)}**",s)
     s=re.sub(r"Independent verification: \*\*0/\d+\*\*",f"Independent verification: **0/{prototypes}**",s)
     line="\nCompleted prototype work packages (not independent acceptance) retain their original IDs in [completed-work-packages.csv](completed-work-packages.csv).\n"
     if line not in s:s+=line

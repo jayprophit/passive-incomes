@@ -12,7 +12,7 @@
 | Subjects | 3 |
 | Launch phases | W1 (8), W3 (69), W4 (4), W5 (1) |
 | Price span (listed prices) | £3–£300 |
-| Build status | `idea` (69), `prototype` (12), `spec` (1) |
+| Build status | `idea` (67), `prototype` (14), `spec` (1) |
 
 ## Subjects in this category
 
@@ -54,7 +54,7 @@
 | [OP-456](creative-audio/op-456-film-production-tools/README.md) | Film production tools | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
 | [OP-457](creative-audio/op-457-film-editing-tools/README.md) | Film editing tools | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
 | [OP-458](creative-audio/op-458-3d-models/README.md) | 3D models | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
-| [OP-459](creative-audio/op-459-original-textures/README.md) | Original textures | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
+| [OP-459](creative-audio/op-459-original-textures/README.md) | Original textures | Creative audio | W3 | £5–£100 per asset or licence | `prototype` |
 | [OP-460](creative-audio/op-460-3d-rendering-tools/README.md) | 3D rendering tools | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
 | [OP-461](creative-audio/op-461-original-books/README.md) | Original books | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
 | [OP-464](creative-audio/op-464-creative-ai-original-content-tools/README.md) | Creative AI original content tools | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
@@ -64,7 +64,7 @@
 | [OP-468](creative-audio/op-468-preset-library/README.md) | Preset library | Creative audio | W3 | £5–£100 per pack, tool or licence | `idea` |
 | [OP-469](creative-audio/op-469-audio-project-creation-tool/README.md) | Audio project creation tool | Creative audio | W3 | £5–£100 per pack, tool or licence | `idea` |
 | [OP-470](creative-audio/op-470-local-audio-media-persistence/README.md) | Local audio media persistence | Creative audio | W3 | £5–£100 per pack, tool or licence | `idea` |
-| [OP-471](creative-audio/op-471-waveform-display-utility/README.md) | Waveform display utility | Creative audio | W3 | £5–£100 per pack, tool or licence | `idea` |
+| [OP-471](creative-audio/op-471-waveform-display-utility/README.md) | Waveform display utility | Creative audio | W3 | £5–£100 per pack, tool or licence | `prototype` |
 | [OP-472](creative-audio/op-472-clip-editing-utility/README.md) | Clip editing utility | Creative audio | W3 | £5–£100 per pack, tool or licence | `idea` |
 | [OP-473](creative-audio/op-473-playback-and-seek-utility/README.md) | Playback and seek utility | Creative audio | W3 | £5–£100 per pack, tool or licence | `idea` |
 | [OP-474](creative-audio/op-474-track-linked-console/README.md) | Track-linked console | Creative audio | W3 | £5–£100 per pack, tool or licence | `idea` |

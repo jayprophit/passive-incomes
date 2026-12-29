@@ -4,7 +4,7 @@
 
 **Category:** [Creative technology](../README.md) · **Subject:** Creative audio  
 **Items:** 70 · **Waves:** W1: 3, W3: 64, W4: 2, W5: 1 · **Price span:** £5–£300  
-**Build status:** `idea`: 63, `prototype`: 6, `spec`: 1
+**Build status:** `idea`: 61, `prototype`: 8, `spec`: 1
 
 > Poietek, Universal-Bridge, music, audio, graphics, photography, video, animation, AR/VR
 
@@ -40,7 +40,7 @@
 | [OP-456](op-456-film-production-tools/README.md) | Film production tools | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
 | [OP-457](op-457-film-editing-tools/README.md) | Film editing tools | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
 | [OP-458](op-458-3d-models/README.md) | 3D models | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
-| [OP-459](op-459-original-textures/README.md) | Original textures | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
+| [OP-459](op-459-original-textures/README.md) | Original textures | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-459) |
 | [OP-460](op-460-3d-rendering-tools/README.md) | 3D rendering tools | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
 | [OP-461](op-461-original-books/README.md) | Original books | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
 | [OP-464](op-464-creative-ai-original-content-tools/README.md) | Creative AI original content tools | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
@@ -50,7 +50,7 @@
 | [OP-468](op-468-preset-library/README.md) | Preset library | W3 | £5–£100 per pack, tool or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
 | [OP-469](op-469-audio-project-creation-tool/README.md) | Audio project creation tool | W3 | £5–£100 per pack, tool or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
 | [OP-470](op-470-local-audio-media-persistence/README.md) | Local audio media persistence | W3 | £5–£100 per pack, tool or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
-| [OP-471](op-471-waveform-display-utility/README.md) | Waveform display utility | W3 | £5–£100 per pack, tool or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
+| [OP-471](op-471-waveform-display-utility/README.md) | Waveform display utility | W3 | £5–£100 per pack, tool or licence | 1–12 weeks | 1–12 weeks | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-471) |
 | [OP-472](op-472-clip-editing-utility/README.md) | Clip editing utility | W3 | £5–£100 per pack, tool or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
 | [OP-473](op-473-playback-and-seek-utility/README.md) | Playback and seek utility | W3 | £5–£100 per pack, tool or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
 | [OP-474](op-474-track-linked-console/README.md) | Track-linked console | W3 | £5–£100 per pack, tool or licence | 1–12 weeks | 1–12 weeks | `idea` | — |

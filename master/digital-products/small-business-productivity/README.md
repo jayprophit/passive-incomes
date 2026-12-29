@@ -4,7 +4,7 @@
 
 **Category:** [Digital products](../README.md) · **Subject:** Small business productivity  
 **Items:** 68 · **Waves:** W1: 68 · **Price span:** £3–£60  
-**Build status:** `idea`: 48, `prototype`: 20
+**Build status:** `idea`: 47, `prototype`: 21
 
 > Templates, trackers, printable resources, reference packs, original digital assets
 
@@ -61,7 +61,7 @@
 | [OP-283](op-283-software-boilerplates/README.md) | Software boilerplates | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `idea` | — |
 | [OP-284](op-284-web-app-starter-kits/README.md) | Web app starter kits | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `idea` | — |
 | [OP-285](op-285-original-game-characters/README.md) | Original game characters | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `idea` | — |
-| [OP-286](op-286-original-game-environments/README.md) | Original game environments | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `idea` | — |
+| [OP-286](op-286-original-game-environments/README.md) | Original game environments | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-286) |
 | [OP-287](op-287-original-game-ui-assets/README.md) | Original game UI assets | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `idea` | — |
 | [OP-288](op-288-math-calculation-tools/README.md) | Math calculation tools | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `idea` | — |
 | [OP-289](op-289-physics-calculation-tools/README.md) | Physics calculation tools | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `idea` | — |
