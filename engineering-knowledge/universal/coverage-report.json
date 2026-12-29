@@ -1,26 +1,26 @@
 {
   "date": "2026-12-29",
-  "sources": 84,
-  "sources_processed": 84,
+  "sources": 85,
+  "sources_processed": 85,
   "sources_inaccessible": 0,
   "extracted_rows_raw": 2732,
   "unique_building_blocks": 1516,
   "requirements_generated": 1516,
   "architecture_mappings": 2237,
-  "product_opportunities": 835,
+  "product_opportunities": 848,
   "existing_prototypes": 156,
   "existing_specs": 2,
-  "unbuilt_work_packages": 679,
+  "unbuilt_work_packages": 692,
   "independent_verified": 0,
   "coverage_metrics": {
     "source_ingestion": {
-      "numerator": 84,
-      "denominator": 84,
+      "numerator": 85,
+      "denominator": 85,
       "method": "all discovered local files referenced"
     },
     "prototype_implementation": {
       "numerator": 156,
-      "denominator": 835,
+      "denominator": 848,
       "method": "registry build status"
     },
     "independent_verification": {

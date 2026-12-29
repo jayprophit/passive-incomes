@@ -8,18 +8,18 @@
 
 | Measure | Value |
 |---|---|
-| Opportunities | 71 |
+| Opportunities | 73 |
 | Subjects | 2 |
-| Launch phases | W1 (17), W2 (2), W3 (9), W4 (42), W5 (1) |
+| Launch phases | W1 (17), W2 (2), W3 (11), W4 (42), W5 (1) |
 | Price span (listed prices) | £3–£500 |
-| Build status | `idea` (61), `prototype` (10) |
+| Build status | `idea` (63), `prototype` (10) |
 
 ## Subjects in this category
 
 | Subject | Items | Waves | Price span |
 |---|---|---|---|
-| [Developer tools](developer-tools/README.md) | 70 | W1 (17), W2 (2), W3 (9), W4 (41), W5 (1) | £3–£500 |
-| [Financial administration and research](financial-administration-and-research/README.md) | 1 | W4 (1) | £5–£100 |
+| [Developer tools](developer-tools/README.md) | 71 | W1 (17), W2 (2), W3 (10), W4 (41), W5 (1) | £3–£500 |
+| [Financial administration and research](financial-administration-and-research/README.md) | 2 | W3 (1), W4 (1) | £5–£100 |
 
 ## All opportunities in this category
 
@@ -95,4 +95,6 @@
 | [OP-794](developer-tools/op-794-searchable-product-documentation-and-support-knowledge-base-kit/README.md) | Searchable product documentation and support knowledge-base kit | Developer tools | W3 | £10–£50 per toolkit / licence | `prototype` |
 | [OP-813](developer-tools/op-813-website-wireframe-and-landing-page-blueprint-pack/README.md) | Website wireframe and landing page blueprint pack | Developer tools | W1 | £5–£29 per pack | `prototype` |
 | [OP-819](developer-tools/op-819-pay-per-query-dataset-api-starter-full-stack/README.md) | Pay-per-query dataset API starter (full-stack) | Developer tools | W3 | £9–£29 per month | `prototype` |
+| [OP-841](developer-tools/op-841-community-proposal-governance-simulator/README.md) | Community proposal governance simulator | Developer tools | W3 | £19–£79 per licence | `idea` |
 | [OP-684](financial-administration-and-research/op-684-accounting-application/README.md) | Accounting application | Financial administration and research | W4 | £5–£100 per licence or month; scope-dependent | `idea` |
+| [OP-839](financial-administration-and-research/op-839-stablecoin-and-fiat-treasury-partition-planner/README.md) | Stablecoin and fiat treasury partition planner | Financial administration and research | W3 | £19–£99 per licence / toolkit | `idea` |

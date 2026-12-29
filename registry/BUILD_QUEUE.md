@@ -1,6 +1,6 @@
 # Build queue
 
-**835 open opportunities** in [the full queue](build-queue.csv).
+**848 open opportunities** in [the full queue](build-queue.csv).
 
 Ordered by original launch wave and source order. Price and time ranges are source estimates, not validated demand.
 

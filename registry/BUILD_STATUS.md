@@ -1,6 +1,6 @@
 # Live build status
 
-**835 registered opportunities**
+**848 registered opportunities**
 
 A prototype is locally tested; it is not a qualified release or a sale.
 
@@ -8,7 +8,7 @@ A prototype is locally tested; it is not a qualified release or a sale.
 
 | Build status | Count |
 |---|---:|
-| idea | 677 |
+| idea | 690 |
 | spec | 2 |
 | building | 0 |
 | prototype | 156 |

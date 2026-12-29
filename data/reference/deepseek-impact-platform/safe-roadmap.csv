@@ -1,0 +1,8 @@
+phase,focus,deliverables,status
+PH-0,Filter and classify conversation ideas,Separate practical prototypes from speculative/fictional claims,Done in this ingest
+PH-1,Non-custodial records,Proposal/funding/allocation register; mock voucher flow; contribution evidence; privacy controls,New opportunities OP-836/OP-838/OP-840
+PH-2,Scenario and governance simulation,Stablecoin/fiat partition scenarios; governance simulator; reward simulations with synthetic data,New opportunities OP-839/OP-841
+PH-3,Marketplace and education pilots,Geo vendor comparison; manufacturing handoff checklist; cybersecurity curriculum; quantum education simulator,New opportunities OP-842/OP-843/OP-844/OP-847/OP-848
+PH-4,Identity and work,Verifiable credentials/auto-CV; pay-range coach; local delivery planner,New opportunities OP-845/OP-846/OP-848
+PH-5,Compliance-gated integrations,Partner payment/voucher/charity providers; legal review; no live custody or token issuance,Requires external counsel and licensed partners
+PH-6,Direct manufacturing or on-chain features,Only after safety/security/legal approval and independent audit; not authorised now,Deferred / not in scope

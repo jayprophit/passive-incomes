@@ -3,8 +3,8 @@
 [← Master index](../../README.md) · [← Commerce](../README.md)
 
 **Category:** [Commerce](../README.md) · **Subject:** Financial administration and research  
-**Items:** 1 · **Waves:** W5: 1 · **Price span:** —  
-**Build status:** `idea`: 1
+**Items:** 2 · **Waves:** W1: 1, W5: 1 · **Price span:** £5–£35  
+**Build status:** `idea`: 2
 
 > E-commerce, stores, directories, job listings, industrial surplus, creative and knowledge marketplaces
 
@@ -13,6 +13,7 @@
 | ID | Opportunity | Wave | Proposed price | Development | Launch | Build status | Built repo |
 |---|---|---|---|---|---|---|---|
 | [OP-723](op-723-business-treasury-and-reinvestment/README.md) | Business treasury and reinvestment | W5 | — | 6–36+ months | Qualification dependent | `idea` | — |
+| [OP-837](op-837-gift-card-and-voucher-donation-gateway-design-kit/README.md) | Gift card and voucher donation gateway design kit | W1 | £5–£35 per toolkit / licence | 1–5 days | 3–14 days after validation | `idea` | — |
 
 ## Files in this folder
 

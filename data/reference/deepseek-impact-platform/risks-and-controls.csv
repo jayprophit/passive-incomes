@@ -1,0 +1,17 @@
+risk_id,risk,severity,control
+RISK-01,Securities/token sale/airdrop/staking reward classification,HIGH,Do not issue or promise tokens; legal counsel before any token design
+RISK-02,"Charity law, tax receipts, donor funds misuse",HIGH,Non-custodial records only; charity adviser review
+RISK-03,Money transmission/gift card/voucher regulation,HIGH,Partner licensed provider; design kit only
+RISK-04,AML/KYC/sanctions,HIGH,No transfers; referral to licensed provider; screening design
+RISK-05,"DeFi smart contract exploit, bridge, oracle failure",HIGH,No deployed contracts; simulation and audit checklist only
+RISK-06,Stablecoin depeg / liquidity / counterparty risk,HIGH,Stress scenarios; reserve separation; no guaranteed value
+RISK-07,Impermanent loss/volatility/yield projection,HIGH,Clear scenarios; no APY promises; not investment advice
+RISK-08,Contribution oracle collusion/bias/manipulation,HIGH,Human review + appeals; AI advisory; audit trail
+RISK-09,Unpaid contributor / employment status / tax,MEDIUM,"Written terms, caps, jurisdiction review; no automatic equity/reward"
+RISK-10,DAO Sybil/whale capture/governance theatre,MEDIUM,Simulation; identity/delegation review; no binding votes yet
+RISK-11,"Scraping terms, wage-data bias, location privacy",HIGH,Manual/licensed data; consent; bias audit
+RISK-12,"IoT/MQTT device safety, file tampering, IP leakage",HIGH,Offline handoff checklist only; no live machine control
+RISK-13,CAD scope overclaim and trademark/feature misuse,MEDIUM,Do not claim CAD implementation; use own brand and benchmarks
+RISK-14,Quantum/consciousness/reality-editing pseudoscience claims,MEDIUM,Label as design fiction; exclude from product evidence
+RISK-15,"AI authority over money, hiring, rewards, security",HIGH,Deterministic rules + human approval; AI never final authority
+RISK-16,Privacy/GDPR/consent/right to erasure,HIGH,"Data minimisation, consent, export/delete, DPIA before launch"

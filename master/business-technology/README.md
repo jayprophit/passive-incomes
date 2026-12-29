@@ -8,11 +8,11 @@
 
 | Measure | Value |
 |---|---|
-| Opportunities | 216 |
+| Opportunities | 220 |
 | Subjects | 7 |
-| Launch phases | W1 (88), W2 (6), W3 (72), W4 (49), W5 (1) |
+| Launch phases | W1 (90), W2 (6), W3 (74), W4 (49), W5 (1) |
 | Price span (listed prices) | £4–£2,500 |
-| Build status | `idea` (136), `prototype` (80) |
+| Build status | `idea` (140), `prototype` (80) |
 
 ## Subjects in this category
 
@@ -20,8 +20,8 @@
 |---|---|---|---|
 | [Small business productivity](small-business-productivity/README.md) | 73 | W1 (14), W2 (6), W3 (16), W4 (36), W5 (1) | £5–£2,500 |
 | [Construction and infrastructure](construction-and-infrastructure/README.md) | 69 | W1 (37), W3 (32) | £4.99–£100 |
-| [Financial administration and research](financial-administration-and-research/README.md) | 39 | W1 (20), W3 (16), W4 (3) | £5–£200 |
-| [Professional administration](professional-administration/README.md) | 26 | W1 (17), W4 (9) | £5–£200 |
+| [Financial administration and research](financial-administration-and-research/README.md) | 41 | W1 (22), W3 (16), W4 (3) | £5–£200 |
+| [Professional administration](professional-administration/README.md) | 28 | W1 (17), W3 (2), W4 (9) | £5–£200 |
 | [Digital products](digital-products/README.md) | 4 | W3 (4) | £4–£99 |
 | [Software / Developer tools](software-developer-tools/README.md) | 4 | W3 (4) | £6–£99 |
 | [Sustainability and industrial efficiency](sustainability-and-industrial-efficiency/README.md) | 1 | W4 (1) | £20–£200 |
@@ -211,6 +211,8 @@
 | [OP-780](financial-administration-and-research/op-780-subscription-and-micro-saas-unit-economics-model/README.md) | Subscription and micro-SaaS unit economics model | Financial administration and research | W1 | £10–£50 per toolkit / licence | `prototype` |
 | [OP-789](financial-administration-and-research/op-789-digital-royalty-and-licensing-income-statement-tracker/README.md) | Digital royalty and licensing income statement tracker | Financial administration and research | W1 | £10–£50 per toolkit / licence | `prototype` |
 | [OP-804](financial-administration-and-research/op-804-expense-claims-and-receipt-register-full-stack/README.md) | Expense claims and receipt register (full-stack) | Financial administration and research | W3 | £5–£19 per month | `prototype` |
+| [OP-836](financial-administration-and-research/op-836-community-r-and-d-and-impact-funding-pot-register/README.md) | Community R&D and impact funding pot register | Financial administration and research | W1 | £5–£30 per toolkit / licence | `idea` |
+| [OP-838](financial-administration-and-research/op-838-charity-allocation-and-donation-receipt-register/README.md) | Charity allocation and donation receipt register | Financial administration and research | W1 | £5–£30 per toolkit / licence | `idea` |
 | [OP-221](professional-administration/op-221-notice-terminating-permission-to-occupy/README.md) | Notice terminating permission to occupy | Professional administration | W1 | £5–£30 per template pack | `idea` |
 | [OP-222](professional-administration/op-222-occupancy-termination-record/README.md) | Occupancy termination record | Professional administration | W1 | £5–£30 per template pack | `idea` |
 | [OP-224](professional-administration/op-224-abandoned-belongings-notice/README.md) | Abandoned belongings notice | Professional administration | W1 | £5–£30 per template pack | `idea` |
@@ -237,6 +239,8 @@
 | [OP-815](professional-administration/op-815-client-onboarding-and-handover-blueprint-pack/README.md) | Client onboarding and handover blueprint pack | Professional administration | W1 | £5–£29 per pack | `prototype` |
 | [OP-818](professional-administration/op-818-ai-training-data-licensing-readiness-pack/README.md) | AI training-data licensing readiness pack | Professional administration | W1 | £19–£79 per pack | `prototype` |
 | [OP-822](professional-administration/op-822-voice-and-activity-data-licensing-rights-pack/README.md) | Voice and activity data licensing rights pack | Professional administration | W1 | £19–£79 per pack | `prototype` |
+| [OP-840](professional-administration/op-840-contribution-verification-and-reward-ledger/README.md) | Contribution verification and reward ledger | Professional administration | W3 | £9–£49 per seat / licence | `idea` |
+| [OP-848](professional-administration/op-848-merit-based-pay-range-and-barter-negotiation-coach/README.md) | Merit-based pay-range and barter negotiation coach | Professional administration | W3 | £9–£39 per seat / licence | `idea` |
 | [OP-830](digital-products/op-830-staking-reward-tracker-and-validator-checklist/README.md) | Staking reward tracker and validator checklist | Digital products | W3 | £5–£19 per month | `prototype` |
 | [OP-831](digital-products/op-831-nft-collection-launch-provenance-and-rights-pack/README.md) | NFT collection launch, provenance and rights pack | Digital products | W3 | £19–£99 one-off | `prototype` |
 | [OP-832](digital-products/op-832-mining-profitability-and-energy-cost-calculator/README.md) | Mining profitability and energy cost calculator | Digital products | W3 | £9–£39 per month | `prototype` |

@@ -3,8 +3,8 @@
 [← Master index](../../README.md) · [← Software](../README.md)
 
 **Category:** [Software](../README.md) · **Subject:** Financial administration and research  
-**Items:** 1 · **Waves:** W4: 1 · **Price span:** £5–£100  
-**Build status:** `idea`: 1
+**Items:** 2 · **Waves:** W3: 1, W4: 1 · **Price span:** £5–£100  
+**Build status:** `idea`: 2
 
 > Scripts, utilities, IDE, QA, browser extensions, office suite, developer SDKs
 
@@ -13,6 +13,7 @@
 | ID | Opportunity | Wave | Proposed price | Development | Launch | Build status | Built repo |
 |---|---|---|---|---|---|---|---|
 | [OP-684](op-684-accounting-application/README.md) | Accounting application | W4 | £5–£100 per licence or month; scope-dependent | 1–12 months | 1–12 months | `idea` | — |
+| [OP-839](op-839-stablecoin-and-fiat-treasury-partition-planner/README.md) | Stablecoin and fiat treasury partition planner | W3 | £19–£99 per licence / toolkit | 3–10 days | 1–4 weeks after validation | `idea` | — |
 
 ## Files in this folder
 

@@ -8,17 +8,17 @@
 
 | Measure | Value |
 |---|---|
-| Opportunities | 74 |
+| Opportunities | 75 |
 | Subjects | 4 |
-| Launch phases | W1 (19), W2 (1), W3 (28), W4 (26) |
+| Launch phases | W1 (19), W2 (1), W3 (29), W4 (26) |
 | Price span (listed prices) | £3–£500 |
-| Build status | `idea` (69), `prototype` (5) |
+| Build status | `idea` (70), `prototype` (5) |
 
 ## Subjects in this category
 
 | Subject | Items | Waves | Price span |
 |---|---|---|---|
-| [Engineering and physical products](engineering-and-physical-products/README.md) | 67 | W1 (18), W2 (1), W3 (24), W4 (24) | £3–£500 |
+| [Engineering and physical products](engineering-and-physical-products/README.md) | 68 | W1 (18), W2 (1), W3 (25), W4 (24) | £3–£500 |
 | [Construction and infrastructure](construction-and-infrastructure/README.md) | 3 | W1 (1), W3 (2) | £3–£50 |
 | [Creative audio](creative-audio/README.md) | 3 | W3 (2), W4 (1) | £50–£500 |
 | [Sustainability and industrial efficiency](sustainability-and-industrial-efficiency/README.md) | 1 | W4 (1) | £50–£500 |
@@ -94,6 +94,7 @@
 | [OP-435](engineering-and-physical-products/op-435-robotics-hardware-prototypes/README.md) | Robotics hardware prototypes | Engineering and physical products | W4 | — | `idea` |
 | [OP-436](engineering-and-physical-products/op-436-agricultural-robot-prototype/README.md) | Agricultural robot prototype | Engineering and physical products | W4 | — | `idea` |
 | [OP-437](engineering-and-physical-products/op-437-industrial-sensor-kit/README.md) | Industrial sensor kit | Engineering and physical products | W4 | — | `idea` |
+| [OP-847](engineering-and-physical-products/op-847-distributed-manufacturing-job-handoff-checklist/README.md) | Distributed manufacturing job handoff checklist | Engineering and physical products | W3 | £9–£49 per toolkit / licence | `idea` |
 | [OP-246](construction-and-infrastructure/op-246-construction-accessory-designs/README.md) | Construction accessory designs | Construction and infrastructure | W1 | £3–£50 per individual design | `idea` |
 | [OP-109](construction-and-infrastructure/op-109-construction-quantity-and-cost-estimation/README.md) | Construction quantity and cost estimation | Construction and infrastructure | W3 | £10–£50 per month | `idea` |
 | [OP-407](construction-and-infrastructure/op-407-construction-equipment-accessories/README.md) | Construction equipment accessories | Construction and infrastructure | W3 | — | `idea` |

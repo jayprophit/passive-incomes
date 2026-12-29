@@ -1,0 +1,19 @@
+requirement_id,requirement,source_intent,proposed_safe_scope
+REQ-01,Funding pot lifecycle,Proposal → review → active → funded → milestone → completed/cancelled,Off-chain state machine with audit log
+REQ-02,Stable reserve separation,Obligations/reserves separate from growth/scenario buckets,Educational scenario planner; no custody
+REQ-03,Milestone release controls,"Multi-step approvals, time locks, conflict-of-interest declarations",Review checklist; no automatic payout
+REQ-04,Contribution evidence,Commit/research/design/review links with reviewer sign-off,Evidence ledger; AI advisory only
+REQ-05,Reward formula transparency,"Show assumptions, caps, rounding and funding source",Synthetic simulations; no guaranteed returns
+REQ-06,Charity allocation audit,"Donor restriction, recipient eligibility, receipt/refusal trail",Non-custodial register; legal review required
+REQ-07,Voucher compliance gate,"Partner, jurisdiction, KYC/AML, refunds, expiry, fraud controls",Mock flow/checklist only
+REQ-08,Treasury risk stress cases,"Depeg, drawdown, liquidity crunch, counterparty failure, yield drop",Synthetic scenarios; not investment advice
+REQ-09,Proposal governance safeguards,"Quorum, time locks, delegation, Sybil/whale analysis, recusal",Offline simulation; no binding token votes
+REQ-10,Privacy and selective disclosure,"Consent, purpose limitation, export/delete, minimal public data",Local-first defaults; privacy review
+REQ-11,Vendor sourcing evidence,"Capability, material, quote, lead time, location precision, delivery",Manual data; no scraping; verify claims
+REQ-12,Manufacturing handoff safety,"Scale/units, format, material, tolerance, licence/ownership, acceptance check",Offline checklist; IoT control not included
+REQ-13,Cybersecurity lab safety,"Isolated legal labs, no real targets, clear scope and data handling",Education blueprint only; open content
+REQ-14,Quantum simulator honesty,Qubits/gates/measurement only; state-vector limits disclosed,Educational classical simulation; exclude speculative claims
+REQ-15,Pay-range transparency,"Source/citation, date, region, role, skill evidence, minimum-wage check",Coach tool; no auto-hiring; human decision
+REQ-16,Credential portability,"User-owned export, revocation, issuer authority, no forced wallet",Signed local credentials first
+REQ-17,No live funds or keys,No seed phrases/private keys/exchange credentials in repo or demo,Hard boundary
+REQ-18,Evidence classification,"Separate conversation proposal, design, mock, implementation, test, verified release",Required before any external claim

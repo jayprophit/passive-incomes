@@ -1,6 +1,6 @@
 # Commercial field and business-model coverage
 
-The current catalogue contains **835 permanent opportunities**. The immutable source has 742 opportunities; append-only intake adds 25 investment/property/business and 28 online/creator opportunities. The coverage index has **242 references**; these are taxonomy links, not extra products.
+The current catalogue contains **848 permanent opportunities**. The immutable source has 742 opportunities; append-only intake adds 25 investment/property/business and 28 online/creator opportunities. The coverage index has **242 references**; these are taxonomy links, not extra products.
 
 [Full machine-readable coverage index](../registry/commercial-coverage.csv) · [Live catalogue](../master/README.md) · [Build status](../registry/BUILD_STATUS.md) · [Product library](../products/README.md)
 
