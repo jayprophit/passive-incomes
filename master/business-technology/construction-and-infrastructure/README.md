@@ -4,7 +4,7 @@
 
 **Category:** [Business technology](../README.md) · **Subject:** Construction and infrastructure  
 **Items:** 67 · **Waves:** W1: 35, W3: 32 · **Price span:** £4.99–£100  
-**Build status:** `idea`: 67
+**Build status:** `idea`: 62, `prototype`: 5
 
 > Ergynth, construction, transport, rail, finance, property, retail, logistics, health administration
 
@@ -12,11 +12,11 @@
 
 | ID | Opportunity | Wave | Proposed price | Development | Launch | Build status | Built repo |
 |---|---|---|---|---|---|---|---|
-| [OP-008](op-008-construction-administration-templates/README.md) | Construction administration templates | W1 | £10–£50 per pack | 1–3 days | 2–4 days | `idea` | — |
-| [OP-011](op-011-contractor-management-bundle/README.md) | Contractor management bundle | W1 | £30–£100 per bundle | 2–4 days | 3–7 days | `idea` | — |
-| [OP-101](op-101-mileage-fuel-and-vehicle-expense-calculator/README.md) | Mileage, fuel and vehicle expense calculator | W1 | £5–£20 per licence | 1–3 days | 2–5 days | `idea` | — |
-| [OP-103](op-103-training-and-certification-register/README.md) | Training and certification register | W1 | £10–£50 per licence | 1–3 days | 2–7 days | `idea` | — |
-| [OP-104](op-104-equipment-and-asset-register/README.md) | Equipment and asset register | W1 | £10–£50 per licence | 1–3 days | 2–7 days | `idea` | — |
+| [OP-008](op-008-construction-administration-templates/README.md) | Construction administration templates | W1 | £10–£50 per pack | 1–3 days | 2–4 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-008) |
+| [OP-011](op-011-contractor-management-bundle/README.md) | Contractor management bundle | W1 | £30–£100 per bundle | 2–4 days | 3–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-011) |
+| [OP-101](op-101-mileage-fuel-and-vehicle-expense-calculator/README.md) | Mileage, fuel and vehicle expense calculator | W1 | £5–£20 per licence | 1–3 days | 2–5 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-101) |
+| [OP-103](op-103-training-and-certification-register/README.md) | Training and certification register | W1 | £10–£50 per licence | 1–3 days | 2–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-103) |
+| [OP-104](op-104-equipment-and-asset-register/README.md) | Equipment and asset register | W1 | £10–£50 per licence | 1–3 days | 2–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-104) |
 | [OP-176](op-176-adjustable-hourly-rates/README.md) | Adjustable hourly rates | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
 | [OP-177](op-177-adjustable-10-hour-and-12-hour-shifts/README.md) | Adjustable 10-hour and 12-hour shifts | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
 | [OP-178](op-178-variable-times-and-shift-allocation/README.md) | Variable times and shift allocation | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |

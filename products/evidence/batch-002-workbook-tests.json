@@ -1,0 +1,422 @@
+{
+  "test_engine": "artifact-tool calculation and export",
+  "qualification": "local prototype only",
+  "tests": [
+    {
+      "name": "OP-101 business miles without rate",
+      "sheet": "Mileage",
+      "cell": "J10",
+      "expected": 40,
+      "actual": 40,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-101 rate not assumed",
+      "sheet": "Mileage",
+      "cell": "I5",
+      "expected": "",
+      "actual": "",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-101 explicit zero rate",
+      "sheet": "Mileage",
+      "cell": "I5",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-101 editable mileage rate",
+      "sheet": "Mileage",
+      "cell": "I5",
+      "expected": 10,
+      "actual": 10,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-101 personal miles excluded",
+      "sheet": "Mileage",
+      "cell": "J69",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-101 reversed miles",
+      "sheet": "Mileage",
+      "cell": "L129",
+      "expected": "Invalid input",
+      "actual": "Invalid input",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-101 invalid row excluded",
+      "sheet": "Mileage",
+      "cell": "F5",
+      "expected": 40,
+      "actual": 40,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-101 duplicate trip",
+      "sheet": "Mileage",
+      "cell": "L10",
+      "expected": "Duplicate ID",
+      "actual": "Duplicate ID",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-101 duplicates excluded",
+      "sheet": "Mileage",
+      "cell": "F5",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-101 cost per litre",
+      "sheet": "Vehicle costs",
+      "cell": "I10",
+      "expected": 1.5,
+      "actual": 1.5,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-101 total actual spend",
+      "sheet": "Vehicle costs",
+      "cell": "C5",
+      "expected": 45,
+      "actual": 45,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-101 other expenses",
+      "sheet": "Vehicle costs",
+      "cell": "C5",
+      "expected": 55,
+      "actual": 55,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-101 fuel subtotal",
+      "sheet": "Vehicle costs",
+      "cell": "F5",
+      "expected": 45,
+      "actual": 45,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-101 zero litres invalid",
+      "sheet": "Vehicle costs",
+      "cell": "K10",
+      "expected": "Invalid input",
+      "actual": "Invalid input",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-101 excludes invalid expense",
+      "sheet": "Vehicle costs",
+      "cell": "C5",
+      "expected": 10,
+      "actual": 10,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-101 reset miles",
+      "sheet": "Mileage",
+      "cell": "F5",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-101 reset costs",
+      "sheet": "Vehicle costs",
+      "cell": "C5",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-103 blank controls",
+      "sheet": "Training register",
+      "cell": "L10",
+      "expected": "Set review date/window",
+      "actual": "Set review date/window",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-103 expired",
+      "sheet": "Training register",
+      "cell": "L10",
+      "expected": "Overdue",
+      "actual": "Overdue",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-103 overdue count",
+      "sheet": "Training register",
+      "cell": "I5",
+      "expected": 1,
+      "actual": 1,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-103 evidence distinct",
+      "sheet": "Training register",
+      "cell": "M10",
+      "expected": "Evidence to check",
+      "actual": "Evidence to check",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-103 exact boundary",
+      "sheet": "Training register",
+      "cell": "L10",
+      "expected": "Due today",
+      "actual": "Due today",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-103 reminder inclusive",
+      "sheet": "Training register",
+      "cell": "L10",
+      "expected": "Due soon",
+      "actual": "Due soon",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-103 past reminder",
+      "sheet": "Training register",
+      "cell": "L10",
+      "expected": "Later",
+      "actual": "Later",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-103 checked evidence",
+      "sheet": "Training register",
+      "cell": "M10",
+      "expected": "Evidence checked",
+      "actual": "Evidence checked",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-103 explicit no expiry",
+      "sheet": "Training register",
+      "cell": "L129",
+      "expected": "No expiry stated",
+      "actual": "No expiry stated",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-103 duplicate record",
+      "sheet": "Training register",
+      "cell": "K129",
+      "expected": "Duplicate ID",
+      "actual": "Duplicate ID",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-103 conflicting expiry basis",
+      "sheet": "Training register",
+      "cell": "K129",
+      "expected": "Invalid input",
+      "actual": "Invalid input",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-103 reset",
+      "sheet": "Training register",
+      "cell": "I5",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-104 asset purchase cost",
+      "sheet": "Asset register",
+      "cell": "I5",
+      "expected": 250,
+      "actual": 250,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-104 missing date controls",
+      "sheet": "Asset register",
+      "cell": "M10",
+      "expected": "Set review date/window",
+      "actual": "Set review date/window",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-104 overdue",
+      "sheet": "Asset register",
+      "cell": "M10",
+      "expected": "Overdue",
+      "actual": "Overdue",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-104 count",
+      "sheet": "Asset register",
+      "cell": "L5",
+      "expected": 1,
+      "actual": 1,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-104 inclusive window",
+      "sheet": "Asset register",
+      "cell": "M10",
+      "expected": "Due soon",
+      "actual": "Due soon",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-104 outside window",
+      "sheet": "Asset register",
+      "cell": "M10",
+      "expected": "Later",
+      "actual": "Later",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-104 zero purchase cost",
+      "sheet": "Asset register",
+      "cell": "L69",
+      "expected": "OK",
+      "actual": "OK",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-104 no date",
+      "sheet": "Asset register",
+      "cell": "M69",
+      "expected": "No date",
+      "actual": "No date",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-104 retired reminder closed",
+      "sheet": "Asset register",
+      "cell": "M10",
+      "expected": "Closed",
+      "actual": "Closed",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-104 retired excluded",
+      "sheet": "Asset register",
+      "cell": "I5",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-104 duplicate ID",
+      "sheet": "Asset register",
+      "cell": "L10",
+      "expected": "Duplicate ID",
+      "actual": "Duplicate ID",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-104 reset",
+      "sheet": "Asset register",
+      "cell": "I5",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-008 open quoted value",
+      "sheet": "Job register",
+      "cell": "I5",
+      "expected": 500,
+      "actual": 500,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-008 overdue job",
+      "sheet": "Job register",
+      "cell": "M10",
+      "expected": "Overdue",
+      "actual": "Overdue",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-008 job linkage",
+      "sheet": "Action register",
+      "cell": "J10",
+      "expected": "Linked",
+      "actual": "Linked",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-008 overdue action",
+      "sheet": "Action register",
+      "cell": "I5",
+      "expected": 1,
+      "actual": 1,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-008 missing job link",
+      "sheet": "Action register",
+      "cell": "J10",
+      "expected": "Job not valid",
+      "actual": "Job not valid",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-008 invalid link excluded",
+      "sheet": "Action register",
+      "cell": "I5",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-008 completed action",
+      "sheet": "Action register",
+      "cell": "K10",
+      "expected": "Closed",
+      "actual": "Closed",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-008 completed quote excluded",
+      "sheet": "Job register",
+      "cell": "I5",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "name": "OP-008 completed job",
+      "sheet": "Job register",
+      "cell": "M10",
+      "expected": "Closed",
+      "actual": "Closed",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-008 reversed dates",
+      "sheet": "Job register",
+      "cell": "L129",
+      "expected": "Invalid input",
+      "actual": "Invalid input",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-008 reset",
+      "sheet": "Action register",
+      "cell": "I5",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    }
+  ]
+}

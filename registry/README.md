@@ -1,4 +1,4 @@
-# Build registry
+# Portfolio control and build registry
 
 `built-products.csv` is where the catalogue becomes a living index.
 
@@ -15,6 +15,15 @@ The change is propagated into:
 - `master/<category>/<subject>/README.md` (item table);
 - `master/<category>/README.md` (division table);
 - `master/<category>/<subject>/entries.csv` and `data/passive-incomes-catalog.csv` (tracking columns).
+
+## Operational views
+
+- [Build queue](BUILD_QUEUE.md) and [full machine-readable queue](build-queue.csv): generated source-wave ordering and work routes for all open opportunities.
+- [Live build status](BUILD_STATUS.md): actual stage counts and implementation links.
+- [Existing-asset audit](asset-audit-queue.csv): candidate owners and verification tasks; not a completed asset inventory.
+- [Architecture](../docs/architecture.md): identities, layers, dependencies and stage gates.
+
+Only the build register is editable for stage and implementation status. Do not edit the generated queue or counts manually.
 
 ## Columns
 

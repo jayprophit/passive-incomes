@@ -5,8 +5,8 @@
 | | |
 |---|---|
 | **Author** | Jonathan Powell ([@jayprophit](https://github.com/jayprophit)) |
-| **Version** | 1.2.0 |
-| **Date** | 28 December 2026 |
+| **Version** | 1.3.0 |
+| **Date** | 29 December 2026 |
 | **Repository** | <https://github.com/jayprophit/passive-incomes> |
 | **Licence** | [MIT](LICENSE) |
 | **Catalogue** | [`master/`](master/README.md) · 742 items · 14 categories · 17 subjects |
@@ -14,14 +14,19 @@
 
 ---
 
+## Operational system
+
+Current work is tracked in the [live build status](registry/BUILD_STATUS.md), [development queue](registry/BUILD_QUEUE.md) and [public product library](products/README.md). The [system architecture](docs/architecture.md) defines ownership, source integrity, artifact evidence, repository citations and release stages. The source analysis below remains the original portfolio baseline, not actual sales evidence.
+
 ## 1. Executive summary
 
 **Passive Incomes** is a public report and a working catalogue. It takes a large, sprawling commercial brainstorm — 88 original ideas expanded to 742 traceable opportunities across 14 commercial divisions — and turns it into a structured, navigable, buildable register.
 
 The headline position is deliberately honest:
 
-- There are **742 opportunities/components**, but **none is commercially released**. The original source snapshot has 718 `Not started` and 24 `Audit required` (existing assets or repository capabilities that still need auditing). The live build register now records **5 prototypes**, **737 ideas**, **0 beta/built/released**.
-- **Batch 001 is published as prototypes.** Five locally tested workbook artifacts (`OP-001` timesheet and gross pay tracker, `OP-002` income and expenditure tracker, `OP-003` invoice draft and payment tracker, `OP-004` cash flow and profit calculator, and `OP-010` the finance starter bundle) live in [`products/`](products/README.md) with validation evidence and are linked from the [live build dashboard](registry/BUILD_STATUS.md). They have not yet passed native Excel compatibility testing, customer validation, rights review or checkout/delivery qualification.
+- There are **742 opportunities/components**, but **none is commercially released**. The original source snapshot has 718 `Not started` and 24 `Audit required` (existing assets or repository capabilities that still need auditing). The live build register now records **10 prototypes**, **732 ideas**, **0 beta/built/released**.
+- **Batch 001 is published as prototypes.** Four locally tested workbooks and a bundle (`OP-001` timesheet and gross pay tracker, `OP-002` income and expenditure tracker, `OP-003` invoice draft and payment tracker, `OP-004` cash flow and profit calculator, and `OP-010` the finance starter bundle) live in [`products/`](products/README.md) with validation evidence and are linked from the [live build dashboard](registry/BUILD_STATUS.md). They have not yet passed native Excel compatibility testing, customer validation, rights review or checkout/delivery qualification.
+- **Batch 002 is published as prototypes.** Four contractor administration workbooks (OP-008, OP-101, OP-103, OP-104) and one contractor starter bundle (OP-011) were locally tested and packaged. Blank-input workbooks also opened and re-saved in LibreOffice; native Excel compatibility, customer validation, applicable rights and delivery gates remain outstanding.
 - The value is not in the number. The value is in **narrowing**: every item now has a stable ID, a category and subject, a proposed price range, a first revenue route, a market thesis, pros and cons, competitors, a validation action, a next action and a release gate.
 - The items are grouped inside one **master** folder (`master/`): **14 category folders** (divisions), then **17 subject folders** (market segments) within them, then **one folder per product** — 742 product folders, each holding its own `README.md` record. Each subject folder also holds a list and a CSV.
 - A **build register** (`registry/built-products.csv`) links each catalogue item to the repository or app built for it — so the list can be used to make things, store them digitally, and cite the repo that was built for it.
@@ -351,7 +356,7 @@ The register originally started with all items at `idea`. See the [live build da
 | [`docs/methodology.md`](docs/methodology.md) | Ingestion, reconciliation, maintenance and provenance |
 | [`docs/build-guide.md`](docs/build-guide.md) | How to turn an item into a product and register it |
 | [`docs/data-dictionary.md`](docs/data-dictionary.md) | Every column, status and field explained |
-| [`products/`](products/README.md) | Product library keyed by permanent ID — Batch 001 prototypes (`OP-001`–`OP-004`, `OP-010`) and test evidence |
+| [`products/`](products/README.md) | Product library keyed by permanent ID — Batches 001–002: eight workbooks, two bundles and test evidence |
 | [`registry/built-products.csv`](registry/built-products.csv) | Build register — implementation repository, artifact and status per item |
 | [`registry/BUILD_STATUS.md`](registry/BUILD_STATUS.md) | Live build dashboard — status counts and artifact links |
 | [`registry/asset-audit-queue.csv`](registry/asset-audit-queue.csv) | Existing-asset audit candidates and candidate canonical repositories |
@@ -397,7 +402,8 @@ products/                    published build artifacts keyed by permanent ID
 
 - [x] Publish and register Batch 001 prototypes (`OP-001`–`OP-004`, `OP-010`) with test evidence and a live build dashboard.
 - [ ] Complete native Excel compatibility testing, customer validation, rights checks and checkout/delivery qualification for Batch 001 before any commercial release.
-- [ ] Build and register the next priority batch (mileage/fuel/vehicle expense calculator, equipment and asset register, training and certification tracker, contractor administration toolkit).
+- [x] Build and register Batch 002 (mileage/fuel/vehicle expense calculator, equipment and asset register, training and certification tracker, contractor administration workbook and reusable bundle).
+- [ ] Complete native Excel compatibility, customer validation, rights review and delivery qualification for Batch 002.
 - [ ] Set `Audit required` items to `spec` or `building` only after their audit is done; record candidate repositories in `registry/asset-audit-queue.csv`.
 - [ ] Replace `Missing assumptions` with documented TAM/SAM/SOM workings for the top-priority items.
 - [ ] Add repository URLs to the lineage register only where a real, public repository exists.
@@ -408,7 +414,7 @@ products/                    published build artifacts keyed by permanent ID
 
 **Cite this report / catalogue:**
 
-> Powell, Jonathan. *Passive Incomes: public report and buildable catalogue of 742 income-generating opportunities* (v1.2.0, 28 December 2026). https://github.com/jayprophit/passive-incomes
+> Powell, Jonathan. *Passive Incomes: public report and buildable catalogue of 742 income-generating opportunities* (v1.3.0, 29 December 2026). https://github.com/jayprophit/passive-incomes
 
 Machine-readable metadata: [`CITATION.cff`](CITATION.cff).
 

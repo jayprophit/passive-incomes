@@ -12,7 +12,7 @@
 | Subjects | 5 |
 | Launch phases | W1 (44), W2 (6), W3 (61), W4 (49), W5 (1) |
 | Price span (listed prices) | £4.99–£2,500 |
-| Build status | `idea` (157), `prototype` (4) |
+| Build status | `idea` (152), `prototype` (9) |
 
 ## Subjects in this category
 
@@ -28,11 +28,11 @@
 
 | ID | Opportunity | Subject | Wave | Proposed price | Build status |
 |---|---|---|---|---|---|
-| [OP-008](construction-and-infrastructure/op-008-construction-administration-templates/README.md) | Construction administration templates | Construction and infrastructure | W1 | £10–£50 per pack | `idea` |
-| [OP-011](construction-and-infrastructure/op-011-contractor-management-bundle/README.md) | Contractor management bundle | Construction and infrastructure | W1 | £30–£100 per bundle | `idea` |
-| [OP-101](construction-and-infrastructure/op-101-mileage-fuel-and-vehicle-expense-calculator/README.md) | Mileage, fuel and vehicle expense calculator | Construction and infrastructure | W1 | £5–£20 per licence | `idea` |
-| [OP-103](construction-and-infrastructure/op-103-training-and-certification-register/README.md) | Training and certification register | Construction and infrastructure | W1 | £10–£50 per licence | `idea` |
-| [OP-104](construction-and-infrastructure/op-104-equipment-and-asset-register/README.md) | Equipment and asset register | Construction and infrastructure | W1 | £10–£50 per licence | `idea` |
+| [OP-008](construction-and-infrastructure/op-008-construction-administration-templates/README.md) | Construction administration templates | Construction and infrastructure | W1 | £10–£50 per pack | `prototype` |
+| [OP-011](construction-and-infrastructure/op-011-contractor-management-bundle/README.md) | Contractor management bundle | Construction and infrastructure | W1 | £30–£100 per bundle | `prototype` |
+| [OP-101](construction-and-infrastructure/op-101-mileage-fuel-and-vehicle-expense-calculator/README.md) | Mileage, fuel and vehicle expense calculator | Construction and infrastructure | W1 | £5–£20 per licence | `prototype` |
+| [OP-103](construction-and-infrastructure/op-103-training-and-certification-register/README.md) | Training and certification register | Construction and infrastructure | W1 | £10–£50 per licence | `prototype` |
+| [OP-104](construction-and-infrastructure/op-104-equipment-and-asset-register/README.md) | Equipment and asset register | Construction and infrastructure | W1 | £10–£50 per licence | `prototype` |
 | [OP-176](construction-and-infrastructure/op-176-adjustable-hourly-rates/README.md) | Adjustable hourly rates | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
 | [OP-177](construction-and-infrastructure/op-177-adjustable-10-hour-and-12-hour-shifts/README.md) | Adjustable 10-hour and 12-hour shifts | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
 | [OP-178](construction-and-infrastructure/op-178-variable-times-and-shift-allocation/README.md) | Variable times and shift allocation | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |

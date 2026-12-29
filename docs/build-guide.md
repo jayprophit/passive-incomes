@@ -2,6 +2,8 @@
 
 This guide explains how to use Passive Incomes as a build list, what “done” means for a product, and how to register the repository you build so the catalogue can cite it.
 
+See [system architecture](architecture.md) for responsibilities, identity, evidence and lifecycle gates. Use the [live build queue](../registry/BUILD_QUEUE.md) for the next work, and check the [existing-asset audit](../registry/asset-audit-queue.csv) before creating a replacement.
+
 ## 1. Pick a product
 
 - Browse [`master/README.md`](../master/README.md) → category folder → subject folder → **product folder**.
@@ -62,7 +64,7 @@ Edit [`registry/built-products.csv`](../registry/built-products.csv) and fill in
 
 Then either:
 
-- run `python3 scripts/build_catalog.py` and commit the registry plus regenerated files; or
+- run `python3 scripts/build_catalog.py` and `python3 scripts/verify_portfolio.py`; commit the registry, evidence and regenerated files; or
 - open an issue with the **Register a built item** template and a maintainer will do it.
 
 **Status vocabulary**

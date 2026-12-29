@@ -9,6 +9,10 @@ This folder holds the machine-readable backbone of Passive Incomes.
 | [`divisions.csv`](divisions.csv) | 14 | Category (division) index: order, name, slug, scope, opportunity count, subjects, wave counts. |
 | [`subjects.csv`](subjects.csv) | 17 | Subject (market segment) index: name, slug, opportunity count, division breakdown. |
 
+## Source integrity and extension
+
+The imported snapshot is locked by [source.lock.json](source/source.lock.json). New opportunities use [extensions/](extensions/README.md); do not overwrite the original 921-row file. Regenerate and validate with `python3 scripts/build_catalog.py` and `python3 scripts/verify_portfolio.py`.
+
 ## Source vs cleaned
 
 The 921 source rows break down as:

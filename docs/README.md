@@ -1,0 +1,14 @@
+# Documentation
+
+| Topic | Document |
+|---|---|
+| System design, boundaries and ownership | [Architecture](architecture.md) |
+| How to specify, build, verify, package and register | [Build guide](build-guide.md) |
+| Source ingestion and provenance | [Methodology](methodology.md) |
+| Schema and status definitions | [Data dictionary](data-dictionary.md) |
+| Market evidence and limitations | [Market evidence](market-evidence.md) |
+| Revenue routes and methods | [Revenue models](revenue-models.md) |
+| Existing, absorbed and retired repositories | [Repository lineage](repository-lineage.md) |
+| Work coordination | [Agent instructions](../AGENTS.md) |
+
+For operational work, use the [build queue](../registry/BUILD_QUEUE.md), [live status](../registry/BUILD_STATUS.md) and the [product library](../products/README.md).

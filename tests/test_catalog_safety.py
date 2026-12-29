@@ -69,7 +69,9 @@ class CatalogSafetyTests(unittest.TestCase):
                    "Entry / product / service": "Temporary regression test opportunity",
                    "Order": str(max(int(r["Order"]) for r in rows) + 1),
                    "Source entry ID": "SRC-TEST"})
-        self.write_csv(SOURCE, fields, rows + [new])
+        source_before = (self.root / SOURCE).read_bytes()
+        (self.root / "data/extensions").mkdir()
+        self.write_csv("data/extensions/test-new.csv", fields, [new])
         registry_fields, old = self.read_csv(REGISTRY)
         old[0]["Notes"] = "preserve existing approved notes"
         self.write_csv(REGISTRY, registry_fields, old)
@@ -79,6 +81,22 @@ class CatalogSafetyTests(unittest.TestCase):
         self.assertEqual(after[0]["Notes"], "preserve existing approved notes")
         self.assertTrue(any(r["Item ID"] == new_id and r["Build status"] == "idea" for r in after))
         self.assertTrue(list((self.root / "master").rglob(new_id.lower() + "-*/README.md")))
+        self.assertEqual(source_before, (self.root / SOURCE).read_bytes())
+        _, queue = self.read_csv("registry/build-queue.csv")
+        self.assertTrue(any(r["Item ID"] == new_id for r in queue))
+
+    def test_extensions_reject_existing_order_and_bad_schema(self):
+        fields, rows = self.read_csv(SOURCE)
+        first = next(r for r in rows if r["Record type"] == "Opportunity / component")
+        (self.root / "data/extensions").mkdir()
+        extension = "data/extensions/test.csv"
+        new = dict(first, **{"Opportunity ID or reference": "OP-9999", "Source entry ID": "SRC-TEST"})
+        before = (self.root / REGISTRY).read_bytes()
+        self.write_csv(extension, fields, [new])
+        self.assertIn("Duplicate or invalid Order", self.run_generator(False).stderr)
+        self.write_csv(extension, ["Record type"], [{"Record type": "Opportunity / component"}])
+        self.assertIn("Extension schema mismatch", self.run_generator(False).stderr)
+        self.assertEqual(before, (self.root / REGISTRY).read_bytes())
 
     def test_removal_and_duplicate_ids_fail_closed(self):
         fields, rows = self.read_csv(SOURCE)

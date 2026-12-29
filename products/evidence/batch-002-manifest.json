@@ -1,0 +1,58 @@
+{
+  "batch": "002",
+  "date": "2026-12-29",
+  "scope": "Local prototype validation only",
+  "artifact_engine_formula_checks": 52,
+  "native_compatibility": "LibreOfficeDev 26.8.0.0.alpha0 opened and re-saved disposable blank-input copies; no error cells; native Microsoft Excel and active-input native calculation not verified",
+  "files": {
+    "products/OP-101/OP-101_Mileage_and_Vehicle_Expenses.xlsx": {
+      "sha256": "c10d0d3dc558f2f0487ef8441a3499b549526ce49e4d840bbf171e07f6cc0ab9",
+      "bytes": 34680,
+      "formula_cells": 846,
+      "xlsx_container": "PASS",
+      "no_cached_error_cells": "PASS",
+      "no_macro_or_external_link_parts": "PASS",
+      "libreoffice_roundtrip": "PASS (blank input, formula count preserved, no cached errors)"
+    },
+    "products/OP-103/OP-103_Training_and_Certification_Register.xlsx": {
+      "sha256": "f8044180a43f6ffa37a48d958cef4cee07bdd350c286b0a269a2c9071fd6f999",
+      "bytes": 23048,
+      "formula_cells": 362,
+      "xlsx_container": "PASS",
+      "no_cached_error_cells": "PASS",
+      "no_macro_or_external_link_parts": "PASS",
+      "libreoffice_roundtrip": "PASS (blank input, formula count preserved, no cached errors)"
+    },
+    "products/OP-104/OP-104_Equipment_and_Asset_Register.xlsx": {
+      "sha256": "ac1040e9cd4e59cd6d90be3f09e8f5f25c7ee0b5a2314098b46aa81025f7338f",
+      "bytes": 19871,
+      "formula_cells": 242,
+      "xlsx_container": "PASS",
+      "no_cached_error_cells": "PASS",
+      "no_macro_or_external_link_parts": "PASS",
+      "libreoffice_roundtrip": "PASS (blank input, formula count preserved, no cached errors)"
+    },
+    "products/OP-008/OP-008_Construction_Administration.xlsx": {
+      "sha256": "0e60a860d2da5f25514aadd1e1146fb5c2cd067c705f7d9367679d5fc5564620",
+      "bytes": 37499,
+      "formula_cells": 603,
+      "xlsx_container": "PASS",
+      "no_cached_error_cells": "PASS",
+      "no_macro_or_external_link_parts": "PASS",
+      "libreoffice_roundtrip": "PASS (blank input, formula count preserved, no cached errors)"
+    },
+    "products/OP-011/OP-011_Contractor_Administration_Bundle.zip": {
+      "sha256": "f2923e1ed28485c437c313552e16d1268cd848ffe93a9a1bf11856e9f41e307e",
+      "bytes": 71301,
+      "zip_integrity": "PASS",
+      "components_match_verified_originals": "PASS",
+      "components": {
+        "OP-001_Timesheet_and_Gross_Pay.xlsx": "products/OP-001/OP-001_Timesheet_and_Gross_Pay.xlsx",
+        "OP-008_Construction_Administration.xlsx": "products/OP-008/OP-008_Construction_Administration.xlsx",
+        "OP-101_Mileage_and_Vehicle_Expenses.xlsx": "products/OP-101/OP-101_Mileage_and_Vehicle_Expenses.xlsx",
+        "OP-103_Training_and_Certification_Register.xlsx": "products/OP-103/OP-103_Training_and_Certification_Register.xlsx",
+        "OP-104_Equipment_and_Asset_Register.xlsx": "products/OP-104/OP-104_Equipment_and_Asset_Register.xlsx"
+      }
+    }
+  }
+}

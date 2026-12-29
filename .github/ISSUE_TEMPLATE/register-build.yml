@@ -41,6 +41,7 @@ body:
       options:
         - spec
         - building
+        - prototype
         - beta
         - built
         - released

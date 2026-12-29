@@ -41,6 +41,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "data" / "source" / "Commercial_Portfolio_All_Entries.csv"
+EXTENSIONS = ROOT / "data" / "extensions"
 MASTER = ROOT / "master"
 LEGACY_CATALOG = ROOT / "catalog"
 DATA = ROOT / "data"
@@ -252,6 +253,25 @@ def load_source():
         reader = csv.DictReader(handle)
         fieldnames = list(reader.fieldnames or [])
         rows = list(reader)
+    # Preserve the imported snapshot. Add opportunities through append-only CSVs
+    # with the same schema, permanent IDs, unique order and source entry IDs.
+    seen_order = {int(r["Order"]) for r in rows}
+    seen_source = {r["Source entry ID"].strip() for r in rows}
+    for extension in sorted(EXTENSIONS.glob("*.csv")):
+        with extension.open(encoding="utf-8-sig", newline="") as handle:
+            reader = csv.DictReader(handle)
+            if list(reader.fieldnames or []) != fieldnames:
+                raise SystemExit(f"Extension schema mismatch: {extension.name}")
+            for row in reader:
+                if row.get("Record type") != "Opportunity / component":
+                    raise SystemExit(f"Only new opportunity records are allowed: {extension.name}")
+                order = (row.get("Order") or "").strip()
+                source_id = (row.get("Source entry ID") or "").strip()
+                if not order.isdigit() or int(order) in seen_order or not source_id or source_id in seen_source:
+                    raise SystemExit(f"Duplicate or invalid Order / Source entry ID: {extension.name}")
+                seen_order.add(int(order))
+                seen_source.add(source_id)
+                rows.append(row)
     return fieldnames, rows
 
 
@@ -731,6 +751,7 @@ def write_build_dashboard(opps, tracking):
                     "released", "blocked", "archived"]
     lines = ["# Live build status", "", f"**{len(opps)} registered opportunities**",
              "", "A prototype is locally tested; it is not a qualified release or a sale.",
+             "", "[Build queue](BUILD_QUEUE.md) · [Product library](../products/README.md) · [Architecture](../docs/architecture.md)",
              "", "| Build status | Count |", "|---|---:|"]
     lines.extend(f"| {s} | {statuses[s]} |" for s in status_order)
     lines.extend(["", "## Tracked work and artifacts", "",
@@ -747,6 +768,45 @@ def write_build_dashboard(opps, tracking):
                      f"{t['Build status']} | {impl} | {artifact} | {esc(t['Notes'])} |")
     lines.extend(["", "The editable source is [built-products.csv](built-products.csv).", ""])
     (REGISTRY.parent / "BUILD_STATUS.md").write_text("\n".join(lines), encoding="utf-8")
+
+def write_build_queue(opps, tracking):
+    """Generated operational queue: original wave and source order, not sales forecasts."""
+    stages = {"idea", "spec", "building", "blocked", "prototype", "beta", "built"}
+    queue = sorted((r for r in opps if tracking[r["Opportunity ID or reference"]]["Build status"] in stages),
+                   key=lambda r: (wave_of(r), int(r["Order"])))
+    fields = ["Item ID", "Opportunity", "Wave", "Build status", "Work route",
+              "Proposed price low (£)", "Proposed price high (£)", "Billing model",
+              "Development estimate", "Launch estimate", "Next action", "Release gate",
+              "Origin / canonical owner", "Catalogue record"]
+    result = []
+    for r in queue:
+        oid = r["Opportunity ID or reference"]
+        status = tracking[oid]["Build status"]
+        route = ("Qualify existing prototype" if status in {"prototype", "beta", "built"} else
+                 "Resolve blocker" if status == "blocked" else
+                 "Audit existing asset" if r["Commercial status"] == "Audit required" else "Specify / build")
+        result.append(dict(zip(fields, [oid, r["Entry / product / service"], wave_of(r), status, route,
+                   r["Price low (£)"], r["Price high (£)"], r["Billing unit / model"],
+                   r["Development estimate"], r["Launch estimate"],
+                   tracking[oid]["Notes"] if status in {"prototype", "beta", "built", "blocked"} else r["Next action"],
+                   r["Release gate / requirements"], r["Origin / canonical owner"], product_folder_path(r)])))
+    with (REGISTRY.parent / "build-queue.csv").open("w", encoding="utf-8", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=fields)
+        writer.writeheader()
+        writer.writerows(result)
+    lines = ["# Build queue", "", f"**{len(result)} open opportunities** in [the full queue](build-queue.csv).",
+             "", "Ordered by original launch wave and source order. Price and time ranges are source estimates, not validated demand.",
+             "", "## Qualify prototypes and pilots first", "",
+             "| ID | Product | Stage | Next gate |", "|---|---|---|---|"]
+    for r in result:
+        if r["Build status"] in {"prototype", "beta", "built"}:
+            lines.append(f"| [{r['Item ID']}](../{r['Catalogue record']}) | {esc(r['Opportunity'])} | {r['Build status']} | {esc(r['Next action'])} |")
+    lines += ["", "## First 25 unqualified opportunities", "", "| ID | Product | Wave | Route | Price range (£) | Launch estimate |",
+              "|---|---|---|---|---|---|"]
+    for r in [x for x in result if x["Build status"] not in {"prototype", "beta", "built"}][:25]:
+        price = "—" if not r["Proposed price low (£)"] else f"{r['Proposed price low (£)']}–{r['Proposed price high (£)']}"
+        lines.append(f"| [{r['Item ID']}](../{r['Catalogue record']}) | {esc(r['Opportunity'])} | {r['Wave']} | {r['Work route']} | {price} | {esc(r['Launch estimate'])} |")
+    (REGISTRY.parent / "BUILD_QUEUE.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 def main():
@@ -873,6 +933,7 @@ def main():
         print(f"  {division}: {len(responsibilities)} items, {len(subjects)} subjects")
     print(f"Registry: {REGISTRY}")
     write_build_dashboard(opps, tracking)
+    write_build_queue(opps, tracking)
 
 
 if __name__ == "__main__":

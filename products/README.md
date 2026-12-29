@@ -15,6 +15,18 @@ This is the stable home for public build artifacts corresponding to permanent op
 
 The first four are distinct blank-input spreadsheet workbooks; OP-010 bundles those four and does not duplicate development. See the [validation evidence](evidence/batch-001-manifest.json).
 
+## Batch 002 — contractor administration toolkit
+
+| ID | Artifact | Stage |
+|---|---|---|
+| [OP-101](OP-101/README.md) | [OP-101_Mileage_and_Vehicle_Expenses.xlsx](OP-101/OP-101_Mileage_and_Vehicle_Expenses.xlsx) | Prototype |
+| [OP-103](OP-103/README.md) | [OP-103_Training_and_Certification_Register.xlsx](OP-103/OP-103_Training_and_Certification_Register.xlsx) | Prototype |
+| [OP-104](OP-104/README.md) | [OP-104_Equipment_and_Asset_Register.xlsx](OP-104/OP-104_Equipment_and_Asset_Register.xlsx) | Prototype |
+| [OP-008](OP-008/README.md) | [OP-008_Construction_Administration.xlsx](OP-008/OP-008_Construction_Administration.xlsx) | Prototype |
+| [OP-011](OP-011/README.md) | [OP-011_Contractor_Administration_Bundle.zip](OP-011/OP-011_Contractor_Administration_Bundle.zip) | Prototype |
+
+Four new workbooks and one bundle that reuses OP-001 and those four workbooks. [Batch 002 evidence](evidence/batch-002-manifest.json).
+
 ### Storage and build rules
 
 - Store standalone public artifacts and their evidence at `products/OP-NNN/`; use one permanent ID and link any shared components.
@@ -25,5 +37,5 @@ The first four are distinct blank-input spreadsheet workbooks; OP-010 bundles th
 
 ### Rebuild
 
-The workbook generator is [scripts/build_starter_workbooks.mjs](../scripts/build_starter_workbooks.mjs), requiring the `@oai/artifact-tool` runtime. Run it with an output directory; it generates the XLSX files and local calculation evidence. The bundle uses the four exact exported files.
+The workbook generator is [scripts/build_starter_workbooks.mjs](../scripts/build_starter_workbooks.mjs), requiring the `@oai/artifact-tool` runtime. Run it with an output directory; it generates the XLSX files and local calculation evidence. The Batch 001 bundle uses the four exact exported files. Batch 002: [contractor workbook generator](../scripts/build_contractor_workbooks.mjs); [bundle packager](../scripts/package_contractor_bundle.py).
 

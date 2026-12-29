@@ -1,4 +1,4 @@
-# Passive Incomes
+# Passive Incomes — Product portfolio and build system
 
 **A public report and open, buildable catalogue of 742 income-generating opportunities — grouped into 14 categories (divisions) and 17 subjects (market segments), with pricing, market theses, risks, release gates, next actions and a register for linking the repositories you build from them.**
 
@@ -6,7 +6,19 @@
 [![Catalogue](https://img.shields.io/badge/catalogue-742_opportunities-green)](master/README.md)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 
-> **Read the public report:** [**Passive Incomes — Public Report**](REPORT.md)
+## Start here
+
+| I want to… | Open |
+|---|---|
+| Build or qualify the next item | [Prioritised build queue](registry/BUILD_QUEUE.md) |
+| Track actual implementation progress | [Live status dashboard](registry/BUILD_STATUS.md) |
+| Open generated workbooks and bundles | [Product library](products/README.md) |
+| Recover and cite existing project capabilities | [Existing-asset audit queue](registry/asset-audit-queue.csv) |
+| Understand the system and data flow | [System architecture](docs/architecture.md) |
+| Browse all opportunities | [Commercial catalogue](master/README.md) |
+| Read the commercial analysis | [Public report](REPORT.md) |
+
+The original catalogue paths and opportunity IDs are preserved. `master/` is the generated catalogue; `products/` contains actual deliverables. The registry is the authoritative build stage record. No new business brand is assumed.
 
 ---
 
@@ -17,7 +29,7 @@
 - **A public report** ([`REPORT.md`](REPORT.md)) summarising the portfolio, its structure, the delivery waves, the evidence and the caveats.
 - **A browsable master library** under [`master/`](master/README.md) — a **master** folder containing one folder per **category** (commercial division), one folder per **subject** (market segment) inside that, and one folder per **product** inside that. Each product folder holds its own `README.md` record.
 - **Machine-readable data** under [`data/`](data/README.md) — the original 921-row register, a 742-row cleaned catalogue and category/subject indexes.
-- **A product library** under [`products/`](products/README.md) — published build artifacts keyed by permanent opportunity ID. Batch 001 contains five locally tested workbook prototypes (`OP-001`–`OP-004`, `OP-010`) with evidence.
+- **A product library** under [`products/`](products/README.md) — published build artifacts keyed by permanent opportunity ID. Batches 001–002 contain eight tested standalone workbooks and two bundles, with evidence.
 - **A build register** ([`registry/built-products.csv`](registry/built-products.csv)) — the place to record the repository or app that implements each item, so every entry can cite the repo that was built for it — with a [live build dashboard](registry/BUILD_STATUS.md) and an [existing-asset audit queue](registry/asset-audit-queue.csv).
 - **Reference registers** under [`docs/`](docs/) — market evidence, revenue models, repository lineage, methodology and a build guide.
 
@@ -113,12 +125,13 @@ passive-incomes/
 │   │       ├── entries.csv    full data for this subject
 │   │       └── <product-folder>/
 │   │           └── README.md  product record, citation and build tracker
-├── data/                      source register, cleaned catalogue and indexes
-├── docs/                      methodology, evidence, revenue models, lineage, guides
+├── data/                      immutable source, append-only extensions, catalogue exports
+├── docs/                      system architecture, methodology, market evidence, guides
 ├── products/                  permanent-ID artifact library and test evidence
-├── registry/                  built-products.csv and live build dashboard
-├── scripts/build_catalog.py   regenerates master/ and data/ indexes
-└── .github/ISSUE_TEMPLATE/    "Register a built item" issue form
+├── registry/                  build register, status dashboard, build queue, asset audit
+├── scripts/                   catalogue generator, product builders, integrity verifier
+├── tests/                     regression tests
+└── .github/                   issue form and portfolio validation CI
 ```
 
 Each **product folder** is named `<op-id>-<product-slug>` (for example `op-001-timesheet-and-pay-tracker`) and contains one `README.md` (`master/<category>/<subject>/<product-folder>/README.md`). That record contains:
@@ -230,7 +243,7 @@ Full detail, including column definitions and known limitations, is in [`docs/me
 python3 scripts/build_catalog.py
 ```
 
-This reads `data/source/Commercial_Portfolio_All_Entries.csv` and `registry/built-products.csv` and updates generated files in `master/` without deleting other files, plus `data/passive-incomes-catalog.csv`, `data/divisions.csv` and `data/subjects.csv` and `registry/BUILD_STATUS.md`. Only the Python standard library is needed. Do not edit generated catalogue files by hand for build tracking — edit the registry and regenerate.
+This reads the immutable `data/source/Commercial_Portfolio_All_Entries.csv`, optional append-only `data/extensions/*.csv`, and `registry/built-products.csv` and updates generated files in `master/` without deleting other files, plus `data/passive-incomes-catalog.csv`, `data/divisions.csv` and `data/subjects.csv` and `registry/BUILD_STATUS.md`. Only the Python standard library is needed. Verify the results with `python3 scripts/verify_portfolio.py` and `python3 -m unittest discover -s tests -v`. Do not edit generated catalogue files by hand for build tracking — edit the registry and regenerate.
 
 ---
 
@@ -255,7 +268,7 @@ This reads `data/source/Commercial_Portfolio_All_Entries.csv` and `registry/buil
 
 See [`CITATION.cff`](CITATION.cff). Plain-text form:
 
-> Powell, Jonathan. *Passive Incomes: public report and buildable catalogue of 742 income-generating opportunities* (v1.2.0, 2026). https://github.com/jayprophit/passive-incomes
+> Powell, Jonathan. *Passive Incomes: public report and buildable catalogue of 742 income-generating opportunities* (v1.3.0, 2026). https://github.com/jayprophit/passive-incomes
 
 ## Acknowledgements and provenance
 
