@@ -25,7 +25,7 @@ class Batch014(unittest.TestCase):
                 m=json.loads(z.read("asset-manifest.json"))
                 self.assertIn(m["opportunity"],IDS)
                 self.assertEqual(set(z.namelist()),set(m["members"])|{"asset-manifest.json"})
-                self.assertEqual(z.read("LICENSE.txt"),(ROOT/"LICENSE").read_bytes())
+                self.assertEqual(z.read("LICENSE.txt"),(ROOT/"LICENSE").read_bytes().replace(b"\r\n",b"\n"))
                 for name,meta in m["members"].items():
                     self.assertFalse(pathlib.PurePosixPath(name).is_absolute())
                     self.assertNotIn("..",pathlib.PurePosixPath(name).parts)

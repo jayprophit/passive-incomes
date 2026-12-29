@@ -2,6 +2,7 @@
 import argparse
 import array
 import csv
+import contextlib
 import datetime
 import hashlib
 import http.server
@@ -52,10 +53,15 @@ def inspect_audio(raw, label):
             "sha256": hashlib.sha256(raw).hexdigest()}
 
 
+@contextlib.contextmanager
 def connect(db):
     c = sqlite3.connect(db, timeout=10)
     c.row_factory = sqlite3.Row
-    return c
+    try:
+        with c:
+            yield c
+    finally:
+        c.close()
 
 
 def initialise(db):

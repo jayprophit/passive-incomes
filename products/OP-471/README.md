@@ -16,6 +16,6 @@ Eight synthetic real HTTP tests exercise measurement, persistence, duplicate pre
 
 Eight synthetic real HTTP tests exercise measurement, persistence, duplicate prevention, CSV, deletion and input/loopback/origin validation; no raw audio kept in database. Single local user; browser, remote deployment and other OS/device qualification outstanding. Product-specific rights, customer and commercial-delivery qualification outstanding.
 
-Original SHA-256: `49e8a4757cedea6fcdf2dcdc25fad9eb2d9eb09281c54676aa2b970a0331c2e0`
+Original SHA-256: `2d0e904546b48a8aa17aeac846498188eb76b583c9be067d9ab5440bc5474190`
 
 [Artifact manifest](../evidence/batch-design014-manifest.json) · [Recorded tests](../evidence/batch-design014-native-tests.json) · [MIT licence](../../LICENSE) · [Quality standard](../../docs/product-quality-standard.md)

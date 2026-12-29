@@ -412,7 +412,7 @@ OP-467,Original procedural one-shot kit,idea,,planned; no artifact to review,,,,
 OP-468,Preset library,idea,,planned; no artifact to review,,,,not established
 OP-469,Audio project creation tool,idea,,planned; no artifact to review,,,,not established
 OP-470,Local audio media persistence,idea,,planned; no artifact to review,,,,not established
-OP-471,Waveform display utility,prototype,49e8a4757cedea6fcdf2dcdc25fad9eb2d9eb09281c54676aa2b970a0331c2e0,artifact structure/content scan; concise first-use guide,products/OP-471/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-471,Waveform display utility,prototype,2d0e904546b48a8aa17aeac846498188eb76b583c9be067d9ab5440bc5474190,artifact structure/content scan; concise first-use guide,products/OP-471/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-472,Clip editing utility,idea,,planned; no artifact to review,,,,not established
 OP-473,Playback and seek utility,idea,,planned; no artifact to review,,,,not established
 OP-474,Track-linked console,idea,,planned; no artifact to review,,,,not established

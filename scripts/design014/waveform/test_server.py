@@ -76,7 +76,7 @@ class API(unittest.TestCase):
         self.assertEqual(json.loads(b)["id"],record["id"])
         self.assertEqual(len(json.loads(self.request("GET","/api/reports")[2])),1)
         self.assertEqual(json.loads(self.request("GET","/api/reports/"+record["id"])[2]),record)
-        with sqlite3.connect(self.db) as db:
+        with contextlib.closing(sqlite3.connect(self.db)) as db:
             self.assertEqual(db.execute("SELECT COUNT(*) FROM reports").fetchone()[0],1)
             self.assertNotIn("raw",[r[1] for r in db.execute("PRAGMA table_info(reports)")])
 
@@ -98,6 +98,12 @@ class API(unittest.TestCase):
                 r=c.getresponse()
                 self.assertEqual(r.status,200)
                 self.assertEqual(json.loads(r.read())["id"],ident)
+        # A closed independent connection must release the DB file even on Windows.
+        from server import connect
+        with connect(self.db) as c:
+            self.assertEqual(c.execute("SELECT COUNT(*) FROM reports").fetchone()[0],1)
+        with self.assertRaises(sqlite3.ProgrammingError):
+            c.execute("SELECT 1")
 
     def test_bad_audio(self):
         for data in (b"not wave", audio()[:-2], audio(width=1), audio(channels=3)):

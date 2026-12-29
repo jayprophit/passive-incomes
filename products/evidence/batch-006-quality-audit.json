@@ -1578,7 +1578,7 @@
     {
       "id": "OP-471",
       "artifact": "products/OP-471/OP-471_Waveform_Workbench.zip",
-      "sha256": "49e8a4757cedea6fcdf2dcdc25fad9eb2d9eb09281c54676aa2b970a0331c2e0",
+      "sha256": "2d0e904546b48a8aa17aeac846498188eb76b583c9be067d9ab5440bc5474190",
       "batch": "design014",
       "kind": "ZIP package",
       "member_count": 8,
