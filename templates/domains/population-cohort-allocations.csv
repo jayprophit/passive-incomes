@@ -1,0 +1,4 @@
+cohort_id,age_min,age_max,estimated_population,allocation_unit,notes
+C00,0,17,[PLACEHOLDER],[PLACEHOLDER],Synthetic/aggregate data only
+C01,18,64,[PLACEHOLDER],[PLACEHOLDER],Synthetic/aggregate data only
+C02,65,100,[PLACEHOLDER],[PLACEHOLDER],Synthetic/aggregate data only

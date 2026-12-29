@@ -1,0 +1,42 @@
+{
+  "integration_id": "GENESIS-FINANCIAL-ASSET-MAP-2026-12-29",
+  "source_repo": "jayprophit/passive-incomes",
+  "target_repo": "jayprophit/Genesis",
+  "target_branch": "main",
+  "source_commit_context": "current main as inspected 2026-12-29",
+  "generated": "2026-12-29",
+  "finance_related_opportunities": 230,
+  "reuse_candidates": 14,
+  "files": {
+    "finance-opportunities.csv": {
+      "rows": 230,
+      "sha256": "79cc003ff6ee6583ad806aa9418cb72d4c145b7adbef26c9c1cf8d1711f8ba8c"
+    },
+    "requirement-asset-map.csv": {
+      "rows": 14,
+      "sha256": "f8c8de5b7ee376f5284b3187f5260d1322b1e3e2ef01115a2b3d74b135900727"
+    }
+  },
+  "key_source_assets": [
+    "products/OP-828/ (crypto/fiat portfolio ledger PWA)",
+    "products/OP-829/ (DeFi compounding calculator)",
+    "products/OP-830/ (staking tracker)",
+    "products/OP-831/ (NFT rights)",
+    "products/OP-832/ (mining calculator)",
+    "products/OP-833/ (paper trading log)",
+    "products/OP-834/ (smart-contract audit checklist)",
+    "products/OP-835/ (CeFi/DeFi risk comparison)",
+    "products/OP-743\u2013OP-766/ (investment/bond/ETF/property/commodity worksheets)",
+    "products/OP-085/ (paper-only financial research)",
+    "engineering-knowledge/universal/",
+    "legal/",
+    "commerce/",
+    "verification/"
+  ],
+  "boundaries": [
+    "Nothing here is financial advice or a live trading implementation",
+    "Research/Paper default; Live disabled by default; deterministic risk engine must gate AI",
+    "No exchange credentials in repo; use secrets manager and trading-only keys",
+    "Preserve Genesis existing architecture; do not replace Genesis; audit first"
+  ]
+}

@@ -1,0 +1,16 @@
+requirement_id,requirement
+REQ-01,Age-stage cost table with editable annual and one-time costs
+REQ-02,Inflation/discount sensitivity; show nominal and inflated totals
+REQ-03,Separate one-off and recurring costs; no double counting
+REQ-04,Regional PPP/FX and cost-of-living selection with cited sources
+REQ-05,Population scenario table with current/future and cohort boundaries
+REQ-06,Price-scaled distribution arithmetic shown transparently
+REQ-07,"Stress cases for price falls, inflation, population growth and cost overruns"
+REQ-08,No guarantee of purchasing power for a non-pegged asset
+REQ-09,Unique-human identity threat model with privacy and exclusion review
+REQ-10,Contribution/earning evidence ledger and appeal process
+REQ-11,Tax/benefit/labour/charity/securities legal review gate
+REQ-12,"No real wallet, payments, minting, custody or personal data in MVP"
+REQ-13,"3D/N-dimensional blockchain claims treated as research questions, not features"
+REQ-14,Storage cost/latency/privacy/takedown feasibility review
+REQ-15,"Evidence classification: conversation, calculation, mock, implementation, test, release"

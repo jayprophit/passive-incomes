@@ -1,0 +1,27 @@
+{
+  "source": "DeepSeek conversation \"work put how much money would be\"",
+  "url": "https://chat.deepseek.com/a/chat/s/2879d542-0454-40c2-aaed-8b39f9d29cdf",
+  "observed_date": "2026-12-29",
+  "reading_note": "Conversation is about 314,000 characters. This is a structured design extract, not a verbatim transcript. The assistant figures ($1M vs $5M; 8-60 quadrillion totals) conflict and are not treated as facts. Later 3D/N-dimensional blockchain and website-storage material is highly speculative.",
+  "major_threads": [
+    "100-year lifetime cost estimate across housing, education, food, utilities, healthcare, childcare, travel, holidays, investments, business and luxury",
+    "global per-person allocation for 8-12 billion people and population growth",
+    "dynamic reward/supply mechanism reacting inversely to coin price",
+    "non-pegged coin with possible upward drift and earnable set-aside allocation",
+    "monthly UBI-style distribution and supply implications",
+    "proof-of-personhood/uniqueness problem",
+    "wealth tiers from base lifestyle to super-prime aspirations",
+    "3D/N-dimensional blockchain (XYZ+) and on-chain website storage speculation"
+  ],
+  "not_accepted_as_fact": [
+    "any exact lifetime dollar total",
+    "$1M vs $5M per-person benchmark",
+    "$8-60 quadrillion global backing/capitalisation claims",
+    "guaranteed purchasing power from a non-pegged coin",
+    "feasibility of global UBI via minted crypto alone",
+    "3D/N-dimensional blockchain performance and patent claims",
+    "on-chain website storage cost/legal feasibility",
+    "perfect proof-of-personhood",
+    "automatic price stabilisation"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "batch": "015-rewards",
+  "date": "2026-12-29",
+  "stage": "prototype",
+  "scope": "Original educational reward-treasury simulator workbook; formulas structurally checked only, no native recalculation or economic validation.",
+  "files": {
+    "products/OP-863/OP-863_Balanced_Reward_Treasury_Simulator.xlsx": {
+      "sha256": "269f07fe01398c8abf6c8b9b5883a6d39f0fdda8174f3858c64eb2ed741fc298",
+      "bytes": 11490,
+      "formula_cells": 67,
+      "xlsx_container": "PASS",
+      "no_cached_error_cells": "PASS",
+      "no_macro_or_external_link_parts": "PASS"
+    }
+  }
+}

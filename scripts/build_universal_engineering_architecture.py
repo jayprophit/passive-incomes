@@ -16,6 +16,8 @@ def sha(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 def write_csv(name, header, rows):
+    if any(len(row) != len(header) for row in rows):
+        raise ValueError(f"{name}: generated row width does not match header")
     with (EK/name).open("w", encoding="utf-8", newline="") as f:
         w=csv.writer(f); w.writerow(header); w.writerows(rows)
     return len(rows)
@@ -200,7 +202,7 @@ def run():
                 route="SPECIFY_OR_RECONCILE_EXTERNAL_CANONICAL_SPEC"; wpk=wpk_for(oid)
             else:
                 route="BUILD_PROTOTYPE"; wpk=wpk_for(oid)
-            WPK.append([wpk,oid,route,"data/passive-incomes-catalog.csv / registry/built-products.csv",f"products/{oid}",f"Build product-specific prototype package for: {r['Entry / product / service']}",f"Deliverable types: {types}; formats: {formats}; respect scope and disclaimers","Source-scope, applicable licences and domain constraints",f"Research/specify -> build -> structural/functional test -> package -> update registry -> verify -> evidence review","Unit/structural tests where applicable; functional/browser/database tests where tooling permits; zero fabricated claims","Security/privacy review appropriate to domain; no secrets; safe local-first defaults","Standard library/open tools only; no additional paid spend",f"Artifact matches opportunity scope and builds via documented route; evidence recorded; {r.get('Release gate / requirements','')}","Remove/park generated artifact if tests or scope fail; preserve failure evidence","Artifact hash/manifest, first-use guide, test output and limitations","Prototype creation authorised by current user instruction; no commercial release, external publish, spend or regulated activity without separate gate","All applicable prototype checks pass, registry and catalogs regenerated, evidence manifest committed; qualification gates explicitly tracked"])
+            WPK.append([wpk,oid,route,"data/passive-incomes-catalog.csv / registry/built-products.csv","jayprophit/passive-incomes",f"products/{oid}",f"Build product-specific prototype package for: {r['Entry / product / service']}",f"Deliverable types: {types}; formats: {formats}; respect scope and disclaimers","Source-scope, applicable licences and domain constraints",f"Research/specify -> build -> structural/functional test -> package -> update registry -> verify -> evidence review","Unit/structural tests where applicable; functional/browser/database tests where tooling permits; zero fabricated claims","Security/privacy review appropriate to domain; no secrets; safe local-first defaults","Standard library/open tools only; no additional paid spend",f"Artifact matches opportunity scope and builds via documented route; evidence recorded; {r.get('Release gate / requirements','')}","Remove/park generated artifact if tests or scope fail; preserve failure evidence","Artifact hash/manifest, first-use guide, test output and limitations","Prototype creation authorised by current user instruction; no commercial release, external publish, spend or regulated activity without separate gate","All applicable prototype checks pass, registry and catalogs regenerated, evidence manifest committed; qualification gates explicitly tracked"])
         OPPS.append([oid,r["Entry / product / service"],r.get("Division / field",""),r.get("Market segment",""),status,types,formats,route,wpk,";".join(layers_for(r["Entry / product / service"]+" "+r.get("Market opportunity / scope",""))),"PROPOSED" if status=="idea" else ("EXISTING_PROTOTYPE" if status=="prototype" else "EXTERNAL_SPEC")])
     opp_count = write_csv("product-opportunities.csv", ["opportunity_id","name","division","subject","existing_build_status","deliverable_types","formats","build_route","work_package_id","architecture_layers","classification_status"], OPPS)
     wp_count = write_csv("work-packages.csv", ["work_package_id","opportunity_id","route","source_register","target_repository","target_files","required_changes","dependencies","prerequisites","implementation_sequence","testing_requirements","security_requirements","resource_requirements","acceptance_criteria","rollback_strategy","evidence_requirements","authorisation_boundaries","completion_conditions"], WPK)
@@ -311,7 +313,7 @@ Applied from **Universal Document-to-Architecture Engineering Protocol v1.0**.
 | `architecture-map.csv` | {map_count} building-block/layer mappings (40 layers) |
 | `registry-index.csv` | {reg_count} protocol registries mapped to existing/new locations |
 | `product-opportunities.csv` | {opp_count} catalogue opportunities classified into buildable deliverable types/formats |
-| `work-packages.csv` | {wp_count} proposed build work packages for unbuilt ideas |
+| `work-packages.csv` | {wp_count} open work packages including specifications |
 | `knowledge-graph.jsonl` | {len(graph)} relationship edges |
 | `architecture-layers.csv` | 40 layers with mapped counts |
 
@@ -321,7 +323,7 @@ Applied from **Universal Document-to-Architecture Engineering Protocol v1.0**.
 - Proposed requirements: **{req_count}**.
 - Product opportunities classified: **{opp_count}/{total_catalog}**.
 - Existing prototypes: **{prototypes}/{total_catalog}**.
-- Existing specs: **{specs}**; unbuilt ideas/work packages: **{ideas}**.
+- Existing specs: **{specs}**; unbuilt ideas: **{ideas}**; open work packages (including specs): **{wp_count}**.
 - Independent verification: **0/{prototypes}** (no named independent verifier evidence).
 - No new prototypes built by this mapping run.
 

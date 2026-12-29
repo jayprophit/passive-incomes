@@ -3,8 +3,8 @@
 [← Master index](../../README.md) · [← Business technology](../README.md)
 
 **Category:** [Business technology](../README.md) · **Subject:** Financial administration and research  
-**Items:** 39 · **Waves:** W1: 20, W3: 16, W4: 3 · **Price span:** £5–£200  
-**Build status:** `idea`: 17, `prototype`: 22
+**Items:** 57 · **Waves:** W1: 30, W3: 24, W4: 3 · **Price span:** £5–£200  
+**Build status:** `idea`: 31, `prototype`: 26
 
 > Ergynth, construction, transport, rail, finance, property, retail, logistics, health administration
 
@@ -51,6 +51,24 @@
 | [OP-780](op-780-subscription-and-micro-saas-unit-economics-model/README.md) | Subscription and micro-SaaS unit economics model | W1 | £10–£50 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-780) |
 | [OP-789](op-789-digital-royalty-and-licensing-income-statement-tracker/README.md) | Digital royalty and licensing income statement tracker | W1 | £10–£50 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-789) |
 | [OP-804](op-804-expense-claims-and-receipt-register-full-stack/README.md) | Expense claims and receipt register (full-stack) | W3 | £5–£19 per month | 3–7 days | 1–2 weeks after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-804) |
+| [OP-836](op-836-community-r-and-d-and-impact-funding-pot-register/README.md) | Community R&D and impact funding pot register | W1 | £5–£30 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `idea` | — |
+| [OP-838](op-838-charity-allocation-and-donation-receipt-register/README.md) | Charity allocation and donation receipt register | W1 | £5–£30 per toolkit / licence | 1–5 days | 3–14 days after validation | `idea` | — |
+| [OP-849](op-849-lifetime-cost-and-global-allocation-calculator/README.md) | Lifetime cost and global allocation calculator | W1 | £5–£30 per toolkit / licence | 1–5 days | 3–14 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-849) |
+| [OP-850](op-850-global-lifetime-allocation-scenario-model/README.md) | Global lifetime allocation scenario model | W3 | £9–£49 per toolkit / licence | 3–10 days | 1–4 weeks after validation | `idea` | — |
+| [OP-852](op-852-population-cohort-and-birth-allocation-register/README.md) | Population cohort and birth allocation register | W3 | £9–£39 per toolkit / licence | 3–10 days | 1–4 weeks after validation | `idea` | — |
+| [OP-859](op-859-wealth-tier-and-super-prime-aspiration-calculator/README.md) | Wealth-tier and super-prime aspiration calculator | W1 | £5–£25 per toolkit / licence | 1–5 days | 3–14 days after validation | `idea` | — |
+| [OP-860](op-860-basic-needs-basket-and-purchasing-power-index-kit/README.md) | Basic needs basket and purchasing-power index kit | W3 | £9–£39 per toolkit / licence | 3–10 days | 1–3 weeks after validation | `idea` | — |
+| [OP-861](op-861-child-and-dependent-lifetime-cost-supplement/README.md) | Child and dependent lifetime cost supplement | W1 | £5–£25 per toolkit / licence | 1–5 days | 3–14 days after validation | `idea` | — |
+| [OP-862](op-862-token-legal-tax-and-governance-risk-register/README.md) | Token legal, tax and governance risk register | W1 | £5–£30 per toolkit / licence | 1–5 days | 3–14 days after validation | `idea` | — |
+| [OP-863](op-863-balanced-reward-treasury-and-emission-rate-simulator/README.md) | Balanced reward treasury and emission-rate simulator | W3 | £19–£79 per licence / toolkit | 3–10 days | 1–4 weeks after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-863) |
+| [OP-864](op-864-work-token-and-governance-token-separation-design-kit/README.md) | Work-token and governance-token separation design kit | W3 | £9–£49 per toolkit / licence | 3–10 days | 1–4 weeks after validation | `idea` | — |
+| [OP-866](op-866-dynamic-reward-rate-and-treasury-health-dashboard-template/README.md) | Dynamic reward-rate and treasury health dashboard template | W3 | £9–£39 per toolkit / licence | 3–10 days | 1–3 weeks after validation | `idea` | — |
+| [OP-867](op-867-virtual-sink-and-burn-policy-register/README.md) | Virtual sink and burn-policy register | W1 | £5–£30 per toolkit / licence | 1–5 days | 3–14 days after validation | `idea` | — |
+| [OP-868](op-868-points-to-token-conversion-controls-checklist/README.md) | Points-to-token conversion controls checklist | W1 | £5–£30 per toolkit / licence | 1–5 days | 3–14 days after validation | `idea` | — |
+| [OP-873](op-873-subscription-tier-and-no-pay-to-win-policy-pack/README.md) | Subscription tier and no-pay-to-win policy pack | W1 | £5–£30 per toolkit / licence | 1–5 days | 3–14 days after validation | `idea` | — |
+| [OP-879](op-879-ai-trading-bot-reward-and-risk-boundary-checklist/README.md) | AI trading-bot reward and risk boundary checklist | W1 | £5–£30 per toolkit / licence | 1–5 days | 3–14 days after validation | `idea` | — |
+| [OP-881](op-881-impact-funding-and-governance-platform-full-stack/README.md) | Impact funding and governance platform (full-stack) | W3 | £19–£99 per seat / licence | Built prototype; qualification outstanding | Immediate local prototype; production 3–12 months after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-881) |
+| [OP-882](op-882-rewards-allocation-and-compliance-console-full-stack/README.md) | Rewards, allocation and compliance console (full-stack) | W3 | £19–£99 per seat / licence | Built prototype; qualification outstanding | Immediate local prototype; production 3–12 months after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-882) |
 
 ## Files in this folder
 

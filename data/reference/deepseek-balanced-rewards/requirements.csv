@@ -1,0 +1,19 @@
+requirement_id,requirement
+REQ-01,"Reward issuance tied to revenue, value or measurable cost saving with caps"
+REQ-02,"Transparent treasury inflow, outflow, reserve and runway calculations"
+REQ-03,Dynamic reward multiplier bounded and stress-tested
+REQ-04,Separate reward points from transferable/speculative tokens and legal review
+REQ-05,No reward for recruitment-only or pyramid structures; single-level action-triggered referral
+REQ-06,No pay-to-win: paid tiers must not increase reward rate or governance influence
+REQ-07,"Anti-whale limits, diminishing returns, time locks and quadratic/expertise voting evaluated"
+REQ-08,"Conversion limits, windows, fees, disclosures and run-risk controls"
+REQ-09,Useful-work verification must resist automation/cheating without exploiting workers
+REQ-10,"Energy, device, accessibility and hardware inequality impact assessed"
+REQ-11,Earn-to-learn integrity and accessibility controls; no guaranteed paid course
+REQ-12,"Creator/plugin royalty provenance, refunds, tax and dispute process"
+REQ-13,AI usage metered by measured compute resources with quotas and moderation
+REQ-14,Consensus/proof claims classified; no buzzword stacking as security proof
+REQ-15,"Compliance standards mapped to evidence, scope and certification status"
+REQ-16,"Privacy, consent, data minimisation, export/delete and DPIA before launch"
+REQ-17,AI trading features remain paper/education only; no live-profit rewards
+REQ-18,"No custody, real funds, token sale, staking returns or guaranteed income"

@@ -1,0 +1,2 @@
+task_id,task_type,description,verification_method,estimated_resource_cost,quality_check,energy_hardware_impact,worker_safeguards,status
+T-001,[PLACEHOLDER: transcoding/labelling/test], [PLACEHOLDER],[PLACEHOLDER],[PLACEHOLDER],[PLACEHOLDER],[PLACEHOLDER],[PLACEHOLDER],Draft

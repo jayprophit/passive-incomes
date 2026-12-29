@@ -3,8 +3,8 @@
 [← Master index](../../README.md) · [← Education](../README.md)
 
 **Category:** [Education](../README.md) · **Subject:** Education  
-**Items:** 38 · **Waves:** W1: 33, W3: 4, W4: 1 · **Price span:** £3–£100  
-**Build status:** `idea`: 36, `prototype`: 2
+**Items:** 42 · **Waves:** W1: 34, W3: 7, W4: 1 · **Price span:** £3–£100  
+**Build status:** `idea`: 40, `prototype`: 2
 
 > Children, adults, STEM, programming, construction revision, language, financial literacy
 
@@ -50,6 +50,10 @@
 | [OP-153](op-153-entrepreneurship-and-financial-literacy-courses/README.md) | Entrepreneurship and financial literacy courses | W3 | £10–£100 per course | 2–8 weeks | 2–8 weeks | `idea` | — |
 | [OP-154](op-154-language-practice-and-professional-development-tools/README.md) | Language practice and professional development tools | W3 | £5–£30 per month | 3–12 weeks | 3–12 weeks | `idea` | — |
 | [OP-062](op-062-digital-educational-platform/README.md) | Digital educational platform | W4 | £5–£30 per month | 2–6 months | 2–6 months | `idea` | — |
+| [OP-843](op-843-practical-cybersecurity-curriculum-and-lab-blueprint/README.md) | Practical cybersecurity curriculum and lab blueprint | W3 | £9–£59 per course / toolkit | 3–10 days | 1–4 weeks after validation | `idea` | — |
+| [OP-844](op-844-classical-quantum-circuit-educational-simulator/README.md) | Classical quantum-circuit educational simulator | W3 | £9–£49 per course / toolkit | 3–10 days | 1–4 weeks after validation | `idea` | — |
+| [OP-845](op-845-verifiable-learning-credential-and-auto-cv-portfolio/README.md) | Verifiable learning credential and auto-CV portfolio | W3 | £9–£49 per seat / licence | 3–10 days | 1–4 weeks after validation | `idea` | — |
+| [OP-869](op-869-earn-to-learn-reward-policy-template/README.md) | Earn-to-learn reward policy template | W1 | £5–£30 per toolkit / licence | 1–5 days | 3–14 days after validation | `idea` | — |
 
 ## Files in this folder
 

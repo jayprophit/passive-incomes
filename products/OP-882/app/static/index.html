@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Local-first prototype recordkeeping console. Not advice.">
+  <title>Passive Incomes platform prototype</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1 id="app-title">Loading console…</h1>
+      <p id="app-desc" class="muted"></p>
+    </div>
+    <div class="actions">
+      <a class="btn secondary" href="/api/export">Export JSON</a>
+      <button class="btn secondary" id="refresh-btn" type="button">Refresh</button>
+    </div>
+  </header>
+  <main>
+    <section aria-labelledby="summary-heading">
+      <h2 id="summary-heading">Summary</h2>
+      <div id="summary" class="cards"></div>
+    </section>
+    <section aria-labelledby="boundaries-heading" class="notice">
+      <h2 id="boundaries-heading">Boundaries</h2>
+      <ul id="boundaries"></ul>
+    </section>
+    <nav id="tabs" class="tabs" aria-label="Modules"></nav>
+    <section id="workspace" aria-live="polite"></section>
+  </main>
+  <div id="toast" role="status" class="toast" hidden></div>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

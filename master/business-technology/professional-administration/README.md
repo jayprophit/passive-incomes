@@ -3,8 +3,8 @@
 [← Master index](../../README.md) · [← Business technology](../README.md)
 
 **Category:** [Business technology](../README.md) · **Subject:** Professional administration  
-**Items:** 26 · **Waves:** W1: 17, W4: 9 · **Price span:** £5–£200  
-**Build status:** `idea`: 12, `prototype`: 14
+**Items:** 32 · **Waves:** W1: 19, W3: 4, W4: 9 · **Price span:** £5–£200  
+**Build status:** `idea`: 18, `prototype`: 14
 
 > Ergynth, construction, transport, rail, finance, property, retail, logistics, health administration
 
@@ -38,6 +38,12 @@
 | [OP-815](op-815-client-onboarding-and-handover-blueprint-pack/README.md) | Client onboarding and handover blueprint pack | W1 | £5–£29 per pack | 1–3 days | 2–7 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-815) |
 | [OP-818](op-818-ai-training-data-licensing-readiness-pack/README.md) | AI training-data licensing readiness pack | W1 | £19–£79 per pack | 2–5 days | 4–10 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-818) |
 | [OP-822](op-822-voice-and-activity-data-licensing-rights-pack/README.md) | Voice and activity data licensing rights pack | W1 | £19–£79 per pack | 2–4 days | 4–10 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-822) |
+| [OP-840](op-840-contribution-verification-and-reward-ledger/README.md) | Contribution verification and reward ledger | W3 | £9–£49 per seat / licence | 3–10 days | 1–4 weeks after validation | `idea` | — |
+| [OP-848](op-848-merit-based-pay-range-and-barter-negotiation-coach/README.md) | Merit-based pay-range and barter negotiation coach | W3 | £9–£39 per seat / licence | 3–10 days | 1–4 weeks after validation | `idea` | — |
+| [OP-855](op-855-earnable-allocation-and-work-reward-ledger/README.md) | Earnable allocation and work-reward ledger | W3 | £9–£49 per seat / licence | 3–10 days | 1–4 weeks after validation | `idea` | — |
+| [OP-870](op-870-creator-reward-and-micro-royalty-ledger/README.md) | Creator reward and micro-royalty ledger | W3 | £9–£49 per seat / licence | 3–10 days | 1–4 weeks after validation | `idea` | — |
+| [OP-871](op-871-referral-programme-compliance-design-kit/README.md) | Referral programme compliance design kit | W1 | £5–£30 per toolkit / licence | 1–5 days | 3–14 days after validation | `idea` | — |
+| [OP-874](op-874-login-streak-and-seasonal-reward-campaign-planner/README.md) | Login streak and seasonal reward campaign planner | W1 | £5–£30 per toolkit / licence | 1–5 days | 3–14 days after validation | `idea` | — |
 
 ## Files in this folder
 

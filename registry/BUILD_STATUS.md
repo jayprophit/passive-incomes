@@ -1,6 +1,6 @@
 # Live build status
 
-**835 registered opportunities**
+**882 registered opportunities**
 
 A prototype is locally tested; it is not a qualified release or a sale.
 
@@ -8,10 +8,10 @@ A prototype is locally tested; it is not a qualified release or a sale.
 
 | Build status | Count |
 |---|---:|
-| idea | 672 |
+| idea | 715 |
 | spec | 2 |
 | building | 0 |
-| prototype | 161 |
+| prototype | 165 |
 | beta | 0 |
 | built | 0 |
 | released | 0 |
@@ -185,5 +185,9 @@ A prototype is locally tested; it is not a qualified release or a sale.
 | [OP-833](../master/business-technology/software-developer-tools/op-833-ai-trading-and-scalping-paper-backtest-log/README.md) AI trading and scalping paper-backtest log | prototype | [Repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-833) | [Artifact](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-833/OP-833_AI_Trading_and_Scalping_Paper_Backtest_Log.zip) | Batch 010 original prototype template/calculator pack; ZIP/JSON/HTML structural checks pass; financial/legal/tax/rights/security and customer review outstanding. Educational/recordkeeping only, not financial advice. |
 | [OP-834](../master/business-technology/software-developer-tools/op-834-blockchain-and-smart-contract-audit-checklist-pack/README.md) Blockchain and smart-contract audit checklist pack | prototype | [Repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-834) | [Artifact](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-834/OP-834_Blockchain_and_Smart_Contract_Audit_Checklist_Pack.zip) | Batch 010 original prototype template/calculator pack; ZIP/JSON/HTML structural checks pass; financial/legal/tax/rights/security and customer review outstanding. Educational/recordkeeping only, not financial advice. |
 | [OP-835](../master/business-technology/digital-products/op-835-centralised-vs-decentralised-finance-comparison-and-risk-disclosure-pack/README.md) Centralised vs decentralised finance comparison and risk disclosure pack | prototype | [Repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-835) | [Artifact](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-835/OP-835_Centralised_vs_Decentralised_Finance_Comparison_Pack.zip) | Batch 010 original prototype template/calculator pack; ZIP/JSON/HTML structural checks pass; financial/legal/tax/rights/security and customer review outstanding. Educational/recordkeeping only, not financial advice. |
+| [OP-849](../master/business-technology/financial-administration-and-research/op-849-lifetime-cost-and-global-allocation-calculator/README.md) Lifetime cost and global allocation calculator | prototype | [Repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-849) | [Artifact](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-849/OP-849_Lifetime_Cost_and_Global_Allocation.xlsx) | Workbook formula/container structural checks passed locally; native Excel/LibreOffice recalculation, customer, rights, compatibility and delivery gates outstanding. Illustrative education only; not financial, investment, tax or legal advice; no guaranteed returns or purchasing power. |
+| [OP-863](../master/business-technology/financial-administration-and-research/op-863-balanced-reward-treasury-and-emission-rate-simulator/README.md) Balanced reward treasury and emission-rate simulator | prototype | [Repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-863) | [Artifact](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-863/OP-863_Balanced_Reward_Treasury_Simulator.xlsx) | Workbook formula/container structural checks passed locally; native Excel/LibreOffice recalculation, customer, rights, legal/compliance and delivery gates outstanding. Illustrative arithmetic only; not financial, investment, tax or legal advice; no token or reward guarantee. |
+| [OP-881](../master/business-technology/financial-administration-and-research/op-881-impact-funding-and-governance-platform-full-stack/README.md) Impact funding and governance platform (full-stack) | prototype | [Repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-881) | [Artifact](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-881/OP-881_Impact_Funding_Governance_Platform_App.zip) | Full-stack cross-platform PWA prototype: responsive static frontend, Python stdlib JSON API, SQLite tables for pots/pledges/contributions/allocations/proposals, summary/export, launchers, optional Docker blueprint, production-hardening baseline. DB-layer tests pass (2); production-hardening tests pass (3). HTTP/browser routes, accessibility, auth/TLS deployment, customer, charity/voucher/privacy/legal and delivery gates outstanding. Records only; no custody/payment/token. |
+| [OP-882](../master/business-technology/financial-administration-and-research/op-882-rewards-allocation-and-compliance-console-full-stack/README.md) Rewards, allocation and compliance console (full-stack) | prototype | [Repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-882) | [Artifact](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-882/OP-882_Rewards_Allocation_Compliance_Console_App.zip) | Full-stack cross-platform PWA prototype: responsive static frontend, Python stdlib JSON API, SQLite tables for assumptions/cost stages/reward rules/ledger events/risk items, summary arithmetic/export, launchers, optional Docker blueprint, production-hardening baseline. DB-layer tests pass (2); production-hardening tests pass (3). HTTP/browser routes, native recalculation, accessibility, customer, legal/economic/security and delivery gates outstanding. Records/simulation only; no token/wallet/payout/advice/compliance certification. |
 
 The editable source is [built-products.csv](built-products.csv).

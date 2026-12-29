@@ -1,0 +1,42 @@
+name: Validate platform builds and integrity
+on:
+  push:
+    paths:
+      - 'products/OP-881/**'
+      - 'products/OP-882/**'
+      - 'templates/**'
+      - 'registry/deepseek-requirements-traceability.csv'
+      - 'docs/repository-reorganisation-2026-12-29.md'
+      - 'docs/fullstack-platform-builds.md'
+      - 'PLATFORM.md'
+      - 'scripts/verify_portfolio.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify portfolio and research claims
+        run: |
+          set -e
+          python3 scripts/verify_portfolio.py
+          python3 scripts/verify_research_claims.py
+      - name: Test OP-881
+        run: |
+          set -e
+          cd products/OP-881/app
+          python3 tests/test_db.py
+          python3 tests/test_api.py
+          python3 tests/test_production.py
+      - name: Test OP-882
+        run: |
+          set -e
+          cd products/OP-882/app
+          python3 tests/test_db.py
+          python3 tests/test_api.py
+          python3 tests/test_production.py

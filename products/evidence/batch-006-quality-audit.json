@@ -1,8 +1,8 @@
 {
   "batch": "006",
   "date": "2026-12-29",
-  "registered_opportunities": 835,
-  "prototype_artifacts_reviewed": 161,
+  "registered_opportunities": 882,
+  "prototype_artifacts_reviewed": 165,
   "original_packages_with_embedded_license": 95,
   "delivery_editions": 10,
   "flagged_products": 11,
@@ -3668,6 +3668,114 @@
       "delivery_edition": null,
       "first_use": "Extract the ZIP and read comparison.csv, risk-disclosure.md and decision-checklist.md; do not treat as financial/legal advice.",
       "example_or_check": "Decision aid only; not financial/legal/tax advice; crypto can lose all value; legal/tax review outstanding.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-849",
+      "artifact": "products/OP-849/OP-849_Lifetime_Cost_and_Global_Allocation.xlsx",
+      "sha256": "c3de55bb076676577108aabb033c5571b0ad6963b8df41efb7511fef04fcc6c4",
+      "batch": "014",
+      "kind": "spreadsheet",
+      "member_count": 0,
+      "file_type_counts": {},
+      "workbooks": [
+        {
+          "sheets": [
+            "Inputs",
+            "Lifetime_Cost",
+            "Global_Allocation",
+            "Dynamic_Distribution",
+            "Checks_Limits"
+          ],
+          "formula_cells": 98,
+          "cached_error_cells": 0
+        }
+      ],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Open the workbook and edit yellow assumption cells on Inputs and Lifetime_Cost; review Global_Allocation, Dynamic_Distribution and Checks_Limits.",
+      "example_or_check": "Illustrative arithmetic only; source estimates conflicted and are not verified. Native Excel and LibreOffice recalculation, sensitivity, legal/tax/policy review and customer validation remain outstanding; not financial advice.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-863",
+      "artifact": "products/OP-863/OP-863_Balanced_Reward_Treasury_Simulator.xlsx",
+      "sha256": "269f07fe01398c8abf6c8b9b5883a6d39f0fdda8174f3858c64eb2ed741fc298",
+      "batch": "015",
+      "kind": "spreadsheet",
+      "member_count": 0,
+      "file_type_counts": {},
+      "workbooks": [
+        {
+          "sheets": [
+            "Inputs",
+            "Treasury_Health",
+            "Reward_Rules",
+            "Scenario_Shock",
+            "Checks_Limits"
+          ],
+          "formula_cells": 67,
+          "cached_error_cells": 0
+        }
+      ],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Open the workbook and edit yellow assumption cells on Inputs; review Treasury_Health, Reward_Rules, Scenario_Shock and Checks_Limits.",
+      "example_or_check": "Illustrative arithmetic only; no token, reward, solvency or compliance validation. Native Excel/LibreOffice recalculation, sensitivity, legal/tax/compliance and customer review remain outstanding; not financial advice.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-881",
+      "artifact": "products/OP-881/OP-881_Impact_Funding_Governance_Platform_App.zip",
+      "sha256": "265bbef99dd157c71d992bb43335b7fe02fe2dcbd1bbfdffb66b5b1d833785da",
+      "batch": "016",
+      "kind": "ZIP package",
+      "member_count": 18,
+      "file_type_counts": {
+        ".bat": 1,
+        ".css": 1,
+        ".html": 1,
+        ".js": 2,
+        ".md": 3,
+        ".py": 7,
+        ".sh": 1,
+        ".webmanifest": 1,
+        "other": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP, run app/start.sh (macOS/Linux) or app/start.bat (Windows), or python3 app/server.py, open http://127.0.0.1:8081 and create a synthetic pot, mock pledge, contribution, allocation and proposal.",
+      "example_or_check": "DB-layer tests pass (2); production-hardening tests pass (3). Records only; no custody, payments, vouchers, charity transfers, tokens or binding governance. HTTP/browser routes, accessibility, legal/privacy and customer validation remain outstanding.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-882",
+      "artifact": "products/OP-882/OP-882_Rewards_Allocation_Compliance_Console_App.zip",
+      "sha256": "5c9a8e134a6e310bdfadd3224cd6e450fd32760570923bf17d5fee8d0fc5083d",
+      "batch": "016",
+      "kind": "ZIP package",
+      "member_count": 18,
+      "file_type_counts": {
+        ".bat": 1,
+        ".css": 1,
+        ".html": 1,
+        ".js": 2,
+        ".md": 3,
+        ".py": 7,
+        ".sh": 1,
+        ".webmanifest": 1,
+        "other": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP, run app/start.sh or app/start.bat, or python3 app/server.py, open http://127.0.0.1:8082 and add synthetic assumptions, cost stages, reward rules, ledger events and risk items.",
+      "example_or_check": "DB-layer tests pass (2); production-hardening tests pass (3). Records and arithmetic only; no tokens, wallets, payouts, conversion or advice. HTTP/browser routes, native recalculation, legal/economic validation and customer testing remain outstanding.",
       "flags": [],
       "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
     }

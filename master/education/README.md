@@ -8,17 +8,17 @@
 
 | Measure | Value |
 |---|---|
-| Opportunities | 41 |
+| Opportunities | 45 |
 | Subjects | 3 |
-| Launch phases | W1 (36), W3 (4), W4 (1) |
+| Launch phases | W1 (37), W3 (7), W4 (1) |
 | Price span (listed prices) | £3–£100 |
-| Build status | `idea` (38), `prototype` (3) |
+| Build status | `idea` (42), `prototype` (3) |
 
 ## Subjects in this category
 
 | Subject | Items | Waves | Price span |
 |---|---|---|---|
-| [Education](education/README.md) | 38 | W1 (33), W3 (4), W4 (1) | £3–£100 |
+| [Education](education/README.md) | 42 | W1 (34), W3 (7), W4 (1) | £3–£100 |
 | [Construction and infrastructure](construction-and-infrastructure/README.md) | 2 | W1 (2) | £3–£50 |
 | [Publications and intellectual property](publications-and-intellectual-property/README.md) | 1 | W1 (1) | £5–£25 |
 
@@ -64,6 +64,10 @@
 | [OP-153](education/op-153-entrepreneurship-and-financial-literacy-courses/README.md) | Entrepreneurship and financial literacy courses | Education | W3 | £10–£100 per course | `idea` |
 | [OP-154](education/op-154-language-practice-and-professional-development-tools/README.md) | Language practice and professional development tools | Education | W3 | £5–£30 per month | `idea` |
 | [OP-062](education/op-062-digital-educational-platform/README.md) | Digital educational platform | Education | W4 | £5–£30 per month | `idea` |
+| [OP-843](education/op-843-practical-cybersecurity-curriculum-and-lab-blueprint/README.md) | Practical cybersecurity curriculum and lab blueprint | Education | W3 | £9–£59 per course / toolkit | `idea` |
+| [OP-844](education/op-844-classical-quantum-circuit-educational-simulator/README.md) | Classical quantum-circuit educational simulator | Education | W3 | £9–£49 per course / toolkit | `idea` |
+| [OP-845](education/op-845-verifiable-learning-credential-and-auto-cv-portfolio/README.md) | Verifiable learning credential and auto-CV portfolio | Education | W3 | £9–£49 per seat / licence | `idea` |
+| [OP-869](education/op-869-earn-to-learn-reward-policy-template/README.md) | Earn-to-learn reward policy template | Education | W1 | £5–£30 per toolkit / licence | `idea` |
 | [OP-531](construction-and-infrastructure/op-531-construction-training-revision/README.md) | Construction training revision | Construction and infrastructure | W1 | £3–£50 per resource or course pack | `idea` |
 | [OP-532](construction-and-infrastructure/op-532-construction-knowledge-resources/README.md) | Construction knowledge resources | Construction and infrastructure | W1 | £3–£50 per resource or course pack | `idea` |
 | [OP-019](publications-and-intellectual-property/op-019-github-and-engineering-reference-guides/README.md) | GitHub and engineering reference guides | Publications and intellectual property | W1 | £5–£25 per copy | `prototype` |

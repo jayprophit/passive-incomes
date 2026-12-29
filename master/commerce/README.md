@@ -8,20 +8,20 @@
 
 | Measure | Value |
 |---|---|
-| Opportunities | 68 |
+| Opportunities | 71 |
 | Subjects | 5 |
-| Launch phases | W1 (2), W2 (1), W4 (38), W5 (27) |
+| Launch phases | W1 (3), W2 (1), W3 (2), W4 (38), W5 (27) |
 | Price span (listed prices) | £5–£1,000 |
-| Build status | `idea` (66), `prototype` (2) |
+| Build status | `idea` (69), `prototype` (2) |
 
 ## Subjects in this category
 
 | Subject | Items | Waves | Price span |
 |---|---|---|---|
-| [Commerce and marketplaces](commerce-and-marketplaces/README.md) | 62 | W1 (2), W2 (1), W4 (33), W5 (26) | £5–£1,000 |
+| [Commerce and marketplaces](commerce-and-marketplaces/README.md) | 64 | W1 (2), W2 (1), W3 (2), W4 (33), W5 (26) | £5–£1,000 |
 | [Creative audio](creative-audio/README.md) | 2 | W4 (2) | — |
+| [Financial administration and research](financial-administration-and-research/README.md) | 2 | W1 (1), W5 (1) | £5–£35 |
 | [Publications and intellectual property](publications-and-intellectual-property/README.md) | 2 | W4 (2) | — |
-| [Financial administration and research](financial-administration-and-research/README.md) | 1 | W5 (1) | — |
 | [Sustainability and industrial efficiency](sustainability-and-industrial-efficiency/README.md) | 1 | W4 (1) | — |
 
 ## All opportunities in this category
@@ -90,9 +90,12 @@
 | [OP-724](commerce-and-marketplaces/op-724-hybrid-ecosystem-integration/README.md) | Hybrid ecosystem integration | Commerce and marketplaces | W5 | — | `idea` |
 | [OP-782](commerce-and-marketplaces/op-782-print-on-demand-supplier-and-design-sku-manager/README.md) | Print-on-demand supplier and design SKU manager | Commerce and marketplaces | W1 | £10–£50 per toolkit / licence | `prototype` |
 | [OP-783](commerce-and-marketplaces/op-783-supplier-fulfilled-ecommerce-operations-toolkit/README.md) | Supplier-fulfilled ecommerce operations toolkit | Commerce and marketplaces | W1 | £10–£50 per toolkit / licence | `prototype` |
+| [OP-842](commerce-and-marketplaces/op-842-geo-supply-chain-sourcing-and-barter-comparison-sheet/README.md) | Geo supply-chain sourcing and barter comparison sheet | Commerce and marketplaces | W3 | £9–£49 per toolkit / licence | `idea` |
+| [OP-846](commerce-and-marketplaces/op-846-local-vendor-and-delivery-matching-planner/README.md) | Local vendor and delivery matching planner | Commerce and marketplaces | W3 | £9–£39 per toolkit / licence | `idea` |
 | [OP-170](creative-audio/op-170-creative-design-game-and-music-marketplace/README.md) | Creative design, game and music marketplace | Creative audio | W4 | — | `idea` |
 | [OP-642](creative-audio/op-642-original-music-sound-marketplace/README.md) | Original music sound marketplace | Creative audio | W4 | — | `idea` |
+| [OP-723](financial-administration-and-research/op-723-business-treasury-and-reinvestment/README.md) | Business treasury and reinvestment | Financial administration and research | W5 | — | `idea` |
+| [OP-837](financial-administration-and-research/op-837-gift-card-and-voucher-donation-gateway-design-kit/README.md) | Gift card and voucher donation gateway design kit | Financial administration and research | W1 | £5–£35 per toolkit / licence | `idea` |
 | [OP-655](publications-and-intellectual-property/op-655-books-and-guides-marketplace/README.md) | Books and guides marketplace | Publications and intellectual property | W4 | — | `idea` |
 | [OP-656](publications-and-intellectual-property/op-656-publication-marketplace/README.md) | Publication marketplace | Publications and intellectual property | W4 | — | `idea` |
-| [OP-723](financial-administration-and-research/op-723-business-treasury-and-reinvestment/README.md) | Business treasury and reinvestment | Financial administration and research | W5 | — | `idea` |
 | [OP-129](sustainability-and-industrial-efficiency/op-129-repair-maintenance-and-used-equipment-marketplace/README.md) | Repair, maintenance and used equipment marketplace | Sustainability and industrial efficiency | W4 | — | `idea` |

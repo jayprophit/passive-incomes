@@ -3,8 +3,8 @@
 [← Master index](../../README.md) · [← Engineering](../README.md)
 
 **Category:** [Engineering](../README.md) · **Subject:** Engineering and physical products  
-**Items:** 67 · **Waves:** W1: 18, W2: 1, W3: 24, W4: 24 · **Price span:** £3–£500  
-**Build status:** `idea`: 60, `prototype`: 7
+**Items:** 68 · **Waves:** W1: 18, W2: 1, W3: 25, W4: 24 · **Price span:** £3–£500  
+**Build status:** `idea`: 61, `prototype`: 7
 
 > CAD, CNC, electronics, robotics, digital twins, manufacturing, IoT, STEM kits
 
@@ -79,6 +79,7 @@
 | [OP-435](op-435-robotics-hardware-prototypes/README.md) | Robotics hardware prototypes | W4 | — | 1–9 months | Hardware/pilot dependent | `idea` | — |
 | [OP-436](op-436-agricultural-robot-prototype/README.md) | Agricultural robot prototype | W4 | — | 1–9 months | Hardware/pilot dependent | `idea` | — |
 | [OP-437](op-437-industrial-sensor-kit/README.md) | Industrial sensor kit | W4 | — | 1–9 months | Hardware/pilot dependent | `idea` | — |
+| [OP-847](op-847-distributed-manufacturing-job-handoff-checklist/README.md) | Distributed manufacturing job handoff checklist | W3 | £9–£49 per toolkit / licence | 3–10 days | 1–4 weeks after validation | `idea` | — |
 
 ## Files in this folder
 

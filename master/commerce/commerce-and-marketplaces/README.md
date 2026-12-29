@@ -3,8 +3,8 @@
 [← Master index](../../README.md) · [← Commerce](../README.md)
 
 **Category:** [Commerce](../README.md) · **Subject:** Commerce and marketplaces  
-**Items:** 62 · **Waves:** W1: 2, W2: 1, W4: 33, W5: 26 · **Price span:** £5–£1,000  
-**Build status:** `idea`: 60, `prototype`: 2
+**Items:** 64 · **Waves:** W1: 2, W2: 1, W3: 2, W4: 33, W5: 26 · **Price span:** £5–£1,000  
+**Build status:** `idea`: 62, `prototype`: 2
 
 > E-commerce, stores, directories, job listings, industrial surplus, creative and knowledge marketplaces
 
@@ -74,6 +74,8 @@
 | [OP-724](op-724-hybrid-ecosystem-integration/README.md) | Hybrid ecosystem integration | W5 | — | 6–36+ months | Qualification dependent | `idea` | — |
 | [OP-782](op-782-print-on-demand-supplier-and-design-sku-manager/README.md) | Print-on-demand supplier and design SKU manager | W1 | £10–£50 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-782) |
 | [OP-783](op-783-supplier-fulfilled-ecommerce-operations-toolkit/README.md) | Supplier-fulfilled ecommerce operations toolkit | W1 | £10–£50 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-783) |
+| [OP-842](op-842-geo-supply-chain-sourcing-and-barter-comparison-sheet/README.md) | Geo supply-chain sourcing and barter comparison sheet | W3 | £9–£49 per toolkit / licence | 3–10 days | 1–4 weeks after validation | `idea` | — |
+| [OP-846](op-846-local-vendor-and-delivery-matching-planner/README.md) | Local vendor and delivery matching planner | W3 | £9–£39 per toolkit / licence | 3–10 days | 1–4 weeks after validation | `idea` | — |
 
 ## Files in this folder
 

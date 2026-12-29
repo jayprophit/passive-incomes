@@ -1,0 +1,16 @@
+{
+  "batch": "014-lifetime",
+  "date": "2026-12-29",
+  "stage": "prototype",
+  "scope": "Original educational lifetime-cost and global-allocation workbook; formulas structurally checked only, no native recalculation qualification.",
+  "files": {
+    "products/OP-849/OP-849_Lifetime_Cost_and_Global_Allocation.xlsx": {
+      "sha256": "c3de55bb076676577108aabb033c5571b0ad6963b8df41efb7511fef04fcc6c4",
+      "bytes": 10623,
+      "formula_cells": 98,
+      "xlsx_container": "PASS",
+      "no_cached_error_cells": "PASS",
+      "no_macro_or_external_link_parts": "PASS"
+    }
+  }
+}

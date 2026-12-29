@@ -1,0 +1,34 @@
+{
+  "source": "DeepSeek conversation \"Balanced Blockchain Reward System Design Guide\"",
+  "url": "https://chat.deepseek.com/a/chat/s/1051556f-5a4e-410d-8f4d-50c912b5f22d",
+  "observed_date": "2026-12-29",
+  "reading_note": "Conversation is roughly 115,000 characters including navigation; read in full across chunks. This is a structured extract, not a verbatim transcript. The assistant misread PoF as feature then user clarified PoW for all interactions. Long lists of consensus mechanisms and compliance standards were supplied by the user; many are not consensus protocols and listing standards is not certification.",
+  "major_threads": [
+    "balanced multi-platform rewards tied to real revenue and capped issuance",
+    "two-token model: internal Work Token/points vs Governance Token",
+    "PoW/useful work for interactions: transcoding, labelling, tests, inference",
+    "treasury health and dynamic reward-rate multiplier",
+    "sinks, fees, burns, conversion windows and limits",
+    "earn-to-learn free courses to unlock paid courses",
+    "creator rewards, e-commerce, social, jobs, AI trading bots",
+    "IDE, AI tools, business website/store builder, self-running business AI",
+    "referral vs pyramid scheme; single-level fee-sharing recommendation",
+    "no pay-to-win meritocracy, anti-whale mechanisms, UBA",
+    "subscription tiers and AI credits",
+    "login streaks and seasonal rewards",
+    "Byte Latent Transformer and BitNet b1.58 efficiency claims",
+    "long consensus, privacy, security and standards lists"
+  ],
+  "not_accepted_as_fact": [
+    "any consensus/proof term in the user list is a valid or distinct consensus protocol",
+    "listing GDPR/ISO/SOC2/HIPAA/PCI etc means compliant or certified",
+    "platform will be available, solvent or bankruptcy-proof",
+    "any exact reward rate or treasury formula is validated",
+    "Byte Latent Transformer / BitNet b1.58 are built in or deliver precise 4x gains",
+    "ZKP solves identity/privacy without trade-offs",
+    "AI trading bots can be safely rewarded for live performance",
+    "pyramid/MLM structure can be made legal with tweaks",
+    "token or reward income is guaranteed",
+    "AI self-running business needs no human oversight"
+  ]
+}
