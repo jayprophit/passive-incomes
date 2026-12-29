@@ -25,7 +25,7 @@ with sync_playwright() as p:
                 raise RuntimeError(f"{product}: expected one server")
             server = servers[0]
             url = f"http://127.0.0.1:{port}"
-            proc = subprocess.Popen([sys.executable, str(server)], cwd=server.parent)
+            proc = subprocess.Popen([sys.executable, str(server), "--port", str(port)], cwd=server.parent)
             try:
                 for _ in range(60):
                     if proc.poll() is not None:
@@ -39,7 +39,7 @@ with sync_playwright() as p:
                 else:
                     raise RuntimeError("Server not ready")
                 for engine in ("chromium", "firefox", "webkit"):
-                    browser = getattr(p, engine).launch()
+                    browser = getattr(p, engine).Launch()
                     try:
                         for name, width, height, touch in [
                             ("desktop", 1440, 900, False),
