@@ -175,7 +175,9 @@ A diversified portfolio may ultimately apply genuine after-cost, after-tax surpl
 
 If a gate fails, repair, retest or defer; do not bypass it for a date. Continue useful parallel offline preparations at zero new spend.
 
-## 10. Commercial operations layer (future implementation)
+## 10. Commercial operations layer (local rehearsal and future implementation)
+
+The [eight-offer buyer guide](offer-previews/buyer-guide.md) identifies actual deliverables and scope. The [offline checkout rehearsal](offer-previews/checkout-rehearsal.md) covers synthetic order states, authenticated test events and pinned-byte delivery; it is not a payment-provider sandbox or production storefront. All catalogue entries and proposed offers follow the [portfolio-wide quality standard](../quality/README.md), with version-bound substantive evidence before build or release promotion.
 
 Keep technical status in the existing registry. Add commercial records separately with stable offer IDs linked to OP IDs and immutable artifact versions. Proposed control-plane fields and records:
 

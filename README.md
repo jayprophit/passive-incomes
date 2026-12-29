@@ -11,6 +11,7 @@
 | I want to… | Open |
 |---|---|
 | Build or qualify the next item | [Prioritised build queue](registry/BUILD_QUEUE.md) |
+| Screen and refine every product | [Quality and verification standard](quality/README.md) |
 | View the eight non-transactional product offer previews | [Local product previews](commercial/offer-previews/README.md) |
 | Prepare the first sale without claiming release | [Commercial launch candidates](docs/launch-candidates.md) |
 | Plan pricing, bundles, channels and recurring revenue | [Commercialisation roadmap and offer register](commercial/README.md) |

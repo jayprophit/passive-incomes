@@ -15,11 +15,17 @@ Passive Incomes is the portfolio control plane and public product library. Do no
 - Put tests and evidence in the appropriate product or batch manifest. Edit only the registry for build stage, not generated pages.
 - Do not mark commercial release, independent verification, paid sales or customer validation without evidence. Report failed or missing checks. Never publish secrets, customer records, proprietary material or unauthorised third-party assets.
 
+## Refine all products
+
+Follow [the portfolio-wide refinement and verification standard](quality/README.md) for every current and future opportunity, product, bundle, offer, design, content item, source file and external canonical asset. Generate → Deslop → Deduplicate → Ground → Fact-check → Refine → Validate → Verify → Publish. Preserve source history, rights, necessary repeated instructions and actual intended functionality. Record item-specific findings and real evidence rather than treating generic screening as completion. Built/released stage changes require a version-bound quality record and substantive separate verification; commercial release has additional gates.
+
 ## Validate before publication
 
 ```bash
 python3 scripts/build_catalog.py
 python3 scripts/verify_portfolio.py
+python3 scripts/audit_product_quality.py
+python3 scripts/pilot_checkout.py --rehearse
 python3 -m unittest discover -s tests -v
 ```
 
