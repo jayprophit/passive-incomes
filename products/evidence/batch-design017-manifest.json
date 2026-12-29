@@ -1,0 +1,26 @@
+{
+  "batch": "design017",
+  "date": "2026-12-29",
+  "stage": "prototype",
+  "validation": "Native CAD and Blender/Godot checks; not physical fabrication, independent or commercial acceptance.",
+  "files": {
+    "products/OP-248/OP-248_FieldMotion_Robotics_Component_Choices.zip": {
+      "sha256": "b09047a49e8f4ec1abf45d1d3c8b5dc2a2ad2d5b27c96d608f3cc3eb7ece026d",
+      "bytes": 107542,
+      "member_count": 15,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-249/OP-249_FieldGrow_Nursery_Tray_Choices.zip": {
+      "sha256": "dbd67c9ea2e48f86bb373243f22402cfb6754de337feee2a2c3b812ac0e402ec",
+      "bytes": 119755,
+      "member_count": 15,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-285/OP-285_FieldKin_Articulated_Robot_Characters.zip": {
+      "sha256": "867ecb178bd5d9ec1f8371ef6098007818ce89a0be0844c47d96113c1e5f15e3",
+      "bytes": 981103,
+      "member_count": 13,
+      "zip_integrity": "PASS"
+    }
+  }
+}

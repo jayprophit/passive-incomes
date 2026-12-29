@@ -2,6 +2,13 @@
 
 This is the stable home for public build artifacts corresponding to permanent opportunity IDs. The generated `master/` tree contains catalogue records, not the canonical artifact store.
 
+## Field Lab · maker and classroom packs
+
+- [Plotmarks](OP-096/README.md) includes individual DXF and SVG plant labels, a printable layout and a six-name editor. [View the drawings](OP-096/Plotmarks.pdf).
+- [Paper Bridge Lab](OP-105/README.md) includes a practical investigation, revision questions, answer key and offline recorder. [View the worksheet](OP-105/Paper-Bridge-Lab.pdf).
+
+Both packs support project files and an [optional local archive](../scripts/fieldlab/README.md).
+
 ## Shiftbook · contractor hours and earnings
 
 [Open the guide and report index](../docs/shiftbook.md). [OP-190](OP-190/README.md) includes the offline app, an optional local SQLite service and 13 reports. OP-176–185, OP-188, OP-189 and OP-197 each have a tested command-line package with a worked example. These 14 catalogue entries share one implementation and one proposed service.
@@ -261,3 +268,13 @@ Six actual downloadable packages, four newly prototyped opportunity IDs and two 
 | [OP-471](OP-471/README.md) | [Waveform Workbench](OP-471/OP-471_Waveform_Workbench.zip) | Responsive local-first WAV analysis app with real HTTP API, PCM16 analysis, SQLite reports and CSV export. |
 
 Five new prototype IDs; [exact artifact manifest](evidence/batch-design014-manifest.json) · [native evidence](evidence/batch-design014-native-tests.json) · [build sources](../scripts/design014/README.md). No independent or commercial acceptance.
+
+## Batch design017 — robotics, sustainable concepts and animated characters
+
+| ID | Artifact | Scope |
+|---|---|---|
+| [OP-248](OP-248/README.md) | [FieldMotion Robotics Component Choices](OP-248/OP-248_FieldMotion_Robotics_Component_Choices.zip) | Two unpowered robotics mounting-plate concepts with separate L-brackets; compact and extended sizes. |
+| [OP-249](OP-249/README.md) | [FieldGrow Nursery Tray Choices](OP-249/OP-249_FieldGrow_Nursery_Tray_Choices.zip) | Two original nested plant nursery tray concepts with drain apertures and an open collection reservoir. |
+| [OP-285](OP-285/README.md) | [FieldKin Articulated Robot Characters](OP-285/OP-285_FieldKin_Articulated_Robot_Characters.zip) | Two original stylised rigid robot characters, Moss Scout and Dune Courier, with one synchronized scan clip per GLB. |
+
+[Exact artifact manifest](evidence/batch-design017-manifest.json) · [native evidence](evidence/batch-design017-native-tests.json) · [build sources](../scripts/design017/README.md). No independent or commercial acceptance.

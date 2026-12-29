@@ -90,3 +90,11 @@ The [product library](../../products/README.md#creative-batch-012--native-tested
 - OP-471: full-stack local WAV analyser; browser interface, HTTP API, SQLite reports and CSV.
 
 [Exact artifacts](../../products/evidence/batch-design014-manifest.json) · [native evidence](../../products/evidence/batch-design014-native-tests.json). These are prototypes; actual platform and commercial coverage is separate.
+
+## Native prototype batch design017
+
+- OP-248: Two unpowered robotics mounting-plate concepts with separate L-brackets; compact and extended sizes.
+- OP-249: Two original nested plant nursery tray concepts with drain apertures and an open collection reservoir.
+- OP-285: Two original stylised rigid robot characters, Moss Scout and Dune Courier, with one synchronized scan clip per GLB.
+
+See the [design014](../../products/evidence/batch-design014-native-tests.json) and [design017](../../products/evidence/batch-design017-native-tests.json) evidence files. Product-specific OS/device, physical, independent and commercial gates remain separate.

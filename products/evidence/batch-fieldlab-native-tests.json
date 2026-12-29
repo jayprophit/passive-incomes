@@ -1,0 +1,147 @@
+{
+  "batch": "fieldlab",
+  "scope": "Linux software validation only. Physical and classroom trials pending.",
+  "tools": {
+    "Python": "3.12.16",
+    "ezdxf": "1.4.5",
+    "PyMuPDF": "1.26.6",
+    "Inkscape": "Inkscape 1.4 (e7c3feb100, 2024-10-09)"
+  },
+  "artifacts": {
+    "products/OP-096/OP-096_Plotmarks.zip": {
+      "bytes": 18065,
+      "sha256": "956401d073d210e7892b31cbf171fd3bc8a388576c44d9790a8617b7f1b4f278",
+      "member_count": 16
+    },
+    "products/OP-105/OP-105_Paper_Bridge_Lab.zip": {
+      "bytes": 16393,
+      "sha256": "d2667ec54d96d308091d10e834d33983fc830f236f0f5dfac999971459418163",
+      "member_count": 7
+    }
+  },
+  "checks": {
+    "OP-096": {
+      "drawings": {
+        "stake": {
+          "width_mm": 26,
+          "height_mm": 130,
+          "closed_profiles": 1,
+          "circles": 0,
+          "dxf_units": "mm",
+          "dxf_errors": 0,
+          "dxf_repairs": 0,
+          "inkscape_render_px": [
+            104,
+            520
+          ]
+        },
+        "paddle": {
+          "width_mm": 44,
+          "height_mm": 86,
+          "closed_profiles": 1,
+          "circles": 0,
+          "dxf_units": "mm",
+          "dxf_errors": 0,
+          "dxf_repairs": 0,
+          "inkscape_render_px": [
+            176,
+            344
+          ]
+        },
+        "tag": {
+          "width_mm": 90,
+          "height_mm": 34,
+          "closed_profiles": 1,
+          "circles": 1,
+          "dxf_units": "mm",
+          "dxf_errors": 0,
+          "dxf_repairs": 0,
+          "inkscape_render_px": [
+            360,
+            136
+          ]
+        },
+        "sheet": {
+          "width_mm": 210,
+          "height_mm": 148,
+          "closed_profiles": 6,
+          "circles": 1,
+          "dxf_units": "mm",
+          "dxf_errors": 0,
+          "dxf_repairs": 0,
+          "inkscape_render_px": [
+            840,
+            592
+          ]
+        }
+      },
+      "scale_reference_mm": 50,
+      "pdf": [
+        {
+          "page": 1,
+          "size_mm": [
+            297,
+            210
+          ],
+          "word_boxes_in_bounds": 132,
+          "rendered_px": [
+            842,
+            596
+          ]
+        },
+        {
+          "page": 2,
+          "size_mm": [
+            297,
+            210
+          ],
+          "word_boxes_in_bounds": 87,
+          "rendered_px": [
+            842,
+            596
+          ]
+        }
+      ]
+    },
+    "OP-105": {
+      "pdf": [
+        {
+          "page": 1,
+          "size_mm": [
+            210,
+            297
+          ],
+          "word_boxes_in_bounds": 305,
+          "rendered_px": [
+            596,
+            842
+          ]
+        },
+        {
+          "page": 2,
+          "size_mm": [
+            210,
+            297
+          ],
+          "word_boxes_in_bounds": 162,
+          "rendered_px": [
+            596,
+            842
+          ]
+        },
+        {
+          "page": 3,
+          "size_mm": [
+            210,
+            297
+          ],
+          "word_boxes_in_bounds": 284,
+          "rendered_px": [
+            596,
+            842
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -12,7 +12,7 @@
 | Subjects | 4 |
 | Launch phases | W1 (19), W2 (1), W3 (29), W4 (26) |
 | Price span (listed prices) | £3–£500 |
-| Build status | `idea` (68), `prototype` (7) |
+| Build status | `idea` (65), `prototype` (10) |
 
 ## Subjects in this category
 
@@ -28,7 +28,7 @@
 | ID | Opportunity | Subject | Wave | Proposed price | Build status |
 |---|---|---|---|---|---|
 | [OP-017](engineering-and-physical-products/op-017-original-cad-stl-and-3mf-designs/README.md) | Original CAD, STL and 3MF designs | Engineering and physical products | W1 | £3–£50 per design | `prototype` |
-| [OP-096](engineering-and-physical-products/op-096-laser-cutting-and-cnc-design-files/README.md) | Laser cutting and CNC design files | Engineering and physical products | W1 | £5–£50 per file | `idea` |
+| [OP-096](engineering-and-physical-products/op-096-laser-cutting-and-cnc-design-files/README.md) | Laser cutting and CNC design files | Engineering and physical products | W1 | £5–£50 per file | `prototype` |
 | [OP-097](engineering-and-physical-products/op-097-digital-engineering-notebooks/README.md) | Digital engineering notebooks | Engineering and physical products | W1 | £5–£30 per pack | `prototype` |
 | [OP-099](engineering-and-physical-products/op-099-technical-calculation-tools/README.md) | Technical calculation tools | Engineering and physical products | W1 | £5–£50 per licence | `prototype` |
 | [OP-237](engineering-and-physical-products/op-237-stl-design-files/README.md) | STL design files | Engineering and physical products | W1 | £3–£50 per individual design | `idea` |
@@ -41,8 +41,8 @@
 | [OP-244](engineering-and-physical-products/op-244-modular-storage-designs/README.md) | Modular storage designs | Engineering and physical products | W1 | £3–£50 per individual design | `prototype` |
 | [OP-245](engineering-and-physical-products/op-245-electronics-enclosure-designs/README.md) | Electronics enclosure designs | Engineering and physical products | W1 | £3–£50 per individual design | `prototype` |
 | [OP-247](engineering-and-physical-products/op-247-educational-model-designs/README.md) | Educational model designs | Engineering and physical products | W1 | £3–£50 per individual design | `idea` |
-| [OP-248](engineering-and-physical-products/op-248-robotics-component-designs/README.md) | Robotics component designs | Engineering and physical products | W1 | £3–£50 per individual design | `idea` |
-| [OP-249](engineering-and-physical-products/op-249-sustainable-technology-designs/README.md) | Sustainable technology designs | Engineering and physical products | W1 | £3–£50 per individual design | `idea` |
+| [OP-248](engineering-and-physical-products/op-248-robotics-component-designs/README.md) | Robotics component designs | Engineering and physical products | W1 | £3–£50 per individual design | `prototype` |
+| [OP-249](engineering-and-physical-products/op-249-sustainable-technology-designs/README.md) | Sustainable technology designs | Engineering and physical products | W1 | £3–£50 per individual design | `prototype` |
 | [OP-250](engineering-and-physical-products/op-250-commercial-manufacturing-design-licences/README.md) | Commercial manufacturing design licences | Engineering and physical products | W1 | £3–£50 per individual design | `idea` |
 | [OP-251](engineering-and-physical-products/op-251-design-bundles/README.md) | Design bundles | Engineering and physical products | W1 | £3–£50 per individual design | `prototype` |
 | [OP-029](engineering-and-physical-products/op-029-custom-cad-design/README.md) | Custom CAD design | Engineering and physical products | W2 | £50–£500 per project | `idea` |

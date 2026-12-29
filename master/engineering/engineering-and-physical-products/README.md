@@ -4,7 +4,7 @@
 
 **Category:** [Engineering](../README.md) · **Subject:** Engineering and physical products  
 **Items:** 68 · **Waves:** W1: 18, W2: 1, W3: 25, W4: 24 · **Price span:** £3–£500  
-**Build status:** `idea`: 61, `prototype`: 7
+**Build status:** `idea`: 58, `prototype`: 10
 
 > CAD, CNC, electronics, robotics, digital twins, manufacturing, IoT, STEM kits
 
@@ -13,7 +13,7 @@
 | ID | Opportunity | Wave | Proposed price | Development | Launch | Build status | Built repo |
 |---|---|---|---|---|---|---|---|
 | [OP-017](op-017-original-cad-stl-and-3mf-designs/README.md) | Original CAD, STL and 3MF designs | W1 | £3–£50 per design | 2–5 days | 3–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-017) |
-| [OP-096](op-096-laser-cutting-and-cnc-design-files/README.md) | Laser cutting and CNC design files | W1 | £5–£50 per file | 2–7 days | 3–14 days | `idea` | — |
+| [OP-096](op-096-laser-cutting-and-cnc-design-files/README.md) | Laser cutting and CNC design files | W1 | £5–£50 per file | 2–7 days | 3–14 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-096) |
 | [OP-097](op-097-digital-engineering-notebooks/README.md) | Digital engineering notebooks | W1 | £5–£30 per pack | 1–3 days | 2–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-097) |
 | [OP-099](op-099-technical-calculation-tools/README.md) | Technical calculation tools | W1 | £5–£50 per licence | 1–5 days | 2–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-099) |
 | [OP-237](op-237-stl-design-files/README.md) | STL design files | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `idea` | — |
@@ -26,8 +26,8 @@
 | [OP-244](op-244-modular-storage-designs/README.md) | Modular storage designs | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-244) |
 | [OP-245](op-245-electronics-enclosure-designs/README.md) | Electronics enclosure designs | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-245) |
 | [OP-247](op-247-educational-model-designs/README.md) | Educational model designs | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `idea` | — |
-| [OP-248](op-248-robotics-component-designs/README.md) | Robotics component designs | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `idea` | — |
-| [OP-249](op-249-sustainable-technology-designs/README.md) | Sustainable technology designs | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `idea` | — |
+| [OP-248](op-248-robotics-component-designs/README.md) | Robotics component designs | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-248) |
+| [OP-249](op-249-sustainable-technology-designs/README.md) | Sustainable technology designs | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-249) |
 | [OP-250](op-250-commercial-manufacturing-design-licences/README.md) | Commercial manufacturing design licences | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `idea` | — |
 | [OP-251](op-251-design-bundles/README.md) | Design bundles | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-251) |
 | [OP-029](op-029-custom-cad-design/README.md) | Custom CAD design | W2 | £50–£500 per project | 2–10 days | 1–7 days to offer | `idea` | — |

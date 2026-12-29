@@ -30,8 +30,8 @@ def until(probe, message, seconds=12):
 
 
 @contextmanager
-def driver(executable, width, height, folder):
-    """Use the hosted runner's matching ChromeDriver. Only load the extracted local file."""
+def driver(executable, width, height, folder, *, allow_loopback=False):
+    """Block network resolution. Only the local-service tests opt in to IPv4 loopback."""
     log = folder/"driver.log"
     with log.open("w") as stream:
         process = subprocess.Popen([executable, "--port=0"], stdout=stream, stderr=stream)
@@ -53,9 +53,12 @@ def driver(executable, width, height, folder):
             except HTTPError as error:
                 raise AssertionError(error.read().decode()[:850]) from error
 
+        rules="--host-resolver-rules=MAP * ~NOTFOUND"
+        if allow_loopback:
+            rules += ", EXCLUDE 127.0.0.1"
         options = {
             "args":["--headless","--disable-dev-shm-usage","--disable-background-networking",
-                    "--no-first-run","--window-size=1440,1100","--host-resolver-rules=MAP * ~NOTFOUND"],
+                    "--no-first-run","--window-size=1440,1100",rules],
             "mobileEmulation":{"deviceMetrics":{"width":width, "height":height, "pixelRatio":1,
                                                  "mobile":width < 1000, "touch":width < 1000}},
             "prefs":{"download.default_directory":str(folder), "download.prompt_for_download":False,

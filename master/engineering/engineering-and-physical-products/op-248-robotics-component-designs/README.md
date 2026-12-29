@@ -27,12 +27,12 @@ source_entry_id: "SRC-0255"
 provenance: "Digital design library; Detailed feed ingestion"
 trace_resolution: "New granular opportunity"
 product_folder: "master/engineering/engineering-and-physical-products/op-248-robotics-component-designs/"
-build_status: "idea"
-repository_built: null
-artifact_url: null
-built_by: null
-built_at: null
-build_notes: null
+build_status: "prototype"
+repository_built: "https://github.com/jayprophit/passive-incomes/tree/main/products/OP-248"
+artifact_url: "https://github.com/jayprophit/passive-incomes/blob/main/products/OP-248/OP-248_FieldMotion_Robotics_Component_Choices.zip"
+built_by: "Kai (AI-assisted)"
+built_at: "2026-12-29"
+build_notes: "Native STEP re-import, nominal dimensions, hole-volume checks and closed STL edge checks. No physical print, fit, motor mounting, load, vibration or electrical qualification. Product-specific rights, customer and commercial-delivery qualification outstanding."
 ---
 
 # OP-248 — Robotics component designs
@@ -101,12 +101,12 @@ build_notes: null
 
 | Field | Value |
 |---|---|
-| Build status | `idea` |
-| Repository built | _not yet built_ |
-| Artifact / app URL | _none_ |
-| Built by | — |
-| Built at | — |
-| Notes | — |
+| Build status | `prototype` |
+| Repository built | <https://github.com/jayprophit/passive-incomes/tree/main/products/OP-248> |
+| Artifact / app URL | <https://github.com/jayprophit/passive-incomes/blob/main/products/OP-248/OP-248_FieldMotion_Robotics_Component_Choices.zip> |
+| Built by | Kai (AI-assisted) |
+| Built at | 2026-12-29 |
+| Notes | Native STEP re-import, nominal dimensions, hole-volume checks and closed STL edge checks. No physical print, fit, motor mounting, load, vibration or electrical qualification. Product-specific rights, customer and commercial-delivery qualification outstanding. |
 
 **Is this built?** Add the repository URL (and optional app URL) to
 [`registry/built-products.csv`](../../../../registry/built-products.csv) and open a pull request,

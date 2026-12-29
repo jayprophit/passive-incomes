@@ -1,0 +1,199 @@
+{
+  "batch": "design017",
+  "date": "2026-12-29",
+  "environment": {
+    "platform": "Linux x86_64 workspace",
+    "CadQuery": "2.7.0",
+    "Blender": "4.3.2",
+    "Godot": "4.8.stable.official.6b1d9928d"
+  },
+  "scope": "Eight native CAD solids re-imported; closed STL meshes; two articulated characters, three pivots tested per clip. No physical or independent review.",
+  "checks": {
+    "OP-248": {
+      "compact": {
+        "parts": {
+          "base": {
+            "bounds_mm": [
+              80.0,
+              54.0,
+              4.0
+            ],
+            "volume_mm3": 16947.5044,
+            "native_step_reimport": true,
+            "triangles": 2988,
+            "closed_edge_incidence": true
+          },
+          "bracket": {
+            "bounds_mm": [
+              32.0,
+              26.0,
+              24.0
+            ],
+            "volume_mm3": 5811.031,
+            "native_step_reimport": true,
+            "triangles": 868,
+            "closed_edge_incidence": true
+          }
+        },
+        "scope": "unpowered concept / native CAD export; not manufactured",
+        "base_holes": 6,
+        "base_hole_diameter_mm": 4,
+        "bracket_holes": 2,
+        "bracket_hole_diameter_mm": 3.5
+      },
+      "extended": {
+        "parts": {
+          "base": {
+            "bounds_mm": [
+              120.0,
+              78.0,
+              4.0
+            ],
+            "volume_mm3": 37107.5044,
+            "native_step_reimport": true,
+            "triangles": 2988,
+            "closed_edge_incidence": true
+          },
+          "bracket": {
+            "bounds_mm": [
+              32.0,
+              26.0,
+              24.0
+            ],
+            "volume_mm3": 5811.031,
+            "native_step_reimport": true,
+            "triangles": 868,
+            "closed_edge_incidence": true
+          }
+        },
+        "scope": "unpowered concept / native CAD export; not manufactured",
+        "base_holes": 6,
+        "base_hole_diameter_mm": 4,
+        "bracket_holes": 2,
+        "bracket_hole_diameter_mm": 3.5
+      }
+    },
+    "OP-249": {
+      "desk": {
+        "parts": {
+          "reservoir": {
+            "bounds_mm": [
+              78.0,
+              58.0,
+              24.0
+            ],
+            "volume_mm3": 29694.4778,
+            "native_step_reimport": true,
+            "triangles": 892,
+            "closed_edge_incidence": true
+          },
+          "insert": {
+            "bounds_mm": [
+              70.0,
+              50.0,
+              17.0
+            ],
+            "volume_mm3": 19794.0266,
+            "native_step_reimport": true,
+            "triangles": 2588,
+            "closed_edge_incidence": true
+          }
+        },
+        "scope": "unpowered concept / native CAD export; not manufactured",
+        "nominal_overlap_mm3": 0,
+        "nominal_side_clearance_mm": 1,
+        "drain_holes": 4,
+        "drain_diameter_mm": 5
+      },
+      "window": {
+        "parts": {
+          "reservoir": {
+            "bounds_mm": [
+              120.0,
+              78.0,
+              24.0
+            ],
+            "volume_mm3": 52014.4778,
+            "native_step_reimport": true,
+            "triangles": 892,
+            "closed_edge_incidence": true
+          },
+          "insert": {
+            "bounds_mm": [
+              112.0,
+              70.0,
+              17.0
+            ],
+            "volume_mm3": 38022.0266,
+            "native_step_reimport": true,
+            "triangles": 2588,
+            "closed_edge_incidence": true
+          }
+        },
+        "scope": "unpowered concept / native CAD export; not manufactured",
+        "nominal_overlap_mm3": 0,
+        "nominal_side_clearance_mm": 1,
+        "drain_holes": 4,
+        "drain_diameter_mm": 5
+      }
+    },
+    "OP-285": {
+      "moss-scout": {
+        "meshes": 21,
+        "articulated_pivots": 7,
+        "animated_objects": 3,
+        "frames": [
+          1,
+          49
+        ],
+        "fps": 24,
+        "clip": "Scan",
+        "rig": "rigid parented pivots, not skinned",
+        "native_glb_reimport": true,
+        "preview_size": [
+          480,
+          480
+        ],
+        "native_godot_playback_and_three_pivots": true
+      },
+      "dune-courier": {
+        "meshes": 21,
+        "articulated_pivots": 7,
+        "animated_objects": 3,
+        "frames": [
+          1,
+          49
+        ],
+        "fps": 24,
+        "clip": "Scan",
+        "rig": "rigid parented pivots, not skinned",
+        "native_glb_reimport": true,
+        "preview_size": [
+          480,
+          480
+        ],
+        "native_godot_playback_and_three_pivots": true
+      }
+    }
+  },
+  "artifacts": {
+    "products/OP-248/OP-248_FieldMotion_Robotics_Component_Choices.zip": {
+      "sha256": "b09047a49e8f4ec1abf45d1d3c8b5dc2a2ad2d5b27c96d608f3cc3eb7ece026d",
+      "bytes": 107542,
+      "member_count": 15,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-249/OP-249_FieldGrow_Nursery_Tray_Choices.zip": {
+      "sha256": "dbd67c9ea2e48f86bb373243f22402cfb6754de337feee2a2c3b812ac0e402ec",
+      "bytes": 119755,
+      "member_count": 15,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-285/OP-285_FieldKin_Articulated_Robot_Characters.zip": {
+      "sha256": "867ecb178bd5d9ec1f8371ef6098007818ce89a0be0844c47d96113c1e5f15e3",
+      "bytes": 981103,
+      "member_count": 13,
+      "zip_integrity": "PASS"
+    }
+  }
+}

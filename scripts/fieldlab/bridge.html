@@ -1,0 +1,29 @@
+<div class="cols">
+<section>
+<h2>1 / Set the gap</h2>
+<p>Use the same gap for all nine trials. Follow the field guide before taking measurements.</p>
+<label for="span">Distance between supports</label>
+<select id="span"><option value="180">180 mm · main test</option><option value="150">150 mm · follow-up</option><option value="120">120 mm · follow-up</option></select>
+<figure style="margin:18px auto 0">
+<svg viewBox="0 0 310 114" role="img" aria-label="End views of the flat, shallow and deep bridges. Both edges fold upwards.">
+<g fill="none" stroke="#166650" stroke-width="3">
+<path d="M9 72h84"/><path d="M125 60v12h60v-12"/><path d="M241 48v24h36v-24"/>
+</g><g font-size="13" fill="#153833" text-anchor="middle"><text x="51" y="98">Flat</text><text x="155" y="98">30 mm</text><text x="259" y="98">60 mm</text></g>
+<path stroke="#ab3f15" stroke-width="2" d="M51 17v36m-5-6 5 6 5-6m99-30v36m-5-6 5 6 5-6m99-30v36m-5-6 5 6 5-6" fill="none"/>
+</svg>
+<figcaption class="note">End views. The arrows show where the stack of five matching cards goes.</figcaption></figure>
+<div class="row"><button id="example">Try sample results</button><button id="empty">Clear trials</button></div>
+<p class="note">At the middle of the span, subtract the height with cards from the height without cards. If the sheet slips or touches the table, note it on paper and leave the cell blank. Zero means you measured no change.</p>
+</section>
+<section>
+<h2>2 / Record each drop</h2>
+<p>Enter whole millimetres from 0 to 100. Use a new sheet for each trial.</p>
+<table><thead><tr><th scope="col">Shape</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th></tr></thead><tbody id="trials"></tbody></table>
+<p id="sample" class="kicker"></p>
+<h2>3 / Compare the means</h2>
+<div id="bars"></div>
+<div id="summary" role="status"></div>
+<p class="note">The mean is the sum of three drops divided by three. The range is the largest drop minus the smallest. The bars share a scale.</p>
+<div class="row"><button class="primary" id="export">Download results CSV</button></div>
+</section>
+</div>
