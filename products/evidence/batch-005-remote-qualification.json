@@ -1,0 +1,61 @@
+{
+  "batch": "005",
+  "date": "2026-12-29",
+  "tested_commit": "243072af6e7dda2711951b8aaa58a151abdb0629",
+  "workflow_run": 52435956777,
+  "workflow_job": 162206976205,
+  "workflow_url": "https://github.com/jayprophit/passive-incomes/actions/runs/52435956777",
+  "result": "success",
+  "observed_tests": {
+    "total": 24,
+    "passed": 24,
+    "failed": 0,
+    "skipped": 0
+  },
+  "package_checks": 466,
+  "integrity": {
+    "immutable_source_rows": 921,
+    "opportunity_ids": 795,
+    "local_product_links": 82,
+    "artifact_hashes": 82,
+    "expanded_opportunities_with_prototype": 53,
+    "proposal_only_offers": 103,
+    "simulated_deliveries": 8
+  },
+  "native_chrome_smoke": [
+    {
+      "id": "OP-755",
+      "scope": "rental occupancy calculation, initial result and invalid occupancy rejection",
+      "result": "PASS"
+    },
+    {
+      "id": "Commercial offer preview",
+      "scope": "filter, public download attribute and reset for eight products",
+      "result": "PASS"
+    },
+    {
+      "id": "OP-743",
+      "scope": "bond form",
+      "result": "PASS"
+    },
+    {
+      "id": "OP-748",
+      "scope": "savings calculator",
+      "result": "PASS"
+    },
+    {
+      "id": "OP-794",
+      "scope": "knowledge-base search",
+      "result": "PASS"
+    },
+    {
+      "id": "OP-094",
+      "scope": "form preview escaping",
+      "result": "PASS"
+    }
+  ],
+  "limitations": [
+    "Hosted Chrome smoke tests are not full cross-browser, mobile, extension installation, accessibility or native Excel acceptance.",
+    "Synthetic delivery checks only: no checkout, real orders, customer willingness to pay, commercial release, financial transaction or external communication."
+  ]
+}

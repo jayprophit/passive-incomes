@@ -123,7 +123,7 @@ Four new workbooks and one bundle that reuses OP-001 and those four workbooks. [
 | [OP-793](OP-793/README.md) | [OP-793_Digital_Asset_Commercial_Rights.zip](OP-793/OP-793_Digital_Asset_Commercial_Rights.zip) — Digital product licensing scope and evidence review pack. | Prototype |
 | [OP-795](OP-795/README.md) | [OP-795_Local_Content_Repurposing.zip](OP-795/OP-795_Local_Content_Repurposing.zip) — Local original-content outline/excerpt tool with approval checklist. | Prototype |
 
-31 packages; 466 local checks. [Manifest](evidence/batch-005-manifest.json) · [Tests](evidence/batch-005-package-tests.json) · [Generator](../scripts/build_batch005.py) · [Verifier](../scripts/verify_batch005.py). All 53 expanded opportunities OP-743–OP-795 now have locally verified prototype artifacts. No commercial-release claim.
+31 packages; 466 local checks. [Manifest](evidence/batch-005-manifest.json) · [Tests](evidence/batch-005-package-tests.json) · [Generator](../scripts/build_batch005.py) · [Verifier](../scripts/verify_batch005.py). [Remote qualification evidence](evidence/batch-005-remote-qualification.json). All 53 expanded opportunities OP-743–OP-795 now have locally verified prototype artifacts. No commercial-release claim.
 
 ### Storage and build rules
 
