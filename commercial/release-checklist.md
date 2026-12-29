@@ -1,0 +1,27 @@
+# Commercial release evidence checklist
+
+Copy into an approved private or appropriately redacted product evidence record. A filled template is not itself evidence. Do not include customer PII, payment data, secrets, protected source or proprietary material in the public repository. No release without the applicable gates and explicit launch authority.
+
+| Field | Required evidence |
+|---|---|
+| Candidate / opportunity IDs | Commercial offer ID and all corresponding permanent OP IDs |
+| Technical source | Canonical repository, path, exact revision, artifact/version/hash, bundle components |
+| Offer scope | What buyer receives, free edition disclosure, supported device/software and known limitations |
+| Packaging | Actual output files, clean install/open/demo with synthetic data, instructions and version |
+| Technical qualification | Reproduction of item-specific functional, security, privacy, rights, accessibility and compatibility checks; record failed/untested cases |
+| Rights | Exact licence, rights ownership, original materials, third-party provenance; preserve already-granted licences |
+| Market validation | Actual consented buyer feedback, objections and willingness-to-pay observations; no invented demand |
+| Channel | Approved provider and listing status, current terms/fees, currency/tax and refund rules |
+| Payment/fulfilment | Legitimate test-mode receipt, delivery/access and refund/support check; no fake orders or live card data |
+| Commercial authority | Documented approval for deployment, spending, store listing, advertising or taking payments as applicable |
+| Real release | Actual release URL/date, qualified price, support owner and release evidence only after all necessary gates |
+| Actual operations | Private verified orders/refunds/payouts, actual costs and support workload; redacted aggregate only if approved |
+
+## Decision
+
+- [ ] All applicable evidence verified, no unresolved blocking defect or unapproved action.
+- [ ] Independent review where required.
+- [ ] Actual commercial permission established (no inferred permission from this template).
+- [ ] Correct system updated: build stages via the canonical registry; actual commercial release and accounting evidence separately.
+
+If any item fails, record blocker/resolution, retain evidence and retest. A public prototype, licence, demo, planned price or document does not prove readiness, paid sales or profit.

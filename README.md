@@ -12,6 +12,7 @@
 |---|---|
 | Build or qualify the next item | [Prioritised build queue](registry/BUILD_QUEUE.md) |
 | Prepare the first sale without claiming release | [Commercial launch candidates](docs/launch-candidates.md) |
+| Plan pricing, bundles, channels and recurring revenue | [Commercialisation roadmap and offer register](commercial/README.md) |
 | Track actual implementation progress | [Live status dashboard](registry/BUILD_STATUS.md) |
 | Open generated workbooks, design packs and software | [Product library](products/README.md) |
 | Recover and cite existing project capabilities | [Existing-asset audit queue](registry/asset-audit-queue.csv) |
