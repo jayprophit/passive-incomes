@@ -1,0 +1,7 @@
+risk_id,description,domain,severity,mitigation,status
+RSK-000001,Contract templates may be mistaken for legal advice,Legal,HIGH,Keep disclaimers visible; require legal review before sale; do not claim compliance.,OPEN
+RSK-000002,Full-stack apps exposed without auth/TLS,Security,HIGH,Bind localhost by default; document trusted-LAN-only; gate public deployment.,OPEN
+RSK-000003,Spreadsheet formulas differ by application locale/version,Compatibility,MEDIUM,"Test in Excel, LibreOffice, Google Sheets, Numbers; record matrices.",OPEN
+RSK-000004,Synthetic audio/CAD quality below commercial expectations,Quality,MEDIUM,"Human review, mastering and manufacturing validation before sale.",OPEN
+RSK-000005,Prototype claims inflated into release claims,Governance,HIGH,Keep build status prototype/released separation and validation gates.,OPEN
+RSK-000006,Third-party rights in absorbed repositories or assets,Rights,HIGH,Audit OP-005/OP-009 and lineage before redistribution; preserve licences.,OPEN

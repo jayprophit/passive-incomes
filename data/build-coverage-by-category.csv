@@ -1,9 +1,9 @@
 name,products,prototype,beta,built,released,idea,spec,any_implementation,implementation_coverage_pct,audit_required
 Artificial intelligence,11,1,0,0,0,10,0,1,9.09,1
-Business technology,193,43,0,0,0,150,0,43,22.28,2
+Business technology,204,54,0,0,0,150,0,54,26.47,2
 Commerce,68,2,0,0,0,66,0,2,2.94,0
-Creative technology,76,4,0,0,0,71,1,4,5.26,8
-Digital products,77,23,0,0,0,54,0,23,29.87,1
+Creative technology,81,9,0,0,0,71,1,9,11.11,8
+Digital products,80,26,0,0,0,54,0,26,32.5,1
 Education,41,3,0,0,0,38,0,3,7.32,0
 Engineering,74,4,0,0,0,70,0,4,5.41,0
 Gaming,3,1,0,0,0,2,0,1,33.33,0
@@ -11,5 +11,5 @@ Infrastructure,37,0,0,0,0,37,0,0,0.0,1
 Intellectual property,2,1,0,0,0,1,0,1,50.0,1
 Research and development,45,0,0,0,0,45,0,0,0.0,0
 Scientific intelligence,70,0,0,0,0,69,1,0,0.0,4
-Software,69,8,0,0,0,61,0,8,11.59,6
+Software,70,9,0,0,0,61,0,9,12.86,6
 Sustainability,29,0,0,0,0,29,0,0,0.0,0

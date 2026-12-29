@@ -1,0 +1,13 @@
+gap_id,title,domain,severity,description,affected_refs,status
+GAP-000001,No public-hosting auth/TLS implemented for full-stack apps,Security / deployment,HIGH,"Add auth/session, HTTPS reverse proxy, CSRF/CORS, rate limits, backups before hosted deployment.",BLK-000020;OP-043;OP-045;OP-803;OP-804,OPEN
+GAP-000002,Browser/HTTP/E2E tests not run on iOS sandbox,Testing,HIGH,Run on standard desktop/CI and real mobile browsers; record evidence.,BLK-000004;OP-043;OP-045;OP-803;OP-804,OPEN
+GAP-000003,Dockerfiles not built/tested,Deployment,MEDIUM,Build/run containers on a Docker-capable host and record image digest/test output.,BLK-000022,OPEN
+GAP-000004,No encoded MP4/WebM video artifacts,Media,MEDIUM,Add desktop encoding pipeline (OBS/ffmpeg) and validate output; current templates are HTML/CSS/SVG.,BLK-000011;OP-142;OP-810,OPEN
+GAP-000005,Contract templates not reviewed by qualified lawyers,Legal / compliance,HIGH,Jurisdiction-specific legal/privacy review before offering contracts; keep disclaimers.,BLK-000012;OP-796..OP-802,OPEN
+GAP-000006,"No recorded customer interviews, paid pilots or sales evidence",Commercial validation,HIGH,"Run 5–10 interviews per family; record demand, objections and paid pilot results.",BLK-000021,OPEN
+GAP-000007,"CAD/STL/DXF not tested in CAD, slicer, printer or CNC",Engineering verification,MEDIUM,"Open in target tools, check geometry/tolerances, test physical print/cut where safe.",BLK-000007;OP-251,OPEN
+GAP-000008,Audio assets not auditioned/mastered; loop seams not verified,Audio quality,MEDIUM,"Listen in DAW, check loudness/seams/levels, document evidence.",BLK-000009;BLK-000010;OP-438;OP-808;OP-809;OP-052,OPEN
+GAP-000009,Market sizing assumptions absent for all live products,Research,MEDIUM,Document evidence-based TAM/SAM/SOM assumptions for prioritized products only.,ALL,OPEN
+GAP-000010,Restore/import workflow missing for JSON/SQLite backups,Data portability,MEDIUM,Add tested import/restore and migration path.,BLK-000025,OPEN
+GAP-000011,Batch 008 contract/blueprint/asset templates not visually/design reviewed,Quality,MEDIUM,"Human review of layout, accessibility, accuracy and branding.",OP-805..OP-815,OPEN
+GAP-000012,Quality review records for built/released states,Verification,HIGH,Create version-bound review evidence only after actual independent review; prototypes are exempt from built/released gate but still need validation.,quality/reviews/,OPEN

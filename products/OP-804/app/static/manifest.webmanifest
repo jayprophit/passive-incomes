@@ -1,0 +1,9 @@
+{
+  "name": "Expense claims and receipt register \u2014 OP-804 prototype",
+  "short_name": "Expense clai",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#1f3864",
+  "description": "Local-first full-stack expense claims and receipt register PWA prototype."
+}

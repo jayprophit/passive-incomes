@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Passive Incomes Building Block",
+  "type": "object",
+  "required": [
+    "building_block_id",
+    "name",
+    "category",
+    "type",
+    "purpose",
+    "source_refs",
+    "evidence_classification",
+    "architecture_layers",
+    "requirements",
+    "implementation_refs",
+    "dependencies",
+    "status",
+    "verification_status",
+    "confidence",
+    "priority",
+    "version"
+  ],
+  "properties": {
+    "building_block_id": {
+      "type": "string",
+      "pattern": "^BLK-[0-9]{6}$"
+    },
+    "name": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string"
+    },
+    "purpose": {
+      "type": "string"
+    },
+    "source_refs": {
+      "type": "string"
+    },
+    "evidence_classification": {
+      "type": "string"
+    },
+    "architecture_layers": {
+      "type": "string"
+    },
+    "requirements": {
+      "type": "string"
+    },
+    "implementation_refs": {
+      "type": "string"
+    },
+    "dependencies": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    },
+    "verification_status": {
+      "type": "string"
+    },
+    "confidence": {
+      "type": "string"
+    },
+    "priority": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    }
+  }
+}

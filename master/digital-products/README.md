@@ -8,17 +8,17 @@
 
 | Measure | Value |
 |---|---|
-| Opportunities | 77 |
+| Opportunities | 80 |
 | Subjects | 8 |
-| Launch phases | W1 (77) |
+| Launch phases | W1 (80) |
 | Price span (listed prices) | £3–£60 |
-| Build status | `idea` (54), `prototype` (23) |
+| Build status | `idea` (54), `prototype` (26) |
 
 ## Subjects in this category
 
 | Subject | Items | Waves | Price span |
 |---|---|---|---|
-| [Small business productivity](small-business-productivity/README.md) | 60 | W1 (60) | £3–£60 |
+| [Small business productivity](small-business-productivity/README.md) | 63 | W1 (63) | £3–£60 |
 | [Creative production](creative-production/README.md) | 5 | W1 (5) | £5–£40 |
 | [Professional administration](professional-administration/README.md) | 4 | W1 (4) | £5–£50 |
 | [Publications and intellectual property](publications-and-intellectual-property/README.md) | 4 | W1 (4) | £3–£50 |
@@ -91,6 +91,9 @@
 | [OP-787](small-business-productivity/op-787-website-monetisation-and-conversion-experiment-tracker/README.md) | Website monetisation and conversion experiment tracker | Small business productivity | W1 | £10–£40 per toolkit / licence | `prototype` |
 | [OP-791](small-business-productivity/op-791-online-business-operating-procedures-and-delegation-library/README.md) | Online business operating procedures and delegation library | Small business productivity | W1 | £15–£60 per toolkit / licence | `prototype` |
 | [OP-792](small-business-productivity/op-792-online-product-validation-and-launch-experiment-manager/README.md) | Online product validation and launch experiment manager | Small business productivity | W1 | £10–£40 per toolkit / licence | `prototype` |
+| [OP-802](small-business-productivity/op-802-freelance-quote-proposal-and-scope-change-template-pack/README.md) | Freelance quote, proposal and scope-change template pack | Small business productivity | W1 | £9–£29 per pack | `prototype` |
+| [OP-807](small-business-productivity/op-807-ui-icon-and-dashboard-component-pack/README.md) | UI icon and dashboard component pack | Small business productivity | W1 | £5–£29 per pack | `prototype` |
+| [OP-811](small-business-productivity/op-811-product-launch-blueprint-and-checklist-pack/README.md) | Product launch blueprint and checklist pack | Small business productivity | W1 | £5–£19 per pack | `prototype` |
 | [OP-768](creative-production/op-768-content-editorial-calendar-and-production-manager/README.md) | Content editorial calendar and production manager | Creative production | W1 | £5–£30 per toolkit / licence | `prototype` |
 | [OP-769](creative-production/op-769-creator-content-rights-and-licence-inventory/README.md) | Creator content rights and licence inventory | Creative production | W1 | £5–£30 per toolkit / licence | `prototype` |
 | [OP-770](creative-production/op-770-video-publishing-and-channel-performance-analysis-templates/README.md) | Video publishing and channel performance analysis templates | Creative production | W1 | £10–£40 per toolkit / licence | `prototype` |

@@ -8,20 +8,20 @@
 
 | Measure | Value |
 |---|---|
-| Opportunities | 193 |
+| Opportunities | 204 |
 | Subjects | 5 |
-| Launch phases | W1 (76), W2 (6), W3 (61), W4 (49), W5 (1) |
+| Launch phases | W1 (85), W2 (6), W3 (63), W4 (49), W5 (1) |
 | Price span (listed prices) | £4.99–£2,500 |
-| Build status | `idea` (150), `prototype` (43) |
+| Build status | `idea` (150), `prototype` (54) |
 
 ## Subjects in this category
 
 | Subject | Items | Waves | Price span |
 |---|---|---|---|
-| [Small business productivity](small-business-productivity/README.md) | 70 | W1 (13), W2 (6), W3 (14), W4 (36), W5 (1) | £5–£2,500 |
-| [Construction and infrastructure](construction-and-infrastructure/README.md) | 67 | W1 (35), W3 (32) | £4.99–£100 |
-| [Financial administration and research](financial-administration-and-research/README.md) | 38 | W1 (20), W3 (15), W4 (3) | £5–£200 |
-| [Professional administration](professional-administration/README.md) | 17 | W1 (8), W4 (9) | £5–£200 |
+| [Small business productivity](small-business-productivity/README.md) | 71 | W1 (13), W2 (6), W3 (15), W4 (36), W5 (1) | £5–£2,500 |
+| [Construction and infrastructure](construction-and-infrastructure/README.md) | 69 | W1 (37), W3 (32) | £4.99–£100 |
+| [Financial administration and research](financial-administration-and-research/README.md) | 39 | W1 (20), W3 (16), W4 (3) | £5–£200 |
+| [Professional administration](professional-administration/README.md) | 24 | W1 (15), W4 (9) | £5–£200 |
 | [Sustainability and industrial efficiency](sustainability-and-industrial-efficiency/README.md) | 1 | W4 (1) | £20–£200 |
 
 ## All opportunities in this category
@@ -98,6 +98,7 @@
 | [OP-775](small-business-productivity/op-775-digital-product-sku-and-fulfilment-workflow-register/README.md) | Digital product SKU and fulfilment workflow register | Small business productivity | W1 | £10–£50 per toolkit / licence | `prototype` |
 | [OP-779](small-business-productivity/op-779-online-community-and-membership-operations-manager/README.md) | Online community and membership operations manager | Small business productivity | W1 | £10–£50 per toolkit / licence | `prototype` |
 | [OP-788](small-business-productivity/op-788-domain-name-and-website-asset-register/README.md) | Domain name and website asset register | Small business productivity | W1 | £5–£30 per toolkit / licence | `prototype` |
+| [OP-803](small-business-productivity/op-803-appointment-and-booking-manager-full-stack/README.md) | Appointment and booking manager (full-stack) | Small business productivity | W3 | £9–£39 per month | `prototype` |
 | [OP-008](construction-and-infrastructure/op-008-construction-administration-templates/README.md) | Construction administration templates | Construction and infrastructure | W1 | £10–£50 per pack | `prototype` |
 | [OP-011](construction-and-infrastructure/op-011-contractor-management-bundle/README.md) | Contractor management bundle | Construction and infrastructure | W1 | £30–£100 per bundle | `prototype` |
 | [OP-101](construction-and-infrastructure/op-101-mileage-fuel-and-vehicle-expense-calculator/README.md) | Mileage, fuel and vehicle expense calculator | Construction and infrastructure | W1 | £5–£20 per licence | `prototype` |
@@ -165,6 +166,8 @@
 | [OP-315](construction-and-infrastructure/op-315-railway-cctv-analytics-research/README.md) | Railway CCTV analytics research | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
 | [OP-316](construction-and-infrastructure/op-316-railway-automation-research/README.md) | Railway automation research | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
 | [OP-317](construction-and-infrastructure/op-317-building-information-modelling-tools/README.md) | Building information modelling tools | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
+| [OP-799](construction-and-infrastructure/op-799-subcontractor-agreement-and-statement-of-work-template-pack/README.md) | Subcontractor agreement and statement-of-work template pack | Construction and infrastructure | W1 | £9–£29 per pack | `prototype` |
+| [OP-814](construction-and-infrastructure/op-814-construction-site-inspection-checklist-and-schematic-pack/README.md) | Construction site inspection checklist and schematic pack | Construction and infrastructure | W1 | £5–£29 per pack | `prototype` |
 | [OP-002](financial-administration-and-research/op-002-income-and-expenditure-tracker/README.md) | Income and expenditure tracker | Financial administration and research | W1 | £5–£15 per licence | `prototype` |
 | [OP-003](financial-administration-and-research/op-003-invoice-generator-and-tracker/README.md) | Invoice generator and tracker | Financial administration and research | W1 | £5–£20 per licence | `prototype` |
 | [OP-004](financial-administration-and-research/op-004-cash-flow-and-profit-calculator/README.md) | Cash flow and profit calculator | Financial administration and research | W1 | £8–£30 per licence | `prototype` |
@@ -203,6 +206,7 @@
 | [OP-776](financial-administration-and-research/op-776-advertising-and-creator-revenue-reconciliation-dashboard/README.md) | Advertising and creator revenue reconciliation dashboard | Financial administration and research | W1 | £10–£40 per toolkit / licence | `prototype` |
 | [OP-780](financial-administration-and-research/op-780-subscription-and-micro-saas-unit-economics-model/README.md) | Subscription and micro-SaaS unit economics model | Financial administration and research | W1 | £10–£50 per toolkit / licence | `prototype` |
 | [OP-789](financial-administration-and-research/op-789-digital-royalty-and-licensing-income-statement-tracker/README.md) | Digital royalty and licensing income statement tracker | Financial administration and research | W1 | £10–£50 per toolkit / licence | `prototype` |
+| [OP-804](financial-administration-and-research/op-804-expense-claims-and-receipt-register-full-stack/README.md) | Expense claims and receipt register (full-stack) | Financial administration and research | W3 | £5–£19 per month | `prototype` |
 | [OP-221](professional-administration/op-221-notice-terminating-permission-to-occupy/README.md) | Notice terminating permission to occupy | Professional administration | W1 | £5–£30 per template pack | `idea` |
 | [OP-222](professional-administration/op-222-occupancy-termination-record/README.md) | Occupancy termination record | Professional administration | W1 | £5–£30 per template pack | `idea` |
 | [OP-224](professional-administration/op-224-abandoned-belongings-notice/README.md) | Abandoned belongings notice | Professional administration | W1 | £5–£30 per template pack | `idea` |
@@ -220,4 +224,11 @@
 | [OP-755](professional-administration/op-755-rental-void-operating-cost-and-occupancy-scenario-planner/README.md) | Rental void, operating cost and occupancy scenario planner | Professional administration | W1 | £10–£30 per toolkit / licence | `prototype` |
 | [OP-756](professional-administration/op-756-property-refurbishment-budget-and-staged-cash-tracker/README.md) | Property refurbishment budget and staged cash tracker | Professional administration | W1 | £10–£50 per toolkit / licence | `prototype` |
 | [OP-757](professional-administration/op-757-property-acquisition-evidence-and-due-diligence-checklist/README.md) | Property acquisition evidence and due-diligence checklist | Professional administration | W1 | £10–£35 per toolkit / licence | `prototype` |
+| [OP-796](professional-administration/op-796-client-services-agreement-template-pack/README.md) | Client services agreement template pack | Professional administration | W1 | £9–£29 per pack | `prototype` |
+| [OP-797](professional-administration/op-797-mutual-nda-and-confidentiality-agreement-template-pack/README.md) | Mutual NDA and confidentiality agreement template pack | Professional administration | W1 | £9–£19 per pack | `prototype` |
+| [OP-798](professional-administration/op-798-website-design-and-development-contract-template-pack/README.md) | Website design and development contract template pack | Professional administration | W1 | £9–£29 per pack | `prototype` |
+| [OP-800](professional-administration/op-800-licensing-and-commercial-use-agreement-template-pack/README.md) | Licensing and commercial-use agreement template pack | Professional administration | W1 | £12–£39 per pack | `prototype` |
+| [OP-801](professional-administration/op-801-privacy-policy-terms-of-service-and-refund-policy-template-pack/README.md) | Privacy policy, terms of service and refund policy template pack | Professional administration | W1 | £9–£29 per pack | `prototype` |
+| [OP-812](professional-administration/op-812-business-process-and-sop-blueprint-pack/README.md) | Business process and SOP blueprint pack | Professional administration | W1 | £5–£29 per pack | `prototype` |
+| [OP-815](professional-administration/op-815-client-onboarding-and-handover-blueprint-pack/README.md) | Client onboarding and handover blueprint pack | Professional administration | W1 | £5–£29 per pack | `prototype` |
 | [OP-162](sustainability-and-industrial-efficiency/op-162-manufacturing-production-and-quality-management/README.md) | Manufacturing production and quality management | Sustainability and industrial efficiency | W4 | £20–£200 per month | `idea` |

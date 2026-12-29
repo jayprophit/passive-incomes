@@ -3,8 +3,8 @@
 [← Master index](../../README.md) · [← Business technology](../README.md)
 
 **Category:** [Business technology](../README.md) · **Subject:** Financial administration and research  
-**Items:** 38 · **Waves:** W1: 20, W3: 15, W4: 3 · **Price span:** £5–£200  
-**Build status:** `idea`: 17, `prototype`: 21
+**Items:** 39 · **Waves:** W1: 20, W3: 16, W4: 3 · **Price span:** £5–£200  
+**Build status:** `idea`: 17, `prototype`: 22
 
 > Ergynth, construction, transport, rail, finance, property, retail, logistics, health administration
 
@@ -50,6 +50,7 @@
 | [OP-776](op-776-advertising-and-creator-revenue-reconciliation-dashboard/README.md) | Advertising and creator revenue reconciliation dashboard | W1 | £10–£40 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-776) |
 | [OP-780](op-780-subscription-and-micro-saas-unit-economics-model/README.md) | Subscription and micro-SaaS unit economics model | W1 | £10–£50 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-780) |
 | [OP-789](op-789-digital-royalty-and-licensing-income-statement-tracker/README.md) | Digital royalty and licensing income statement tracker | W1 | £10–£50 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-789) |
+| [OP-804](op-804-expense-claims-and-receipt-register-full-stack/README.md) | Expense claims and receipt register (full-stack) | W3 | £5–£19 per month | 3–7 days | 1–2 weeks after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-804) |
 
 ## Files in this folder
 

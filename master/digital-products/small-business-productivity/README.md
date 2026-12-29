@@ -3,8 +3,8 @@
 [← Master index](../../README.md) · [← Digital products](../README.md)
 
 **Category:** [Digital products](../README.md) · **Subject:** Small business productivity  
-**Items:** 60 · **Waves:** W1: 60 · **Price span:** £3–£60  
-**Build status:** `idea`: 49, `prototype`: 11
+**Items:** 63 · **Waves:** W1: 63 · **Price span:** £3–£60  
+**Build status:** `idea`: 49, `prototype`: 14
 
 > Templates, trackers, printable resources, reference packs, original digital assets
 
@@ -72,6 +72,9 @@
 | [OP-787](op-787-website-monetisation-and-conversion-experiment-tracker/README.md) | Website monetisation and conversion experiment tracker | W1 | £10–£40 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-787) |
 | [OP-791](op-791-online-business-operating-procedures-and-delegation-library/README.md) | Online business operating procedures and delegation library | W1 | £15–£60 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-791) |
 | [OP-792](op-792-online-product-validation-and-launch-experiment-manager/README.md) | Online product validation and launch experiment manager | W1 | £10–£40 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-792) |
+| [OP-802](op-802-freelance-quote-proposal-and-scope-change-template-pack/README.md) | Freelance quote, proposal and scope-change template pack | W1 | £9–£29 per pack | 1–3 days | 2–7 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-802) |
+| [OP-807](op-807-ui-icon-and-dashboard-component-pack/README.md) | UI icon and dashboard component pack | W1 | £5–£29 per pack | 1–3 days | 2–7 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-807) |
+| [OP-811](op-811-product-launch-blueprint-and-checklist-pack/README.md) | Product launch blueprint and checklist pack | W1 | £5–£19 per pack | 1–3 days | 2–7 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-811) |
 
 ## Files in this folder
 

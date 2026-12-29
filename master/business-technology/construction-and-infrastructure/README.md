@@ -3,8 +3,8 @@
 [← Master index](../../README.md) · [← Business technology](../README.md)
 
 **Category:** [Business technology](../README.md) · **Subject:** Construction and infrastructure  
-**Items:** 67 · **Waves:** W1: 35, W3: 32 · **Price span:** £4.99–£100  
-**Build status:** `idea`: 61, `prototype`: 6
+**Items:** 69 · **Waves:** W1: 37, W3: 32 · **Price span:** £4.99–£100  
+**Build status:** `idea`: 61, `prototype`: 8
 
 > Ergynth, construction, transport, rail, finance, property, retail, logistics, health administration
 
@@ -79,6 +79,8 @@
 | [OP-315](op-315-railway-cctv-analytics-research/README.md) | Railway CCTV analytics research | W3 | £5–£50 per licence or month | 1–6 weeks | 1–8 weeks | `idea` | — |
 | [OP-316](op-316-railway-automation-research/README.md) | Railway automation research | W3 | £5–£50 per licence or month | 1–6 weeks | 1–8 weeks | `idea` | — |
 | [OP-317](op-317-building-information-modelling-tools/README.md) | Building information modelling tools | W3 | £5–£50 per licence or month | 1–6 weeks | 1–8 weeks | `idea` | — |
+| [OP-799](op-799-subcontractor-agreement-and-statement-of-work-template-pack/README.md) | Subcontractor agreement and statement-of-work template pack | W1 | £9–£29 per pack | 1–3 days | 2–7 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-799) |
+| [OP-814](op-814-construction-site-inspection-checklist-and-schematic-pack/README.md) | Construction site inspection checklist and schematic pack | W1 | £5–£29 per pack | 1–3 days | 2–7 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-814) |
 
 ## Files in this folder
 

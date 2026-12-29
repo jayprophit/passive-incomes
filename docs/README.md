@@ -17,6 +17,7 @@
 | OS/device/browser compatibility | [Platform compatibility](platform-compatibility.md) |
 | Full-stack cross-platform reference architecture | [Full-stack architecture](fullstack-architecture.md) |
 | Templates, blueprints, schematics, designs, choices | [Design library](../design-library/README.md) |
+| Engineering knowledge graph and building-block registries | [Engineering knowledge](../engineering-knowledge/README.md) |
 | Work coordination | [Agent instructions](../AGENTS.md) |
 
 For operational work, use the [build queue](../registry/BUILD_QUEUE.md), [live status](../registry/BUILD_STATUS.md) and the [product library](../products/README.md).

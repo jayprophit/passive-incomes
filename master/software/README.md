@@ -8,17 +8,17 @@
 
 | Measure | Value |
 |---|---|
-| Opportunities | 69 |
+| Opportunities | 70 |
 | Subjects | 2 |
-| Launch phases | W1 (16), W2 (2), W3 (8), W4 (42), W5 (1) |
+| Launch phases | W1 (17), W2 (2), W3 (8), W4 (42), W5 (1) |
 | Price span (listed prices) | £3–£500 |
-| Build status | `idea` (61), `prototype` (8) |
+| Build status | `idea` (61), `prototype` (9) |
 
 ## Subjects in this category
 
 | Subject | Items | Waves | Price span |
 |---|---|---|---|
-| [Developer tools](developer-tools/README.md) | 68 | W1 (16), W2 (2), W3 (8), W4 (41), W5 (1) | £3–£500 |
+| [Developer tools](developer-tools/README.md) | 69 | W1 (17), W2 (2), W3 (8), W4 (41), W5 (1) | £3–£500 |
 | [Financial administration and research](financial-administration-and-research/README.md) | 1 | W4 (1) | £5–£100 |
 
 ## All opportunities in this category
@@ -93,4 +93,5 @@
 | [OP-785](developer-tools/op-785-browser-extension-starter-and-permission-review-kit/README.md) | Browser extension starter and permission review kit | Developer tools | W3 | £10–£50 per toolkit / licence | `prototype` |
 | [OP-786](developer-tools/op-786-plugin-release-compatibility-and-licence-management-toolkit/README.md) | Plugin release, compatibility and licence management toolkit | Developer tools | W3 | £10–£50 per toolkit / licence | `prototype` |
 | [OP-794](developer-tools/op-794-searchable-product-documentation-and-support-knowledge-base-kit/README.md) | Searchable product documentation and support knowledge-base kit | Developer tools | W3 | £10–£50 per toolkit / licence | `prototype` |
+| [OP-813](developer-tools/op-813-website-wireframe-and-landing-page-blueprint-pack/README.md) | Website wireframe and landing page blueprint pack | Developer tools | W1 | £5–£29 per pack | `prototype` |
 | [OP-684](financial-administration-and-research/op-684-accounting-application/README.md) | Accounting application | Financial administration and research | W4 | £5–£100 per licence or month; scope-dependent | `idea` |

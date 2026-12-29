@@ -3,8 +3,8 @@
 [← Master index](../../README.md) · [← Creative technology](../README.md)
 
 **Category:** [Creative technology](../README.md) · **Subject:** Creative audio  
-**Items:** 68 · **Waves:** W1: 1, W3: 64, W4: 2, W5: 1 · **Price span:** £5–£300  
-**Build status:** `idea`: 65, `prototype`: 2, `spec`: 1
+**Items:** 70 · **Waves:** W1: 3, W3: 64, W4: 2, W5: 1 · **Price span:** £5–£300  
+**Build status:** `idea`: 65, `prototype`: 4, `spec`: 1
 
 > Poietek, Universal-Bridge, music, audio, graphics, photography, video, animation, AR/VR
 
@@ -80,6 +80,8 @@
 | [OP-070](op-070-professional-daw/README.md) | Professional DAW | W4 | £50–£300 per licence | 3–12 months | 3–12 months | `idea` | — |
 | [OP-071](op-071-universal-music-hardware-integration/README.md) | Universal music hardware integration | W4 | £30–£200 per licence | 3–12 months | 3–12 months | `idea` | — |
 | [OP-084](op-084-graphics-audio-video-and-game-engines/README.md) | Graphics, audio, video and game engines | W5 | — | 12–36 months | 12–36 months | `idea` | — |
+| [OP-808](op-808-podcast-and-short-form-video-sound-pack/README.md) | Podcast and short-form video sound pack | W1 | £5–£29 per pack | 1–3 days | 2–7 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-808) |
+| [OP-809](op-809-ambient-background-music-loop-pack/README.md) | Ambient background music loop pack | W1 | £5–£29 per pack | 1–3 days | 2–7 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-809) |
 
 ## Files in this folder
 

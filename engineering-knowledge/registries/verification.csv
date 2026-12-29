@@ -1,0 +1,9 @@
+verification_id,evidence_path,sha256,evidence_type,verification_scope,status
+VRF-000001,products/evidence/batch-007-manifest.json,d675a8dbf8a4a722cacc5f5ca93c10d038e2c6e533275174cd70af7b9572fbb6,json,structural/generated evidence; not independent human acceptance,RECORDED
+VRF-000002,products/evidence/batch-008-manifest.json,5fddccf4c8ecfed3583665ebca959a2cc207fe3aaf17229c973dc841940e498a,json,structural/generated evidence; not independent human acceptance,RECORDED
+VRF-000003,products/evidence/batch-006-quality-audit.json,5c6cdf08d7b5e48435722011bd30a261f9210125464fda0e1672f0a1a243f67f,json,structural/generated evidence; not independent human acceptance,RECORDED
+VRF-000004,registry/platform-stack-matrix.csv,f6e97ad5261bc3765f981a30ebd07f9f4aa786027d4513561e812710d31a5aed,csv,structural/generated evidence; not independent human acceptance,RECORDED
+VRF-000005,registry/product-quality-register.csv,1d85171ee005f9012531c3cc2512c0be3bfe37fed084f7770be7743d069759a1,csv,structural/generated evidence; not independent human acceptance,RECORDED
+VRF-000006,data/build-coverage-summary.json,7b302b3ff11cb918e04f02740e06afab055591747b0b4ee870689a81b750fb1e,json,structural/generated evidence; not independent human acceptance,RECORDED
+VRF-000007,docs/gap-analysis.md,16fe5f9756e8064126a9dccbc9c02ecbdb25eedc392cd9925ee710f1b421585b,md,structural/generated evidence; not independent human acceptance,RECORDED
+VRF-000008,docs/monetisation-and-adoption.md,cbd6134b706de458b42b338b1e82d861fec3304701585fad7dd794341c15c018,md,structural/generated evidence; not independent human acceptance,RECORDED

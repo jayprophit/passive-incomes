@@ -8,18 +8,18 @@
 
 | Measure | Value |
 |---|---|
-| Opportunities | 76 |
+| Opportunities | 81 |
 | Subjects | 3 |
-| Launch phases | W1 (2), W3 (69), W4 (4), W5 (1) |
+| Launch phases | W1 (7), W3 (69), W4 (4), W5 (1) |
 | Price span (listed prices) | £3–£300 |
-| Build status | `idea` (71), `prototype` (4), `spec` (1) |
+| Build status | `idea` (71), `prototype` (9), `spec` (1) |
 
 ## Subjects in this category
 
 | Subject | Items | Waves | Price span |
 |---|---|---|---|
-| [Creative audio](creative-audio/README.md) | 68 | W1 (1), W3 (64), W4 (2), W5 (1) | £5–£300 |
-| [Creative production](creative-production/README.md) | 6 | W1 (1), W3 (3), W4 (2) | £3–£100 |
+| [Creative audio](creative-audio/README.md) | 70 | W1 (3), W3 (64), W4 (2), W5 (1) | £5–£300 |
+| [Creative production](creative-production/README.md) | 9 | W1 (4), W3 (3), W4 (2) | £3–£100 |
 | [Publications and intellectual property](publications-and-intellectual-property/README.md) | 2 | W3 (2) | £5–£100 |
 
 ## All opportunities in this category
@@ -94,11 +94,16 @@
 | [OP-070](creative-audio/op-070-professional-daw/README.md) | Professional DAW | Creative audio | W4 | £50–£300 per licence | `idea` |
 | [OP-071](creative-audio/op-071-universal-music-hardware-integration/README.md) | Universal music hardware integration | Creative audio | W4 | £30–£200 per licence | `idea` |
 | [OP-084](creative-audio/op-084-graphics-audio-video-and-game-engines/README.md) | Graphics, audio, video and game engines | Creative audio | W5 | — | `idea` |
+| [OP-808](creative-audio/op-808-podcast-and-short-form-video-sound-pack/README.md) | Podcast and short-form video sound pack | Creative audio | W1 | £5–£29 per pack | `prototype` |
+| [OP-809](creative-audio/op-809-ambient-background-music-loop-pack/README.md) | Ambient background music loop pack | Creative audio | W1 | £5–£29 per pack | `prototype` |
 | [OP-095](creative-production/op-095-original-icons-svg-and-illustrations/README.md) | Original icons, SVG and illustrations | Creative production | W1 | £3–£50 per pack | `prototype` |
 | [OP-141](creative-production/op-141-photography-editing-tools-and-original-presets/README.md) | Photography editing tools and original presets | Creative production | W3 | £5–£50 per licence | `idea` |
 | [OP-142](creative-production/op-142-original-motion-animation-and-video-templates/README.md) | Original motion, animation and video templates | Creative production | W3 | £5–£100 per pack | `prototype` |
 | [OP-143](creative-production/op-143-original-3d-models-textures-and-storyboards/README.md) | Original 3D models, textures and storyboards | Creative production | W3 | £5–£100 per pack | `idea` |
 | [OP-144](creative-production/op-144-video-animation-and-graphic-editing-applications/README.md) | Video, animation and graphic editing applications | Creative production | W4 | £10–£100 per month | `idea` |
 | [OP-145](creative-production/op-145-original-ar-and-vr-experiences/README.md) | Original AR and VR experiences | Creative production | W4 | £5–£50 per copy | `idea` |
+| [OP-805](creative-production/op-805-construction-and-trade-stock-illustration-pack/README.md) | Construction and trade stock illustration pack | Creative production | W1 | £5–£29 per pack | `prototype` |
+| [OP-806](creative-production/op-806-social-media-and-product-listing-image-template-pack/README.md) | Social media and product listing image template pack | Creative production | W1 | £5–£29 per pack | `prototype` |
+| [OP-810](creative-production/op-810-short-form-video-caption-and-thumbnail-template-pack/README.md) | Short-form video caption and thumbnail template pack | Creative production | W1 | £5–£29 per pack | `prototype` |
 | [OP-462](publications-and-intellectual-property/op-462-original-magazines/README.md) | Original magazines | Publications and intellectual property | W3 | £5–£100 per asset or licence | `idea` |
 | [OP-463](publications-and-intellectual-property/op-463-interactive-publications/README.md) | Interactive publications | Publications and intellectual property | W3 | £5–£100 per asset or licence | `idea` |

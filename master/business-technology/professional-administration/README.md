@@ -3,8 +3,8 @@
 [← Master index](../../README.md) · [← Business technology](../README.md)
 
 **Category:** [Business technology](../README.md) · **Subject:** Professional administration  
-**Items:** 17 · **Waves:** W1: 8, W4: 9 · **Price span:** £5–£200  
-**Build status:** `idea`: 12, `prototype`: 5
+**Items:** 24 · **Waves:** W1: 15, W4: 9 · **Price span:** £5–£200  
+**Build status:** `idea`: 12, `prototype`: 12
 
 > Ergynth, construction, transport, rail, finance, property, retail, logistics, health administration
 
@@ -29,6 +29,13 @@
 | [OP-755](op-755-rental-void-operating-cost-and-occupancy-scenario-planner/README.md) | Rental void, operating cost and occupancy scenario planner | W1 | £10–£30 per toolkit / licence | 1–5 days | 3–10 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-755) |
 | [OP-756](op-756-property-refurbishment-budget-and-staged-cash-tracker/README.md) | Property refurbishment budget and staged cash tracker | W1 | £10–£50 per toolkit / licence | 1–5 days | 3–10 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-756) |
 | [OP-757](op-757-property-acquisition-evidence-and-due-diligence-checklist/README.md) | Property acquisition evidence and due-diligence checklist | W1 | £10–£35 per toolkit / licence | 1–5 days | 3–10 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-757) |
+| [OP-796](op-796-client-services-agreement-template-pack/README.md) | Client services agreement template pack | W1 | £9–£29 per pack | 1–3 days | 2–7 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-796) |
+| [OP-797](op-797-mutual-nda-and-confidentiality-agreement-template-pack/README.md) | Mutual NDA and confidentiality agreement template pack | W1 | £9–£19 per pack | 1–2 days | 2–5 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-797) |
+| [OP-798](op-798-website-design-and-development-contract-template-pack/README.md) | Website design and development contract template pack | W1 | £9–£29 per pack | 1–3 days | 2–7 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-798) |
+| [OP-800](op-800-licensing-and-commercial-use-agreement-template-pack/README.md) | Licensing and commercial-use agreement template pack | W1 | £12–£39 per pack | 1–3 days | 2–7 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-800) |
+| [OP-801](op-801-privacy-policy-terms-of-service-and-refund-policy-template-pack/README.md) | Privacy policy, terms of service and refund policy template pack | W1 | £9–£29 per pack | 2–4 days | 3–7 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-801) |
+| [OP-812](op-812-business-process-and-sop-blueprint-pack/README.md) | Business process and SOP blueprint pack | W1 | £5–£29 per pack | 1–3 days | 2–7 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-812) |
+| [OP-815](op-815-client-onboarding-and-handover-blueprint-pack/README.md) | Client onboarding and handover blueprint pack | W1 | £5–£29 per pack | 1–3 days | 2–7 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-815) |
 
 ## Files in this folder
 

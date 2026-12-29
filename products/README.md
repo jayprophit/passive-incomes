@@ -142,7 +142,20 @@ All 82 current product READMEs now give product-specific first-use guidance; eve
 | [OP-270](OP-270/README.md) | [Original SVG icons, backgrounds and stock images](OP-270/OP-270_Original_SVG_Icons_and_Stock_Images.zip) | 12 SVG icons, 6 SVG backgrounds, 4 procedural PNG backgrounds (960×540) | Prototype |
 | [OP-438](OP-438/README.md) | [Original synthesized starter sample library](OP-438/OP-438_Original_Starter_Sound_Bank.zip) | 14 WAV SFX + 6 WAV loops, 44.1 kHz 16-bit mono | Prototype |
 
-Batch 007 adds 8 prototype artifacts (90 prototypes total). Structural, ZIP/JSON/XML/WAV/PNG and database-layer checks pass in [the Batch 007 manifest](evidence/batch-007-manifest.json). Apps include Windows/macOS/Linux launchers and optional Docker blueprint. **Not** browser-tested or native-platform tested here; **not** commercially released. Batch 006 quality register covers the 82 earlier artifacts; the 8 Batch 007 artifacts still need quality review records. See [platform compatibility](../docs/platform-compatibility.md), [full-stack architecture](../docs/fullstack-architecture.md) and [gap analysis](../docs/gap-analysis.md).
+Batch 007 adds 8 prototype artifacts (90 prototypes through Batch 007; 110 after Batch 008). Structural, ZIP/JSON/XML/WAV/PNG and database-layer checks pass in [the Batch 007 manifest](evidence/batch-007-manifest.json). Apps include Windows/macOS/Linux launchers and optional Docker blueprint. **Not** browser-tested or native-platform tested here; **not** commercially released. The quality register/audit now covers all 110 prototype artifacts (structure/content scan and first-use guidance); independent human review remains outstanding. See [platform compatibility](../docs/platform-compatibility.md), [full-stack architecture](../docs/fullstack-architecture.md) and [gap analysis](../docs/gap-analysis.md).
+
+## Batch 008 — contracts, full-stack apps, asset packs and blueprints (OP-796–OP-815)
+
+| IDs | Artifacts | Stage |
+|---|---|---|
+| OP-796–OP-802 | Contract, NDA, licensing, policy and proposal starter template packs (not legal advice) | Prototype |
+| OP-803, OP-804 | Full-stack PWA appointment/booking manager and expense claims register (Python API + SQLite) | Prototype |
+| OP-805–OP-807 | Construction/trade stock pack, social/listing templates, UI icon/dashboard component pack | Prototype |
+| OP-808, OP-809 | Podcast/short-form sound pack and ambient loop pack (WAV) | Prototype |
+| OP-810 | Short-form video caption/thumbnail templates (HTML/CSS/SVG; no encoded MP4) | Prototype |
+| OP-811–OP-815 | Product launch, SOP, website wireframe, site inspection and client onboarding blueprint packs | Prototype |
+
+Manifest: [`evidence/batch-008-manifest.json`](evidence/batch-008-manifest.json) · Generator: [`../scripts/build_batch008.py`](../scripts/build_batch008.py). All 20 are prototypes, not commercial releases; legal, native-platform, browser/audio/design and customer gates remain open. Batch 008 includes 20 new products for **110 prototypes total** across 815 live opportunities.
 
 ### Storage and build rules
 

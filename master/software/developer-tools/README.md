@@ -3,8 +3,8 @@
 [← Master index](../../README.md) · [← Software](../README.md)
 
 **Category:** [Software](../README.md) · **Subject:** Developer tools  
-**Items:** 68 · **Waves:** W1: 16, W2: 2, W3: 8, W4: 41, W5: 1 · **Price span:** £3–£500  
-**Build status:** `idea`: 60, `prototype`: 8
+**Items:** 69 · **Waves:** W1: 17, W2: 2, W3: 8, W4: 41, W5: 1 · **Price span:** £3–£500  
+**Build status:** `idea`: 60, `prototype`: 9
 
 > Scripts, utilities, IDE, QA, browser extensions, office suite, developer SDKs
 
@@ -80,6 +80,7 @@
 | [OP-785](op-785-browser-extension-starter-and-permission-review-kit/README.md) | Browser extension starter and permission review kit | W3 | £10–£50 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-785) |
 | [OP-786](op-786-plugin-release-compatibility-and-licence-management-toolkit/README.md) | Plugin release, compatibility and licence management toolkit | W3 | £10–£50 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-786) |
 | [OP-794](op-794-searchable-product-documentation-and-support-knowledge-base-kit/README.md) | Searchable product documentation and support knowledge-base kit | W3 | £10–£50 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-794) |
+| [OP-813](op-813-website-wireframe-and-landing-page-blueprint-pack/README.md) | Website wireframe and landing page blueprint pack | W1 | £5–£29 per pack | 1–3 days | 2–7 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-813) |
 
 ## Files in this folder
 

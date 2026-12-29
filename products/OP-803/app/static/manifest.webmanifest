@@ -1,0 +1,9 @@
+{
+  "name": "Appointment and booking manager \u2014 OP-803 prototype",
+  "short_name": "Appointment ",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#1f3864",
+  "description": "Local-first full-stack appointment and booking manager PWA prototype."
+}

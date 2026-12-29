@@ -1,0 +1,11 @@
+work_package_id,title,gap_ref,building_block_id,target_area,required_evidence,status,priority
+WPK-000001,"Run browser/HTTP/E2E tests for OP-043, OP-045, OP-803, OP-804 on desktop+CI",GAP-000002,BLK-000004,STANDARD_HOST_CI,Playwright/Selenium or manual test script; record exact versions/results,OPEN,HIGH
+WPK-000002,Add auth/TLS/backup hardening gate for full-stack apps,GAP-000001,BLK-000020,FULLSTACK_APPS,"Threat model, auth, HTTPS, backups, restore test",OPEN,HIGH
+WPK-000003,Legal review of OP-796..OP-802 starter templates,GAP-000005,BLK-000012,LEGAL_REVIEW,Qualified UK review; retain disclaimers and scope limits,BLOCKED_EXTERNAL,HIGH
+WPK-000004,Native spreadsheet compatibility matrix for workbook products,GAP/RISK,BLK-000005,BATCH001/002_WORKBOOKS,Excel/LibreOffice/Google Sheets/Numbers/mobile tests,OPEN,HIGH
+WPK-000005,CAD/slicer/manufacturing validation of OP-251 designs,GAP-000007,BLK-000007,CAD_TOOLS,"Open DXF/STL, dimension checks, test print/cut safely",OPEN,MEDIUM
+WPK-000006,Audio audition/mastering/loop-seam test,GAP-000008,BLK-000009,AUDIO_DAW,"Check levels, loops, metadata; record results",OPEN,MEDIUM
+WPK-000007,Desktop video encode/render pipeline from HTML/SVG templates,GAP-000004,BLK-000011,DESKTOP_VIDEO_TOOL,OBS/ffmpeg render and verify MP4/WebM output,OPEN,MEDIUM
+WPK-000008,Customer discovery + paid-pilot programme for top bundles,GAP-000006,BLK-000021,CUSTOMERS,"Interviews, objections, willingness-to-pay, testimonials with consent",OPEN,HIGH
+WPK-000009,Add JSON/SQLite import-restore workflow,GAP-000010,BLK-000025,FULLSTACK_APPS,"Implement import, validate, restore tests and docs",OPEN,MEDIUM
+WPK-000010,Human design/accessibility review of Batch 008 visual/blueprint packs,GAP-000011,BLK-000016,DESIGN_REVIEW,"Contrast, semantics, responsive checks; fix issues",OPEN,MEDIUM

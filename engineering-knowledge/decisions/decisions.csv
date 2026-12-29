@@ -1,0 +1,8 @@
+decision_id,decision,rationale,status,evidence
+ADR-000001,Use Python 3 standard library + SQLite for local-first full-stack prototypes,Avoid native/third-party dependencies; broad OS compatibility; simple portability.,Accepted,docs/fullstack-architecture.md
+ADR-000002,Keep prototype vs commercial release status strictly separate,Prevent overclaiming; require evidence gates for built/released.,Accepted,quality/platform-support/README.md
+ADR-000003,Do not encode fake video on iOS; provide HTML/CSS/SVG motion templates and document gap,No video encoder/ffmpeg in current environment; honesty over simulation.,Accepted,docs/platform-compatibility.md
+ADR-000004,Preserve concurrent canonical builds rather than overwrite; map overlapping assets to unbuilt IDs,OP-009/OP-017/OP-095 already canonical/concurrent; new packs mapped to OP-438/251/270.,Accepted,git history + registry
+ADR-000005,Contract starter packs carry visible not-legal-advice disclaimers and checklists,Reduce risk of users treating templates as jurisdiction-specific legal advice.,Accepted,OP-796..OP-802 READMEs
+ADR-000006,Use append-only extension CSV for missing opportunities,Preserve original immutable snapshot and provenance.,Accepted,data/extensions/README.md
+ADR-000007,Engineering knowledge scaffold links existing authoritative registries instead of duplicating them,Reuse catalogue/registry/quality/platform registers as sources of truth.,Accepted,engineering-knowledge/README.md

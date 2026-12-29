@@ -1,6 +1,6 @@
 # Commercial field and business-model coverage
 
-The current catalogue contains **795 permanent opportunities**. The immutable source has 742 opportunities; append-only intake adds 25 investment/property/business and 28 online/creator opportunities. The coverage index has **240 references**; these are taxonomy links, not extra products.
+The current catalogue contains **815 permanent opportunities**. The immutable source has 742 opportunities; append-only intake adds 25 investment/property/business and 28 online/creator opportunities. The coverage index has **240 references**; these are taxonomy links, not extra products.
 
 [Full machine-readable coverage index](../registry/commercial-coverage.csv) · [Live catalogue](../master/README.md) · [Build status](../registry/BUILD_STATUS.md) · [Product library](../products/README.md)
 
@@ -49,7 +49,7 @@ The current catalogue contains **795 permanent opportunities**. The immutable so
 
 | Field / business model | Related opportunities |
 |---|---|
-| Editorial planning, production, scheduling and repurposing | OP-768, OP-795 |
+| Editorial planning, production, scheduling and repurposing | OP-768, OP-815 |
 | Video, shorts, livestream and creator analytics | OP-770, OP-142, OP-446 |
 | Podcasts, original audio and music production | OP-771, OP-052, OP-442 |
 | Blogs, newsletters, publishing and evergreen search | OP-772, OP-777, OP-014 |

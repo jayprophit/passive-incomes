@@ -16,7 +16,7 @@ This is practical guidance, not a guarantee or financial advice. Validate every 
 4. **Convert the repeated-use pain into one narrow micro-SaaS subscription** at £5–£50/month only after customers ask for live collaboration, reminders, sync, multi-user access or automation.
 5. **License to teams and businesses** (team/enterprise licences, white-label or custom builds) once the single-user product works and a customer asks for more seats or controls.
 
-> **Best immediate focus:** OP-010 Finance Starter Bundle, OP-011 Contractor Management Bundle, OP-006/007/012 AI & development workflow packs. All already exist as prototypes. The work now is packaging, validation, storefront and distribution — not building all 795.
+> **Best immediate focus:** OP-010 Finance Starter Bundle, OP-011 Contractor Management Bundle, OP-006/007/012 AI & development workflow packs. All already exist as prototypes. The work now is packaging, validation, storefront and distribution — not building all 815.
 
 **Why not sell only subscriptions first?** With no audience, no validated product-market fit and mostly prototypes, a subscription creates support and reliability obligations before you have evidence of demand. Start with cash-generating services and simple one-time downloads, then earn the right to a subscription with repeat demand.
 
@@ -26,8 +26,8 @@ This is practical guidance, not a guarantee or financial advice. Validate every 
 
 | Strength | Evidence | Gap to close |
 |---|---|---|
-| Broad, organised product catalogue | 795 live products, 14 categories, 36 category × subject folders, 17 subjects | 703 ideas + 2 specs remain unbuilt; no focus chosen yet |
-| Practical, niche digital assets | 90 prototype records: workbooks/bundles, ZIP templates, full-stack apps, CAD/SVG/PNG/WAV/WebAudio/motion packs | Native platform testing, browser tests, UX polish, screenshots, checkout |
+| Broad, organised product catalogue | 815 live products, 14 categories, 36 category × subject folders, 17 subjects | 703 ideas + 2 specs remain unbuilt; no focus chosen yet |
+| Practical, niche digital assets | 110 prototype records: workbooks/bundles, ZIP templates, full-stack apps, CAD/SVG/PNG/WAV/WebAudio/motion packs | Native platform testing, browser tests, UX polish, screenshots, checkout |
 | Clear pricing hypotheses | 587 priced items, median high £100; services up to £2,500 | Price ranges are estimates; need paid tests |
 | Segment-specific positioning | Target customers and competitive alternatives on every record | No customer interviews, no testimonials, no case studies |
 | Build/audit registers | Build dashboard, product library, audit queue, evidence manifests | No CRM, mailing list, sales pipeline or analytics |
@@ -63,7 +63,7 @@ This is practical guidance, not a guarantee or financial advice. Validate every 
 | Focused bundle | 1 service project/month at £500; 30 bundles × £49; 15 subscriptions × £15 | £2,195 |
 | Product-led later | 100 bundles/year + 30 subscribers × £19/month + 2 projects | variable; need churn/cost data |
 
-That first scenario is not passive income at the start — it is productised income with an eventual software/subscription tail. Treat "passive" as an aspiration earned by automation and recurring distribution, not by uploading 795 files and waiting.
+That first scenario is not passive income at the start — it is productised income with an eventual software/subscription tail. Treat "passive" as an aspiration earned by automation and recurring distribution, not by uploading 815 files and waiting.
 
 ---
 
@@ -176,7 +176,7 @@ Mass adoption is not one campaign; it is repeatable distribution + low friction 
 10. **Relentless iteration** — launch and learn; improve the conversion bottleneck, not just the product.
 
 ### What usually fails
-- Building 795 products and launching none.
+- Building 815 products and launching none.
 - Pricing too low (looks cheap/low trust; support becomes unprofitable).
 - Selling "features" and "AI" instead of outcomes.
 - Ignoring native Excel compatibility and refund risk.
@@ -282,10 +282,10 @@ For developer/AI packs (OP-006/007/012), swap the channel mix: GitHub repo, Prod
 
 ## 12. Bottom line
 
-- The live catalogue's 795 products are **not all built**: 90 prototype records exist (11.32%), 703 remain ideas and 2 are external specs, 0 are commercially released. Of the original 742 baseline, 37 are prototypes (4.99%).
+- The live catalogue's 815 products are **not all built**: 110 prototype records exist (13.50%), 703 remain ideas and 2 are external specs, 0 are commercially released. Of the original 742 baseline, 37 are prototypes (4.99%).
 - **No alternative products have been built** in the repo; every product names existing external alternatives.
 - The most realistic monetisation is **services first → productised bundles → chosen micro-SaaS → licensing**.
 - The best initial sales channels are **Etsy/Gumroad for templates, LinkedIn/local/trade groups for services, GitHub/Product Hunt for dev/AI packs**, supported by a simple owned landing page and email capture.
-- Mass adoption is more likely through **one narrow buyer, a free entry product, visual proof, distribution through existing marketplaces/communities and relentless iteration** than through building all 795 products at once.
+- Mass adoption is more likely through **one narrow buyer, a free entry product, visual proof, distribution through existing marketplaces/communities and relentless iteration** than through building all 815 products at once.
 
 For the quantitative gap tables, see [`docs/gap-analysis.md`](gap-analysis.md). For build evidence see [`registry/BUILD_STATUS.md`](../registry/BUILD_STATUS.md) and [`products/README.md`](../products/README.md).

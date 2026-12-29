@@ -1,11 +1,11 @@
 # Passive Incomes — Product portfolio and build system
 
-**A public report and open, buildable catalogue of 795 income-generating opportunities — grouped into 14 categories (divisions) and 17 subjects (market segments), with pricing, market theses, risks, release gates, next actions and a register for linking the repositories you build from them.**
+**A public report and open, buildable catalogue of 815 income-generating opportunities — grouped into 14 categories (divisions) and 17 subjects (market segments), with pricing, market theses, risks, release gates, next actions and a register for linking the repositories you build from them.**
 
 [![Public report](https://img.shields.io/badge/public_report-REPORT.md-blue)](REPORT.md)
-[![Catalogue](https://img.shields.io/badge/catalogue-795_opportunities-green)](master/README.md)
+[![Catalogue](https://img.shields.io/badge/catalogue-815_opportunities-green)](master/README.md)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
-[![Build yield](https://img.shields.io/badge/build_yield-90%2F795_prototypes-orange)](docs/gap-analysis.md)
+[![Build yield](https://img.shields.io/badge/build_yield-110%2F815_prototypes-orange)](docs/gap-analysis.md)
 [![Cross-platform](https://img.shields.io/badge/platforms-Windows_%7C_macOS_%7C_Linux_%7C_iOS_%7C_Android-blue)](docs/platform-compatibility.md)
 
 ## Start here
@@ -36,23 +36,24 @@ The original catalogue paths and opportunity IDs are preserved. `master/` is the
 
 - **A public report** ([`REPORT.md`](REPORT.md)) summarising the portfolio, its structure, the delivery waves, the evidence and the caveats.
 - **A browsable master library** under [`master/`](master/README.md) — a **master** folder containing one folder per **category** (commercial division), one folder per **subject** (market segment) inside that, and one folder per **product** inside that. Each product folder holds its own `README.md` record.
-- **Machine-readable data** under [`data/`](data/README.md) — the original 921-row register, the live 795-row catalogue (742 original opportunities + 53 appended) and category/subject indexes.
-- **A product library** under [`products/`](products/README.md) — published build artifacts keyed by permanent opportunity ID. Batches 001–006 contain the original workbooks, bundles, template/design/online-business packages and quality refinements; **Batch 007** adds 8 further prototypes (OP-043 and OP-045 full-stack cross-platform PWA apps; OP-052 WebAudio plugin/instrument pack; OP-100 game asset pack; OP-142 motion templates; OP-251 CAD/STL/DXF design bundle; OP-270 SVG icons/stock images; OP-438 synthesized sample library), for **90 prototypes total**; two existing canonical assets are specified and linked, not duplicated. All 53 expanded investment, property, entrepreneurship and online-business opportunities have prototypes.
+- **Machine-readable data** under [`data/`](data/README.md) — the original 921-row register, the live 815-row catalogue (742 original opportunities + 73 appended) and category/subject indexes.
+- **A product library** under [`products/`](products/README.md) — published build artifacts keyed by permanent opportunity ID. Batches 001–006 contain the original workbooks, bundles, template/design/online-business packages and quality refinements; **Batch 007** adds 8 further prototypes (OP-043 and OP-045 full-stack cross-platform PWA apps; OP-052 WebAudio plugin/instrument pack; OP-100 game asset pack; OP-142 motion templates; OP-251 CAD/STL/DXF design bundle; OP-270 SVG icons/stock images; OP-438 synthesized sample library), for **110 prototypes total**; two existing canonical assets are specified and linked, not duplicated. Batch 008 adds 20 further prototypes (OP-796–OP-815: contract/policy starter packs, two full-stack apps, stock/visual/audio/motion asset packs and business blueprints). All 73 appended opportunities have prototypes.
+- **Engineering knowledge layer:** see [`engineering-knowledge/`](engineering-knowledge/README.md) for source, building-block, requirement, gap, work-package and traceability registries (adapted Universal Document-to-Architecture protocol; existing authoritative registries remain authoritative).
 - **Cross-platform and full-stack:** see [`docs/platform-compatibility.md`](docs/platform-compatibility.md) (OS/device/browser matrix), [`docs/fullstack-architecture.md`](docs/fullstack-architecture.md) (PWA + Python stdlib API + SQLite pattern) and [`design-library/`](design-library/README.md) (templates, blueprints, schematics, designs and multiple-choice matrices).
 - **A build register** ([`registry/built-products.csv`](registry/built-products.csv)) — the place to record the repository or app that implements each item, so every entry can cite the repo that was built for it — with a [live build dashboard](registry/BUILD_STATUS.md) and an [existing-asset audit queue](registry/asset-audit-queue.csv).
 - **Reference registers** under [`docs/`](docs/) — market evidence, revenue models, repository lineage, methodology and a build guide.
 
-Every opportunity has a permanent ID, `OP-001` through `OP-795`, so it can be referenced, discussed, built and cited without ambiguity. Current live yield: **90 prototypes, 2 specifications, 703 ideas, 0 commercial releases**.
+Every opportunity has a permanent ID, `OP-001` through `OP-815`, so it can be referenced, discussed, built and cited without ambiguity. Current live yield: **110 prototypes, 2 specifications, 703 ideas, 0 commercial releases**.
 
 ### What this repository is not
 
-It is **not** a claim that 795 products are launched, ready or validated. Nothing here is marked as commercially launched. The [live build dashboard](registry/BUILD_STATUS.md) tracks actual prototypes separately: **90 prototypes, 2 specs, 703 ideas, 0 beta/built/released**. The original portfolio snapshot's commercial status column says `Not started` for 718 items and `Audit required` for 24. Prices, timelines, adoption horizons and market theses are **planning estimates and hypotheses** drawn from the source portfolio. See [Scope, caveats and responsible use](#scope-caveats-and-responsible-use).
+It is **not** a claim that 815 products are launched, ready or validated. Nothing here is marked as commercially launched. The [live build dashboard](registry/BUILD_STATUS.md) tracks actual prototypes separately: **110 prototypes, 2 specs, 703 ideas, 0 beta/built/released**. The original portfolio snapshot's commercial status column says `Not started` for 718 items and `Audit required` for 24. Prices, timelines, adoption horizons and market theses are **planning estimates and hypotheses** drawn from the source portfolio. See [Scope, caveats and responsible use](#scope-caveats-and-responsible-use).
 
 ---
 
 ## Scope expansion — 29 December 2026
 
-The original 921-row Excel/CSV snapshot is unchanged. The append-only intake adds 25 investment, property and entrepreneurship opportunities (OP-743–767), plus 28 content creation, plugins, online business and operations opportunities (OP-768–795). The [240-reference coverage index](registry/commercial-coverage.csv) separates asset classes and business-model families from concrete product builds; [coverage overview](docs/asset-and-online-business-coverage.md). All remaining descriptive statistics about 742 entries refer to the original portfolio baseline.
+The original 921-row Excel/CSV snapshot is unchanged. The append-only intake adds 25 investment/property/entrepreneurship opportunities (OP-743–767), 28 content/online-business/plugin opportunities (OP-768–795), and 20 contract/full-stack/creative/blueprint opportunities (OP-796–815). The [240-reference coverage index](registry/commercial-coverage.csv) separates asset classes and business-model families from concrete product builds; [coverage overview](docs/asset-and-online-business-coverage.md). All remaining descriptive statistics about 742 entries refer to the original portfolio baseline. The 73 appended opportunities (OP-743–OP-815) all have prototypes.
 
 ## Quick start
 
@@ -285,7 +286,7 @@ This reads the immutable `data/source/Commercial_Portfolio_All_Entries.csv`, opt
 
 See [`CITATION.cff`](CITATION.cff). Plain-text form:
 
-> Powell, Jonathan. *Passive Incomes: public report and buildable catalogue of 795 income-generating opportunities* (v1.8.0, 2026). https://github.com/jayprophit/passive-incomes
+> Powell, Jonathan. *Passive Incomes: public report and buildable catalogue of 815 income-generating opportunities* (v1.9.0, 2026). https://github.com/jayprophit/passive-incomes
 
 ## Acknowledgements and provenance
 

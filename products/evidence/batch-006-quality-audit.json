@@ -1,11 +1,11 @@
 {
   "batch": "006",
   "date": "2026-12-29",
-  "registered_opportunities": 795,
-  "prototype_artifacts_reviewed": 90,
+  "registered_opportunities": 815,
+  "prototype_artifacts_reviewed": 110,
   "original_packages_with_embedded_license": 72,
   "delivery_editions": 10,
-  "flagged_products": 5,
+  "flagged_products": 6,
   "scope": "No original artifact bytes or statuses changed. Static syntax/structure and bounded wording scan; not an AI-authorship detector, full security audit, human fact-check or commercial release.",
   "records": [
     {
@@ -2077,6 +2077,442 @@
       "delivery_edition": null,
       "first_use": "Run `python repurpose.py example.txt draft.json --max-chars 120` using the provided original sample.",
       "example_or_check": "Inspect the excerpt and outline; approval remains pending. Use only text you own or are authorised to transform; no automatic publication.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-796",
+      "artifact": "products/OP-796/OP-796_Client_Services_Agreement_Template_Pack.zip",
+      "sha256": "5c5667e8c2f97c0c95b4f705277648c17177e66b40c6021c8b133054b7f702ff",
+      "batch": "008",
+      "kind": "ZIP package",
+      "member_count": 7,
+      "file_type_counts": {
+        ".html": 1,
+        ".json": 1,
+        ".md": 4,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP and read START_HERE.md; copy templates/agreement_template.md to a private folder, replace every [PLACEHOLDER] and get qualified legal review before use.",
+      "example_or_check": "General starter template, not legal advice. Original drafting and structure checks only; jurisdiction-specific legal review and customer validation remain outstanding.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-797",
+      "artifact": "products/OP-797/OP-797_Mutual_Nda_Template_Pack.zip",
+      "sha256": "15475618baef7c578129158a9fc5c8d17d31e6551350deccd02559a087837f47",
+      "batch": "008",
+      "kind": "ZIP package",
+      "member_count": 7,
+      "file_type_counts": {
+        ".html": 1,
+        ".json": 1,
+        ".md": 4,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP and read START_HERE.md; copy the NDA template, choose mutual or one-way use and complete every [PLACEHOLDER]. Have a qualified adviser review before signature.",
+      "example_or_check": "General starter template, not legal advice. Original drafting and structure checks only; enforceability depends on jurisdiction and facts.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-798",
+      "artifact": "products/OP-798/OP-798_Website_Contract_Template_Pack.zip",
+      "sha256": "1bc33aa07b8f46f8b4af8668fdce9e255299653b656cc2014f32bb6c00c80c2f",
+      "batch": "008",
+      "kind": "ZIP package",
+      "member_count": 7,
+      "file_type_counts": {
+        ".html": 1,
+        ".json": 1,
+        ".md": 4,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP and read START_HERE.md; copy the website contract and summary sheet, fill in pages, milestones, revisions, hosting and handover terms, and obtain legal review.",
+      "example_or_check": "General starter template, not legal advice. Original drafting and structure checks only; consumer, IP, data and jurisdiction terms need qualified review.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-799",
+      "artifact": "products/OP-799/OP-799_Subcontractor_Agreement_Template_Pack.zip",
+      "sha256": "10a4b9f6c630b3c2f5d6e679d5c3ea89a50ce74abc980e6895f84bad6f8773ae",
+      "batch": "008",
+      "kind": "ZIP package",
+      "member_count": 7,
+      "file_type_counts": {
+        ".html": 1,
+        ".json": 1,
+        ".md": 4,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP and read START_HERE.md; copy the subcontractor agreement/SOW, complete site scope, rates, insurance and sign-off details, and have a construction-law/safety adviser review it.",
+      "example_or_check": "General starter template, not legal advice or safety certification. Original drafting and structure checks only; insurance, site-safety and legal review remain outstanding.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-800",
+      "artifact": "products/OP-800/OP-800_Licensing_Agreement_Template_Pack.zip",
+      "sha256": "2cebfc41cb02636e1ba62b8b63ad0eebbb46012fb4bc65228f08504f3e1b04f9",
+      "batch": "008",
+      "kind": "ZIP package",
+      "member_count": 7,
+      "file_type_counts": {
+        ".html": 1,
+        ".json": 1,
+        ".md": 4,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP and read START_HERE.md; copy the licensing template and complete asset, scope, territory, term, fees and restrictions. Get qualified legal and tax review.",
+      "example_or_check": "General starter template, not legal advice. Original drafting and structure checks only; third-party rights and tax treatment must be verified.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-801",
+      "artifact": "products/OP-801/OP-801_Privacy_Terms_Refund_Template_Pack.zip",
+      "sha256": "a1e1b36ce300721705250552ea7d0b54a597964efe6994f6a89ce0202f00c1e0",
+      "batch": "008",
+      "kind": "ZIP package",
+      "member_count": 7,
+      "file_type_counts": {
+        ".html": 1,
+        ".json": 1,
+        ".md": 4,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP and read START_HERE.md; adapt the privacy, terms and refund templates to your actual data flows, tools and selling process, then obtain legal/privacy review.",
+      "example_or_check": "General starter templates, not legal advice or compliance certification. Data mapping, statutory rights and jurisdiction review remain outstanding.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-802",
+      "artifact": "products/OP-802/OP-802_Freelance_Proposal_Pack_Template_Pack.zip",
+      "sha256": "42970f6d9b144ee3710ab4bc81e054306f6c0c0f884aa254886c8849cd2ed4f7",
+      "batch": "008",
+      "kind": "ZIP package",
+      "member_count": 7,
+      "file_type_counts": {
+        ".html": 1,
+        ".json": 1,
+        ".md": 4,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP and read START_HERE.md; copy the proposal, quote worksheet and scope-change note, replace placeholders with real scope/prices and test with a client.",
+      "example_or_check": "Original template pack; no guarantee of sales or outcomes. Review pricing, tax and contract terms before use.",
+      "flags": [
+        {
+          "type": "wording review (not proof of unsupported claim)",
+          "file": "op-802-freelance-proposal-pack/checklist.md",
+          "line": 8
+        }
+      ],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-803",
+      "artifact": "products/OP-803/OP-803_Appointment_and_Booking_Manager_App.zip",
+      "sha256": "3e562c6442a06523f988721ae9ab7720df460f23c6e3b9081460557ca3833282",
+      "batch": "008",
+      "kind": "ZIP package",
+      "member_count": 12,
+      "file_type_counts": {
+        ".bat": 1,
+        ".css": 1,
+        ".html": 1,
+        ".js": 2,
+        ".md": 1,
+        ".py": 3,
+        ".sh": 1,
+        ".webmanifest": 1,
+        "other": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP, run app/start.sh (macOS/Linux) or app/start.bat (Windows), or python3 app/server.py; open http://127.0.0.1:8082, add a client and service, then create a booking.",
+      "example_or_check": "Database-layer tests pass (2). Local-first prototype without auth/TLS; browser/HTTP routes, reminders, payments and native packaging remain outstanding.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-804",
+      "artifact": "products/OP-804/OP-804_Expense_Claims_and_Receipt_Register_App.zip",
+      "sha256": "10f8a7661040c842e8e979a8a37d31f5528f7b18a871ff80511e971e2386a4b7",
+      "batch": "008",
+      "kind": "ZIP package",
+      "member_count": 12,
+      "file_type_counts": {
+        ".bat": 1,
+        ".css": 1,
+        ".html": 1,
+        ".js": 2,
+        ".md": 1,
+        ".py": 3,
+        ".sh": 1,
+        ".webmanifest": 1,
+        "other": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP, run app/start.sh (macOS/Linux) or app/start.bat (Windows), or python3 app/server.py; open http://127.0.0.1:8083, add staff, then add and review expense claims.",
+      "example_or_check": "Database-layer tests pass (2). Local-first prototype without auth/TLS; receipt attachments, accounting/tax integrations and browser/HTTP tests remain outstanding.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-805",
+      "artifact": "products/OP-805/OP-805_Construction_and_Trade_Stock_Pack.zip",
+      "sha256": "d53efb81754d516144f9de7614c29b1472bed1d4d6d5d6d4197aeec41f73e903",
+      "batch": "008",
+      "kind": "ZIP package",
+      "member_count": 15,
+      "file_type_counts": {
+        ".html": 1,
+        ".json": 1,
+        ".md": 1,
+        ".png": 4,
+        ".svg": 8
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP and open preview.html; reuse SVG illustrations/backgrounds in your design tool or browser and review contrast and dimensions.",
+      "example_or_check": "Original generated visuals; not print/design-software tested. Review accessibility, style and licence before sale.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-806",
+      "artifact": "products/OP-806/OP-806_Social_and_Listing_Image_Template_Pack.zip",
+      "sha256": "e03bf60fbdd34a93f09ea1efb58c51c08bd9121a6ea6f7d6a77cc0285ef76dc7",
+      "batch": "008",
+      "kind": "ZIP package",
+      "member_count": 11,
+      "file_type_counts": {
+        ".html": 2,
+        ".json": 1,
+        ".md": 1,
+        ".png": 3,
+        ".svg": 4
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP and open preview.html or html/editable_listing_card.html in a browser; replace placeholder text and export/screenshot for the target platform.",
+      "example_or_check": "Original editable layouts; check platform sizes, accessibility and brand fit. No conversion or platform endorsement is claimed.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-807",
+      "artifact": "products/OP-807/OP-807_UI_Icon_and_Dashboard_Component_Pack.zip",
+      "sha256": "bf6d0fee93a6374104046fac8a8c9a4960c5d9fbf4ae30e219efabbe02787816",
+      "batch": "008",
+      "kind": "ZIP package",
+      "member_count": 16,
+      "file_type_counts": {
+        ".css": 1,
+        ".html": 1,
+        ".json": 1,
+        ".md": 1,
+        ".svg": 12
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP, open html/demo.html and review css/components.css and icons/; copy the components into your project and test responsive/accessibility behaviour.",
+      "example_or_check": "Original UI starter components; not a full design system. Keyboard, screen-reader, contrast and browser tests remain outstanding.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-808",
+      "artifact": "products/OP-808/OP-808_Podcast_and_Short_Form_Sound_Pack.zip",
+      "sha256": "4adf080862212f462f57fb7cd297d7c3edaa4da85cc0ed3d931197ecaa4e3a66",
+      "batch": "008",
+      "kind": "ZIP package",
+      "member_count": 16,
+      "file_type_counts": {
+        ".csv": 1,
+        ".json": 1,
+        ".md": 1,
+        ".wav": 13
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP, audition the WAV files in an audio player/editor and use cue_sheet.csv to select effects and beds; check levels before publishing.",
+      "example_or_check": "Original synthesized WAVs; not auditioned/mastered/loudness-normalised. Human audio quality and loudness checks remain outstanding.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-809",
+      "artifact": "products/OP-809/OP-809_Ambient_Background_Music_Loop_Pack.zip",
+      "sha256": "8b2e9f322b416f89974d1805dc4a29738bcef4888988f22b74e554f062eae70c",
+      "batch": "008",
+      "kind": "ZIP package",
+      "member_count": 8,
+      "file_type_counts": {
+        ".json": 1,
+        ".md": 1,
+        ".wav": 6
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP, load loops in a DAW/editor and check loop seams, loudness and musical fit for each use.",
+      "example_or_check": "Original synthesized loops; not mixed/mastered. Loop-seam and human audition checks remain outstanding.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-810",
+      "artifact": "products/OP-810/OP-810_Short_Form_Video_Caption_and_Thumbnail_Template_Pack.zip",
+      "sha256": "a4236a4952c1deaa84d83185ae34cf02fe3ff8f7b98eec2c55863c92e211a280",
+      "batch": "008",
+      "kind": "ZIP package",
+      "member_count": 8,
+      "file_type_counts": {
+        ".html": 2,
+        ".json": 1,
+        ".md": 3,
+        ".svg": 2
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP and open svg/ and html/ files in a browser or editor; replace caption placeholders, record with a desktop screen recorder or render in a video tool, and follow storyboard.md.",
+      "example_or_check": "HTML/CSS/SVG motion templates only — no encoded MP4/WebM. Browser rendering, accessibility and platform safe-area checks remain outstanding.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-811",
+      "artifact": "products/OP-811/OP-811_Product_Launch_Blueprint_and_Checklist_Pack.zip",
+      "sha256": "38720358e6e5b58524adb9ee5a970ac2d6182dac7d54126d42fa1f75b2e8f89a",
+      "batch": "008",
+      "kind": "ZIP package",
+      "member_count": 6,
+      "file_type_counts": {
+        ".json": 2,
+        ".md": 4
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP and read templates/product_blueprint.md; fill in one real product idea and use checklist.json to track validation and launch tasks.",
+      "example_or_check": "Original planning templates; no revenue, market-fit or launch success is guaranteed. Validate with real customers.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-812",
+      "artifact": "products/OP-812/OP-812_Business_Process_and_SOP_Blueprint_Pack.zip",
+      "sha256": "686eefefbc7f5cab59ededc9baf8e38731f96ab30c6300665385169dd9448996",
+      "batch": "008",
+      "kind": "ZIP package",
+      "member_count": 6,
+      "file_type_counts": {
+        ".csv": 1,
+        ".json": 2,
+        ".md": 2,
+        ".svg": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP; copy templates/sop.md and templates/raci.csv for one process, edit schematics/process-map.svg and maintain process-index.json.",
+      "example_or_check": "Original process template pack; adapt to actual roles, risks and records. No compliance certification.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-813",
+      "artifact": "products/OP-813/OP-813_Website_Wireframe_and_Landing_Page_Blueprint_Pack.zip",
+      "sha256": "47716b8b9ea54f88b4185df83d8c492269c765591eea5a80bf018bc8af27c307",
+      "batch": "008",
+      "kind": "ZIP package",
+      "member_count": 6,
+      "file_type_counts": {
+        ".html": 1,
+        ".json": 1,
+        ".md": 2,
+        ".svg": 2
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP; open html/landing_starter.html and wireframes/*.svg, replace placeholders with your offer and test checkout and mobile layout.",
+      "example_or_check": "Original wireframes and HTML/CSS starter; browser, accessibility and conversion testing remain outstanding.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-814",
+      "artifact": "products/OP-814/OP-814_Construction_Site_Inspection_Checklist_and_Schematic_Pack.zip",
+      "sha256": "3d7fc4c4a618680d65945bf284b04310db9b7e84ba1bda5bbb95893b6ed5ce3d",
+      "batch": "008",
+      "kind": "ZIP package",
+      "member_count": 5,
+      "file_type_counts": {
+        ".csv": 1,
+        ".html": 1,
+        ".json": 1,
+        ".md": 1,
+        ".svg": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP; open html/inspection_form.html or site_inspection_checklist.csv and have a qualified construction/safety professional adapt and approve it for the site.",
+      "example_or_check": "Administrative checklist template only, not a statutory inspection or safety certification. Professional safety and legal review is required before use.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-815",
+      "artifact": "products/OP-815/OP-815_Client_Onboarding_and_Handover_Blueprint_Pack.zip",
+      "sha256": "86732d573796d4c4f2be25df384b5ad7bbc6e85ba297b119aeacd64727bbfbfd",
+      "batch": "008",
+      "kind": "ZIP package",
+      "member_count": 6,
+      "file_type_counts": {
+        ".json": 2,
+        ".md": 3,
+        ".svg": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Extract the ZIP; copy templates/onboarding_checklist.md and templates/handover_record.md for one client project, use onboarding_checklist.json to track progress and view schematics/onboarding_flow.svg.",
+      "example_or_check": "Original planning templates; do not store passwords or unnecessary personal data. Adapt to your client and privacy obligations.",
       "flags": [],
       "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
     }

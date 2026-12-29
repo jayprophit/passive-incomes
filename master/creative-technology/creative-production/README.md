@@ -3,8 +3,8 @@
 [← Master index](../../README.md) · [← Creative technology](../README.md)
 
 **Category:** [Creative technology](../README.md) · **Subject:** Creative production  
-**Items:** 6 · **Waves:** W1: 1, W3: 3, W4: 2 · **Price span:** £3–£100  
-**Build status:** `idea`: 4, `prototype`: 2
+**Items:** 9 · **Waves:** W1: 4, W3: 3, W4: 2 · **Price span:** £3–£100  
+**Build status:** `idea`: 4, `prototype`: 5
 
 > Poietek, Universal-Bridge, music, audio, graphics, photography, video, animation, AR/VR
 
@@ -18,6 +18,9 @@
 | [OP-143](op-143-original-3d-models-textures-and-storyboards/README.md) | Original 3D models, textures and storyboards | W3 | £5–£100 per pack | 1–6 weeks | 1–6 weeks | `idea` | — |
 | [OP-144](op-144-video-animation-and-graphic-editing-applications/README.md) | Video, animation and graphic editing applications | W4 | £10–£100 per month | 3–12 months | 3–12 months | `idea` | — |
 | [OP-145](op-145-original-ar-and-vr-experiences/README.md) | Original AR and VR experiences | W4 | £5–£50 per copy | 3–12 months | 3–12 months | `idea` | — |
+| [OP-805](op-805-construction-and-trade-stock-illustration-pack/README.md) | Construction and trade stock illustration pack | W1 | £5–£29 per pack | 1–3 days | 2–7 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-805) |
+| [OP-806](op-806-social-media-and-product-listing-image-template-pack/README.md) | Social media and product listing image template pack | W1 | £5–£29 per pack | 1–3 days | 2–7 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-806) |
+| [OP-810](op-810-short-form-video-caption-and-thumbnail-template-pack/README.md) | Short-form video caption and thumbnail template pack | W1 | £5–£29 per pack | 1–3 days | 2–7 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-810) |
 
 ## Files in this folder
 

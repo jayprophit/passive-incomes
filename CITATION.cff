@@ -3,12 +3,12 @@ message: "If you use the Passive Incomes report, catalogue or data, please cite 
 type: dataset
 title: "Passive Incomes"
 abstract: >-
-  Public report and buildable catalogue of 795 income-generating
+  Public report and buildable catalogue of 815 income-generating
   opportunities, grouped into 14 commercial divisions (categories) and 17
   market segments (subjects), with proposed pricing, commercial assessment,
   validation actions, release gates, provenance and a register linking each
   item to the repository built for it. Includes a product library with
-  locally tested workbooks, bundles, designs, full-stack cross-platform PWA prototypes and asset packs (Batches 001–007), a live build dashboard, product-quality register, gap analysis, monetisation playbook, platform compatibility notes, full-stack architecture and a design library,
+  locally tested workbooks, bundles, designs, full-stack cross-platform PWA prototypes and asset packs (Batches 001–008), a live build dashboard, product-quality register, gap analysis, monetisation playbook, platform compatibility notes, full-stack architecture and a design library,
   a generated development queue and an append-only opportunity intake.
 authors:
   - family-names: Powell
@@ -16,7 +16,7 @@ authors:
     alias: jayprophit
 repository-code: "https://github.com/jayprophit/passive-incomes"
 url: "https://github.com/jayprophit/passive-incomes"
-version: "1.8.0"
+version: "1.9.0"
 date-released: "2026-12-29"
 license: MIT
 keywords:

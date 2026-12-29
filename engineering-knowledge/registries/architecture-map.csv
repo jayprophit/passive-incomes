@@ -1,0 +1,72 @@
+building_block_id,architecture_layer,mapping_status,evidence
+BLK-000001,User interfaces,MAPPED,Structure checked; browser/device qualification outstanding
+BLK-000001,Application frameworks,MAPPED,Structure checked; browser/device qualification outstanding
+BLK-000001,Applications,MAPPED,Structure checked; browser/device qualification outstanding
+BLK-000002,API and integration layers,MAPPED,DB tests pass; HTTP/browser tests outstanding
+BLK-000002,Runtime environments,MAPPED,DB tests pass; HTTP/browser tests outstanding
+BLK-000002,Networking,MAPPED,DB tests pass; HTTP/browser tests outstanding
+BLK-000003,Data management,MAPPED,2 DB tests pass per app; backup/restore test outstanding
+BLK-000003,Storage and file systems,MAPPED,2 DB tests pass per app; backup/restore test outstanding
+BLK-000004,Applications,MAPPED,DB tests pass; auth/TLS/browser/E2E gates open
+BLK-000004,API and integration layers,MAPPED,DB tests pass; auth/TLS/browser/E2E gates open
+BLK-000004,Data management,MAPPED,DB tests pass; auth/TLS/browser/E2E gates open
+BLK-000004,User interfaces,MAPPED,DB tests pass; auth/TLS/browser/E2E gates open
+BLK-000004,Deployment and distribution,MAPPED,DB tests pass; auth/TLS/browser/E2E gates open
+BLK-000005,Applications,MAPPED,Local formula/LibreOffice checks; native Excel/mobile qualification outstanding
+BLK-000005,Data management,MAPPED,Local formula/LibreOffice checks; native Excel/mobile qualification outstanding
+BLK-000005,User interfaces,MAPPED,Local formula/LibreOffice checks; native Excel/mobile qualification outstanding
+BLK-000006,Deployment and distribution,MAPPED,verify_portfolio + ZIP integrity checks pass
+BLK-000006,Testing and verification,MAPPED,verify_portfolio + ZIP integrity checks pass
+BLK-000006,Storage and file systems,MAPPED,verify_portfolio + ZIP integrity checks pass
+BLK-000007,Graphics and rendering,MAPPED,STL facets/DXF sections/SVG XML parsed; slicer/CAD/manufacturing unverified
+BLK-000007,Applications,MAPPED,STL facets/DXF sections/SVG XML parsed; slicer/CAD/manufacturing unverified
+BLK-000007,Testing and verification,MAPPED,STL facets/DXF sections/SVG XML parsed; slicer/CAD/manufacturing unverified
+BLK-000008,Graphics and rendering,MAPPED,SVG/PNG structure checked; human visual/accessibility review outstanding
+BLK-000008,Applications,MAPPED,SVG/PNG structure checked; human visual/accessibility review outstanding
+BLK-000009,Audio and video,MAPPED,WAV headers checked; human audition/mastering/loop seam outstanding
+BLK-000009,Applications,MAPPED,WAV headers checked; human audition/mastering/loop seam outstanding
+BLK-000010,Audio and video,MAPPED,HTML/JSON checked; audio/browser listening outstanding
+BLK-000010,User interfaces,MAPPED,HTML/JSON checked; audio/browser listening outstanding
+BLK-000010,Application frameworks,MAPPED,HTML/JSON checked; audio/browser listening outstanding
+BLK-000011,Graphics and rendering,MAPPED,SVG/HTML parsed; no encoded MP4/WebM; browser tests outstanding
+BLK-000011,Audio and video,MAPPED,SVG/HTML parsed; no encoded MP4/WebM; browser tests outstanding
+BLK-000011,User interfaces,MAPPED,SVG/HTML parsed; no encoded MP4/WebM; browser tests outstanding
+BLK-000012,Governance and compliance,MAPPED,Structure checked; qualified legal/privacy review outstanding
+BLK-000012,Education and documentation,MAPPED,Structure checked; qualified legal/privacy review outstanding
+BLK-000012,Applications,MAPPED,Structure checked; qualified legal/privacy review outstanding
+BLK-000013,Data management,MAPPED,Catalog generator + freshness checks pass; 815 products reconciled
+BLK-000013,Developer tools,MAPPED,Catalog generator + freshness checks pass; 815 products reconciled
+BLK-000013,Automation,MAPPED,Catalog generator + freshness checks pass; 815 products reconciled
+BLK-000013,Documentation,MAPPED,Catalog generator + freshness checks pass; 815 products reconciled
+BLK-000014,Testing and verification,MAPPED,"815 quality rows, 110 artifacts screened, 0 structural blockers on 2026-12-29"
+BLK-000014,Governance and compliance,MAPPED,"815 quality rows, 110 artifacts screened, 0 structural blockers on 2026-12-29"
+BLK-000015,Governance and compliance,MAPPED,Generated matrix check passes; no platform qualification claims promoted
+BLK-000015,Deployment and distribution,MAPPED,Generated matrix check passes; no platform qualification claims promoted
+BLK-000015,Education and documentation,MAPPED,Generated matrix check passes; no platform qualification claims promoted
+BLK-000016,Education and documentation,MAPPED,Link check 0 broken links; human usability review outstanding
+BLK-000016,User interfaces,MAPPED,Link check 0 broken links; human usability review outstanding
+BLK-000016,Governance and compliance,MAPPED,Link check 0 broken links; human usability review outstanding
+BLK-000017,Data management,MAPPED,Generated and linkable; adoption by future batches not yet automated
+BLK-000017,Governance and compliance,MAPPED,Generated and linkable; adoption by future batches not yet automated
+BLK-000017,Documentation,MAPPED,Generated and linkable; adoption by future batches not yet automated
+BLK-000017,Developer tools,MAPPED,Generated and linkable; adoption by future batches not yet automated
+BLK-000018,Governance and compliance,MAPPED,Metadata present; per-product rights audits still required where relevant
+BLK-000018,Education and documentation,MAPPED,Metadata present; per-product rights audits still required where relevant
+BLK-000019,Education and documentation,MAPPED,Documents targets; real-device/browser qualification outstanding
+BLK-000019,Governance and compliance,MAPPED,Documents targets; real-device/browser qualification outstanding
+BLK-000019,Deployment and distribution,MAPPED,Documents targets; real-device/browser qualification outstanding
+BLK-000020,Security and cryptography,MAPPED,Not implemented; local-first prototypes only
+BLK-000020,Identity and access management,MAPPED,Not implemented; local-first prototypes only
+BLK-000020,Deployment and distribution,MAPPED,Not implemented; local-first prototypes only
+BLK-000021,Governance and compliance,MAPPED,No customer evidence recorded yet
+BLK-000021,Education and documentation,MAPPED,No customer evidence recorded yet
+BLK-000022,Deployment and distribution,MAPPED,Not built/tested here
+BLK-000022,Runtime environments,MAPPED,Not built/tested here
+BLK-000022,Containerisation,MAPPED,Not built/tested here
+BLK-000023,Deployment and distribution,MAPPED,Files exist/compile; not run on Windows/macOS/Linux here
+BLK-000023,Settings and configuration,MAPPED,Files exist/compile; not run on Windows/macOS/Linux here
+BLK-000024,Automation,MAPPED,Structural generation checks; human review of outputs outstanding
+BLK-000024,Developer tools,MAPPED,Structural generation checks; human review of outputs outstanding
+BLK-000024,Deployment and distribution,MAPPED,Structural generation checks; human review of outputs outstanding
+BLK-000025,Data management,MAPPED,Export code exists; restore/import not implemented/tested
+BLK-000025,Storage and file systems,MAPPED,Export code exists; restore/import not implemented/tested

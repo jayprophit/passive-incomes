@@ -1,0 +1,128 @@
+{
+  "batch": "008",
+  "date": "2026-12-29",
+  "stage": "prototype",
+  "scope": "Batch 008: contract template packs (not legal advice), full-stack booking and expense apps, stock/visual templates, audio packs, motion templates and business blueprints. Structural/ZIP/DB-layer checks only; native/browser/legal/rights/customer and commercial gates outstanding.",
+  "files": {
+    "products/OP-796/OP-796_Client_Services_Agreement_Template_Pack.zip": {
+      "sha256": "5c5667e8c2f97c0c95b4f705277648c17177e66b40c6021c8b133054b7f702ff",
+      "bytes": 4384,
+      "member_count": 7,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-797/OP-797_Mutual_Nda_Template_Pack.zip": {
+      "sha256": "15475618baef7c578129158a9fc5c8d17d31e6551350deccd02559a087837f47",
+      "bytes": 3805,
+      "member_count": 7,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-798/OP-798_Website_Contract_Template_Pack.zip": {
+      "sha256": "1bc33aa07b8f46f8b4af8668fdce9e255299653b656cc2014f32bb6c00c80c2f",
+      "bytes": 4453,
+      "member_count": 7,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-799/OP-799_Subcontractor_Agreement_Template_Pack.zip": {
+      "sha256": "10a4b9f6c630b3c2f5d6e679d5c3ea89a50ce74abc980e6895f84bad6f8773ae",
+      "bytes": 4624,
+      "member_count": 7,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-800/OP-800_Licensing_Agreement_Template_Pack.zip": {
+      "sha256": "2cebfc41cb02636e1ba62b8b63ad0eebbb46012fb4bc65228f08504f3e1b04f9",
+      "bytes": 4495,
+      "member_count": 7,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-801/OP-801_Privacy_Terms_Refund_Template_Pack.zip": {
+      "sha256": "a1e1b36ce300721705250552ea7d0b54a597964efe6994f6a89ce0202f00c1e0",
+      "bytes": 4027,
+      "member_count": 7,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-802/OP-802_Freelance_Proposal_Pack_Template_Pack.zip": {
+      "sha256": "42970f6d9b144ee3710ab4bc81e054306f6c0c0f884aa254886c8849cd2ed4f7",
+      "bytes": 3897,
+      "member_count": 7,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-803/OP-803_Appointment_and_Booking_Manager_App.zip": {
+      "sha256": "3e562c6442a06523f988721ae9ab7720df460f23c6e3b9081460557ca3833282",
+      "bytes": 12015,
+      "member_count": 12,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-804/OP-804_Expense_Claims_and_Receipt_Register_App.zip": {
+      "sha256": "10f8a7661040c842e8e979a8a37d31f5528f7b18a871ff80511e971e2386a4b7",
+      "bytes": 11991,
+      "member_count": 12,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-805/OP-805_Construction_and_Trade_Stock_Pack.zip": {
+      "sha256": "d53efb81754d516144f9de7614c29b1472bed1d4d6d5d6d4197aeec41f73e903",
+      "bytes": 9511,
+      "member_count": 15,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-806/OP-806_Social_and_Listing_Image_Template_Pack.zip": {
+      "sha256": "e03bf60fbdd34a93f09ea1efb58c51c08bd9121a6ea6f7d6a77cc0285ef76dc7",
+      "bytes": 7159,
+      "member_count": 11,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-807/OP-807_UI_Icon_and_Dashboard_Component_Pack.zip": {
+      "sha256": "bf6d0fee93a6374104046fac8a8c9a4960c5d9fbf4ae30e219efabbe02787816",
+      "bytes": 6250,
+      "member_count": 16,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-808/OP-808_Podcast_and_Short_Form_Sound_Pack.zip": {
+      "sha256": "4adf080862212f462f57fb7cd297d7c3edaa4da85cc0ed3d931197ecaa4e3a66",
+      "bytes": 616318,
+      "member_count": 16,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-809/OP-809_Ambient_Background_Music_Loop_Pack.zip": {
+      "sha256": "8b2e9f322b416f89974d1805dc4a29738bcef4888988f22b74e554f062eae70c",
+      "bytes": 1905750,
+      "member_count": 8,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-810/OP-810_Short_Form_Video_Caption_and_Thumbnail_Template_Pack.zip": {
+      "sha256": "a4236a4952c1deaa84d83185ae34cf02fe3ff8f7b98eec2c55863c92e211a280",
+      "bytes": 4268,
+      "member_count": 8,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-811/OP-811_Product_Launch_Blueprint_and_Checklist_Pack.zip": {
+      "sha256": "38720358e6e5b58524adb9ee5a970ac2d6182dac7d54126d42fa1f75b2e8f89a",
+      "bytes": 2455,
+      "member_count": 6,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-812/OP-812_Business_Process_and_SOP_Blueprint_Pack.zip": {
+      "sha256": "686eefefbc7f5cab59ededc9baf8e38731f96ab30c6300665385169dd9448996",
+      "bytes": 2204,
+      "member_count": 6,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-813/OP-813_Website_Wireframe_and_Landing_Page_Blueprint_Pack.zip": {
+      "sha256": "47716b8b9ea54f88b4185df83d8c492269c765591eea5a80bf018bc8af27c307",
+      "bytes": 3078,
+      "member_count": 6,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-814/OP-814_Construction_Site_Inspection_Checklist_and_Schematic_Pack.zip": {
+      "sha256": "3d7fc4c4a618680d65945bf284b04310db9b7e84ba1bda5bbb95893b6ed5ce3d",
+      "bytes": 2835,
+      "member_count": 5,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-815/OP-815_Client_Onboarding_and_Handover_Blueprint_Pack.zip": {
+      "sha256": "86732d573796d4c4f2be25df384b5ad7bbc6e85ba297b119aeacd64727bbfbfd",
+      "bytes": 2673,
+      "member_count": 6,
+      "zip_integrity": "PASS"
+    }
+  }
+}
