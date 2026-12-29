@@ -62,3 +62,7 @@ The [29 December 2026 audit and persistent per-ID queue](baselines/2026-12-29/RE
 ## Batch 006 implementation
 
 See the [quality implementation guide](../docs/product-quality-standard.md), [per-ID quality register](../registry/product-quality-register.csv), [bounded audit](../products/evidence/batch-006-quality-audit.json), and [licensed edition manifest](../products/evidence/batch-006-delivery-editions.json). These are partial, reproducible screening and editorial/package improvements, not completed independent review records.
+
+## Native and pilot workflow evidence
+
+[Native spreadsheet and workflow qualification](dispositions/spreadsheet-native/README.md) records actual Calc recalculation against the pinned licensed delivery editions, separate from native Microsoft Excel and independent acceptance. See also [pilot browser verification](dispositions/pilot-browser/README.md) and [prompt, creator and local CMS workflow checks](dispositions/pilot-workflows/README.md).

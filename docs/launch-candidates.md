@@ -36,3 +36,7 @@ The [local offer-preview kit](../commercial/offer-previews/README.md) includes e
 ## Delivery refinement
 
 The v0.2 licensed editions of the three spreadsheet pilot offers preserve the original workbook bytes and add a full licence, first-use guide and worked examples. See the [delivery manifest](../products/evidence/batch-006-delivery-editions.json) and [quality standard](product-quality-standard.md). Synthetic delivery uses the exact edition hash; native Excel execution, buyer validation and live fulfilment remain separate gates.
+
+## Native and specific pilot qualification
+
+See the [Calc execution evidence](../quality/dispositions/spreadsheet-native/README.md), [native Chrome verification procedure](../quality/dispositions/pilot-browser/README.md), and [prompt, creator and local CMS workflow exercises](../quality/dispositions/pilot-workflows/README.md). Preserve the exact original and delivery edition hashes. These are bounded engineering checks, not customer demand, Microsoft Excel, a full accessibility review or live commercial acceptance.
