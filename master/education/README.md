@@ -12,7 +12,7 @@
 | Subjects | 3 |
 | Launch phases | W1 (37), W3 (7), W4 (1) |
 | Price span (listed prices) | £3–£100 |
-| Build status | `idea` (42), `prototype` (3) |
+| Build status | `idea` (41), `prototype` (4) |
 
 ## Subjects in this category
 
@@ -28,7 +28,7 @@
 |---|---|---|---|---|---|
 | [OP-013](education/op-013-educational-worksheets-and-workbooks/README.md) | Educational worksheets and workbooks | Education | W1 | £3–£30 per pack | `prototype` |
 | [OP-016](education/op-016-excel-formula-and-reference-toolkit/README.md) | Excel formula and reference toolkit | Education | W1 | £10–£30 per pack | `prototype` |
-| [OP-105](education/op-105-stem-experiment-guides-and-revision-packs/README.md) | STEM experiment guides and revision packs | Education | W1 | £3–£30 per pack | `idea` |
+| [OP-105](education/op-105-stem-experiment-guides-and-revision-packs/README.md) | STEM experiment guides and revision packs | Education | W1 | £3–£30 per pack | `prototype` |
 | [OP-521](education/op-521-primary-reading-workbook/README.md) | Primary reading workbook | Education | W1 | £3–£50 per resource or course pack | `idea` |
 | [OP-522](education/op-522-primary-writing-workbook/README.md) | Primary writing workbook | Education | W1 | £3–£50 per resource or course pack | `idea` |
 | [OP-523](education/op-523-spelling-workbook/README.md) | Spelling workbook | Education | W1 | £3–£50 per resource or course pack | `idea` |

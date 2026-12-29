@@ -1,0 +1,28 @@
+{
+  "batch": "fieldlab",
+  "date": "2026-12-29",
+  "stage": "prototype",
+  "validation": "Software and file checks only. No physical, classroom, independent or commercial acceptance.",
+  "files": {
+    "products/OP-096/OP-096_Plotmarks.zip": {
+      "bytes": 18065,
+      "sha256": "956401d073d210e7892b31cbf171fd3bc8a388576c44d9790a8617b7f1b4f278",
+      "member_count": 16
+    },
+    "products/OP-105/OP-105_Paper_Bridge_Lab.zip": {
+      "bytes": 16393,
+      "sha256": "d2667ec54d96d308091d10e834d33983fc830f236f0f5dfac999971459418163",
+      "member_count": 7
+    }
+  },
+  "previews": {
+    "products/OP-096/Plotmarks.pdf": {
+      "bytes": 6076,
+      "sha256": "7e7a1875fb018ff8b850c2573daa8316de110489dcf54a14ee20326547aeb056"
+    },
+    "products/OP-105/Paper-Bridge-Lab.pdf": {
+      "bytes": 8646,
+      "sha256": "46bf22ab4f355806b20d9cd2d14213dd7cecc94b7329560fd2237d644ac76f39"
+    }
+  }
+}

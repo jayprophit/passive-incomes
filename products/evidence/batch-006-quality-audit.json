@@ -2,8 +2,8 @@
   "batch": "006",
   "date": "2026-12-29",
   "registered_opportunities": 882,
-  "prototype_artifacts_reviewed": 168,
-  "original_packages_with_embedded_license": 98,
+  "prototype_artifacts_reviewed": 170,
+  "original_packages_with_embedded_license": 100,
   "delivery_editions": 10,
   "flagged_products": 11,
   "scope": "Current artifacts checked without changing artifact bytes or registry statuses. Static syntax/structure and bounded wording scan; not an AI-authorship detector, full security audit, human fact-check or commercial release.",
@@ -570,6 +570,31 @@
       "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
     },
     {
+      "id": "OP-096",
+      "artifact": "products/OP-096/OP-096_Plotmarks.zip",
+      "sha256": "956401d073d210e7892b31cbf171fd3bc8a388576c44d9790a8617b7f1b4f278",
+      "batch": "fieldlab",
+      "kind": "ZIP package",
+      "member_count": 16,
+      "file_type_counts": {
+        ".dxf": 4,
+        ".html": 1,
+        ".json": 2,
+        ".md": 1,
+        ".pdf": 1,
+        ".py": 1,
+        ".svg": 4,
+        ".txt": 2
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open [Plotmarks.pdf](Plotmarks.pdf) and check the 50 mm line at actual size. Extract the ZIP and open `index.html` to edit the names and download a labelled SVG.",
+      "example_or_check": "For a blank drawing, import `profiles/tag.dxf` in millimetres. Check for a 90 × 34 mm tag and one 6 mm hole. Inspect font fit and material allowances before use.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
       "id": "OP-097",
       "artifact": "products/OP-097/OP-097_Digital_Engineering_Notebook.zip",
       "sha256": "c38fca06f80db8fdd72091594a3c972c3eff8ba8568b2928b7a57bacac6f65c2",
@@ -736,6 +761,29 @@
       "delivery_edition": "products/OP-104/delivery/OP-104_Delivery_Edition_v0.2.zip",
       "first_use": "Use the versioned delivery edition and follow START_HERE.md in a private workbook copy. Worksheet(s): Asset register.",
       "example_or_check": "Purchase cost is not current value; service reminders do not establish equipment safety or inspection compliance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-105",
+      "artifact": "products/OP-105/OP-105_Paper_Bridge_Lab.zip",
+      "sha256": "d2667ec54d96d308091d10e834d33983fc830f236f0f5dfac999971459418163",
+      "batch": "fieldlab",
+      "kind": "ZIP package",
+      "member_count": 7,
+      "file_type_counts": {
+        ".html": 1,
+        ".json": 1,
+        ".md": 1,
+        ".pdf": 1,
+        ".py": 1,
+        ".txt": 2
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open [Paper-Bridge-Lab.pdf](Paper-Bridge-Lab.pdf) for the investigation, worksheet and answers. Extract the ZIP and open `index.html` for the recorder.",
+      "example_or_check": "Choose Try sample results. The three mean drops should be 25.0, 10.0 and 6.0 mm. Clear trials before measuring your own bridges. Save a project file to resume later.",
       "flags": [],
       "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
     },

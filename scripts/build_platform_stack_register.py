@@ -23,8 +23,8 @@ SHA = re.compile(r"[0-9a-f]{64}")
 CURATED = {
     "spreadsheet": [1,2,3,4,8,10,11,101,103,104],
     "ai_agent_workflow": [6,7,12],
-    "document_template": [13,14,15,16,19,90,91,97,777,790,791],
-    "cad_manufacturing": [17,244,245,248,249],
+    "document_template": [13,14,15,16,19,90,91,97,105,777,790,791],
+    "cad_manufacturing": [17,96,244,245,248,249],
     "electronics_schematic": [398],
     "game_asset": [100,285,286,459],
     "audio_sound": [438],

@@ -18,6 +18,8 @@ class HTML(html.parser.HTMLParser):
         if tag=="label" and "for" in a:self.labels.append(a["for"])
         if tag=="html":self.lang=bool(a.get("lang"))
 MISC={
+'OP-096':('Open [Plotmarks.pdf](Plotmarks.pdf) and check the 50 mm line at actual size. Extract the ZIP and open `index.html` to edit the names and download a labelled SVG.','For a blank drawing, import `profiles/tag.dxf` in millimetres. Check for a 90 × 34 mm tag and one 6 mm hole. Inspect font fit and material allowances before use.'),
+'OP-105':('Open [Paper-Bridge-Lab.pdf](Paper-Bridge-Lab.pdf) for the investigation, worksheet and answers. Extract the ZIP and open `index.html` for the recorder.','Choose Try sample results. The three mean drops should be 25.0, 10.0 and 6.0 mm. Clear trials before measuring your own bridges. Save a project file to resume later.'),
 'OP-248':('Review dimensions.json and footprint drawings; open STEP for solid geometry or import STL into compatible software. Regenerate with python generate.py robotics output.','Native STEP re-import, nominal dimensions, hole-volume checks and closed STL edge checks. No physical print, fit, motor mounting, load, vibration or electrical qualification.'),
 'OP-249':('Review dimensions.json, choose desk or window size and inspect the STEP and STL geometry. Regenerate with python generate.py nursery output.','Native STEP re-import, drain-hole volume and nominal clearance checks, no CAD overlap and closed STL edge checks. No physical watertightness, plant-growth, food-contact or material suitability testing.'),
 'OP-285':('Open the editable Blender files or import the GLBs. Inspect the PNG previews and characters.json. The Scan clip animates the head and both shoulders.','Native Blender GLB re-import and Godot 4.8 scene import/playback passed, including observed motion on three pivots. Rigid articulated hierarchy, not skinned or humanoid-retargeted; other engines and devices untested.'),
@@ -198,6 +200,8 @@ def first_use(oid,a):
         return ("Open `index.html` locally. "+details[oid],"Run `node test.cjs` against the included model. No live prices, tax, trading or external execution.")
     raise ValueError("Missing first-use review for "+oid)
 def description(a,oid,registry):
+    if oid=="OP-096": return "Plotmarks includes three plant marker shapes, a six-piece sheet, editable lettering and matched SVG and DXF drawings."
+    if oid=="OP-105": return "Paper Bridge Lab compares three paper shapes across nine trials. It includes a printable investigation and a recorder for mean drop, range and CSV export."
     if oid == "OP-849": return "Illustrative lifetime cost and global allocation scenario workbook."
     if oid == "OP-863": return "Illustrative reward treasury and emission-rate scenario workbook."
     if oid == "OP-881": return "Full-stack recordkeeping prototype for impact funding pots, pledges, contributions, allocations and governance simulation."

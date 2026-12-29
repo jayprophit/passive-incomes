@@ -2,6 +2,13 @@
 
 This is the stable home for public build artifacts corresponding to permanent opportunity IDs. The generated `master/` tree contains catalogue records, not the canonical artifact store.
 
+## Field Lab · maker and classroom packs
+
+- [Plotmarks](OP-096/README.md) includes individual DXF and SVG plant labels, a printable layout and a six-name editor. [View the drawings](OP-096/Plotmarks.pdf).
+- [Paper Bridge Lab](OP-105/README.md) includes a practical investigation, revision questions, answer key and offline recorder. [View the worksheet](OP-105/Paper-Bridge-Lab.pdf).
+
+Both packs support project files and an [optional local archive](../scripts/fieldlab/README.md).
+
 ## Shiftbook · contractor hours and earnings
 
 [Open the guide and report index](../docs/shiftbook.md). [OP-190](OP-190/README.md) includes the offline app, an optional local SQLite service and 13 reports. OP-176–185, OP-188, OP-189 and OP-197 each have a tested command-line package with a worked example. These 14 catalogue entries share one implementation and one proposed service.

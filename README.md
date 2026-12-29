@@ -4,9 +4,9 @@ Browse income ideas, download prototypes and see which checks each product still
 
 <!-- live-portfolio:start -->
 [![Catalogue](https://img.shields.io/badge/catalogue-882_opportunities-green)](master/README.md)
-[![Prototypes](https://img.shields.io/badge/prototypes-168%2F882-orange)](registry/BUILD_STATUS.md)
+[![Prototypes](https://img.shields.io/badge/prototypes-170%2F882-orange)](registry/BUILD_STATUS.md)
 
-**168 prototype entries out of 882 opportunities** (19.05%). The catalogue also tracks 2 specifications, 712 ideas and 0 commercial releases.
+**170 prototype entries out of 882 opportunities** (19.27%). The catalogue also tracks 2 specifications, 710 ideas and 0 commercial releases.
 
 [Browse 14 categories and 19 subjects](master/README.md) or [check each build](registry/BUILD_STATUS.md). Several entries share an implementation.
 <!-- live-portfolio:end -->
@@ -21,6 +21,7 @@ Browse income ideas, download prototypes and see which checks each product still
 
 | I want to… | Open |
 |---|---|
+| Design six plant markers or run a paper bridge experiment | [Plotmarks and Paper Bridge Lab](scripts/fieldlab/README.md) |
 | Record shifts, compare overtime and export reports | [Shiftbook and 13 report components](docs/shiftbook.md) |
 | Build or qualify the next item | [Prioritised build queue](registry/BUILD_QUEUE.md) |
 | Screen and refine every product | [Quality and verification standard](quality/README.md) |

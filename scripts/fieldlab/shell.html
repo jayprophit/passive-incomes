@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'self'; img-src data:">
+<title>@@TITLE@@</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#153833;--accent:#ac4120;--soft:#e8efe5;--muted:#43625a}
+body{margin:0;background:#f6f5ec;color:var(--ink);font:1rem/1.5 system-ui,sans-serif}
+main{max-width:1080px;margin:0 auto;padding:clamp(14px,4.5vw,50px)}
+header{padding:12px 0 20px;border-top:3px solid}
+h1,h2,p{margin:0 0 .75rem}
+h1{font:normal clamp(2.5rem,7vw,5.2rem)/1.08 Georgia,serif;letter-spacing:-.045em}
+h2{font-size:1.2rem}
+p{max-width:75ch}
+.kicker{font-weight:750;color:var(--accent);letter-spacing:.12em;font-size:.78rem;margin:6px 0 18px}
+.cols{display:grid;gap:1.2rem;grid-template-columns:minmax(0,4fr) minmax(0,5fr)}
+section{border:1px solid #bdcdc2;padding:clamp(12px,2vw,24px);background:#fffef8;border-radius:14px;min-width:0}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-block:.8rem}
+button,input,select{font:inherit;min-width:0;border-radius:7px;border:1px solid #759187;min-height:46px;padding:.5rem;color:inherit;background:white;max-width:100%}
+button,.file{font-weight:650;cursor:pointer;padding:.55rem .82rem}
+button:hover,.file:hover{background:var(--soft)}
+button.primary{background:var(--ink);color:white}
+button.primary:hover{background:#246258}
+button:disabled{opacity:.6;cursor:default}
+input,select{width:100%}
+.file{display:inline-block;position:relative;border:1px solid #759187;background:white;border-radius:7px}
+.file input{position:absolute;inset:0;opacity:0;cursor:pointer}
+:focus-visible,.file:focus-within{outline:3px solid var(--accent);outline-offset:2px}
+small,.note{font-size:.92rem;color:var(--muted)}
+figure{margin:0}
+svg{display:block;width:100%;height:auto}
+figcaption{margin:12px 0 4px}
+#notice{color:var(--accent);font-weight:600;overflow-wrap:anywhere}
+.grid{display:grid;gap:.7rem;grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid label{font-weight:600;font-size:.93rem}
+.grid input{font-weight:400;font-size:1rem;margin-top:5px}
+#archive{border-top:1px solid #bdcdc2;padding-top:.8rem}
+#versions{max-width:30ch}
+table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums}
+td,th{border-bottom:1px solid #cbd6ce;padding:.45rem .15rem}
+td input{padding:.3em;width:100%;font-size:1rem}
+td:first-child{padding-right:.5rem}
+form{margin:0}
+fieldset{padding:0;border:0;margin:0;min-width:0}
+legend{display:block;font-weight:700}
+#sheet{background:#f4f1df}
+#summary{font-size:1.15rem;font-weight:700;margin:.75em 0}
+.meter{height:9px;background:var(--soft);border-radius:8px;overflow:hidden;margin:.5em 0 1em}
+.meter i{height:100%;display:block;background:#26705e}
+.meter:nth-of-type(2) i{background:#c85b33}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:380px){td,th{font-size:.88rem}.grid{grid-template-columns:minmax(0,1fr)}}
+@media print{body,main{background:white;padding:0}.row,#archive,#notice,.no-print{display:none}section{break-inside:avoid}.cols{grid-template-columns:1fr 1fr}input{border:none}h1{font-size:30pt}}
+</style>
+<main>
+<header><p class="kicker">@@CODE@@ &nbsp; / &nbsp; @@CATEGORY@@</p><h1>@@TITLE@@</h1><p>@@INTRO@@</p></header>
+@@BODY@@
+<div class="row">
+<button id="backup">Save project file</button>
+<label class="file">Open project file<input type="file" id="restore" accept=".json,application/json"></label>
+<button id="print">Print view</button>
+</div>
+<p id="notice" role="status" aria-live="polite"></p>
+<div id="archive" hidden>
+<strong>Local archive</strong>
+<div class="row"><button id="store">Save a new copy</button><select id="versions" aria-label="Saved copies"></select><button id="load">Load copy</button></div>
+</div>
+<p class="note">Save before leaving this page. Changes stay in this tab unless you save a file or a local copy. Opening a file replaces the current entries.</p>
+</main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), project="@@CODE@@";
+const message=msg=>{$("notice").textContent=msg};
+function download(name,value,mime){
+  const el=document.createElement("a"), url=URL.createObjectURL(new Blob([value],{type:mime}));
+  el.href=url;el.download=name;document.body.append(el);el.click();el.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),30000);
+}
+function ensure(ok){if(!ok)throw Error("Check the file, product and values. The current entries are unchanged.")}
+function guarded(id,fn){$(id).onclick=async()=>{try{await fn()}catch(e){message(e.message)}}}
+@@JS@@
+function snapshot(){const doc={product:project,version:1,data:collect()};validate(doc.data);return doc}
+function apply(doc){
+  ensure(doc && doc.product===project && doc.version===1 && doc.data);
+  validate(doc.data);fill(doc.data);message("Project opened.");
+}
+guarded("print",()=>window.print());
+guarded("backup",()=>{download(project+".json",JSON.stringify(snapshot(),null,2),"application/json");message("Project file prepared.")});
+$("restore").onchange=async ev=>{
+  const f=ev.target.files[0];if(!f)return;
+  try{ensure(f.size>0 && f.size<=8192);apply(JSON.parse(await f.text()))}
+  catch(e){message("Could not open this project. The current entries are unchanged.")}
+  finally{ev.target.value=""}
+};
+async function api(path="",data=null){
+  const opt=data?{method:"POST",body:JSON.stringify(data),headers:{"Content-Type":"application/json"}}:{};
+  const res=await fetch("/api/projects"+path,opt);
+  if(!res.ok)throw Error("Local archive unavailable. Save a project file instead.");
+  return res.json();
+}
+async function versions(){
+  const rows=await api();
+  $("versions").replaceChildren(...rows.map(r=>new Option("#"+r.id+" · "+r.date,r.id)));
+  $("load").disabled=!rows.length;
+  $("archive").hidden=false;
+}
+if(location.protocol==="http:" && location.hostname==="127.0.0.1"){
+  versions().catch(()=>message("File mode. The local archive is unavailable."));
+  guarded("store",async()=>{await api("",snapshot());await versions();message("New local copy saved.")});
+  guarded("load",async()=>apply(await api("/"+$("versions").value)));
+}
+</script></html>
