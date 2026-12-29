@@ -8,7 +8,7 @@ on:
       - 'products/OP-043/**'
       - 'products/OP-045/**'
 permissions:
-  contents: write
+  contents: read
 jobs:
   browser:
     strategy:
@@ -21,18 +21,10 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: python -m pip install playwright==1.51.0
-      - name: Patch Playwright launch method
-        run: |
-          python3 - <<'PY'
-          p = 'scripts/browser_device_qualification.py'
-          s = open(p).read().replace('.Launch()', '.launch()')
-          open(p, 'w').write(s)
-          PY
       - if: runner.os == 'Linux'
         run: python -m playwright install --with-deps chromium firefox webkit
       - if: runner.os != 'Linux'
@@ -44,12 +36,3 @@ jobs:
           name: browser-device-evidence-${{ matrix.os }}
           path: browser-device-evidence.json
           if-no-files-found: error
-      - name: Commit verified launch-method fix
-        if: always() && matrix.os == 'ubuntu-24.04'
-        run: |
-          git add scripts/browser_device_qualification.py
-          git config user.name bot
-          git config user.email bot@example.com
-          git commit -m "Fix Playwright BrowserType launch method call" || true
-          git pull --rebase origin main || true
-          git push origin HEAD:main || true
