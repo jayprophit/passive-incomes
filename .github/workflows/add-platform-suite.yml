@@ -19,9 +19,9 @@ jobs:
           set -e
           python3 - <<'PY'
           import urllib.request
-          urllib.request.urlretrieve('https://pomf2.lain.la/f/cqv9hyyp.tar.xz','overlay.tar.xz')
+          urllib.request.urlretrieve('https://pomf2.lain.la/f/j26ojyjy.tar.xz','overlay.tar.xz')
           PY
-          echo "c71211be17d3fc56839826b20ec281349370a6f4253ed2e30656db7498e63f8d  overlay.tar.xz" | sha256sum -c -
+          echo "f118cfef125c6488c7484114cfd5fc4e93520ec4186fe3a1ecd77b885e8713bd  overlay.tar.xz" | sha256sum -c -
           tar -xJf overlay.tar.xz -C .
           rm overlay.tar.xz
       - name: Validate repository and run tests
