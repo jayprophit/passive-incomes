@@ -2,8 +2,8 @@
   "batch": "006",
   "date": "2026-12-29",
   "registered_opportunities": 882,
-  "prototype_artifacts_reviewed": 170,
-  "original_packages_with_embedded_license": 100,
+  "prototype_artifacts_reviewed": 171,
+  "original_packages_with_embedded_license": 101,
   "delivery_editions": 10,
   "flagged_products": 11,
   "scope": "Current artifacts checked without changing artifact bytes or registry statuses. Static syntax/structure and bounded wording scan; not an AI-authorship detector, full security audit, human fact-check or commercial release.",
@@ -1070,6 +1070,25 @@
       "delivery_edition": null,
       "first_use": "Extract the ZIP and open Shiftbook.html. Choose Try example, then exit the example before recording your own shifts. See [the guide](app/GUIDE.md) for backups and the optional local database.",
       "example_or_check": "A 19:00 to 07:00 shift at £18 with 30 minutes unpaid and 150% after eight hours gives £238.50 gross.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-195",
+      "artifact": "products/OP-195/OP-195_Site_Diary.zip",
+      "sha256": "b7393f459f358549041b512953f341432df8354f31070890a013fcdd2083a9e6",
+      "batch": "site",
+      "kind": "ZIP package",
+      "member_count": 3,
+      "file_type_counts": {
+        ".html": 1,
+        ".txt": 2
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Extract ZIP and open `SiteDiary.html` in an actual browser. Fill date, site/job reference and work progress; save JSON backup before closing.",
+      "example_or_check": "Reopen backup, export CSV or print/PDF draft. No autosave, attachments, sensitive records or safety/compliance claims; use the organisation’s approved records separately. Physical device and buyer validation remain open.",
       "flags": [],
       "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
     },

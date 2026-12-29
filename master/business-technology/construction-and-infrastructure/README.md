@@ -4,7 +4,7 @@
 
 **Category:** [Business technology](../README.md) · **Subject:** Construction and infrastructure  
 **Items:** 69 · **Waves:** W1: 37, W3: 32 · **Price span:** £4.99–£100  
-**Build status:** `idea`: 47, `prototype`: 22
+**Build status:** `idea`: 46, `prototype`: 23
 
 > Ergynth, construction, transport, rail, finance, property, retail, logistics, health administration
 
@@ -36,7 +36,7 @@
 | [OP-192](op-192-profit-and-loss-dashboard/README.md) | Profit and loss dashboard | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
 | [OP-193](op-193-complete-small-business-management-suite/README.md) | Complete small business management suite | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
 | [OP-194](op-194-self-employed-earnings-calculator/README.md) | Self-employed earnings calculator | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
-| [OP-195](op-195-site-diary/README.md) | Site diary | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
+| [OP-195](op-195-site-diary/README.md) | Site diary | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-195) |
 | [OP-196](op-196-site-reporting-templates/README.md) | Site reporting templates | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
 | [OP-197](op-197-shift-planning-dashboard/README.md) | Shift planning dashboard | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-197) |
 | [OP-198](op-198-supervisor-administration-bundle/README.md) | Supervisor administration bundle | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |

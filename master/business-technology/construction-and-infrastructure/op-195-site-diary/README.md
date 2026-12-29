@@ -27,12 +27,12 @@ source_entry_id: "SRC-0196"
 provenance: "Initial digital products and spreadsheet components; Detailed feed ingestion"
 trace_resolution: "New granular opportunity"
 product_folder: "master/business-technology/construction-and-infrastructure/op-195-site-diary/"
-build_status: "idea"
-repository_built: null
-artifact_url: null
-built_by: null
-built_at: null
-build_notes: null
+build_status: "prototype"
+repository_built: "https://github.com/jayprophit/passive-incomes/tree/main/products/OP-195"
+artifact_url: "https://github.com/jayprophit/passive-incomes/blob/main/products/OP-195/OP-195_Site_Diary.zip"
+built_by: "Dot-assisted"
+built_at: "2026-12-29"
+build_notes: "Portable offline daily progress/handover diary. Actual packaged JavaScript model validates dates, input and backup; CSV formula-like text escaped, print draft. Local model tests passed; physical device, independent, buyer, accessibility and commercial gates open. Not incident, safety or compliance reporting."
 ---
 
 # OP-195 — Site diary
@@ -101,12 +101,12 @@ build_notes: null
 
 | Field | Value |
 |---|---|
-| Build status | `idea` |
-| Repository built | _not yet built_ |
-| Artifact / app URL | _none_ |
-| Built by | — |
-| Built at | — |
-| Notes | — |
+| Build status | `prototype` |
+| Repository built | <https://github.com/jayprophit/passive-incomes/tree/main/products/OP-195> |
+| Artifact / app URL | <https://github.com/jayprophit/passive-incomes/blob/main/products/OP-195/OP-195_Site_Diary.zip> |
+| Built by | Dot-assisted |
+| Built at | 2026-12-29 |
+| Notes | Portable offline daily progress/handover diary. Actual packaged JavaScript model validates dates, input and backup; CSV formula-like text escaped, print draft. Local model tests passed; physical device, independent, buyer, accessibility and commercial gates open. Not incident, safety or compliance reporting. |
 
 **Is this built?** Add the repository URL (and optional app URL) to
 [`registry/built-products.csv`](../../../../registry/built-products.csv) and open a pull request,

@@ -55,7 +55,7 @@ OP-191,Cash flow forecasting,idea,,planned; no artifact to review,,,,not establi
 OP-192,Profit and loss dashboard,idea,,planned; no artifact to review,,,,not established
 OP-193,Complete small business management suite,idea,,planned; no artifact to review,,,,not established
 OP-194,Self-employed earnings calculator,idea,,planned; no artifact to review,,,,not established
-OP-195,Site diary,idea,,planned; no artifact to review,,,,not established
+OP-195,Site diary,prototype,b7393f459f358549041b512953f341432df8354f31070890a013fcdd2083a9e6,artifact structure/content scan; concise first-use guide,products/OP-195/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-196,Site reporting templates,idea,,planned; no artifact to review,,,,not established
 OP-197,Shift planning dashboard,prototype,67c74ac435d32bf49cc15860f36c8f4bf21fd4ccd771635db8ca9867d04071cc,artifact structure/content scan; concise first-use guide,products/OP-197/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-198,Supervisor administration bundle,idea,,planned; no artifact to review,,,,not established
