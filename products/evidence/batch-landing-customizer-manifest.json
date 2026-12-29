@@ -1,0 +1,17 @@
+{
+  "batch": "landing-customizer",
+  "date": "2026-12-29",
+  "stage": "prototype",
+  "scope": "Offline no-code customization, safe static page preview/export, original MIT package retained. No deployment, buyer or commercial acceptance.",
+  "files": {
+    "products/OP-092/delivery/OP-092_Customization_Edition_v0.2.zip": {
+      "sha256": "fcfc394d9b69dd3acc4da2cc19828efc170c3427623407f91cfa1d50ecfa20bb",
+      "bytes": 17978,
+      "member_count": 4,
+      "zip_integrity": "PASS",
+      "components": {
+        "original/OP-092_Original_Landing_Page_Kit.zip": "products/OP-092/OP-092_Original_Landing_Page_Kit.zip"
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "batch": "landing-customizer",
+  "product": "OP-092",
+  "artifact": "products/OP-092/delivery/OP-092_Customization_Edition_v0.2.zip",
+  "sha256": "fcfc394d9b69dd3acc4da2cc19828efc170c3427623407f91cfa1d50ecfa20bb",
+  "checks": [
+    {
+      "test": "test_package_exact_static_export_safety_and_draft_roundtrip",
+      "result": "PASS",
+      "runtime": "Node 24.24.0 JavaScript and Python structural inspection",
+      "scope": "exact original and edition package, validated data, escaped exported text, fixed palettes, backup, no script/forms/external resources, exact licence embedded; fixed palette text/link/button contrast ratios >=4.5:1"
+    },
+    {
+      "test": "test_hosted_browser_preview_download_keyboard_and_restore",
+      "result": "NOT_RUN_LOCALLY",
+      "reason": "Local ChromeDriver unavailable; hosted workflow must execute actual preview/download and keyboard checks"
+    }
+  ],
+  "qualified_as": "prototype only",
+  "native_physical_devices_verified": false,
+  "commercial_release_ready": false
+}
