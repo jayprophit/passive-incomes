@@ -1,0 +1,10 @@
+# Version-bound platform, delivery and full-stack records
+
+Create `OP-NNN.json` only for the actual candidate. Use the [profile and target definitions](../profiles.json). Record `opportunity_id`, `profile`, `scope`, `reviewer`, exact `artifact_sha256` or `source_revision` and `canonical_source` for external implementations.
+
+- `targets`: each target key must exist. Use `verified`, `partial`, `untested`, `unsupported` or `not_applicable`. For verified use actual `environment`, `workflow`, `result` and `evidence` list. For unsupported or not applicable give `reason`, an `alternate_verified_target` or an `approved_scope_exception` evidence record. Do not use unsupported as a shortcut.
+- `delivery_options`: unique `format` and `status` plus evidence for each; at least two options assessed. A genuinely single-format product requires a separately evidenced exception and at least one verified delivery. Unsupported/inapplicable options need reason and approved scope evidence.
+- `layers`: every core and additional layer recorded as verified or, only when not required by the profile and actual scope, not applicable with reason and evidence. Record real workflows and failures, including source, UI, calculation, data/API/backend/identity, design/manufacture, privacy, deployment, testing, accessibility, documentation, distribution and support as applicable.
+- Evidence reference format: `{"path":"relative/path/to/redacted-evidence.json","sha256":"actual SHA-256"}`. Every referenced file must be present, exact, appropriate for the public repository and safe to disclose.
+- Keep partially qualified records for work in progress. Built/released cannot contain unresolved targets/required layers. The checker cannot attest identities, factual truth or independence; substantive review is required.
+- Use current platform/device versions, real installation/use/close/recovery/export and exact candidate versions. Preserve previous evidence and avoid blanket assertions of every operating system or every device working.

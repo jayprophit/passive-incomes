@@ -25,8 +25,13 @@ Follow [the portfolio-wide refinement and verification standard](quality/README.
 python3 scripts/build_catalog.py
 python3 scripts/verify_portfolio.py
 python3 scripts/audit_product_quality.py
+python3 scripts/build_platform_stack_register.py --check
 python3 scripts/pilot_checkout.py --rehearse
 python3 -m unittest discover -s tests -v
 ```
 
 Inspect the diff, validate product-specific tests, ensure previously published artifact hashes are unchanged, and preserve unrelated work. Use a fast-forward or reviewed integration; never force-push over another contributor. No additional paid expenditure or commercial deployment without separate authorisation. A prototype in this public repository is not a commercial release.
+
+## Cross-platform and full-stack delivery
+
+Apply [the platform and full-stack completion gate](quality/platform-support/README.md) to every permanent opportunity ID. Keep the generated [platform/stack matrix](registry/platform-stack-matrix.csv) current and record verified device/runtime and layer evidence before `built` or `released`. Offer multiple usable formats when appropriate. Do not require a hosted backend for static assets; do require real business logic, storage and integration where applicable. Do not claim universal compatibility without evidence.

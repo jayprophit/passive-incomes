@@ -73,3 +73,6 @@ Open an issue using the **Register a built item** template with the item ID, rep
 - Do not put credentials, customer data or private information in any field.
 - Note relevant licence, rights and regulatory limits in `Notes`.
 
+## Generated platform and stack planning view
+
+[`platform-stack-matrix.csv`](platform-stack-matrix.csv) maps each registered ID to a delivery profile and evidence disposition. Update the profile or version-bound record, then regenerate via `python3 scripts/build_platform_stack_register.py`; do not hand-edit generated rows or use this view as a second build-status authority. The [delivery standard](../quality/platform-support/README.md) defines the evidence needed for completed builds.

@@ -1,0 +1,66 @@
+{
+  "scope": "Bounded actual observations; none establish full platform/stack support or stage promotion.",
+  "native_calc": {
+    "engine": "LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5",
+    "unique_workbook_ids": [
+      "OP-001",
+      "OP-002",
+      "OP-003",
+      "OP-004",
+      "OP-008",
+      "OP-101",
+      "OP-103",
+      "OP-104"
+    ],
+    "delivery_edition_ids": [
+      "OP-001",
+      "OP-002",
+      "OP-003",
+      "OP-004",
+      "OP-008",
+      "OP-010",
+      "OP-011",
+      "OP-101",
+      "OP-103",
+      "OP-104"
+    ],
+    "documented_checks": 77,
+    "adverse_checks": 63,
+    "limitations": "Linux-hosted headless development build; no stable LibreOffice, Excel or mobile device assertion.",
+    "evidence": [
+      {
+        "path": "quality/dispositions/spreadsheet-native/calc-rehearsal.json",
+        "sha256": "599f6c24a1c56ee6a8d23dfb715b0b70481b11a0b516349ef956777be676e117"
+      },
+      {
+        "path": "quality/dispositions/spreadsheet-native/calc-adverse-rehearsal.json",
+        "sha256": "3049b8e5afefea3cb8829a2f73c6bf9458fdb0863a111f6109e9e98a48f9e181"
+      }
+    ]
+  },
+  "native_chrome": {
+    "engine": "Google Chrome 159.0.8154.58",
+    "page_and_interaction_ids": [
+      "OP-092",
+      "OP-794"
+    ],
+    "exact_browser_download_ids": [
+      "OP-001",
+      "OP-010",
+      "OP-011",
+      "OP-006",
+      "OP-768",
+      "OP-092",
+      "OP-784",
+      "OP-794"
+    ],
+    "checks": 39,
+    "limitations": "Hosted desktop Chromium; viewport emulation is not mobile hardware; other browser/OS tests still pending.",
+    "evidence": [
+      {
+        "path": "quality/dispositions/pilot-browser/chromium-rehearsal.json",
+        "sha256": "137ce6f75cd372f86a13561b9694c7c2a11507b00ccb8ffa56e6eebda01fbb96"
+      }
+    ]
+  }
+}

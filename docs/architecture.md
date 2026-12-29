@@ -85,3 +85,7 @@ The immutable 921-row source (742 opportunities) remains the foundation. Append-
 [Local product-offer preview](../commercial/offer-previews/README.md) is a non-transactional, generated sales-preparation surface. It references eight actual prototype artifacts and checks exact-byte simulated delivery. No checkout, live payment, enterprise sales, marketing or customer records. [Offer generator](../scripts/build_pilot_offers.py).
 
 The [product quality standard](product-quality-standard.md) is a cross-cutting editorial, evidence and delivery gate. The [quality register](../registry/product-quality-register.csv) is separate from authoritative build stage. The versioned delivery editions preserve published original workbook bytes and are not new opportunity IDs.
+
+## Cross-platform architecture and product-specific stack
+
+The [platform and full-stack delivery profiles](../quality/platform-support/README.md) identify every intended OS/device group, applicable architectural layer and alternative format, and distinguish planning from verified operation. Use responsive web/offline-first, local, native or hybrid choices as justified by the product; static artifacts should remain editable and portable. Preserve independent product and canonical repository ownership. The [matrix](../registry/platform-stack-matrix.csv) is generated from the authoritative portfolio and cannot promote build status.

@@ -30,3 +30,7 @@ If any item fails, record blocker/resolution, retain evidence and retest. A publ
 ## Mandatory editorial and product-quality evidence
 
 Use the [product quality standard](../docs/product-quality-standard.md) and exact-ID [quality register](../registry/product-quality-register.csv). Verify source claims, remove generic filler and duplicated scope, ground compatibility in actual tests, provide a concrete first-use check and qualified delivery package. A bounded scan, documentation revision or simulated delivery is not independent factual, native spreadsheet or commercial acceptance.
+
+## Cross-platform and full-stack completion
+
+Apply the [platform/stack gate](../quality/platform-support/README.md). Verify actual supported OS/device/host combinations, portable alternatives, exact tested formats and every applicable stack layer with version-bound records. Document exclusions and justified inapplicable layers. Do not market unqualified compatibility, CAD fabrication claims or a static demonstration as a fully working application.

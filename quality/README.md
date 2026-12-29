@@ -66,3 +66,7 @@ See the [quality implementation guide](../docs/product-quality-standard.md), [pe
 ## Native and pilot workflow evidence
 
 [Native spreadsheet and workflow qualification](dispositions/spreadsheet-native/README.md) records actual Calc recalculation against the pinned licensed delivery editions, separate from native Microsoft Excel and independent acceptance. See also [pilot browser verification](dispositions/pilot-browser/README.md) and [prompt, creator and local CMS workflow checks](dispositions/pilot-workflows/README.md).
+
+## Cross-platform and full-stack evidence gate
+
+The [platform and full-stack standard](platform-support/README.md) applies to all current and future opportunities. The [generated per-ID matrix](../registry/platform-stack-matrix.csv) is a planning index; passing structural checks does not prove compatibility or completed functionality. See the [original creative asset range](platform-support/creative-asset-range.md) for multi-format candidate products.
