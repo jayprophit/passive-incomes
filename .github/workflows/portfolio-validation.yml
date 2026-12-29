@@ -31,6 +31,8 @@ jobs:
         run: |
           python3 scripts/pilot_checkout.py --rehearse > "$RUNNER_TEMP/pilot-checkout-rehearsal.json"
           python3 -c 'import json, os; from pathlib import Path; p=json.loads((Path(os.environ["RUNNER_TEMP"])/"pilot-checkout-rehearsal.json").read_text()); assert all(r["result"]=="PASS" for r in p["results"]); print("PASS:", p["offer_count"], "offers,", sum(len(r["checks"]) for r in p["results"]), "synthetic lifecycle checks")'
+      - name: Reconcile first spreadsheet offers with exact recorded native and delivery evidence
+        run: python3 scripts/pilot_launch_preflight.py --output "$RUNNER_TEMP/pilot-launch-preflight.json"
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -44,6 +46,7 @@ jobs:
           path: |
             ${{ runner.temp }}/product-quality-report.json
             ${{ runner.temp }}/pilot-checkout-rehearsal.json
+            ${{ runner.temp }}/pilot-launch-preflight.json
             ${{ runner.temp }}/pilot-browser-report.json
             ${{ runner.temp }}/platform-stack-report.json
           retention-days: 30
