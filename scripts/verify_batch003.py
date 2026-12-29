@@ -90,7 +90,7 @@ def verify():
         d=temp/"OP-090"
         links=re.findall(r"\[\[([^\]]+)\]\]",(d/"START-HERE.md").read_text())
         check("OP-090 vault link targets",len(links)==5 and all((d/(link+".md")).is_file() for link in links))
-        d=temp/"OP-095";icons=list((d/"icons").glob("*.svg"))
+        d=temp/"OP-095";icons=sorted((d/"icons").glob("*.svg"))
         check("OP-095 12 icon sources",len(icons)==12 and len({p.read_bytes() for p in icons})==12)
         for p in icons:
             q=ET.parse(p).getroot()

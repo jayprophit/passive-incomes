@@ -479,43 +479,7 @@
       "result": "PASS"
     },
     {
-      "name": "OP-095 SVG time-block",
-      "result": "PASS"
-    },
-    {
-      "name": "OP-095 SVG signal-check",
-      "result": "PASS"
-    },
-    {
-      "name": "OP-095 SVG research-flask",
-      "result": "PASS"
-    },
-    {
-      "name": "OP-095 SVG project-map",
-      "result": "PASS"
-    },
-    {
-      "name": "OP-095 SVG module-link",
-      "result": "PASS"
-    },
-    {
-      "name": "OP-095 SVG ledger",
-      "result": "PASS"
-    },
-    {
-      "name": "OP-095 SVG evidence-pin",
-      "result": "PASS"
-    },
-    {
-      "name": "OP-095 SVG document-stack",
-      "result": "PASS"
-    },
-    {
-      "name": "OP-095 SVG creative-frame",
-      "result": "PASS"
-    },
-    {
-      "name": "OP-095 SVG cash-flow",
+      "name": "OP-095 SVG asset-box",
       "result": "PASS"
     },
     {
@@ -523,7 +487,43 @@
       "result": "PASS"
     },
     {
-      "name": "OP-095 SVG asset-box",
+      "name": "OP-095 SVG cash-flow",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-095 SVG creative-frame",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-095 SVG document-stack",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-095 SVG evidence-pin",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-095 SVG ledger",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-095 SVG module-link",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-095 SVG project-map",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-095 SVG research-flask",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-095 SVG signal-check",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-095 SVG time-block",
       "result": "PASS"
     },
     {
