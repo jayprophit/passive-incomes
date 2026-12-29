@@ -21,7 +21,7 @@ jobs:
         run: |
           set -euo pipefail
           sudo apt-get update -qq
-          sudo apt-get install -y blender
+          sudo apt-get install -y blender python3-numpy
           blender --version
       - name: Import actual product samples
         run: blender --background --factory-startup --python-exit-code 1 --python scripts/qualify_native_3d.py
