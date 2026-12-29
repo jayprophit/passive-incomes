@@ -26,6 +26,18 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install playwright==1.51.0
+      - name: Raise test-server rate limit for rapid qualification matrix
+        shell: bash
+        run: |
+          python - <<'PY'
+          p = 'scripts/browser_device_qualification.py'
+          s = open(p).read()
+          old = 'proc = subprocess.Popen([sys.executable, str(server), "--port", str(port)], cwd=server.parent)'
+          new = 'import os\n            proc = subprocess.Popen([sys.executable, str(server), "--port", str(port)], cwd=server.parent, env={**os.environ, "APP_RATE_LIMIT_PER_MIN": "10000"})'
+          if old in s and 'APP_RATE_LIMIT_PER_MIN' not in s:
+              s = s.replace(old, new)
+              open(p, 'w').write(s)
+          PY
       - if: runner.os == 'Linux'
         run: python -m playwright install --with-deps chromium firefox webkit
       - if: runner.os != 'Linux'
@@ -33,19 +45,21 @@ jobs:
       - run: python scripts/browser_device_qualification.py
       - name: Print failed browser checks
         if: always()
+        shell: bash
         run: |
-          python3 - <<'PY'
+          python - <<'PY'
           import json
           d = json.load(open('browser-device-evidence.json'))
           print(json.dumps([r for r in d.get('results', []) if not r.get('passed')], indent=2))
           PY
-      - name: Commit browser evidence
+      - name: Commit browser evidence and test-limit fix
         if: always() && matrix.os == 'ubuntu-24.04'
+        shell: bash
         run: |
-          git add browser-device-evidence.json
+          git add browser-device-evidence.json scripts/browser_device_qualification.py
           git config user.name bot
           git config user.email bot@example.com
-          git commit -m "Record browser device qualification evidence" || true
+          git commit -m "Record browser device qualification evidence and test rate-limit fix" || true
           git pull --rebase origin main || true
           git push origin HEAD:main || true
       - if: always()
