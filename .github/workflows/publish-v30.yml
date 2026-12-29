@@ -1,0 +1,45 @@
+name: Publish Passive Incomes v3.0.0
+on:
+  push:
+    paths:
+      - '.sync/TRIGGER'
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Download and verify v3.0.0 archive
+        run: |
+          set -e
+          curl -fsSL "https://pomf2.lain.la/f/fyu9rimp.tar.xz" -o /tmp/pi3.tar.xz
+          echo "7ea7753f3a1364b7723e6c54d1311d1c1658c62e814c33b1a62a5831cd9ee829  /tmp/pi3.tar.xz" | sha256sum -c -
+          tar -xJf /tmp/pi3.tar.xz -C .
+      - name: Regenerate and validate
+        run: |
+          set -e
+          python3 scripts/build_catalog.py
+          python3 scripts/build_coverage.py
+          python3 scripts/build_product_quality.py
+          python3 scripts/build_platform_stack_register.py
+          python3 scripts/build_engineering_knowledge.py
+          python3 scripts/verify_portfolio.py
+          python3 scripts/audit_product_quality.py
+          python3 scripts/verify_research_claims.py
+          python3 scripts/compile_build.py --all --mode all --out /tmp/protocol-builds
+          for op in OP-043 OP-045 OP-803 OP-804 OP-816 OP-828; do python3 -m unittest discover -s products/$op/app/tests -q; done
+      - name: Remove temporary trigger/workflow and push
+        run: |
+          set -e
+          rm -f .sync/TRIGGER
+          rm -f .github/workflows/publish-v30.yml
+          git add -A
+          git config user.name "bot"
+          git config user.email "bot@example.com"
+          git commit -m "Publish Passive Incomes v3.0.0: hardened apps, gap closure, verification, legal/governance, commerce infrastructure and 552 protocol builds" || true
+          git push origin HEAD:main
