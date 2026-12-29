@@ -1,0 +1,235 @@
+group,structure,description
+Individual / self-employed,Individual,Personal income and asset ownership
+Individual / self-employed,Sole trader,Independently operated business
+Individual / self-employed,Sole proprietor,International equivalent of sole trader
+Individual / self-employed,Self-employed individual,Independent commercial activity
+Individual / self-employed,Freelancer,Independent professional services
+Individual / self-employed,Independent contractor,Contract-based services
+Individual / self-employed,Consultant,Professional advisory services
+Individual / self-employed,Entrepreneur,Business creation and development
+Individual / self-employed,Solopreneur,Individually operated enterprise
+Individual / self-employed,Digital nomad,Location-independent business
+Individual / self-employed,Content creator,Content monetisation
+Individual / self-employed,Inventor,Intellectual property commercialisation
+Individual / self-employed,Independent researcher,Research and development
+Individual / self-employed,Private investor,Personal investment activities
+Individual / self-employed,Angel investor,Early-stage business investment
+Individual / self-employed,Landlord,Property rental
+Individual / self-employed,Franchisee,Licensed business operation
+Individual / self-employed,Independent agent,Commission-based services
+Individual / self-employed,Home-based business,Residential business operations
+Individual / self-employed,Family business,Family-owned commercial activity
+Individual / self-employed,Side business,Supplementary income
+Individual / self-employed,Microenterprise,Small-scale commercial operation
+Companies / corporate,Limited company (Ltd),Privately incorporated limited company
+Companies / corporate,Public limited company (PLC),Public company structure
+Companies / corporate,Limited liability company (LLC),Limited liability business structure
+Companies / corporate,Single-member LLC,Individually owned LLC
+Companies / corporate,Multi-member LLC,LLC with multiple members
+Companies / corporate,Corporation (Corp),Incorporated legal entity
+Companies / corporate,Incorporated company (Inc),Incorporated business
+Companies / corporate,C corporation,US corporate tax structure
+Companies / corporate,S corporation,Eligible US corporate tax election
+Companies / corporate,Professional corporation (PC),Regulated professional business
+Companies / corporate,Professional LLC (PLLC),Professional limited liability entity
+Companies / corporate,Company limited by shares,Shareholder-owned company
+Companies / corporate,Company limited by guarantee,Guarantee-based membership structure
+Companies / corporate,Unlimited company,Company without ordinary limited liability protection
+Companies / corporate,Private company,Privately owned company
+Companies / corporate,Public company,Company with public-company legal status
+Companies / corporate,Publicly listed company,Company traded on a securities exchange
+Companies / corporate,Unlisted public company,Public company not exchange-listed
+Companies / corporate,Joint-stock company,Share-based corporate ownership
+Companies / corporate,Benefit corporation,Profit and public-benefit objectives
+Companies / corporate,Social enterprise,Commercial and social objectives
+Companies / corporate,Community interest company (CIC),UK community-benefit company
+Companies / corporate,Special purpose vehicle (SPV),Entity established for a defined purpose
+Companies / corporate,Special purpose acquisition company (SPAC),Acquisition-focused public company
+Companies / corporate,Dormant company,Company without relevant active transactions
+Companies / corporate,Foreign company branch,Overseas operating establishment
+Companies / corporate,Representative office,Limited-purpose international presence
+Companies / corporate,International business company,Jurisdiction-specific international entity
+Companies / corporate,Multinational corporation,Business operating across countries
+Companies / corporate,Transnational corporation,Internationally integrated business
+Companies / corporate,Conglomerate,Group of diversified businesses
+Holding companies / corporate groups,Holding company,Ownership of other companies or assets
+Holding companies / corporate groups,Parent company,Control of subsidiary companies
+Holding companies / corporate groups,Subsidiary company,Controlled company
+Holding companies / corporate groups,Wholly owned subsidiary,Fully owned subsidiary
+Holding companies / corporate groups,Partially owned subsidiary,Shared subsidiary ownership
+Holding companies / corporate groups,Sister company,Company under common ownership
+Holding companies / corporate groups,Corporate group,Related companies
+Holding companies / corporate groups,Investment holding company,Investment portfolio ownership
+Holding companies / corporate groups,Property holding company,Real estate ownership
+Holding companies / corporate groups,Intellectual property holding company,IP ownership and licensing
+Holding companies / corporate groups,Technology holding company,Technology business ownership
+Holding companies / corporate groups,Asset holding company,Financial or physical asset ownership
+Holding companies / corporate groups,Financial holding company,Financial business ownership
+Holding companies / corporate groups,Family holding company,Family-controlled assets and businesses
+Holding companies / corporate groups,Intermediate holding company,Ownership within a corporate hierarchy
+Holding companies / corporate groups,Operating company (OpCo),Commercial operations
+Holding companies / corporate groups,Property company (PropCo),Property ownership
+Holding companies / corporate groups,Management company,Group management services
+Holding companies / corporate groups,Service company,Shared operational services
+Holding companies / corporate groups,Treasury company,Group financial management
+Holding companies / corporate groups,Acquisition company,Business acquisitions
+Holding companies / corporate groups,Joint venture company,Shared commercial enterprise
+Holding companies / corporate groups,Portfolio company,Business owned within an investment portfolio
+Holding companies / corporate groups,International holding company,Cross-border business ownership
+Holding companies / corporate groups,Regional holding company,Regional subsidiary management
+Partnerships / private groups / collectives,General partnership,Shared business ownership
+Partnerships / private groups / collectives,Limited partnership (LP),General and limited partners
+Partnerships / private groups / collectives,Limited liability partnership (LLP),Limited liability partnership
+Partnerships / private groups / collectives,Joint venture,Shared commercial project
+Partnerships / private groups / collectives,Private group,Restricted membership collaboration
+Partnerships / private groups / collectives,Private investment group,Collective investment activities
+Partnerships / private groups / collectives,Investment club,Member investment collaboration
+Partnerships / private groups / collectives,Business consortium,Collaborative business activities
+Partnerships / private groups / collectives,Research consortium,Shared research
+Partnerships / private groups / collectives,Private members' club,Membership-based services
+Partnerships / private groups / collectives,Professional network,Professional collaboration
+Partnerships / private groups / collectives,Trade association,Industry representation
+Partnerships / private groups / collectives,Business association,Shared commercial interests
+Partnerships / private groups / collectives,Cooperative,Member-owned enterprise
+Partnerships / private groups / collectives,Worker cooperative,Employee ownership
+Partnerships / private groups / collectives,Consumer cooperative,Customer ownership
+Partnerships / private groups / collectives,Producer cooperative,Producer ownership
+Partnerships / private groups / collectives,Agricultural cooperative,Agricultural collaboration
+Partnerships / private groups / collectives,Credit union,Member-owned financial services
+Partnerships / private groups / collectives,Mutual organisation,Member-owned services
+Partnerships / private groups / collectives,Employee ownership trust,Employee-benefit ownership
+Partnerships / private groups / collectives,Community ownership group,Community-controlled assets
+Partnerships / private groups / collectives,Collective,Shared creative or commercial activity
+Partnerships / private groups / collectives,Syndicate,Coordinated investment or commercial activity
+Partnerships / private groups / collectives,Family office,Family wealth management
+Partnerships / private groups / collectives,Multi-family office,Multiple-family wealth management
+Partnerships / private groups / collectives,Private trust,Trust-based asset management
+Partnerships / private groups / collectives,Foundation,Purpose-based assets and operations
+Partnerships / private groups / collectives,Guild,Professional or craft collaboration
+Partnerships / private groups / collectives,Alliance,Shared strategic objectives
+Partnerships / private groups / collectives,Franchise network,Licensed business network
+Partnerships / private groups / collectives,Business incubator,Early-stage business development
+Partnerships / private groups / collectives,Business accelerator,Business growth support
+Non-profit / public-benefit,Non-profit organisation (NPO),Non-distribution-focused operations
+Non-profit / public-benefit,Non-governmental organisation (NGO),Independent public-interest activities
+Non-profit / public-benefit,Charity,Charitable objectives
+Non-profit / public-benefit,Charitable trust,Charitable asset management
+Non-profit / public-benefit,Charitable incorporated organisation (CIO),UK incorporated charity structure
+Non-profit / public-benefit,Charitable foundation,Charitable funding and activities
+Non-profit / public-benefit,Private foundation,Privately funded public-benefit activities
+Non-profit / public-benefit,Public foundation,Publicly supported foundation
+Non-profit / public-benefit,Community organisation,Local community services
+Non-profit / public-benefit,Religious organisation,Religious activities
+Non-profit / public-benefit,Educational institution,Education and training
+Non-profit / public-benefit,Research institution,Scientific research
+Non-profit / public-benefit,Scientific society,Scientific collaboration
+Non-profit / public-benefit,Humanitarian organisation,Humanitarian assistance
+Non-profit / public-benefit,Environmental organisation,Environmental protection
+Non-profit / public-benefit,Conservation organisation,Conservation activities
+Non-profit / public-benefit,Cultural organisation,Cultural development
+Non-profit / public-benefit,Sports association,Sports activities
+Non-profit / public-benefit,Think tank,Research and policy analysis
+Non-profit / public-benefit,Professional institute,Professional development
+Non-profit / public-benefit,International development organisation,Development programmes
+Non-profit / public-benefit,Open-source foundation,Open technology development
+Non-profit / public-benefit,Public-benefit organisation,Public-interest objectives
+Non-profit / public-benefit,Social impact organisation,Measurable social benefits
+Non-profit / public-benefit,Philanthropic organisation,Funding and public benefit
+Governments / public-sector,National government,Economic and commercial intelligence
+Governments / public-sector,Federal government,National and federal programmes
+Governments / public-sector,State government,Regional economic development
+Governments / public-sector,Provincial government,Regional operations
+Governments / public-sector,Regional government,Regional investment and infrastructure
+Governments / public-sector,County authority,Local economic development
+Governments / public-sector,Municipal government,Local commercial opportunities
+Governments / public-sector,City council,Business and community programmes
+Governments / public-sector,Town council,Local services
+Governments / public-sector,Parish council,Community initiatives
+Governments / public-sector,Government department,Departmental operations
+Governments / public-sector,Government ministry,Sector-specific programmes
+Governments / public-sector,Public agency,Public services
+Governments / public-sector,Regulatory authority,Regulatory information
+Governments / public-sector,Central bank,Financial and monetary intelligence
+Governments / public-sector,Sovereign wealth fund,National investment assets
+Governments / public-sector,State-owned enterprise,Public commercial operations
+Governments / public-sector,Government-owned corporation,Public-sector business
+Governments / public-sector,Public-private partnership,Shared infrastructure and services
+Governments / public-sector,Public pension fund,Pension asset management
+Governments / public-sector,Public university,Research and commercialisation
+Governments / public-sector,Public hospital,Healthcare procurement and operations
+Governments / public-sector,Public utility,Infrastructure and service management
+Governments / public-sector,Development bank,Economic development financing
+Governments / public-sector,Export credit agency,International trade support
+Governments / public-sector,Economic development agency,Business and investment support
+Governments / public-sector,Government research laboratory,Research commercialisation
+Governments / public-sector,Special economic zone authority,Regional business incentives
+Governments / public-sector,Free-trade zone authority,International trade operations
+Governments / public-sector,Intergovernmental organisation,International cooperation
+Governments / public-sector,Supranational institution,Cross-border governance
+Governments / public-sector,International financial institution,Development and financial programmes
+Decentralised / emerging,DAO,Decentralised autonomous organisation
+Decentralised / emerging,Investment DAO,Collective investment governance
+Decentralised / emerging,Venture DAO,Startup funding
+Decentralised / emerging,Research DAO,Research coordination
+Decentralised / emerging,Creator DAO,Creative collaboration
+Decentralised / emerging,Protocol DAO,Protocol governance
+Decentralised / emerging,Infrastructure DAO,Infrastructure management
+Decentralised / emerging,Community DAO,Community governance
+Decentralised / emerging,Grant DAO,Funding allocation
+Decentralised / emerging,Service DAO,Commercial service provision
+Decentralised / emerging,Social DAO,Community membership
+Decentralised / emerging,Gaming DAO,Gaming ecosystem governance
+Decentralised / emerging,DePIN organisation,Distributed physical infrastructure
+Decentralised / emerging,DeSci organisation,Decentralised scientific research
+Decentralised / emerging,DeAI organisation,Distributed AI services
+Decentralised / emerging,Nostr organisation,Nostr-based collaboration
+Decentralised / emerging,Federated organisation,Independent interoperable members
+Decentralised / emerging,Distributed enterprise,Geographically distributed operations
+Decentralised / emerging,Digital cooperative,Digitally coordinated member ownership
+Decentralised / emerging,Peer-to-peer organisation,Direct member collaboration
+Decentralised / emerging,Autonomous AI enterprise,AI-operated commercial workflows
+Decentralised / emerging,Multi-agent enterprise,Collaborative AI agent teams
+Decentralised / emerging,Virtual organisation,Digitally operated organisation
+Decentralised / emerging,Hybrid organisation,Conventional legal entity with decentralised operations
+Decentralised / emerging,Token-governed organisation,Token-based governance
+Decentralised / emerging,Blockchain-native organisation,Blockchain-integrated operations
+Decentralised / emerging,Open-source collective,Collaborative technology development
+Decentralised / emerging,Decentralised marketplace,Distributed commerce
+Decentralised / emerging,Network state initiative,Emerging digital governance concept
+Size / development stage,Individual,
+Size / development stage,Microbusiness,
+Size / development stage,Small business,
+Size / development stage,Medium-sized business,
+Size / development stage,SME,
+Size / development stage,Large enterprise,
+Size / development stage,Multinational,
+Size / development stage,Global enterprise,
+Size / development stage,Startup,
+Size / development stage,Scale-up,
+Size / development stage,Established business,
+Size / development stage,Unicorn,
+Size / development stage,Decacorn,
+Size / development stage,Conglomerate,
+Size / development stage,Public institution,
+Size / development stage,Government,
+Ownership / governance,Individual ownership,
+Ownership / governance,Joint ownership,
+Ownership / governance,Family ownership,
+Ownership / governance,Private ownership,
+Ownership / governance,Public ownership,
+Ownership / governance,Publicly traded ownership,
+Ownership / governance,Employee ownership,
+Ownership / governance,Member ownership,
+Ownership / governance,Institutional ownership,
+Ownership / governance,Venture-backed ownership,
+Ownership / governance,Private equity ownership,
+Ownership / governance,Trust ownership,
+Ownership / governance,Foundation ownership,
+Ownership / governance,Community ownership,
+Ownership / governance,Foreign ownership,
+Ownership / governance,Mixed ownership,
+Ownership / governance,Token-based governance,
+Ownership / governance,Multisignature governance,
+Ownership / governance,Delegated governance,
+Ownership / governance,AI-assisted governance,
+Ownership / governance,Autonomous operational governance,

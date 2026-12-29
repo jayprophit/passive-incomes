@@ -1,0 +1,12 @@
+capability,centralised,decentralised_or_hybrid
+Domain naming,DNS,Blockchain naming systems
+Digital identity,Platform accounts,Nostr keys and DIDs
+Ownership records,Registries,Signed records and blockchain evidence
+Asset distribution,Commercial marketplaces,Peer-to-peer distribution
+Licensing,Contract management,Smart contract-assisted licensing
+Royalties,Payment processors,Programmable payments
+Provenance,Central databases,Cryptographic timestamps
+Storage,Cloud services,Distributed storage
+Content monetisation,Platform subscriptions,Lightning and direct payments
+IP marketplaces,Commercial brokers,Decentralised marketplaces
+Governance,Corporate administration,Hybrid DAO governance

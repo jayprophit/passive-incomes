@@ -99,6 +99,7 @@ The original 921-row Excel/CSV snapshot is unchanged. The append-only intake add
 | Plan monetisation, sales and mass adoption | [`docs/monetisation-and-adoption.md`](docs/monetisation-and-adoption.md) |
 | Check OS/device/browser compatibility | [`docs/platform-compatibility.md`](docs/platform-compatibility.md) |
 | Reuse templates, blueprints, schematics, designs, choices | [`design-library/README.md`](design-library/README.md) |
+| Browse ingested organisation, IP, economic and commercial ecosystem registers | [`data/reference/income-ideas-list/README.md`](data/reference/income-ideas-list/README.md) · [`docs/income-ideas-list-ingest.md`](docs/income-ideas-list-ingest.md) |
 | Harden a prototype for staging/production | [`docs/production-hardening.md`](docs/production-hardening.md) · [`quality/hardening-review.md`](quality/hardening-review.md) |
 | Verify research, platform terms and claims | [`verification/README.md`](verification/README.md) · [`docs/verification-and-evidence.md`](docs/verification-and-evidence.md) |
 | Review legal, privacy, compliance, governance and consensus | [`legal/README.md`](legal/README.md) · [`docs/legal-and-governance.md`](docs/legal-and-governance.md) |

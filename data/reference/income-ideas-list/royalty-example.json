@@ -1,0 +1,12 @@
+{
+  "monthly_ip_operating_profit_gbp": 2700,
+  "monthly_licence_sales": 100,
+  "price_per_licence_gbp": 25,
+  "licensee_sales_subject_to_royalties_gbp": 5000,
+  "royalty_rate_pct": 5,
+  "domain_and_brand_rental_income_gbp": 100,
+  "monthly_expenses_gbp": 150,
+  "monthly_gross_revenue_gbp": 2850,
+  "annual_operating_profit_gbp": 32400,
+  "note": "Hypothetical figures from the source conversation; excluding taxes and unentered expenses; not a forecast of actual earnings."
+}
