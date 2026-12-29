@@ -31,8 +31,10 @@ class FieldBrowser(unittest.TestCase):
                                 z.extract(name,src)
                         command("/url",{"url":(src/"index.html").as_uri()})
                         self.exercise(command,folder,code,width,False)
-                        if width==1366:
-                            with running(src) as base:
+                if width==1366:
+                    with driver(binary,width,height,folder,allow_loopback=True) as command:
+                        for code in FILES:
+                            with running(folder/code) as base:
                                 command("/url",{"url":base+"/"})
                                 self.exercise(command,folder,code,width,True)
 
