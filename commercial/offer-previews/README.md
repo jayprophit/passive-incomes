@@ -8,3 +8,5 @@ Open `index.html` in a local clone of this repository. Download links resolve to
 - `simulated-delivery-evidence.json`: exact-byte copy, ZIP extraction and synthetic receipt evidence for eight candidate packages (including the roadmap’s first candidate, OP-001); no customer or sale.
 - Rebuild with `python scripts/build_pilot_offers.py`.
 - Before commercial release, follow the [launch gate plan](../../docs/launch-candidates.md). Test with real buyers only in an approved process; verify price, supported environments, rights, checkout, delivery, support and costs.
+
+- [Native Chrome qualification](../../quality/dispositions/pilot-browser/README.md): real responsive viewport, keyboard, local search and download checks via the hosted runner; no payment integration.

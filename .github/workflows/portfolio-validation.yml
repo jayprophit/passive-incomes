@@ -29,7 +29,12 @@ jobs:
         run: |
           python3 scripts/pilot_checkout.py --rehearse > "$RUNNER_TEMP/pilot-checkout-rehearsal.json"
           python3 -c 'import json, os; from pathlib import Path; p=json.loads((Path(os.environ["RUNNER_TEMP"])/"pilot-checkout-rehearsal.json").read_text()); assert all(r["result"]=="PASS" for r in p["results"]); print("PASS:", p["offer_count"], "offers,", sum(len(r["checks"]) for r in p["results"]), "synthetic lifecycle checks")'
-      - name: Preserve quality and synthetic checkout reports
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Qualify actual pilot interactions and downloads in Chrome
+        run: node scripts/qualify_pilot_browser.mjs --output "$RUNNER_TEMP/pilot-browser-report.json"
+      - name: Preserve quality, synthetic checkout and browser reports
         if: always()
         uses: actions/upload-artifact@v4
         with:
@@ -37,5 +42,6 @@ jobs:
           path: |
             ${{ runner.temp }}/product-quality-report.json
             ${{ runner.temp }}/pilot-checkout-rehearsal.json
+            ${{ runner.temp }}/pilot-browser-report.json
           retention-days: 30
           if-no-files-found: warn
