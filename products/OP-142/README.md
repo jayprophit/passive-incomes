@@ -14,17 +14,12 @@ Animated SVG/CSS templates only; no encoded MP4/WebM is included because this en
 
 ## Evidence and boundaries
 
-Cross-platform motion templates: 4 animated SVG loops, 3 HTML/CSS motion templates, storyboard; ZIP/SVG/JSON checks pass. No encoded MP4/WebM because this environment lacks a video encoder; browser-tested work outstanding.
+Cross-platform motion templates: 4 animated SVG loops, 3 HTML/CSS motion templates, storyboard; ZIP/SVG/JSON checks pass. No encoded MP4/WebM because this environment lacks a video encoder; browser-tested work outstanding. v3.2.0 native FFmpeg encode: added video/op142_original_geometric_loop.mp4 and .webm (640x360, 24 fps, 60 frames, no audio); ffprobe checks passed; human visual/browser playback qualification outstanding.
 
-Original SHA-256: `a40f554eb0d86a323282b58120d3a8cee8b0bb82be505f2414c49493188a1ffe`
+Original SHA-256: `f78a47db1e6d7cec3e3da1eaee6363b844644d91f9b1044e17d975c8d814f5c4`
 
 [Artifact manifest](../evidence/batch-007-manifest.json) · [MIT licence](../../LICENSE) · [Quality standard](../../docs/product-quality-standard.md)
 
 ## Review flags
 
 HTML semantic review: op-142-motion-templates/html/loading_spinner.html; HTML semantic review: op-142-motion-templates/html/lower_third.html; HTML semantic review: op-142-motion-templates/html/title_card.html
-
-
-## v3.2.0 native MP4/WebM
-
-Added `video/op142_original_geometric_loop.mp4` (H.264) and `.webm` (VP9), 640x360, 24 fps, 60 frames, no audio, encoded with FFmpeg. ffprobe checks passed; human visual and browser playback review remain open.

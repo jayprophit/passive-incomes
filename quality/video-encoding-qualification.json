@@ -3,8 +3,8 @@
   "scope": "Native FFmpeg/ffprobe encode of original geometric loop; no audio; NOT human visual, accessibility, browser-playback or commercial acceptance",
   "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers",
   "artifact": "products/OP-142/OP-142_Motion_Animation_and_Video_Templates.zip",
-  "artifact_sha256": "5b6402a03986291356f5cf791b25dfd81faa637c7aebf523ae8ec61b4e6942a3",
-  "artifact_bytes": 39555,
+  "artifact_sha256": "f78a47db1e6d7cec3e3da1eaee6363b844644d91f9b1044e17d975c8d814f5c4",
+  "artifact_bytes": 39556,
   "files": {
     "mp4": {
       "sha256": "0bf642799965a1acfff43215e489c65afd81f061e7fa7f6b174657986175cddd",
@@ -18,7 +18,7 @@
       "format": "mov,mp4,m4a,3gp,3g2,mj2"
     },
     "webm": {
-      "sha256": "0e010c67c9ca74d72b044c45780a23abcba9960d3cf44cb6642c3bf07bf67363",
+      "sha256": "fffbb445c19f9578a3fb3a965ba43f9e6ace1a25f61c16c4e79243409596e0d2",
       "codec": "vp9",
       "width": 640,
       "height": 360,
