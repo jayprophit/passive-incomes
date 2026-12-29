@@ -1,0 +1,400 @@
+{
+  "schema_version": 1,
+  "targets": {
+    "windows_x64": "Windows desktop/laptop x64",
+    "windows_arm64": "Windows desktop/laptop ARM64",
+    "macos_arm64": "macOS Apple silicon",
+    "macos_x64": "macOS Intel",
+    "linux_x64": "Linux distributions x64",
+    "linux_arm64": "Linux distributions ARM64, including appropriate single-board computers",
+    "chromeos": "ChromeOS/Chromebook",
+    "android_phone": "Android phone",
+    "android_tablet": "Android tablet",
+    "ios_phone": "iPhone/iOS",
+    "ipados": "iPad/iPadOS",
+    "browser_chromium": "Chrome/Edge/Chromium-family browsers",
+    "browser_firefox": "Firefox/Gecko",
+    "browser_webkit": "Safari/WebKit, including iOS/iPadOS",
+    "bsd": "BSD desktop/server",
+    "embedded_iot": "Embedded, IoT and robotics hardware",
+    "tv": "TV and large-screen interface",
+    "wearable": "Watch/ring and accessible companion interface",
+    "ar_vr": "AR/VR/glasses",
+    "automotive": "Automotive/vehicle display where safe and authorised",
+    "console": "Game console or game-engine target",
+    "other_specialised": "Other justified operating systems, devices and architectures"
+  },
+  "core_layers": [
+    "user_surface",
+    "domain_logic_or_content",
+    "data_or_artifact_source",
+    "security_privacy_rights",
+    "packaging_install",
+    "functional_validation",
+    "documentation",
+    "distribution_support"
+  ],
+  "additional_layers": [
+    "frontend",
+    "backend_services",
+    "api_integrations",
+    "persistent_storage",
+    "identity_access",
+    "deployment_operations",
+    "observability_recovery",
+    "hardware_manufacturing",
+    "simulation_validation",
+    "accessibility",
+    "commercial_delivery"
+  ],
+  "profiles": {
+    "spreadsheet": {
+      "formats": [
+        "XLSX with formulas",
+        "ODS after independent conversion and recalculation",
+        "CSV plus instructions (data-only)",
+        "offline responsive web calculator or local-first app"
+      ],
+      "architectures": [
+        "native spreadsheet workbook",
+        "portable data export and documentation",
+        "local-first cross-platform app",
+        "optional managed web service"
+      ],
+      "required_layers": []
+    },
+    "document_template": {
+      "formats": [
+        "editable DOCX or ODT",
+        "Markdown/plain text",
+        "PDF for print/view",
+        "HTML or accessible EPUB",
+        "CSV/JSON for tabular data"
+      ],
+      "architectures": [
+        "self-contained editable document/template",
+        "offline accessible web edition",
+        "optional collaborative app"
+      ],
+      "required_layers": []
+    },
+    "data_toolkit": {
+      "formats": [
+        "CSV",
+        "JSON and JSON Schema",
+        "XLSX/ODS reporting view",
+        "Markdown/PDF documentation",
+        "optional offline dashboard"
+      ],
+      "architectures": [
+        "neutral interoperable records",
+        "local validator or calculator",
+        "optional authenticated sync/API"
+      ],
+      "required_layers": []
+    },
+    "web_app": {
+      "formats": [
+        "responsive HTML/CSS/JS",
+        "installable PWA when qualified",
+        "API/JSON export",
+        "native wrappers only if justified"
+      ],
+      "architectures": [
+        "offline-first web app",
+        "local client with durable store",
+        "hosted full-stack app and optional mobile/desktop clients"
+      ],
+      "required_layers": [
+        "frontend",
+        "backend_services",
+        "accessibility",
+        "deployment_operations",
+        "observability_recovery"
+      ]
+    },
+    "local_software": {
+      "formats": [
+        "portable source package",
+        "documented CLI and GUI",
+        "signed native packages where supported",
+        "container or web alternative"
+      ],
+      "architectures": [
+        "local CLI/service",
+        "desktop/mobile client with shared domain layer",
+        "web/PWA companion or remote API"
+      ],
+      "required_layers": [
+        "backend_services",
+        "deployment_operations",
+        "observability_recovery"
+      ]
+    },
+    "plugin_extension": {
+      "formats": [
+        "host-specific signed package",
+        "portable source/SDK",
+        "browser or standalone equivalent when appropriate",
+        "configuration and test fixtures"
+      ],
+      "architectures": [
+        "native host adapter",
+        "independent reusable core plus host adapters",
+        "standalone cross-platform fallback"
+      ],
+      "required_layers": [
+        "backend_services",
+        "api_integrations",
+        "deployment_operations"
+      ]
+    },
+    "ai_agent_workflow": {
+      "formats": [
+        "editable Markdown prompt/workflow",
+        "provider-neutral JSON/YAML",
+        "local model runtime package",
+        "qualified API/UI integration"
+      ],
+      "architectures": [
+        "offline prompt/configuration library",
+        "local inference/orchestration",
+        "hybrid provider-independent full-stack agent system"
+      ],
+      "required_layers": []
+    },
+    "cad_manufacturing": {
+      "formats": [
+        "editable parametric CAD source",
+        "STEP for interchange",
+        "STL or 3MF for additive manufacture",
+        "DXF/SVG for appropriate 2D fabrication",
+        "dimensioned PDF drawings and BOM"
+      ],
+      "architectures": [
+        "original parametric CAD and dimensioned drawing",
+        "mesh and printable variant",
+        "fabrication-ready assembly with documented tolerances and tests"
+      ],
+      "required_layers": [
+        "hardware_manufacturing",
+        "simulation_validation"
+      ]
+    },
+    "electronics_schematic": {
+      "formats": [
+        "editable KiCad schematic and PCB source",
+        "PDF/SVG schematic",
+        "BOM CSV and netlist",
+        "Gerber/drill after design-rule verification",
+        "firmware and simulation files"
+      ],
+      "architectures": [
+        "schematic and circuit simulation",
+        "PCB/firmware with tested hardware",
+        "optional control/dashboard and device API"
+      ],
+      "required_layers": [
+        "hardware_manufacturing",
+        "simulation_validation"
+      ]
+    },
+    "game_asset": {
+      "formats": [
+        "editable Blender or equivalent source",
+        "glTF/GLB",
+        "OBJ with materials",
+        "FBX when qualified",
+        "PNG texture atlas and SVG UI",
+        "WAV/OGG original sound effects"
+      ],
+      "architectures": [
+        "engine-neutral asset pack",
+        "Godot/Unity/Unreal import adapters when tested",
+        "original game-ready demo and modular source"
+      ],
+      "required_layers": []
+    },
+    "visual_stock": {
+      "formats": [
+        "editable SVG or layered source where appropriate",
+        "PNG transparent or lossless",
+        "JPEG/WebP/AVIF photos and backgrounds",
+        "print PDF",
+        "texture atlases and metadata"
+      ],
+      "architectures": [
+        "original still asset pack",
+        "editable source and portable raster derivatives",
+        "qualified marketplace/storefront bundle"
+      ],
+      "required_layers": []
+    },
+    "video_motion": {
+      "formats": [
+        "editable scene/project source",
+        "MP4/H.264 where qualified",
+        "WebM",
+        "PNG image sequence",
+        "caption SRT/VTT and storyboard PDF"
+      ],
+      "architectures": [
+        "original stock clip or loop",
+        "editable motion template",
+        "cross-editor source and rendered delivery"
+      ],
+      "required_layers": []
+    },
+    "audio_sound": {
+      "formats": [
+        "original WAV/PCM master",
+        "FLAC lossless",
+        "OGG/MP3 listening preview where qualified",
+        "sample/preset metadata JSON/CSV",
+        "MIDI only for original notes",
+        "host-specific presets/plugins where tested"
+      ],
+      "architectures": [
+        "original sound effects or samples",
+        "editable synthesis recipes/presets",
+        "host-specific instrument/effect with standalone render path"
+      ],
+      "required_layers": []
+    },
+    "scientific_reference": {
+      "formats": [
+        "PDF/EPUB reference",
+        "Markdown/source and citations",
+        "CSV/JSON dataset",
+        "HTML offline viewer",
+        "qualified API or simulation package"
+      ],
+      "architectures": [
+        "evidence-backed reference/data package",
+        "local calculator or simulator",
+        "optional versioned research API/full-stack viewer"
+      ],
+      "required_layers": []
+    },
+    "physical_product": {
+      "formats": [
+        "CAD source/STEP",
+        "dimensioned PDF and assembly guide",
+        "BOM CSV",
+        "fabrication and test records",
+        "firmware/control files if applicable"
+      ],
+      "architectures": [
+        "design and simulation",
+        "qualified physical prototype and manufacturing pathway",
+        "appropriate device software/API and UI"
+      ],
+      "required_layers": [
+        "hardware_manufacturing",
+        "simulation_validation"
+      ]
+    },
+    "financial_research": {
+      "formats": [
+        "XLSX/ODS or CSV scenarios",
+        "offline HTML calculator",
+        "JSON assumptions and evidence",
+        "PDF guide",
+        "local-first research dashboard"
+      ],
+      "architectures": [
+        "neutral educational/recordkeeping workbook",
+        "offline transparent calculator",
+        "qualified research app; no live financial execution by default"
+      ],
+      "required_layers": []
+    },
+    "business_service": {
+      "formats": [
+        "scope and deliverables PDF/Markdown",
+        "editable forms/documents",
+        "CSV/JSON records",
+        "web or client portal where justified"
+      ],
+      "architectures": [
+        "complete fixed-scope service delivery process",
+        "local operations toolkit",
+        "qualified client-facing full-stack workflow"
+      ],
+      "required_layers": []
+    },
+    "platform_infrastructure": {
+      "formats": [
+        "versioned source and SDK",
+        "container/VM/native packages",
+        "documented APIs and manifests",
+        "browser/mobile/desktop management clients"
+      ],
+      "architectures": [
+        "local-first modular system",
+        "self-hosted cross-platform services",
+        "federated/hybrid platform with security, recovery and deployment"
+      ],
+      "required_layers": [
+        "frontend",
+        "backend_services",
+        "api_integrations",
+        "persistent_storage",
+        "identity_access",
+        "deployment_operations",
+        "observability_recovery"
+      ]
+    },
+    "game_application": {
+      "formats": [
+        "editable project source",
+        "desktop/mobile/web builds when qualified",
+        "engine-neutral assets and data",
+        "accessible controls and documentation"
+      ],
+      "architectures": [
+        "original engine-neutral core",
+        "native/mobile/web client adapters",
+        "optional authenticated online service"
+      ],
+      "required_layers": [
+        "frontend",
+        "backend_services",
+        "persistent_storage",
+        "accessibility",
+        "deployment_operations"
+      ]
+    },
+    "scope_required": {
+      "formats": [
+        "editable source when appropriate",
+        "portable open interchange format",
+        "accessible viewing or usage format",
+        "documented alternative platform workflow"
+      ],
+      "architectures": [
+        "scope the actual user task first",
+        "choose smallest complete delivery stack",
+        "qualify alternative clients and delivery formats"
+      ],
+      "required_layers": []
+    },
+    "web_template": {
+      "formats": [
+        "editable HTML/CSS/JS source",
+        "responsive offline demo",
+        "design tokens and SVG/PNG assets",
+        "framework adapters only when validated"
+      ],
+      "architectures": [
+        "static responsive template",
+        "portable component library",
+        "optional qualified full-stack adaptation"
+      ],
+      "required_layers": [
+        "frontend",
+        "accessibility"
+      ]
+    }
+  }
+}

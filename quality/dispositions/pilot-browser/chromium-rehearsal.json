@@ -1,0 +1,345 @@
+{
+  "scope": "Actual native Chromium DevTools browser navigation, responsiveness, input, filters, exact downloads. No commercial release, real payment, complete accessibility, full visual, mobile OS or independent acceptance.",
+  "engine": "Google Chrome 159.0.8154.58",
+  "offers_sha256": "24e7ec64e4af922c482fa37eb0e87e808f34f95348acaa02177b8ba274d0ecbb",
+  "preview_sha256": "493243954e5a854b0becb7432380d85b6fa3be70712c3ca4e08638776d04f4a2",
+  "artifact_hashes": {
+    "OP-092": "e26842fefec634d22c5ccc8290e3830772286cb87bc9257639182bd088dfa033",
+    "OP-794": "74d25979913084df4691e80c5afcc828d199120a286d01c6f58397b1f9b00d9e"
+  },
+  "results": [
+    {
+      "check": "preview no horizontal overflow 320px",
+      "result": "PASS",
+      "detail": {
+        "viewport": 305,
+        "width": 305,
+        "innerWidth": 320
+      }
+    },
+    {
+      "check": "preview no horizontal overflow 390px",
+      "result": "PASS",
+      "detail": {
+        "viewport": 375,
+        "width": 375,
+        "innerWidth": 390
+      }
+    },
+    {
+      "check": "preview no horizontal overflow 768px",
+      "result": "PASS",
+      "detail": {
+        "viewport": 753,
+        "width": 753,
+        "innerWidth": 768
+      }
+    },
+    {
+      "check": "preview no horizontal overflow 1280px",
+      "result": "PASS",
+      "detail": {
+        "viewport": 1265,
+        "width": 1265,
+        "innerWidth": 1280
+      }
+    },
+    {
+      "check": "preview keyboard filter Creator",
+      "result": "PASS",
+      "detail": {
+        "count": 1,
+        "status": "1 previews",
+        "pressed": "true"
+      }
+    },
+    {
+      "check": "preview keyboard filter Business",
+      "result": "PASS",
+      "detail": {
+        "count": 3,
+        "status": "3 previews",
+        "pressed": "true"
+      }
+    },
+    {
+      "check": "preview keyboard filter Developer",
+      "result": "PASS",
+      "detail": {
+        "count": 4,
+        "status": "4 previews",
+        "pressed": "true"
+      }
+    },
+    {
+      "check": "preview keyboard filter all",
+      "result": "PASS",
+      "detail": {
+        "count": 8,
+        "status": "8 previews",
+        "pressed": "true"
+      }
+    },
+    {
+      "check": "preview actual download OP-001",
+      "result": "PASS",
+      "detail": {
+        "sha256": "37320b04ba808537ac1be25996ba88c35ad779eba03f3a83bc637dca03a6a4e0",
+        "bytes": 14465,
+        "expected_sha256": "37320b04ba808537ac1be25996ba88c35ad779eba03f3a83bc637dca03a6a4e0",
+        "progress_event_observed": true
+      }
+    },
+    {
+      "check": "preview actual download OP-010",
+      "result": "PASS",
+      "detail": {
+        "sha256": "2832b05a5952503ddbb1c79866835ed24386f5f9f5c43c4a91266ff67a921800",
+        "bytes": 41162,
+        "expected_sha256": "2832b05a5952503ddbb1c79866835ed24386f5f9f5c43c4a91266ff67a921800",
+        "progress_event_observed": true
+      }
+    },
+    {
+      "check": "preview actual download OP-011",
+      "result": "PASS",
+      "detail": {
+        "sha256": "03dec68a04952c98422a5c6945e205830619e5e34a2b8b4d896186dc8a6c0448",
+        "bytes": 74810,
+        "expected_sha256": "03dec68a04952c98422a5c6945e205830619e5e34a2b8b4d896186dc8a6c0448",
+        "progress_event_observed": true
+      }
+    },
+    {
+      "check": "preview actual download OP-006",
+      "result": "PASS",
+      "detail": {
+        "sha256": "67e5aae64fa041245f0cde074ad5ff54a3ae3cf4035c20227b790457444ff1e5",
+        "bytes": 7746,
+        "expected_sha256": "67e5aae64fa041245f0cde074ad5ff54a3ae3cf4035c20227b790457444ff1e5",
+        "progress_event_observed": true
+      }
+    },
+    {
+      "check": "preview actual download OP-768",
+      "result": "PASS",
+      "detail": {
+        "sha256": "bee39facb5b43eb56a6c8c1814838f4de887f28111d5377059c0155fa0cfd3c2",
+        "bytes": 2286,
+        "expected_sha256": "bee39facb5b43eb56a6c8c1814838f4de887f28111d5377059c0155fa0cfd3c2",
+        "progress_event_observed": true
+      }
+    },
+    {
+      "check": "preview actual download OP-092",
+      "result": "PASS",
+      "detail": {
+        "sha256": "e26842fefec634d22c5ccc8290e3830772286cb87bc9257639182bd088dfa033",
+        "bytes": 2530,
+        "expected_sha256": "e26842fefec634d22c5ccc8290e3830772286cb87bc9257639182bd088dfa033",
+        "progress_event_observed": true
+      }
+    },
+    {
+      "check": "preview actual download OP-784",
+      "result": "PASS",
+      "detail": {
+        "sha256": "8acfad7e825c4dd6591f3e4d8e43c8c18c00d0db439c8ad5f11373ce407396a4",
+        "bytes": 2664,
+        "expected_sha256": "8acfad7e825c4dd6591f3e4d8e43c8c18c00d0db439c8ad5f11373ce407396a4",
+        "progress_event_observed": true
+      }
+    },
+    {
+      "check": "preview actual download OP-794",
+      "result": "PASS",
+      "detail": {
+        "sha256": "74d25979913084df4691e80c5afcc828d199120a286d01c6f58397b1f9b00d9e",
+        "bytes": 3235,
+        "expected_sha256": "74d25979913084df4691e80c5afcc828d199120a286d01c6f58397b1f9b00d9e",
+        "progress_event_observed": true
+      }
+    },
+    {
+      "check": "preview no payment capture form",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "OP-092 no horizontal overflow 320px",
+      "result": "PASS",
+      "detail": {
+        "viewport": 305,
+        "width": 305,
+        "innerWidth": 320
+      }
+    },
+    {
+      "check": "OP-092 no horizontal overflow 390px",
+      "result": "PASS",
+      "detail": {
+        "viewport": 375,
+        "width": 375,
+        "innerWidth": 390
+      }
+    },
+    {
+      "check": "OP-092 no horizontal overflow 768px",
+      "result": "PASS",
+      "detail": {
+        "viewport": 753,
+        "width": 753,
+        "innerWidth": 768
+      }
+    },
+    {
+      "check": "OP-092 no horizontal overflow 1280px",
+      "result": "PASS",
+      "detail": {
+        "viewport": 1265,
+        "width": 1265,
+        "innerWidth": 1280
+      }
+    },
+    {
+      "check": "OP-092 keyboard navigation nav a[href=\"#features\"]",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "OP-092 keyboard navigation nav a[href=\"#preview\"]",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "OP-092 keyboard navigation a.button",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "OP-092 main heading and no payment form",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "OP-794 no horizontal overflow 320px",
+      "result": "PASS",
+      "detail": {
+        "viewport": 305,
+        "width": 305,
+        "innerWidth": 320
+      }
+    },
+    {
+      "check": "OP-794 no horizontal overflow 390px",
+      "result": "PASS",
+      "detail": {
+        "viewport": 375,
+        "width": 375,
+        "innerWidth": 390
+      }
+    },
+    {
+      "check": "OP-794 no horizontal overflow 768px",
+      "result": "PASS",
+      "detail": {
+        "viewport": 753,
+        "width": 753,
+        "innerWidth": 768
+      }
+    },
+    {
+      "check": "OP-794 no horizontal overflow 1280px",
+      "result": "PASS",
+      "detail": {
+        "viewport": 1265,
+        "width": 1265,
+        "innerWidth": 1280
+      }
+    },
+    {
+      "check": "OP-794 search \"\"",
+      "result": "PASS",
+      "detail": {
+        "expected": 4,
+        "actual": 4,
+        "query": ""
+      }
+    },
+    {
+      "check": "OP-794 search \"VERSION\"",
+      "result": "PASS",
+      "detail": {
+        "expected": 1,
+        "actual": 1,
+        "query": "VERSION"
+      }
+    },
+    {
+      "check": "OP-794 search \" input format \"",
+      "result": "PASS",
+      "detail": {
+        "expected": 1,
+        "actual": 1,
+        "query": " input format "
+      }
+    },
+    {
+      "check": "OP-794 search \"record actual\"",
+      "result": "PASS",
+      "detail": {
+        "expected": 1,
+        "actual": 1,
+        "query": "record actual"
+      }
+    },
+    {
+      "check": "OP-794 search \"nonexistent topic\"",
+      "result": "PASS",
+      "detail": {
+        "expected": 0,
+        "actual": 0,
+        "query": "nonexistent topic"
+      }
+    },
+    {
+      "check": "OP-794 search \"<img src=x onerror=alert(1)>\"",
+      "result": "PASS",
+      "detail": {
+        "expected": 0,
+        "actual": 0,
+        "query": "<img src=x onerror=alert(1)>"
+      }
+    },
+    {
+      "check": "OP-794 search \"\"",
+      "result": "PASS",
+      "detail": {
+        "expected": 4,
+        "actual": 4,
+        "query": ""
+      }
+    },
+    {
+      "check": "OP-794 labeled search and live status",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "no page-originated external HTTP(S) requests",
+      "result": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "no uncaught JavaScript errors",
+      "result": "PASS",
+      "detail": 0
+    }
+  ],
+  "summary": {
+    "checks": 39,
+    "passed": 39,
+    "failed": 0
+  },
+  "execution_errors": []
+}

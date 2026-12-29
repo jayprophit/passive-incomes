@@ -284,3 +284,8 @@ See [`CITATION.cff`](CITATION.cff). Plain-text form:
 
 Derived from the source portfolio conversation “Monetising Existing Ideas” and the attached `Commercial_Portfolio_Master.xlsx` / `Commercial_Portfolio_All_Entries.csv`. The public-sector indicators in [`docs/market-evidence.md`](docs/market-evidence.md) are sourced to DBT, ONS, DSIT, DCMS, DfE and Ukie as recorded in the workbook.
 
+## Cross-platform and complete product builds
+
+- [Product platform and stack matrix](registry/platform-stack-matrix.csv) — all opportunity IDs, planned delivery profiles, multiple distribution choices and explicit evidence status.
+- [Cross-platform/full-stack completion standard](quality/platform-support/README.md) — target groups, applicable stack layers and qualification gates.
+- [Creative asset and engineering product range](quality/platform-support/creative-asset-range.md) — CAD models, designs, blueprints, schematics, game assets, imagery, video, audio, sound banks and plugins; candidate choices, not manufactured or released assets.
