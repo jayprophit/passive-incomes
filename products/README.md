@@ -231,3 +231,17 @@ The workbook generator is [scripts/build_starter_workbooks.mjs](../scripts/build
 - **OP-100** game asset pack now includes original unit-cube `cube.glb`, `cube.gltf` and `cube.obj` under `game-assets/models/`.
 - **OP-251** CAD bundle now includes an original unit-cube `cube.3mf` under `cad/samples/`.
 - Structural container/parse checks pass 4/4 (`quality/format-samples-validation.json`). These samples are **not** engine-imported, slicer-tested, fabricated or engineering-qualified.
+
+
+## Creative Batch 012 — native-tested original asset collections
+
+| ID | Download | Contents / stage |
+|---|---|---|
+| [OP-100](OP-100/README.md) | [Field Station Game Props](OP-100/OP-100_Field_Station_Game_Props.zip) | Four original low-poly environmental props for an independent research-habitat theme. Additional edition; preserve existing primary prototype. |
+| [OP-244](OP-244/README.md) | [FieldGrid Modular Trays](OP-244/OP-244_FieldGrid_Modular_Trays.zip) | Three matched-footprint, non-load-bearing desktop organisation trays. New prototype. |
+| [OP-272](OP-272/README.md) | [FieldNotes Science Illustrations](OP-272/OP-272_FieldNotes_Science_Illustrations.zip) | Three original conceptual physics diagrams, each with light and dark variations. New prototype. |
+| [OP-448](OP-448/README.md) | [FieldMotion Silent Backgrounds](OP-448/OP-448_FieldMotion_Silent_Backgrounds.zip) | Two original silent motion backgrounds, with an intentionally clear left title area. New prototype. |
+| [OP-438](OP-438/README.md) | [FieldSignal UI Sound Library](OP-438/OP-438_FieldSignal_UI_Sound_Library.zip) | Eight original non-musical synthetic interface and mechanical one-shot sound effects. Additional edition; preserve existing primary prototype. |
+| [OP-453](OP-453/README.md) | [Field Scene Inventory Godot](OP-453/OP-453_Field_Scene_Inventory_Godot.zip) | Read-only Godot editor scene-inventory plugin with a runnable synthetic scene. New prototype. |
+
+Six actual downloadable packages, four newly prototyped opportunity IDs and two additional editions. [Exact hashes](evidence/batch-creative012-manifest.json) · [Native tests](evidence/batch-creative012-native-tests.json) · [Build sources](../scripts/creative_batch012/README.md). No physical manufacture, universal compatibility, independent acceptance or paid sale is asserted.

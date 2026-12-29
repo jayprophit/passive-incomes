@@ -76,3 +76,7 @@ Reuse the authorised creative capabilities of Aetherius OS and recorded canonica
 5. Optional recurring collection/library or managed software service only when ongoing product value, costs, retention, support and operations are real.
 
 Start with one original game/3D asset theme, one CAD/accessory series, one background/illustration series and one original sound-effects bank. Reuse source rather than reselling equivalent derivative files as unrelated products. Each pack has a product-specific acceptance record, provenance, format/OS/type compatibility, actual import/render checks, qualified rights and user-facing demonstration before commercial release.
+
+## Creative Batch 012 native prototypes and additional editions
+
+The [product library](../../products/README.md#creative-batch-012--native-tested-original-asset-collections) now includes four new original prototypes (OP-244 modular CAD trays, OP-272 science stock illustrations, OP-448 silent motion templates, OP-453 Godot plugin) and two additional native-tested editions under existing OP-100 and OP-438. [Pinned native checks](../../products/evidence/batch-creative012-native-tests.json). The remaining candidate choices above are not automatically built. Specific OP-467 canonical one-shot engine work remains separate. Aetherius OS current and historically pinned trees were checked during authoring; the older Poietek provenance identifies AGPL-3.0 original recipes and no commercial recordings. No AGPL code, sample or existing engine was copied into the MIT packages.

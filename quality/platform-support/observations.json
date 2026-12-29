@@ -62,5 +62,23 @@
         "sha256": "137ce6f75cd372f86a13561b9694c7c2a11507b00ccb8ffa56e6eebda01fbb96"
       }
     ]
+  },
+  "native_creative_batch012": {
+    "ids": [
+      "OP-100",
+      "OP-244",
+      "OP-272",
+      "OP-448",
+      "OP-438",
+      "OP-453"
+    ],
+    "observed": "Linux-hosted native CAD STEP reimport/STL closure, Blender and Godot GLB imports, Inkscape SVG raster output, FFmpeg complete video decode and lossless SFX equality, Godot editor activation and scene inventory core.",
+    "limitations": "No physical print, hardware device or additional OS/engine/editor qualification; no independent commercial acceptance.",
+    "evidence": [
+      {
+        "path": "products/evidence/batch-creative012-native-tests.json",
+        "sha256": "27286cabcdc01e0d357a4b072bf8408c4cf6ffbc2262e45dc3027ff3f68e99ee"
+      }
+    ]
   }
 }

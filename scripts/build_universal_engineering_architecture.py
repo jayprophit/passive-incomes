@@ -165,16 +165,41 @@ def run():
         return ";".join(types), ";".join(formats)
     OPPS=[]
     WPK=[]
-    wpk_n=1
+    # Active/archived work-package identifiers are permanent. A changed status must first be reconciled.
+    prior={}
+    for name in ("work-packages.csv","completed-work-packages.csv"):
+        path=EK/name
+        if path.exists():
+            for item in csv.DictReader(path.open(encoding="utf-8",newline="")):
+                oid=item["opportunity_id"]
+                if oid in prior or item["work_package_id"] in prior.values():
+                    raise ValueError("Duplicate permanent work-package ID")
+                prior[oid]=item["work_package_id"]
+    archived_ids=set()
+    archived_file=EK/"completed-work-packages.csv"
+    if archived_file.exists():
+        archived_ids={r["opportunity_id"] for r in csv.DictReader(archived_file.open(encoding="utf-8",newline=""))}
+    active_ids=set(prior)-archived_ids
+    wpk_n=max((int(v.rsplit("-",1)[1]) for v in prior.values()),default=0)+1
+    def wpk_for(oid):
+        nonlocal wpk_n
+        if oid in archived_ids:
+            raise ValueError("Archived work package reactivated; reconcile explicitly")
+        if oid in prior:
+            return prior[oid]
+        value=f"WPK-U-{wpk_n:04d}"; wpk_n+=1
+        return value
     for r in rows:
         oid=r["Opportunity ID or reference"]; status=r.get("Build status","idea"); types,formats=classify(r)
         if status=="prototype":
-            route="MAINTAIN_AND_QUALIFY"; wpk=""
+            if oid in active_ids:
+                raise ValueError("Prototype status changed; run scripts/reconcile_universal_product_status.py first")
+            route="MAINTAIN_AND_QUALIFY"; wpk=prior.get(oid,"")
         else:
             if status=="spec":
-                route="SPECIFY_OR_RECONCILE_EXTERNAL_CANONICAL_SPEC"; wpk=f"WPK-U-{wpk_n:04d}"; wpk_n+=1
+                route="SPECIFY_OR_RECONCILE_EXTERNAL_CANONICAL_SPEC"; wpk=wpk_for(oid)
             else:
-                route="BUILD_PROTOTYPE"; wpk=f"WPK-U-{wpk_n:04d}"; wpk_n+=1
+                route="BUILD_PROTOTYPE"; wpk=wpk_for(oid)
             WPK.append([wpk,oid,route,"data/passive-incomes-catalog.csv / registry/built-products.csv",f"products/{oid}",f"Build product-specific prototype package for: {r['Entry / product / service']}",f"Deliverable types: {types}; formats: {formats}; respect scope and disclaimers","Source-scope, applicable licences and domain constraints",f"Research/specify -> build -> structural/functional test -> package -> update registry -> verify -> evidence review","Unit/structural tests where applicable; functional/browser/database tests where tooling permits; zero fabricated claims","Security/privacy review appropriate to domain; no secrets; safe local-first defaults","Standard library/open tools only; no additional paid spend",f"Artifact matches opportunity scope and builds via documented route; evidence recorded; {r.get('Release gate / requirements','')}","Remove/park generated artifact if tests or scope fail; preserve failure evidence","Artifact hash/manifest, first-use guide, test output and limitations","Prototype creation authorised by current user instruction; no commercial release, external publish, spend or regulated activity without separate gate","All applicable prototype checks pass, registry and catalogs regenerated, evidence manifest committed; qualification gates explicitly tracked"])
         OPPS.append([oid,r["Entry / product / service"],r.get("Division / field",""),r.get("Market segment",""),status,types,formats,route,wpk,";".join(layers_for(r["Entry / product / service"]+" "+r.get("Market opportunity / scope",""))),"PROPOSED" if status=="idea" else ("EXISTING_PROTOTYPE" if status=="prototype" else "EXTERNAL_SPEC")])
     opp_count = write_csv("product-opportunities.csv", ["opportunity_id","name","division","subject","existing_build_status","deliverable_types","formats","build_route","work_package_id","architecture_layers","classification_status"], OPPS)
@@ -299,6 +324,8 @@ Applied from **Universal Document-to-Architecture Engineering Protocol v1.0**.
 - Existing specs: **{specs}**; unbuilt ideas/work packages: **{ideas}**.
 - Independent verification: **0/{prototypes}** (no named independent verifier evidence).
 - No new prototypes built by this mapping run.
+
+Completed prototype work packages (not independent acceptance) retain their original IDs in [completed-work-packages.csv](completed-work-packages.csv).
 
 ## Limits and rules
 - Extraction/mapping does not implement or verify a capability.

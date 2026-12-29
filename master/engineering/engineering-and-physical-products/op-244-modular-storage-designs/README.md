@@ -27,12 +27,12 @@ source_entry_id: "SRC-0251"
 provenance: "Digital design library; Detailed feed ingestion"
 trace_resolution: "New granular opportunity"
 product_folder: "master/engineering/engineering-and-physical-products/op-244-modular-storage-designs/"
-build_status: "idea"
-repository_built: null
-artifact_url: null
-built_by: null
-built_at: null
-build_notes: null
+build_status: "prototype"
+repository_built: "https://github.com/jayprophit/passive-incomes/tree/main/products/OP-244"
+artifact_url: "https://github.com/jayprophit/passive-incomes/blob/main/products/OP-244/OP-244_FieldGrid_Modular_Trays.zip"
+built_by: "Kai (AI-assisted)"
+built_at: "2026-12-29"
+build_notes: "Native STEP solid, bounding box and volume checks plus closed STL edge checks. No physical printing or fit testing; do not use for food, load-bearing, electrical or safety-critical purposes. Product-specific rights, customer and commercial-delivery qualification outstanding."
 ---
 
 # OP-244 — Modular storage designs
@@ -101,12 +101,12 @@ build_notes: null
 
 | Field | Value |
 |---|---|
-| Build status | `idea` |
-| Repository built | _not yet built_ |
-| Artifact / app URL | _none_ |
-| Built by | — |
-| Built at | — |
-| Notes | — |
+| Build status | `prototype` |
+| Repository built | <https://github.com/jayprophit/passive-incomes/tree/main/products/OP-244> |
+| Artifact / app URL | <https://github.com/jayprophit/passive-incomes/blob/main/products/OP-244/OP-244_FieldGrid_Modular_Trays.zip> |
+| Built by | Kai (AI-assisted) |
+| Built at | 2026-12-29 |
+| Notes | Native STEP solid, bounding box and volume checks plus closed STL edge checks. No physical printing or fit testing; do not use for food, load-bearing, electrical or safety-critical purposes. Product-specific rights, customer and commercial-delivery qualification outstanding. |
 
 **Is this built?** Add the repository URL (and optional app URL) to
 [`registry/built-products.csv`](../../../../registry/built-products.csv) and open a pull request,

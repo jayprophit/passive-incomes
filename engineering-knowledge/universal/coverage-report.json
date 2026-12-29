@@ -8,9 +8,9 @@
   "requirements_generated": 1516,
   "architecture_mappings": 2237,
   "product_opportunities": 835,
-  "existing_prototypes": 138,
+  "existing_prototypes": 142,
   "existing_specs": 2,
-  "unbuilt_work_packages": 697,
+  "unbuilt_work_packages": 693,
   "independent_verified": 0,
   "coverage_metrics": {
     "source_ingestion": {
@@ -19,13 +19,13 @@
       "method": "all discovered local files referenced"
     },
     "prototype_implementation": {
-      "numerator": 138,
+      "numerator": 142,
       "denominator": 835,
       "method": "registry build status"
     },
     "independent_verification": {
       "numerator": 0,
-      "denominator": 138,
+      "denominator": 142,
       "method": "no named independent verifier evidence"
     }
   },

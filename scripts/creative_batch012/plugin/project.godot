@@ -1,0 +1,11 @@
+config_version=5
+
+[application]
+config/name="Field Inventory Example"
+run/main_scene="res://example.tscn"
+
+[editor_plugins]
+enabled=PackedStringArray("res://addons/field_inventory/plugin.cfg")
+
+[rendering]
+renderer/rendering_method="gl_compatibility"

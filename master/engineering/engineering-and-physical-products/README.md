@@ -4,7 +4,7 @@
 
 **Category:** [Engineering](../README.md) · **Subject:** Engineering and physical products  
 **Items:** 67 · **Waves:** W1: 18, W2: 1, W3: 24, W4: 24 · **Price span:** £3–£500  
-**Build status:** `idea`: 63, `prototype`: 4
+**Build status:** `idea`: 62, `prototype`: 5
 
 > CAD, CNC, electronics, robotics, digital twins, manufacturing, IoT, STEM kits
 
@@ -23,7 +23,7 @@
 | [OP-241](op-241-dxf-design-files/README.md) | DXF design files | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `idea` | — |
 | [OP-242](op-242-household-organisation-designs/README.md) | Household organisation designs | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `idea` | — |
 | [OP-243](op-243-workshop-equipment-designs/README.md) | Workshop equipment designs | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `idea` | — |
-| [OP-244](op-244-modular-storage-designs/README.md) | Modular storage designs | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `idea` | — |
+| [OP-244](op-244-modular-storage-designs/README.md) | Modular storage designs | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-244) |
 | [OP-245](op-245-electronics-enclosure-designs/README.md) | Electronics enclosure designs | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `idea` | — |
 | [OP-247](op-247-educational-model-designs/README.md) | Educational model designs | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `idea` | — |
 | [OP-248](op-248-robotics-component-designs/README.md) | Robotics component designs | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `idea` | — |

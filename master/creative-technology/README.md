@@ -12,7 +12,7 @@
 | Subjects | 3 |
 | Launch phases | W1 (8), W3 (69), W4 (4), W5 (1) |
 | Price span (listed prices) | £3–£300 |
-| Build status | `idea` (71), `prototype` (10), `spec` (1) |
+| Build status | `idea` (69), `prototype` (12), `spec` (1) |
 
 ## Subjects in this category
 
@@ -43,12 +43,12 @@
 | [OP-445](creative-audio/op-445-photography-original-presets/README.md) | Photography original presets | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
 | [OP-446](creative-audio/op-446-video-editing-applications/README.md) | Video editing applications | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
 | [OP-447](creative-audio/op-447-video-effects/README.md) | Video effects | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
-| [OP-448](creative-audio/op-448-motion-templates/README.md) | Motion templates | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
+| [OP-448](creative-audio/op-448-motion-templates/README.md) | Motion templates | Creative audio | W3 | £5–£100 per asset or licence | `prototype` |
 | [OP-449](creative-audio/op-449-graphics-design-assets/README.md) | Graphics design assets | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
 | [OP-450](creative-audio/op-450-graphics-software/README.md) | Graphics software | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
 | [OP-451](creative-audio/op-451-original-animation-packs/README.md) | Original animation packs | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
 | [OP-452](creative-audio/op-452-animation-software-tools/README.md) | Animation software tools | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
-| [OP-453](creative-audio/op-453-game-engine-plugins/README.md) | Game engine plugins | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
+| [OP-453](creative-audio/op-453-game-engine-plugins/README.md) | Game engine plugins | Creative audio | W3 | £5–£100 per asset or licence | `prototype` |
 | [OP-454](creative-audio/op-454-original-game-assets/README.md) | Original game assets | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
 | [OP-455](creative-audio/op-455-film-storyboards/README.md) | Film storyboards | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
 | [OP-456](creative-audio/op-456-film-production-tools/README.md) | Film production tools | Creative audio | W3 | £5–£100 per asset or licence | `idea` |

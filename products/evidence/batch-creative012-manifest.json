@@ -1,0 +1,44 @@
+{
+  "batch": "creative012",
+  "date": "2026-12-29",
+  "stage": "prototype",
+  "validation": "Native tools and local synthetic fixtures; no physical manufacture, full device compatibility, customer, independent or commercial acceptance.",
+  "files": {
+    "products/OP-100/OP-100_Field_Station_Game_Props.zip": {
+      "sha256": "bade48d24db8349be2b5690c8153a7a8aea11a212ef279fe8083c0949a109fc2",
+      "bytes": 453472,
+      "member_count": 20,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-244/OP-244_FieldGrid_Modular_Trays.zip": {
+      "sha256": "58d4c3050875c8b45b2c56df9e65e34d9cd38cd7ef766fef38debe15c6c4ffc8",
+      "bytes": 65813,
+      "member_count": 14,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-272/OP-272_FieldNotes_Science_Illustrations.zip": {
+      "sha256": "be4025b6a60310827ce33ee3da4f2c1624bdd3eac908e828b23789d4b635628f",
+      "bytes": 393009,
+      "member_count": 16,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-448/OP-448_FieldMotion_Silent_Backgrounds.zip": {
+      "sha256": "5e27df9aeffa075777a9819e275eba78791f8dec79d7a2b671d37ac210e1b652",
+      "bytes": 346857,
+      "member_count": 9,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-438/OP-438_FieldSignal_UI_Sound_Library.zip": {
+      "sha256": "f27e710e4b356b0bfa2f03a3bf5bcd2db2550092e86373fd9863e8bf33b234f7",
+      "bytes": 313199,
+      "member_count": 21,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-453/OP-453_Field_Scene_Inventory_Godot.zip": {
+      "sha256": "8e553ac89f00bf10180a225ac8ed3811c801f70f1bd97b20589e74c5c072da12",
+      "bytes": 4734,
+      "member_count": 9,
+      "zip_integrity": "PASS"
+    }
+  }
+}

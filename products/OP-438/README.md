@@ -23,3 +23,9 @@ Original SHA-256: `be80a218eae8878ac42ddf1d2479cc66406cc4e8d7b078a2bce626886f4f0
 ## Review flags
 
 wording review (not proof of unsupported claim): op-438-original-sample-libraries/README.md
+
+## Additional native-tested edition
+
+[OP-438_FieldSignal_UI_Sound_Library.zip](OP-438_FieldSignal_UI_Sound_Library.zip) — Eight original non-musical WAV/FLAC effects; native lossless decode and PCM verification.
+
+[Native tests](../evidence/batch-creative012-native-tests.json) · [Exact artifact manifest](../evidence/batch-creative012-manifest.json)
