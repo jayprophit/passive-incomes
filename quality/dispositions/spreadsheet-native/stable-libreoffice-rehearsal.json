@@ -1,0 +1,1372 @@
+{
+  "scope": "Real headless LibreOffice Calc recalculation of disposable populated copies of manifest-pinned workbooks; not Microsoft Excel, GUI, customer or production release qualification.",
+  "engine": "LibreOffice 26.2.7.3 620(Build:3)",
+  "scenario_selection": "both",
+  "workers": 2,
+  "manifest_sha256": "693057d31b7832d830be6a793d11156561cb4f8c611cbca539fb6c4de596a971",
+  "editions": [
+    {
+      "opportunity_id": "OP-001",
+      "path": "products/OP-001/delivery/OP-001_Delivery_Edition_v0.2.zip",
+      "sha256": "37320b04ba808537ac1be25996ba88c35ad779eba03f3a83bc637dca03a6a4e0",
+      "components": [
+        "OP-001"
+      ]
+    },
+    {
+      "opportunity_id": "OP-002",
+      "path": "products/OP-002/delivery/OP-002_Delivery_Edition_v0.2.zip",
+      "sha256": "b019c65d03ef6215ab498992c4e952f9a95e171377f98b4ca67be363facc6508",
+      "components": [
+        "OP-002"
+      ]
+    },
+    {
+      "opportunity_id": "OP-003",
+      "path": "products/OP-003/delivery/OP-003_Delivery_Edition_v0.2.zip",
+      "sha256": "a9955b1de9f6162ca02d7c692f4fbb9ecf22d65fe7ca9b124e624ef683fa4ac9",
+      "components": [
+        "OP-003"
+      ]
+    },
+    {
+      "opportunity_id": "OP-004",
+      "path": "products/OP-004/delivery/OP-004_Delivery_Edition_v0.2.zip",
+      "sha256": "7009bfa7d70951cc3d19478c17dfcf128f1091a0886a1db5af92c81108fcf89d",
+      "components": [
+        "OP-004"
+      ]
+    },
+    {
+      "opportunity_id": "OP-008",
+      "path": "products/OP-008/delivery/OP-008_Delivery_Edition_v0.2.zip",
+      "sha256": "fbe04bb0c942d359bf230e3da392348a87160f6ed95e09d3ca622166ea06c87d",
+      "components": [
+        "OP-008"
+      ]
+    },
+    {
+      "opportunity_id": "OP-010",
+      "path": "products/OP-010/delivery/OP-010_Delivery_Edition_v0.2.zip",
+      "sha256": "2832b05a5952503ddbb1c79866835ed24386f5f9f5c43c4a91266ff67a921800",
+      "components": [
+        "OP-001",
+        "OP-002",
+        "OP-003",
+        "OP-004"
+      ]
+    },
+    {
+      "opportunity_id": "OP-011",
+      "path": "products/OP-011/delivery/OP-011_Delivery_Edition_v0.2.zip",
+      "sha256": "03dec68a04952c98422a5c6945e205830619e5e34a2b8b4d896186dc8a6c0448",
+      "components": [
+        "OP-001",
+        "OP-008",
+        "OP-101",
+        "OP-103",
+        "OP-104"
+      ]
+    },
+    {
+      "opportunity_id": "OP-101",
+      "path": "products/OP-101/delivery/OP-101_Delivery_Edition_v0.2.zip",
+      "sha256": "081f30e400e1e05f9b260942581c647c4f99bd3776ff95016316c946db1de5ec",
+      "components": [
+        "OP-101"
+      ]
+    },
+    {
+      "opportunity_id": "OP-103",
+      "path": "products/OP-103/delivery/OP-103_Delivery_Edition_v0.2.zip",
+      "sha256": "802953e5a8ae2efa23d3b502b9b0c7a1f3eb9a4c5a476d49b56aac8f7676fdcd",
+      "components": [
+        "OP-103"
+      ]
+    },
+    {
+      "opportunity_id": "OP-104",
+      "path": "products/OP-104/delivery/OP-104_Delivery_Edition_v0.2.zip",
+      "sha256": "5dfc145a05712562f78d65a23eeeb7e17c64c56b44e40182811a3d86f8302b1d",
+      "components": [
+        "OP-104"
+      ]
+    }
+  ],
+  "summary": {
+    "editions_verified": 10,
+    "unique_workbooks": 8,
+    "scenarios": 16,
+    "cell_checks": 140,
+    "passed": 140,
+    "failed": 0,
+    "formula_error_cells": 0,
+    "failed_scenarios": 0
+  },
+  "results": [
+    {
+      "opportunity_id": "OP-001",
+      "scenario": "documented-example",
+      "artifact_sha256": "19a79b150293efd68d30a100034dadd169a7fb5004163e331487249abf214f3f",
+      "checks": [
+        {
+          "sheet": "Timesheet",
+          "cell": "J10",
+          "expected": 8.5,
+          "actual": 8.5,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Timesheet",
+          "cell": "K10",
+          "expected": 7,
+          "actual": 7.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Timesheet",
+          "cell": "L10",
+          "expected": 148,
+          "actual": 148.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Timesheet",
+          "cell": "M10",
+          "expected": "OK",
+          "actual": "OK",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Timesheet",
+          "cell": "J11",
+          "expected": 5.5,
+          "actual": 5.5,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Timesheet",
+          "cell": "K11",
+          "expected": 5.5,
+          "actual": 5.5,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Timesheet",
+          "cell": "L11",
+          "expected": 88,
+          "actual": 88.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Timesheet",
+          "cell": "M11",
+          "expected": "OK",
+          "actual": "OK",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Timesheet",
+          "cell": "C5",
+          "expected": 236,
+          "actual": 236.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Timesheet",
+          "cell": "F5",
+          "expected": 14,
+          "actual": 14.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Timesheet",
+          "cell": "I5",
+          "expected": 0,
+          "actual": 0.0,
+          "formula_present": true,
+          "result": "PASS"
+        }
+      ],
+      "formula_error_cells": [],
+      "result": "PASS"
+    },
+    {
+      "opportunity_id": "OP-001",
+      "scenario": "adverse-boundary",
+      "artifact_sha256": "19a79b150293efd68d30a100034dadd169a7fb5004163e331487249abf214f3f",
+      "checks": [
+        {
+          "sheet": "Timesheet",
+          "cell": "M10",
+          "expected": "Invalid input",
+          "actual": "Invalid input",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Timesheet",
+          "cell": "J10",
+          "expected": "",
+          "actual": "",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Timesheet",
+          "cell": "L10",
+          "expected": "",
+          "actual": "",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Timesheet",
+          "cell": "M11",
+          "expected": "OK",
+          "actual": "OK",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Timesheet",
+          "cell": "L11",
+          "expected": 88,
+          "actual": 88.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Timesheet",
+          "cell": "C5",
+          "expected": 88,
+          "actual": 88.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Timesheet",
+          "cell": "F5",
+          "expected": 5.5,
+          "actual": 5.5,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Timesheet",
+          "cell": "I5",
+          "expected": 1,
+          "actual": 1.0,
+          "formula_present": true,
+          "result": "PASS"
+        }
+      ],
+      "formula_error_cells": [],
+      "result": "PASS"
+    },
+    {
+      "opportunity_id": "OP-002",
+      "scenario": "documented-example",
+      "artifact_sha256": "aa4cbb746edf12df58dc526f87810d0986dbfad7395b7304268f162f5d192e88",
+      "checks": [
+        {
+          "sheet": "Cash ledger",
+          "cell": "G10",
+          "expected": 200,
+          "actual": 200.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Cash ledger",
+          "cell": "H10",
+          "expected": 0,
+          "actual": 0.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Cash ledger",
+          "cell": "I10",
+          "expected": 200,
+          "actual": 200.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Cash ledger",
+          "cell": "J10",
+          "expected": "OK",
+          "actual": "OK",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Cash ledger",
+          "cell": "G11",
+          "expected": 0,
+          "actual": 0.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Cash ledger",
+          "cell": "H11",
+          "expected": 45,
+          "actual": 45.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Cash ledger",
+          "cell": "I11",
+          "expected": -45,
+          "actual": -45.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Cash ledger",
+          "cell": "J11",
+          "expected": "OK",
+          "actual": "OK",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Cash ledger",
+          "cell": "C5",
+          "expected": 200,
+          "actual": 200.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Cash ledger",
+          "cell": "E5",
+          "expected": 45,
+          "actual": 45.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Cash ledger",
+          "cell": "G5",
+          "expected": 155,
+          "actual": 155.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Cash ledger",
+          "cell": "I5",
+          "expected": 0,
+          "actual": 0.0,
+          "formula_present": true,
+          "result": "PASS"
+        }
+      ],
+      "formula_error_cells": [],
+      "result": "PASS"
+    },
+    {
+      "opportunity_id": "OP-002",
+      "scenario": "adverse-boundary",
+      "artifact_sha256": "aa4cbb746edf12df58dc526f87810d0986dbfad7395b7304268f162f5d192e88",
+      "checks": [
+        {
+          "sheet": "Cash ledger",
+          "cell": "J10",
+          "expected": "Invalid input",
+          "actual": "Invalid input",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Cash ledger",
+          "cell": "G10",
+          "expected": "",
+          "actual": "",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Cash ledger",
+          "cell": "I10",
+          "expected": "",
+          "actual": "",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Cash ledger",
+          "cell": "J11",
+          "expected": "OK",
+          "actual": "OK",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Cash ledger",
+          "cell": "C5",
+          "expected": 0,
+          "actual": 0.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Cash ledger",
+          "cell": "E5",
+          "expected": 45,
+          "actual": 45.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Cash ledger",
+          "cell": "G5",
+          "expected": -45,
+          "actual": -45.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Cash ledger",
+          "cell": "I5",
+          "expected": 1,
+          "actual": 1.0,
+          "formula_present": true,
+          "result": "PASS"
+        }
+      ],
+      "formula_error_cells": [],
+      "result": "PASS"
+    },
+    {
+      "opportunity_id": "OP-003",
+      "scenario": "documented-example",
+      "artifact_sha256": "fd6dd88a87f7c7b8ecb520cafec45f3442f1bca5aff3bdb6566a4bc990d8ee0a",
+      "checks": [
+        {
+          "sheet": "Invoice register",
+          "cell": "H10",
+          "expected": 100,
+          "actual": 100.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Invoice register",
+          "cell": "J10",
+          "expected": "Overdue",
+          "actual": "Overdue",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Invoice register",
+          "cell": "H11",
+          "expected": 0,
+          "actual": 0.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Invoice register",
+          "cell": "J11",
+          "expected": "Paid",
+          "actual": "Paid",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Invoice register",
+          "cell": "C5",
+          "expected": 200,
+          "actual": 200.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Invoice register",
+          "cell": "E5",
+          "expected": 100,
+          "actual": 100.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Invoice register",
+          "cell": "G5",
+          "expected": 100,
+          "actual": 100.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Invoice register",
+          "cell": "I5",
+          "expected": 0,
+          "actual": 0.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Invoice draft",
+          "cell": "E10",
+          "expected": 30,
+          "actual": 30.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Invoice draft",
+          "cell": "F10",
+          "expected": "OK",
+          "actual": "OK",
+          "formula_present": true,
+          "result": "PASS"
+        }
+      ],
+      "formula_error_cells": [],
+      "result": "PASS"
+    },
+    {
+      "opportunity_id": "OP-003",
+      "scenario": "adverse-boundary",
+      "artifact_sha256": "fd6dd88a87f7c7b8ecb520cafec45f3442f1bca5aff3bdb6566a4bc990d8ee0a",
+      "checks": [
+        {
+          "sheet": "Invoice register",
+          "cell": "I10",
+          "expected": "Invalid input",
+          "actual": "Invalid input",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Invoice register",
+          "cell": "H10",
+          "expected": "",
+          "actual": "",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Invoice register",
+          "cell": "J10",
+          "expected": "",
+          "actual": "",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Invoice register",
+          "cell": "J11",
+          "expected": "Paid",
+          "actual": "Paid",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Invoice register",
+          "cell": "C5",
+          "expected": 80,
+          "actual": 80.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Invoice register",
+          "cell": "E5",
+          "expected": 80,
+          "actual": 80.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Invoice register",
+          "cell": "G5",
+          "expected": 0,
+          "actual": 0.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Invoice register",
+          "cell": "I5",
+          "expected": 1,
+          "actual": 1.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Invoice draft",
+          "cell": "E10",
+          "expected": 0,
+          "actual": 0.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Invoice draft",
+          "cell": "F10",
+          "expected": "OK",
+          "actual": "OK",
+          "formula_present": true,
+          "result": "PASS"
+        }
+      ],
+      "formula_error_cells": [],
+      "result": "PASS"
+    },
+    {
+      "opportunity_id": "OP-004",
+      "scenario": "documented-example",
+      "artifact_sha256": "38a90634215401c7f7498f5a8a6b9be8896acd9d0db94608a2cd5876496f3788",
+      "checks": [
+        {
+          "sheet": "Forecast",
+          "cell": "G10",
+          "expected": 200,
+          "actual": 200.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Forecast",
+          "cell": "H10",
+          "expected": 1200,
+          "actual": 1200.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Forecast",
+          "cell": "I10",
+          "expected": "OK",
+          "actual": "OK",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Forecast",
+          "cell": "J10",
+          "expected": 150,
+          "actual": 150.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Forecast",
+          "cell": "F5",
+          "expected": "",
+          "actual": "",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Forecast",
+          "cell": "I5",
+          "expected": "",
+          "actual": "",
+          "formula_present": true,
+          "result": "PASS"
+        }
+      ],
+      "formula_error_cells": [],
+      "result": "PASS"
+    },
+    {
+      "opportunity_id": "OP-004",
+      "scenario": "adverse-boundary",
+      "artifact_sha256": "38a90634215401c7f7498f5a8a6b9be8896acd9d0db94608a2cd5876496f3788",
+      "checks": [
+        {
+          "sheet": "Forecast",
+          "cell": "I10",
+          "expected": "Missing input",
+          "actual": "Missing input",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Forecast",
+          "cell": "G10",
+          "expected": "",
+          "actual": "",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Forecast",
+          "cell": "H10",
+          "expected": "",
+          "actual": "",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Forecast",
+          "cell": "J10",
+          "expected": 150,
+          "actual": 150.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Forecast",
+          "cell": "F5",
+          "expected": "",
+          "actual": "",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Forecast",
+          "cell": "I5",
+          "expected": "",
+          "actual": "",
+          "formula_present": true,
+          "result": "PASS"
+        }
+      ],
+      "formula_error_cells": [],
+      "result": "PASS"
+    },
+    {
+      "opportunity_id": "OP-008",
+      "scenario": "documented-example",
+      "artifact_sha256": "0e60a860d2da5f25514aadd1e1146fb5c2cd067c705f7d9367679d5fc5564620",
+      "checks": [
+        {
+          "sheet": "Job register",
+          "cell": "L10",
+          "expected": "OK",
+          "actual": "OK",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Job register",
+          "cell": "M10",
+          "expected": "Due soon",
+          "actual": "Due soon",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Job register",
+          "cell": "I5",
+          "expected": 250,
+          "actual": 250.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Job register",
+          "cell": "L5",
+          "expected": 0,
+          "actual": 0.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Action register",
+          "cell": "I10",
+          "expected": "OK",
+          "actual": "OK",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Action register",
+          "cell": "J10",
+          "expected": "Linked",
+          "actual": "Linked",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Action register",
+          "cell": "K10",
+          "expected": "Overdue",
+          "actual": "Overdue",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Action register",
+          "cell": "I5",
+          "expected": 1,
+          "actual": 1.0,
+          "formula_present": true,
+          "result": "PASS"
+        }
+      ],
+      "formula_error_cells": [],
+      "result": "PASS"
+    },
+    {
+      "opportunity_id": "OP-008",
+      "scenario": "adverse-boundary",
+      "artifact_sha256": "0e60a860d2da5f25514aadd1e1146fb5c2cd067c705f7d9367679d5fc5564620",
+      "checks": [
+        {
+          "sheet": "Job register",
+          "cell": "L10",
+          "expected": "OK",
+          "actual": "OK",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Job register",
+          "cell": "I5",
+          "expected": 250,
+          "actual": 250.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Action register",
+          "cell": "I10",
+          "expected": "OK",
+          "actual": "OK",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Action register",
+          "cell": "J10",
+          "expected": "Job not valid",
+          "actual": "Job not valid",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Action register",
+          "cell": "K10",
+          "expected": "Review row",
+          "actual": "Review row",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Action register",
+          "cell": "I5",
+          "expected": 0,
+          "actual": 0.0,
+          "formula_present": true,
+          "result": "PASS"
+        }
+      ],
+      "formula_error_cells": [],
+      "result": "PASS"
+    },
+    {
+      "opportunity_id": "OP-101",
+      "scenario": "documented-example",
+      "artifact_sha256": "c10d0d3dc558f2f0487ef8441a3499b549526ce49e4d840bbf171e07f6cc0ab9",
+      "checks": [
+        {
+          "sheet": "Mileage",
+          "cell": "I10",
+          "expected": 30,
+          "actual": 30.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Mileage",
+          "cell": "J10",
+          "expected": 30,
+          "actual": 30.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Mileage",
+          "cell": "K10",
+          "expected": 12,
+          "actual": 12.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Mileage",
+          "cell": "L10",
+          "expected": "OK",
+          "actual": "OK",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Mileage",
+          "cell": "I11",
+          "expected": 20,
+          "actual": 20.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Mileage",
+          "cell": "J11",
+          "expected": 0,
+          "actual": 0.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Mileage",
+          "cell": "K11",
+          "expected": 0,
+          "actual": 0.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Mileage",
+          "cell": "L11",
+          "expected": "OK",
+          "actual": "OK",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Mileage",
+          "cell": "F5",
+          "expected": 30,
+          "actual": 30.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Mileage",
+          "cell": "I5",
+          "expected": 12,
+          "actual": 12.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Mileage",
+          "cell": "L5",
+          "expected": 0,
+          "actual": 0.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Vehicle costs",
+          "cell": "I10",
+          "expected": 1.5,
+          "actual": 1.5,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Vehicle costs",
+          "cell": "J10",
+          "expected": 45,
+          "actual": 45.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Vehicle costs",
+          "cell": "K10",
+          "expected": "OK",
+          "actual": "OK",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Vehicle costs",
+          "cell": "J11",
+          "expected": 0,
+          "actual": 0.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Vehicle costs",
+          "cell": "K11",
+          "expected": "OK",
+          "actual": "OK",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Vehicle costs",
+          "cell": "C5",
+          "expected": 50,
+          "actual": 50.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Vehicle costs",
+          "cell": "F5",
+          "expected": 45,
+          "actual": 45.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Vehicle costs",
+          "cell": "I5",
+          "expected": 0,
+          "actual": 0.0,
+          "formula_present": true,
+          "result": "PASS"
+        }
+      ],
+      "formula_error_cells": [],
+      "result": "PASS"
+    },
+    {
+      "opportunity_id": "OP-101",
+      "scenario": "adverse-boundary",
+      "artifact_sha256": "c10d0d3dc558f2f0487ef8441a3499b549526ce49e4d840bbf171e07f6cc0ab9",
+      "checks": [
+        {
+          "sheet": "Mileage",
+          "cell": "L10",
+          "expected": "Invalid input",
+          "actual": "Invalid input",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Mileage",
+          "cell": "I10",
+          "expected": "",
+          "actual": "",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Mileage",
+          "cell": "K10",
+          "expected": "",
+          "actual": "",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Mileage",
+          "cell": "L11",
+          "expected": "OK",
+          "actual": "OK",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Mileage",
+          "cell": "F5",
+          "expected": 0,
+          "actual": 0.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Mileage",
+          "cell": "I5",
+          "expected": 0,
+          "actual": 0.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Mileage",
+          "cell": "L5",
+          "expected": 1,
+          "actual": 1.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Vehicle costs",
+          "cell": "K10",
+          "expected": "Invalid input",
+          "actual": "Invalid input",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Vehicle costs",
+          "cell": "I10",
+          "expected": "",
+          "actual": "",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Vehicle costs",
+          "cell": "J10",
+          "expected": "",
+          "actual": "",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Vehicle costs",
+          "cell": "K11",
+          "expected": "OK",
+          "actual": "OK",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Vehicle costs",
+          "cell": "C5",
+          "expected": 5,
+          "actual": 5.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Vehicle costs",
+          "cell": "F5",
+          "expected": 0,
+          "actual": 0.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Vehicle costs",
+          "cell": "I5",
+          "expected": 1,
+          "actual": 1.0,
+          "formula_present": true,
+          "result": "PASS"
+        }
+      ],
+      "formula_error_cells": [],
+      "result": "PASS"
+    },
+    {
+      "opportunity_id": "OP-103",
+      "scenario": "documented-example",
+      "artifact_sha256": "f8044180a43f6ffa37a48d958cef4cee07bdd350c286b0a269a2c9071fd6f999",
+      "checks": [
+        {
+          "sheet": "Training register",
+          "cell": "K10",
+          "expected": "OK",
+          "actual": "OK",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Training register",
+          "cell": "L10",
+          "expected": "Overdue",
+          "actual": "Overdue",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Training register",
+          "cell": "M10",
+          "expected": "Evidence to check",
+          "actual": "Evidence to check",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Training register",
+          "cell": "I5",
+          "expected": 1,
+          "actual": 1.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Training register",
+          "cell": "L5",
+          "expected": 1,
+          "actual": 1.0,
+          "formula_present": true,
+          "result": "PASS"
+        }
+      ],
+      "formula_error_cells": [],
+      "result": "PASS"
+    },
+    {
+      "opportunity_id": "OP-103",
+      "scenario": "adverse-boundary",
+      "artifact_sha256": "f8044180a43f6ffa37a48d958cef4cee07bdd350c286b0a269a2c9071fd6f999",
+      "checks": [
+        {
+          "sheet": "Training register",
+          "cell": "K10",
+          "expected": "Invalid input",
+          "actual": "Invalid input",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Training register",
+          "cell": "L10",
+          "expected": "Review row",
+          "actual": "Review row",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Training register",
+          "cell": "M10",
+          "expected": "Review row",
+          "actual": "Review row",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Training register",
+          "cell": "I5",
+          "expected": 0,
+          "actual": 0.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Training register",
+          "cell": "L5",
+          "expected": 0,
+          "actual": 0.0,
+          "formula_present": true,
+          "result": "PASS"
+        }
+      ],
+      "formula_error_cells": [],
+      "result": "PASS"
+    },
+    {
+      "opportunity_id": "OP-104",
+      "scenario": "documented-example",
+      "artifact_sha256": "ac1040e9cd4e59cd6d90be3f09e8f5f25c7ee0b5a2314098b46aa81025f7338f",
+      "checks": [
+        {
+          "sheet": "Asset register",
+          "cell": "L10",
+          "expected": "OK",
+          "actual": "OK",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Asset register",
+          "cell": "M10",
+          "expected": "Overdue",
+          "actual": "Overdue",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Asset register",
+          "cell": "L11",
+          "expected": "OK",
+          "actual": "OK",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Asset register",
+          "cell": "M11",
+          "expected": "Closed",
+          "actual": "Closed",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Asset register",
+          "cell": "I5",
+          "expected": 100,
+          "actual": 100.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Asset register",
+          "cell": "L5",
+          "expected": 1,
+          "actual": 1.0,
+          "formula_present": true,
+          "result": "PASS"
+        }
+      ],
+      "formula_error_cells": [],
+      "result": "PASS"
+    },
+    {
+      "opportunity_id": "OP-104",
+      "scenario": "adverse-boundary",
+      "artifact_sha256": "ac1040e9cd4e59cd6d90be3f09e8f5f25c7ee0b5a2314098b46aa81025f7338f",
+      "checks": [
+        {
+          "sheet": "Asset register",
+          "cell": "L10",
+          "expected": "Duplicate ID",
+          "actual": "Duplicate ID",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Asset register",
+          "cell": "M10",
+          "expected": "Review row",
+          "actual": "Review row",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Asset register",
+          "cell": "L11",
+          "expected": "Duplicate ID",
+          "actual": "Duplicate ID",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Asset register",
+          "cell": "M11",
+          "expected": "Review row",
+          "actual": "Review row",
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Asset register",
+          "cell": "I5",
+          "expected": 0,
+          "actual": 0.0,
+          "formula_present": true,
+          "result": "PASS"
+        },
+        {
+          "sheet": "Asset register",
+          "cell": "L5",
+          "expected": 0,
+          "actual": 0.0,
+          "formula_present": true,
+          "result": "PASS"
+        }
+      ],
+      "formula_error_cells": [],
+      "result": "PASS"
+    }
+  ]
+}
