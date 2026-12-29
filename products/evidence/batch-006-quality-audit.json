@@ -2,8 +2,8 @@
   "batch": "006",
   "date": "2026-12-29",
   "registered_opportunities": 882,
-  "prototype_artifacts_reviewed": 170,
-  "original_packages_with_embedded_license": 100,
+  "prototype_artifacts_reviewed": 171,
+  "original_packages_with_embedded_license": 101,
   "delivery_editions": 10,
   "flagged_products": 11,
   "scope": "Current artifacts checked without changing artifact bytes or registry statuses. Static syntax/structure and bounded wording scan; not an AI-authorship detector, full security audit, human fact-check or commercial release.",
@@ -1567,6 +1567,25 @@
           "file": "op-142-motion-templates/html/title_card.html"
         }
       ],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-307",
+      "artifact": "products/OP-307/OP-307_Equipment_Hire_Board.zip",
+      "sha256": "abb510725656059c94421815f50f6282b70de770f00b6c9113630f7dee532464",
+      "batch": "equipment",
+      "kind": "ZIP package",
+      "member_count": 3,
+      "file_type_counts": {
+        ".html": 1,
+        ".txt": 2
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Extract ZIP and open `EquipmentHire.html` in an actual browser. Add a planned hire reference, equipment, job, quantity and dates. Edit when issued or returned.",
+      "example_or_check": "Choose review date for return reminders. Save JSON backup manually; reopen to resume, export CSV or print visible records. No booking, cost, equipment availability or safety claim. Device and buyer validation remain open.",
+      "flags": [],
       "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
     },
     {

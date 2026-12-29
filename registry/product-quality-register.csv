@@ -267,7 +267,7 @@ OP-303,Fleet management,idea,,planned; no artifact to review,,,,not established
 OP-304,Vehicle maintenance tracker,idea,,planned; no artifact to review,,,,not established
 OP-305,Delivery route planner,idea,,planned; no artifact to review,,,,not established
 OP-306,Defect reporting,idea,,planned; no artifact to review,,,,not established
-OP-307,Equipment hire management,idea,,planned; no artifact to review,,,,not established
+OP-307,Equipment hire management,prototype,abb510725656059c94421815f50f6282b70de770f00b6c9113630f7dee532464,artifact structure/content scan; concise first-use guide,products/OP-307/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-308,Weather monitoring,idea,,planned; no artifact to review,,,,not established
 OP-309,Environmental monitoring,idea,,planned; no artifact to review,,,,not established
 OP-310,Site induction record,idea,,planned; no artifact to review,,,,not established

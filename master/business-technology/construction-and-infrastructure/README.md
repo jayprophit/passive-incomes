@@ -4,7 +4,7 @@
 
 **Category:** [Business technology](../README.md) · **Subject:** Construction and infrastructure  
 **Items:** 69 · **Waves:** W1: 37, W3: 32 · **Price span:** £4.99–£100  
-**Build status:** `idea`: 47, `prototype`: 22
+**Build status:** `idea`: 46, `prototype`: 23
 
 > Ergynth, construction, transport, rail, finance, property, retail, logistics, health administration
 
@@ -68,7 +68,7 @@
 | [OP-304](op-304-vehicle-maintenance-tracker/README.md) | Vehicle maintenance tracker | W3 | £5–£50 per licence or month | 1–6 weeks | 1–8 weeks | `idea` | — |
 | [OP-305](op-305-delivery-route-planner/README.md) | Delivery route planner | W3 | £5–£50 per licence or month | 1–6 weeks | 1–8 weeks | `idea` | — |
 | [OP-306](op-306-defect-reporting/README.md) | Defect reporting | W3 | £5–£50 per licence or month | 1–6 weeks | 1–8 weeks | `idea` | — |
-| [OP-307](op-307-equipment-hire-management/README.md) | Equipment hire management | W3 | £5–£50 per licence or month | 1–6 weeks | 1–8 weeks | `idea` | — |
+| [OP-307](op-307-equipment-hire-management/README.md) | Equipment hire management | W3 | £5–£50 per licence or month | 1–6 weeks | 1–8 weeks | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-307) |
 | [OP-308](op-308-weather-monitoring/README.md) | Weather monitoring | W3 | £5–£50 per licence or month | 1–6 weeks | 1–8 weeks | `idea` | — |
 | [OP-309](op-309-environmental-monitoring/README.md) | Environmental monitoring | W3 | £5–£50 per licence or month | 1–6 weeks | 1–8 weeks | `idea` | — |
 | [OP-310](op-310-site-induction-record/README.md) | Site induction record | W3 | £5–£50 per licence or month | 1–6 weeks | 1–8 weeks | `idea` | — |

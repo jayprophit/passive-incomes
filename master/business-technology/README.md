@@ -12,7 +12,7 @@
 | Subjects | 7 |
 | Launch phases | W1 (100), W2 (6), W3 (84), W4 (49), W5 (1) |
 | Price span (listed prices) | £4–£2,500 |
-| Build status | `idea` (156), `prototype` (84) |
+| Build status | `idea` (155), `prototype` (85) |
 
 ## Subjects in this category
 
@@ -159,7 +159,7 @@
 | [OP-304](construction-and-infrastructure/op-304-vehicle-maintenance-tracker/README.md) | Vehicle maintenance tracker | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
 | [OP-305](construction-and-infrastructure/op-305-delivery-route-planner/README.md) | Delivery route planner | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
 | [OP-306](construction-and-infrastructure/op-306-defect-reporting/README.md) | Defect reporting | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
-| [OP-307](construction-and-infrastructure/op-307-equipment-hire-management/README.md) | Equipment hire management | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
+| [OP-307](construction-and-infrastructure/op-307-equipment-hire-management/README.md) | Equipment hire management | Construction and infrastructure | W3 | £5–£50 per licence or month | `prototype` |
 | [OP-308](construction-and-infrastructure/op-308-weather-monitoring/README.md) | Weather monitoring | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
 | [OP-309](construction-and-infrastructure/op-309-environmental-monitoring/README.md) | Environmental monitoring | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
 | [OP-310](construction-and-infrastructure/op-310-site-induction-record/README.md) | Site induction record | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |

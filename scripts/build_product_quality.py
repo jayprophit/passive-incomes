@@ -176,6 +176,7 @@ def audit_one(path):
                         if HYPE.search(line):flags.append({"type":"wording review (not proof of unsupported claim)","file":n,"line":i})
     return {"kind":kind,"members":names,"types":dict(sorted(counts.items())),"embedded_exact_mit_license":license_inside,"workbooks":workbooks,"readme":readme,"schema":schema,"report_specs":reports,"cases":cases,"flags":flags}
 def first_use(oid,a):
+    if oid=="OP-307":return ("Extract ZIP and open `EquipmentHire.html` in an actual browser. Add a planned hire reference, equipment, job, quantity and dates. Edit when issued or returned.", "Choose review date for return reminders. Save JSON backup manually; reopen to resume, export CSV or print visible records. No booking, cost, equipment availability or safety claim. Device and buyer validation remain open.")
     if {"example.json", "ledger.py", "reports.py"}.issubset(a["members"]):
         from build_shiftbook import instructions
         return instructions(int(oid[3:]))
@@ -200,6 +201,7 @@ def first_use(oid,a):
         return ("Open `index.html` locally. "+details[oid],"Run `node test.cjs` against the included model. No live prices, tax, trading or external execution.")
     raise ValueError("Missing first-use review for "+oid)
 def description(a,oid,registry):
+    if oid=="OP-307":return "Portable offline multi-record hire board for planned issue and return dates, factual status, review-date reminders and record export."
     if oid=="OP-096": return "Plotmarks includes three plant marker shapes, a six-piece sheet, editable lettering and matched SVG and DXF drawings."
     if oid=="OP-105": return "Paper Bridge Lab compares three paper shapes across nine trials. It includes a printable investigation and a recorder for mean drop, range and CSV export."
     if oid == "OP-849": return "Illustrative lifetime cost and global allocation scenario workbook."
