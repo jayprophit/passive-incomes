@@ -24,14 +24,17 @@ CURATED = {
     "spreadsheet": [1,2,3,4,8,10,11,101,103,104],
     "ai_agent_workflow": [6,7,12],
     "document_template": [13,14,15,16,19,90,91,97,777,790,791],
-    "cad_manufacturing": [17],
+    "cad_manufacturing": [17,244],
+    "game_asset": [100],
+    "audio_sound": [438],
+    "video_motion": [448],
     "local_software": [18,98],
     "data_toolkit": [89,768,769,771,772,773,774,775,778,779,781,782,783,786,788,792,793,795],
     "web_template": [92,94],
     "web_app": [99,794],
-    "visual_stock": [95],
+    "visual_stock": [95,272],
     "financial_research": list(range(743,768)) + [770,776,780,787,789],
-    "plugin_extension": [784,785],
+    "plugin_extension": [453,784,785],
 }
 CURATED_ROUTE = {f"OP-{n:03d}": profile for profile, ns in CURATED.items() for n in ns}
 RULES = [

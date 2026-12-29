@@ -23,3 +23,9 @@ Original SHA-256: `7bcb93be5bc5c2ee8e5837d25f7e6b39572b8671575160e8a3e02949abf84
 ## Review flags
 
 wording review (not proof of unsupported claim): op-100-game-asset-pack/README.md; HTML semantic review: op-100-game-asset-pack/preview.html
+
+## Additional native-tested edition
+
+[OP-100_Field_Station_Game_Props.zip](OP-100_Field_Station_Game_Props.zip) — Original four-prop 3D collection: Blender, GLB and OBJ/MTL; native Blender and Godot GLB import evidence.
+
+[Native tests](../evidence/batch-creative012-native-tests.json) · [Exact artifact manifest](../evidence/batch-creative012-manifest.json)

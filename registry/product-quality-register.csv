@@ -104,7 +104,7 @@ OP-240,SVG design files,idea,,planned; no artifact to review,,,,not established
 OP-241,DXF design files,idea,,planned; no artifact to review,,,,not established
 OP-242,Household organisation designs,idea,,planned; no artifact to review,,,,not established
 OP-243,Workshop equipment designs,idea,,planned; no artifact to review,,,,not established
-OP-244,Modular storage designs,idea,,planned; no artifact to review,,,,not established
+OP-244,Modular storage designs,prototype,58d4c3050875c8b45b2c56df9e65e34d9cd38cd7ef766fef38debe15c6c4ffc8,artifact structure/content scan; concise first-use guide,products/OP-244/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-245,Electronics enclosure designs,idea,,planned; no artifact to review,,,,not established
 OP-246,Construction accessory designs,idea,,planned; no artifact to review,,,,not established
 OP-247,Educational model designs,idea,,planned; no artifact to review,,,,not established
@@ -132,7 +132,7 @@ OP-268,Mobile UI component library,idea,,planned; no artifact to review,,,,not e
 OP-269,Desktop UI component library,idea,,planned; no artifact to review,,,,not established
 OP-270,Original SVG packs,prototype,ad4e861ee33112a4df39fef99c69188f044efd44d75e0a2ed7ff9fffc6693da6,artifact structure/content scan; concise first-use guide,products/OP-270/README.md,review required,HTML semantic review: op-270-original-svg-packs/preview.html,not established
 OP-271,Original icon packs,idea,,planned; no artifact to review,,,,not established
-OP-272,Science stock illustrations,idea,,planned; no artifact to review,,,,not established
+OP-272,Science stock illustrations,prototype,be4025b6a60310827ce33ee3da4f2c1624bdd3eac908e828b23789d4b635628f,artifact structure/content scan; concise first-use guide,products/OP-272/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-273,Industry stock illustrations,idea,,planned; no artifact to review,,,,not established
 OP-274,Education stock illustrations,idea,,planned; no artifact to review,,,,not established
 OP-275,Laser cutting files,idea,,planned; no artifact to review,,,,not established
@@ -389,12 +389,12 @@ OP-444,Photography editing tools,idea,,planned; no artifact to review,,,,not est
 OP-445,Photography original presets,idea,,planned; no artifact to review,,,,not established
 OP-446,Video editing applications,idea,,planned; no artifact to review,,,,not established
 OP-447,Video effects,idea,,planned; no artifact to review,,,,not established
-OP-448,Motion templates,idea,,planned; no artifact to review,,,,not established
+OP-448,Motion templates,prototype,5e27df9aeffa075777a9819e275eba78791f8dec79d7a2b671d37ac210e1b652,artifact structure/content scan; concise first-use guide,products/OP-448/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-449,Graphics design assets,idea,,planned; no artifact to review,,,,not established
 OP-450,Graphics software,idea,,planned; no artifact to review,,,,not established
 OP-451,Original animation packs,idea,,planned; no artifact to review,,,,not established
 OP-452,Animation software tools,idea,,planned; no artifact to review,,,,not established
-OP-453,Game engine plugins,idea,,planned; no artifact to review,,,,not established
+OP-453,Game engine plugins,prototype,8e553ac89f00bf10180a225ac8ed3811c801f70f1bd97b20589e74c5c072da12,artifact structure/content scan; concise first-use guide,products/OP-453/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-454,Original game assets,idea,,planned; no artifact to review,,,,not established
 OP-455,Film storyboards,idea,,planned; no artifact to review,,,,not established
 OP-456,Film production tools,idea,,planned; no artifact to review,,,,not established

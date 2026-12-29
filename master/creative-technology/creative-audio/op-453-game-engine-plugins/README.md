@@ -27,12 +27,12 @@ source_entry_id: "SRC-0467"
 provenance: "Creative industries; Detailed feed ingestion"
 trace_resolution: "New granular opportunity"
 product_folder: "master/creative-technology/creative-audio/op-453-game-engine-plugins/"
-build_status: "idea"
-repository_built: null
-artifact_url: null
-built_by: null
-built_at: null
-build_notes: null
+build_status: "prototype"
+repository_built: "https://github.com/jayprophit/passive-incomes/tree/main/products/OP-453"
+artifact_url: "https://github.com/jayprophit/passive-incomes/blob/main/products/OP-453/OP-453_Field_Scene_Inventory_Godot.zip"
+built_by: "Kai (AI-assisted)"
+built_at: "2026-12-29"
+build_notes: "Native Godot 4.8 headless core test and editor activation passed. GUI button interaction, other Godot versions, Unity, Unreal and device compatibility not verified. Counts vertex entries per mesh instance, not draw calls, GPU memory or rendered triangles. Product-specific rights, customer and commercial-delivery qualification outstanding."
 ---
 
 # OP-453 — Game engine plugins
@@ -101,12 +101,12 @@ build_notes: null
 
 | Field | Value |
 |---|---|
-| Build status | `idea` |
-| Repository built | _not yet built_ |
-| Artifact / app URL | _none_ |
-| Built by | — |
-| Built at | — |
-| Notes | — |
+| Build status | `prototype` |
+| Repository built | <https://github.com/jayprophit/passive-incomes/tree/main/products/OP-453> |
+| Artifact / app URL | <https://github.com/jayprophit/passive-incomes/blob/main/products/OP-453/OP-453_Field_Scene_Inventory_Godot.zip> |
+| Built by | Kai (AI-assisted) |
+| Built at | 2026-12-29 |
+| Notes | Native Godot 4.8 headless core test and editor activation passed. GUI button interaction, other Godot versions, Unity, Unreal and device compatibility not verified. Counts vertex entries per mesh instance, not draw calls, GPU memory or rendered triangles. Product-specific rights, customer and commercial-delivery qualification outstanding. |
 
 **Is this built?** Add the repository URL (and optional app URL) to
 [`registry/built-products.csv`](../../../../registry/built-products.csv) and open a pull request,

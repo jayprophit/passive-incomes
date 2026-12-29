@@ -1,0 +1,340 @@
+{
+  "batch": "creative012",
+  "date": "2026-12-29",
+  "environment": {
+    "platform": "Linux x86_64 workspace",
+    "CadQuery": "2.7.0",
+    "Blender": "4.3.2",
+    "Godot": "4.8.stable.official.6b1d9928d",
+    "FFmpeg": "7.1.6",
+    "Inkscape": "Inkscape 1.4 (e7c3feb100, 2024-10-09)"
+  },
+  "scope": "Actual native export/import, decode, geometry and synthetic plugin checks; no independent review.",
+  "checks": {
+    "OP-244": {
+      "square": {
+        "size_mm": [
+          40,
+          40,
+          18
+        ],
+        "wall_mm": 2.4,
+        "floor_mm": 2.4,
+        "step_import_valid": true,
+        "volume_mm3": 9351.197,
+        "triangles": 892,
+        "bounds_mm": [
+          40.0,
+          40.0,
+          18.0
+        ],
+        "closed_edge_incidence": true
+      },
+      "double": {
+        "size_mm": [
+          80,
+          40,
+          18
+        ],
+        "wall_mm": 2.4,
+        "floor_mm": 2.4,
+        "step_import_valid": true,
+        "volume_mm3": 16186.397,
+        "triangles": 892,
+        "bounds_mm": [
+          80.0,
+          40.0,
+          18.0
+        ],
+        "closed_edge_incidence": true
+      },
+      "large": {
+        "size_mm": [
+          80,
+          80,
+          24
+        ],
+        "wall_mm": 2.4,
+        "floor_mm": 2.4,
+        "step_import_valid": true,
+        "volume_mm3": 31292.42,
+        "triangles": 892,
+        "bounds_mm": [
+          80.0,
+          80.0,
+          24.0
+        ],
+        "closed_edge_incidence": true
+      }
+    },
+    "OP-100": {
+      "cargo_crate": {
+        "mesh_parts": 8,
+        "vertices": 192,
+        "triangles": 352,
+        "units": "metres",
+        "up": "Z in Blender; glTF/OBJ exporter conventions",
+        "blender_glb_reimport": true,
+        "blender_obj_reimport": true,
+        "godot_glb_scene_instantiation": true
+      },
+      "signal_beacon": {
+        "mesh_parts": 8,
+        "vertices": 192,
+        "triangles": 352,
+        "units": "metres",
+        "up": "Z in Blender; glTF/OBJ exporter conventions",
+        "blender_glb_reimport": true,
+        "blender_obj_reimport": true,
+        "godot_glb_scene_instantiation": true
+      },
+      "planting_pod": {
+        "mesh_parts": 15,
+        "vertices": 336,
+        "triangles": 612,
+        "units": "metres",
+        "up": "Z in Blender; glTF/OBJ exporter conventions",
+        "blender_glb_reimport": true,
+        "blender_obj_reimport": true,
+        "godot_glb_scene_instantiation": true
+      },
+      "solar_station": {
+        "mesh_parts": 8,
+        "vertices": 192,
+        "triangles": 352,
+        "units": "metres",
+        "up": "Z in Blender; glTF/OBJ exporter conventions",
+        "blender_glb_reimport": true,
+        "blender_obj_reimport": true,
+        "godot_glb_scene_instantiation": true
+      }
+    },
+    "OP-272": {
+      "reflection-dark": {
+        "svg_parse": true,
+        "png_decode": true,
+        "dimensions": [
+          1600,
+          1000
+        ]
+      },
+      "reflection-light": {
+        "svg_parse": true,
+        "png_decode": true,
+        "dimensions": [
+          1600,
+          1000
+        ]
+      },
+      "vectors-dark": {
+        "svg_parse": true,
+        "png_decode": true,
+        "dimensions": [
+          1600,
+          1000
+        ]
+      },
+      "vectors-light": {
+        "svg_parse": true,
+        "png_decode": true,
+        "dimensions": [
+          1600,
+          1000
+        ]
+      },
+      "wave-dark": {
+        "svg_parse": true,
+        "png_decode": true,
+        "dimensions": [
+          1600,
+          1000
+        ]
+      },
+      "wave-light": {
+        "svg_parse": true,
+        "png_decode": true,
+        "dimensions": [
+          1600,
+          1000
+        ]
+      }
+    },
+    "OP-448": {
+      "panel-sweep.mp4": {
+        "codec": "h264",
+        "decoded_frames": 96,
+        "distinct_frames": 96,
+        "width": 960,
+        "height": 540,
+        "fps": 24,
+        "audio_streams": 0
+      },
+      "panel-sweep.webm": {
+        "codec": "vp9",
+        "decoded_frames": 96,
+        "distinct_frames": 96,
+        "width": 960,
+        "height": 540,
+        "fps": 24,
+        "audio_streams": 0
+      },
+      "signal-rings.mp4": {
+        "codec": "h264",
+        "decoded_frames": 96,
+        "distinct_frames": 96,
+        "width": 960,
+        "height": 540,
+        "fps": 24,
+        "audio_streams": 0
+      },
+      "signal-rings.webm": {
+        "codec": "vp9",
+        "decoded_frames": 96,
+        "distinct_frames": 96,
+        "width": 960,
+        "height": 540,
+        "fps": 24,
+        "audio_streams": 0
+      }
+    },
+    "OP-438": {
+      "soft-click": {
+        "id": "soft-click",
+        "duration_samples": 4800,
+        "sample_rate": 48000,
+        "channels": 1,
+        "pcm_peak": 24000,
+        "seed": 276700,
+        "type": "synthetic non-musical sound effect",
+        "flac_matches_pcm": true,
+        "pcm_sha256": "40acf6ca7c10210940f0a71f6b853529789759dbcfbbd55bdb679eaa5a93b021"
+      },
+      "hard-click": {
+        "id": "hard-click",
+        "duration_samples": 4320,
+        "sample_rate": 48000,
+        "channels": 1,
+        "pcm_peak": 24000,
+        "seed": 276701,
+        "type": "synthetic non-musical sound effect",
+        "flac_matches_pcm": true,
+        "pcm_sha256": "f9f3df1f7f0b9f95d694dcb011ffb1333f10107e10f6984e9ab9d5d209542087"
+      },
+      "relay-snap": {
+        "id": "relay-snap",
+        "duration_samples": 8640,
+        "sample_rate": 48000,
+        "channels": 1,
+        "pcm_peak": 24000,
+        "seed": 276702,
+        "type": "synthetic non-musical sound effect",
+        "flac_matches_pcm": true,
+        "pcm_sha256": "34618499496d84c97bbf03534e00122f5fcba4ff73f30f7f72072621b0a8f0f1"
+      },
+      "panel-pop": {
+        "id": "panel-pop",
+        "duration_samples": 10560,
+        "sample_rate": 48000,
+        "channels": 1,
+        "pcm_peak": 24000,
+        "seed": 276703,
+        "type": "synthetic non-musical sound effect",
+        "flac_matches_pcm": true,
+        "pcm_sha256": "ac3f40c279555d5ef48b09a4ef0445b0cd7b122e918a5d2650b8f6f14ba7dfda"
+      },
+      "short-swish": {
+        "id": "short-swish",
+        "duration_samples": 16320,
+        "sample_rate": 48000,
+        "channels": 1,
+        "pcm_peak": 24000,
+        "seed": 276704,
+        "type": "synthetic non-musical sound effect",
+        "flac_matches_pcm": true,
+        "pcm_sha256": "448c14ef5e02cbd63eb54171f7c3c84a6d884b21ccaf17adddcbb7a66ef3ad39"
+      },
+      "air-puff": {
+        "id": "air-puff",
+        "duration_samples": 19200,
+        "sample_rate": 48000,
+        "channels": 1,
+        "pcm_peak": 24000,
+        "seed": 276705,
+        "type": "synthetic non-musical sound effect",
+        "flac_matches_pcm": true,
+        "pcm_sha256": "eb65fdef18c386a053a582c05bada2dcbe162b6fb573f3acd9f37d5c1402468e"
+      },
+      "metal-tick": {
+        "id": "metal-tick",
+        "duration_samples": 7680,
+        "sample_rate": 48000,
+        "channels": 1,
+        "pcm_peak": 24000,
+        "seed": 276706,
+        "type": "synthetic non-musical sound effect",
+        "flac_matches_pcm": true,
+        "pcm_sha256": "d0c11d0905b0c6c9a8fbb0648120b6efa40d00845f6c57517ae96d698fcd7fd9"
+      },
+      "low-impact": {
+        "id": "low-impact",
+        "duration_samples": 15360,
+        "sample_rate": 48000,
+        "channels": 1,
+        "pcm_peak": 24000,
+        "seed": 276707,
+        "type": "synthetic non-musical sound effect",
+        "flac_matches_pcm": true,
+        "pcm_sha256": "41a1ffab9397cb76c7ecb05b2ae8a44d6eb966ab8a7a74380b6d51f6726766d5"
+      }
+    },
+    "OP-453": {
+      "headless_core": "PASS",
+      "editor_activation": "PASS",
+      "fixture_counters": {
+        "nodes": 4,
+        "mesh_instances": 2,
+        "surfaces": 2,
+        "vertices": 48
+      },
+      "initial_failure": "GDScript type inference for arrays; corrected by explicit Array type"
+    }
+  },
+  "artifacts": {
+    "products/OP-100/OP-100_Field_Station_Game_Props.zip": {
+      "sha256": "bade48d24db8349be2b5690c8153a7a8aea11a212ef279fe8083c0949a109fc2",
+      "bytes": 453472,
+      "member_count": 20,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-244/OP-244_FieldGrid_Modular_Trays.zip": {
+      "sha256": "58d4c3050875c8b45b2c56df9e65e34d9cd38cd7ef766fef38debe15c6c4ffc8",
+      "bytes": 65813,
+      "member_count": 14,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-272/OP-272_FieldNotes_Science_Illustrations.zip": {
+      "sha256": "be4025b6a60310827ce33ee3da4f2c1624bdd3eac908e828b23789d4b635628f",
+      "bytes": 393009,
+      "member_count": 16,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-448/OP-448_FieldMotion_Silent_Backgrounds.zip": {
+      "sha256": "5e27df9aeffa075777a9819e275eba78791f8dec79d7a2b671d37ac210e1b652",
+      "bytes": 346857,
+      "member_count": 9,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-438/OP-438_FieldSignal_UI_Sound_Library.zip": {
+      "sha256": "f27e710e4b356b0bfa2f03a3bf5bcd2db2550092e86373fd9863e8bf33b234f7",
+      "bytes": 313199,
+      "member_count": 21,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-453/OP-453_Field_Scene_Inventory_Godot.zip": {
+      "sha256": "8e553ac89f00bf10180a225ac8ed3811c801f70f1bd97b20589e74c5c072da12",
+      "bytes": 4734,
+      "member_count": 9,
+      "zip_integrity": "PASS"
+    }
+  }
+}

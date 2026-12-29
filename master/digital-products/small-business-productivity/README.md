@@ -4,7 +4,7 @@
 
 **Category:** [Digital products](../README.md) · **Subject:** Small business productivity  
 **Items:** 68 · **Waves:** W1: 68 · **Price span:** £3–£60  
-**Build status:** `idea`: 49, `prototype`: 19
+**Build status:** `idea`: 48, `prototype`: 20
 
 > Templates, trackers, printable resources, reference packs, original digital assets
 
@@ -47,7 +47,7 @@
 | [OP-269](op-269-desktop-ui-component-library/README.md) | Desktop UI component library | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `idea` | — |
 | [OP-270](op-270-original-svg-packs/README.md) | Original SVG packs | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-270) |
 | [OP-271](op-271-original-icon-packs/README.md) | Original icon packs | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `idea` | — |
-| [OP-272](op-272-science-stock-illustrations/README.md) | Science stock illustrations | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `idea` | — |
+| [OP-272](op-272-science-stock-illustrations/README.md) | Science stock illustrations | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-272) |
 | [OP-273](op-273-industry-stock-illustrations/README.md) | Industry stock illustrations | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `idea` | — |
 | [OP-274](op-274-education-stock-illustrations/README.md) | Education stock illustrations | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `idea` | — |
 | [OP-275](op-275-laser-cutting-files/README.md) | Laser cutting files | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `idea` | — |

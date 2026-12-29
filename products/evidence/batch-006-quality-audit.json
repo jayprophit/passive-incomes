@@ -2,11 +2,11 @@
   "batch": "006",
   "date": "2026-12-29",
   "registered_opportunities": 835,
-  "prototype_artifacts_reviewed": 138,
-  "original_packages_with_embedded_license": 72,
+  "prototype_artifacts_reviewed": 142,
+  "original_packages_with_embedded_license": 76,
   "delivery_editions": 10,
   "flagged_products": 11,
-  "scope": "No original artifact bytes or statuses changed. Static syntax/structure and bounded wording scan; not an AI-authorship detector, full security audit, human fact-check or commercial release.",
+  "scope": "Current artifacts checked without changing artifact bytes or registry statuses. Static syntax/structure and bounded wording scan; not an AI-authorship detector, full security audit, human fact-check or commercial release.",
   "records": [
     {
       "id": "OP-001",
@@ -740,6 +740,30 @@
       "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
     },
     {
+      "id": "OP-244",
+      "artifact": "products/OP-244/OP-244_FieldGrid_Modular_Trays.zip",
+      "sha256": "58d4c3050875c8b45b2c56df9e65e34d9cd38cd7ef766fef38debe15c6c4ffc8",
+      "batch": "creative012",
+      "kind": "ZIP package",
+      "member_count": 14,
+      "file_type_counts": {
+        ".json": 2,
+        ".md": 1,
+        ".py": 1,
+        ".step": 3,
+        ".stl": 3,
+        ".svg": 3,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Choose square (40×40), double (80×40) or large (80×80) tray; review dimensions.json and drawing, then open STEP or import STL into a compatible slicer. Modify generate.py in CadQuery.",
+      "example_or_check": "Native STEP solid, bounding box and volume checks plus closed STL edge checks. No physical printing or fit testing; do not use for food, load-bearing, electrical or safety-critical purposes.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
       "id": "OP-251",
       "artifact": "products/OP-251/OP-251_CAD_STL_and_DXF_Design_Bundle.zip",
       "sha256": "f35850abece5226d8193c9c8ca7dbfcdbd666c8dcac4d1d3179e7297fe992b82",
@@ -798,6 +822,29 @@
           "file": "op-270-original-svg-packs/preview.html"
         }
       ],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-272",
+      "artifact": "products/OP-272/OP-272_FieldNotes_Science_Illustrations.zip",
+      "sha256": "be4025b6a60310827ce33ee3da4f2c1624bdd3eac908e828b23789d4b635628f",
+      "batch": "creative012",
+      "kind": "ZIP package",
+      "member_count": 16,
+      "file_type_counts": {
+        ".json": 1,
+        ".md": 1,
+        ".png": 6,
+        ".py": 1,
+        ".svg": 6,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open SVG in an editor or use the corresponding 1600×1000 PNG. Reflection angles are measured from the normal; vector addition uses head-to-tail construction; the waveform shows wavelength and amplitude.",
+      "example_or_check": "Native Inkscape renders and PNG decode; visual inspection. Conceptual diagrams, not photographs or accredited instructional content.",
+      "flags": [],
       "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
     },
     {
@@ -1069,6 +1116,53 @@
           "line": 10
         }
       ],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-448",
+      "artifact": "products/OP-448/OP-448_FieldMotion_Silent_Backgrounds.zip",
+      "sha256": "5e27df9aeffa075777a9819e275eba78791f8dec79d7a2b671d37ac210e1b652",
+      "batch": "creative012",
+      "kind": "ZIP package",
+      "member_count": 9,
+      "file_type_counts": {
+        ".json": 2,
+        ".md": 1,
+        ".mp4": 2,
+        ".py": 1,
+        ".txt": 1,
+        ".webm": 2
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Use MP4 or WebM on a compatible editor; use generate.py with the motion subcommand and edit its THEMES definition to change colours. The JSON records the rendered palette.",
+      "example_or_check": "Native FFmpeg full decode, dimensions, frame count, silence and frame-difference tests. Specific editor compatibility and continuous looping behaviour remain unverified.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-453",
+      "artifact": "products/OP-453/OP-453_Field_Scene_Inventory_Godot.zip",
+      "sha256": "8e553ac89f00bf10180a225ac8ed3811c801f70f1bd97b20589e74c5c072da12",
+      "batch": "creative012",
+      "kind": "ZIP package",
+      "member_count": 9,
+      "file_type_counts": {
+        ".cfg": 1,
+        ".gd": 3,
+        ".godot": 1,
+        ".json": 1,
+        ".md": 1,
+        ".tscn": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open project.godot in Godot 4; select the example scene, enable Field Scene Inventory if necessary, and click Inspect edited scene in its dock. To integrate, copy addons/field_inventory into your project and enable it under Project Settings > Plugins.",
+      "example_or_check": "Native Godot 4.8 headless core test and editor activation passed. GUI button interaction, other Godot versions, Unity, Unreal and device compatibility not verified. Counts vertex entries per mesh instance, not draw calls, GPU memory or rendered triangles.",
+      "flags": [],
       "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
     },
     {
