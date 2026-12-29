@@ -1,8 +1,8 @@
 {
   "batch": "006",
   "date": "2026-12-29",
-  "registered_opportunities": 848,
-  "prototype_artifacts_reviewed": 156,
+  "registered_opportunities": 862,
+  "prototype_artifacts_reviewed": 157,
   "original_packages_with_embedded_license": 90,
   "delivery_editions": 10,
   "flagged_products": 11,
@@ -3542,6 +3542,34 @@
       "delivery_edition": null,
       "first_use": "Extract the ZIP and read comparison.csv, risk-disclosure.md and decision-checklist.md; do not treat as financial/legal advice.",
       "example_or_check": "Decision aid only; not financial/legal/tax advice; crypto can lose all value; legal/tax review outstanding.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-849",
+      "artifact": "products/OP-849/OP-849_Lifetime_Cost_and_Global_Allocation.xlsx",
+      "sha256": "c3de55bb076676577108aabb033c5571b0ad6963b8df41efb7511fef04fcc6c4",
+      "batch": "014",
+      "kind": "spreadsheet",
+      "member_count": 0,
+      "file_type_counts": {},
+      "workbooks": [
+        {
+          "sheets": [
+            "Inputs",
+            "Lifetime_Cost",
+            "Global_Allocation",
+            "Dynamic_Distribution",
+            "Checks_Limits"
+          ],
+          "formula_cells": 98,
+          "cached_error_cells": 0
+        }
+      ],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Open the workbook and edit yellow assumption cells on Inputs and Lifetime_Cost; review Global_Allocation, Dynamic_Distribution and Checks_Limits.",
+      "example_or_check": "Illustrative arithmetic only; source estimates conflicted and are not verified. Native Excel and LibreOffice recalculation, sensitivity, legal/tax/policy review and customer validation remain outstanding; not financial advice.",
       "flags": [],
       "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
     }

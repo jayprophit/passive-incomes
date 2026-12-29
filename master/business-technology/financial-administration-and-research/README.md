@@ -3,8 +3,8 @@
 [← Master index](../../README.md) · [← Business technology](../README.md)
 
 **Category:** [Business technology](../README.md) · **Subject:** Financial administration and research  
-**Items:** 41 · **Waves:** W1: 22, W3: 16, W4: 3 · **Price span:** £5–£200  
-**Build status:** `idea`: 19, `prototype`: 22
+**Items:** 48 · **Waves:** W1: 26, W3: 19, W4: 3 · **Price span:** £5–£200  
+**Build status:** `idea`: 25, `prototype`: 23
 
 > Ergynth, construction, transport, rail, finance, property, retail, logistics, health administration
 
@@ -53,6 +53,13 @@
 | [OP-804](op-804-expense-claims-and-receipt-register-full-stack/README.md) | Expense claims and receipt register (full-stack) | W3 | £5–£19 per month | 3–7 days | 1–2 weeks after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-804) |
 | [OP-836](op-836-community-r-and-d-and-impact-funding-pot-register/README.md) | Community R&D and impact funding pot register | W1 | £5–£30 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `idea` | — |
 | [OP-838](op-838-charity-allocation-and-donation-receipt-register/README.md) | Charity allocation and donation receipt register | W1 | £5–£30 per toolkit / licence | 1–5 days | 3–14 days after validation | `idea` | — |
+| [OP-849](op-849-lifetime-cost-and-global-allocation-calculator/README.md) | Lifetime cost and global allocation calculator | W1 | £5–£30 per toolkit / licence | 1–5 days | 3–14 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-849) |
+| [OP-850](op-850-global-lifetime-allocation-scenario-model/README.md) | Global lifetime allocation scenario model | W3 | £9–£49 per toolkit / licence | 3–10 days | 1–4 weeks after validation | `idea` | — |
+| [OP-852](op-852-population-cohort-and-birth-allocation-register/README.md) | Population cohort and birth allocation register | W3 | £9–£39 per toolkit / licence | 3–10 days | 1–4 weeks after validation | `idea` | — |
+| [OP-859](op-859-wealth-tier-and-super-prime-aspiration-calculator/README.md) | Wealth-tier and super-prime aspiration calculator | W1 | £5–£25 per toolkit / licence | 1–5 days | 3–14 days after validation | `idea` | — |
+| [OP-860](op-860-basic-needs-basket-and-purchasing-power-index-kit/README.md) | Basic needs basket and purchasing-power index kit | W3 | £9–£39 per toolkit / licence | 3–10 days | 1–3 weeks after validation | `idea` | — |
+| [OP-861](op-861-child-and-dependent-lifetime-cost-supplement/README.md) | Child and dependent lifetime cost supplement | W1 | £5–£25 per toolkit / licence | 1–5 days | 3–14 days after validation | `idea` | — |
+| [OP-862](op-862-token-legal-tax-and-governance-risk-register/README.md) | Token legal, tax and governance risk register | W1 | £5–£30 per toolkit / licence | 1–5 days | 3–14 days after validation | `idea` | — |
 
 ## Files in this folder
 

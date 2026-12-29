@@ -1,6 +1,6 @@
 # Live build status
 
-**848 registered opportunities**
+**862 registered opportunities**
 
 A prototype is locally tested; it is not a qualified release or a sale.
 
@@ -8,10 +8,10 @@ A prototype is locally tested; it is not a qualified release or a sale.
 
 | Build status | Count |
 |---|---:|
-| idea | 690 |
+| idea | 703 |
 | spec | 2 |
 | building | 0 |
-| prototype | 156 |
+| prototype | 157 |
 | beta | 0 |
 | built | 0 |
 | released | 0 |
@@ -180,5 +180,6 @@ A prototype is locally tested; it is not a qualified release or a sale.
 | [OP-833](../master/business-technology/software-developer-tools/op-833-ai-trading-and-scalping-paper-backtest-log/README.md) AI trading and scalping paper-backtest log | prototype | [Repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-833) | [Artifact](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-833/OP-833_AI_Trading_and_Scalping_Paper_Backtest_Log.zip) | Batch 010 original prototype template/calculator pack; ZIP/JSON/HTML structural checks pass; financial/legal/tax/rights/security and customer review outstanding. Educational/recordkeeping only, not financial advice. |
 | [OP-834](../master/business-technology/software-developer-tools/op-834-blockchain-and-smart-contract-audit-checklist-pack/README.md) Blockchain and smart-contract audit checklist pack | prototype | [Repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-834) | [Artifact](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-834/OP-834_Blockchain_and_Smart_Contract_Audit_Checklist_Pack.zip) | Batch 010 original prototype template/calculator pack; ZIP/JSON/HTML structural checks pass; financial/legal/tax/rights/security and customer review outstanding. Educational/recordkeeping only, not financial advice. |
 | [OP-835](../master/business-technology/digital-products/op-835-centralised-vs-decentralised-finance-comparison-and-risk-disclosure-pack/README.md) Centralised vs decentralised finance comparison and risk disclosure pack | prototype | [Repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-835) | [Artifact](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-835/OP-835_Centralised_vs_Decentralised_Finance_Comparison_Pack.zip) | Batch 010 original prototype template/calculator pack; ZIP/JSON/HTML structural checks pass; financial/legal/tax/rights/security and customer review outstanding. Educational/recordkeeping only, not financial advice. |
+| [OP-849](../master/business-technology/financial-administration-and-research/op-849-lifetime-cost-and-global-allocation-calculator/README.md) Lifetime cost and global allocation calculator | prototype | [Repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-849) | [Artifact](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-849/OP-849_Lifetime_Cost_and_Global_Allocation.xlsx) | Workbook formula/container structural checks passed locally; native Excel/LibreOffice recalculation, customer, rights, compatibility and delivery gates outstanding. Illustrative education only; not financial, investment, tax or legal advice; no guaranteed returns or purchasing power. |
 
 The editable source is [built-products.csv](built-products.csv).

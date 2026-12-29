@@ -3,8 +3,8 @@
 [← Master index](../../README.md) · [← Business technology](../README.md)
 
 **Category:** [Business technology](../README.md) · **Subject:** Professional administration  
-**Items:** 28 · **Waves:** W1: 17, W3: 2, W4: 9 · **Price span:** £5–£200  
-**Build status:** `idea`: 14, `prototype`: 14
+**Items:** 29 · **Waves:** W1: 17, W3: 3, W4: 9 · **Price span:** £5–£200  
+**Build status:** `idea`: 15, `prototype`: 14
 
 > Ergynth, construction, transport, rail, finance, property, retail, logistics, health administration
 
@@ -40,6 +40,7 @@
 | [OP-822](op-822-voice-and-activity-data-licensing-rights-pack/README.md) | Voice and activity data licensing rights pack | W1 | £19–£79 per pack | 2–4 days | 4–10 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-822) |
 | [OP-840](op-840-contribution-verification-and-reward-ledger/README.md) | Contribution verification and reward ledger | W3 | £9–£49 per seat / licence | 3–10 days | 1–4 weeks after validation | `idea` | — |
 | [OP-848](op-848-merit-based-pay-range-and-barter-negotiation-coach/README.md) | Merit-based pay-range and barter negotiation coach | W3 | £9–£39 per seat / licence | 3–10 days | 1–4 weeks after validation | `idea` | — |
+| [OP-855](op-855-earnable-allocation-and-work-reward-ledger/README.md) | Earnable allocation and work-reward ledger | W3 | £9–£49 per seat / licence | 3–10 days | 1–4 weeks after validation | `idea` | — |
 
 ## Files in this folder
 

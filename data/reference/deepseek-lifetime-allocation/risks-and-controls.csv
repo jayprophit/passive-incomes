@@ -1,0 +1,16 @@
+risk_id,risk,severity,control
+RISK-01,"Token/UBI may be a security, e-money, deposit or benefit; laws vary by jurisdiction",CRITICAL,No issue/sale/distribution; legal/tax counsel first
+RISK-02,No real backing or guaranteed purchasing power; non-pegged price may collapse,CRITICAL,Stress simulator + clear loss warnings; no stability claims
+RISK-03,Inflation/indexation assumptions false or stale,HIGH,Editable cited assumptions; sensitivity ranges
+RISK-04,"Per-person allocation excludes disabled, children, carers, refugees, undocumented or unbanked people",HIGH,Equity/impact review; no identity scheme in MVP
+RISK-05,Proof-of-personhood biometrics/privacy/coercion/monopoly risks,CRITICAL,Threat model only; data minimisation; DPIA; no collection
+RISK-06,Sybil/fraud/collusion and duplicate claims,HIGH,Controls checklist; no production registry
+RISK-07,Oracle/price manipulation of dynamic distribution,HIGH,Multiple-source/time-weighted design research; no live oracle
+RISK-08,Work-for-allocation coerces labour or creates exploitative conditions,HIGH,Human rights/labour review; unconditional vs conditional policy comparison
+RISK-09,Tax/benefit cliff and reporting burden,HIGH,Tax/benefit counsel; payroll integration deferred
+RISK-10,"Monetary economics: velocity, hoarding, deflation, inflation spiral, capital flight",HIGH,Scenario simulation only; no monetary policy claims
+RISK-11,Supply/population changes gameable or inaccurate,HIGH,Synthetic cohort model; external demographic data review
+RISK-12,"3D/spatial blockchain scalability, storage bloat, consensus and retrieval claims unproven",HIGH,Research/feasibility register; no implementation claim
+RISK-13,"On-chain immutability conflicts with privacy, erasure, illegal content and consumer law",CRITICAL,Legal/content moderation review; conventional storage first
+RISK-14,Complexity and false sense of completeness; assistant estimates inconsistent ($1M vs $5M etc.),HIGH,Document assumptions and uncertainty; not financial advice
+RISK-15,Granting/earning model creates new inequality or power concentration,MEDIUM,Distributional analysis; governance/redress design

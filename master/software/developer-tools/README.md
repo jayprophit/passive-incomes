@@ -3,8 +3,8 @@
 [← Master index](../../README.md) · [← Software](../README.md)
 
 **Category:** [Software](../README.md) · **Subject:** Developer tools  
-**Items:** 71 · **Waves:** W1: 17, W2: 2, W3: 10, W4: 41, W5: 1 · **Price span:** £3–£500  
-**Build status:** `idea`: 61, `prototype`: 10
+**Items:** 72 · **Waves:** W1: 17, W2: 2, W3: 11, W4: 41, W5: 1 · **Price span:** £3–£500  
+**Build status:** `idea`: 62, `prototype`: 10
 
 > Scripts, utilities, IDE, QA, browser extensions, office suite, developer SDKs
 
@@ -83,6 +83,7 @@
 | [OP-813](op-813-website-wireframe-and-landing-page-blueprint-pack/README.md) | Website wireframe and landing page blueprint pack | W1 | £5–£29 per pack | 1–3 days | 2–7 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-813) |
 | [OP-819](op-819-pay-per-query-dataset-api-starter-full-stack/README.md) | Pay-per-query dataset API starter (full-stack) | W3 | £9–£29 per month | 3–10 days | 2–4 weeks after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-819) |
 | [OP-841](op-841-community-proposal-governance-simulator/README.md) | Community proposal governance simulator | W3 | £19–£79 per licence | 3–10 days | 1–4 weeks after validation | `idea` | — |
+| [OP-853](op-853-proof-of-personhood-and-unique-human-credential-design-kit/README.md) | Proof-of-personhood and unique-human credential design kit | W3 | £9–£39 per toolkit / licence | 3–10 days | 1–4 weeks after validation | `idea` | — |
 
 ## Files in this folder
 

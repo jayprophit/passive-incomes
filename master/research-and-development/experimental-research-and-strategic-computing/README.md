@@ -3,8 +3,8 @@
 [← Master index](../../README.md) · [← Research and development](../README.md)
 
 **Category:** [Research and development](../README.md) · **Subject:** Experimental research and strategic computing  
-**Items:** 45 · **Waves:** W5: 45 · **Price span:** £10–£100  
-**Build status:** `idea`: 43, `prototype`: 2
+**Items:** 47 · **Waves:** W1: 2, W5: 45 · **Price span:** £5–£100  
+**Build status:** `idea`: 45, `prototype`: 2
 
 > Low-bit, binary/ternary/quantum computing, scientific simulation, experimental systems
 
@@ -57,6 +57,8 @@
 | [OP-740](op-740-ai-native-kernel-architecture/README.md) | AI-native kernel architecture | W5 | — | Experimental R&D | Qualification dependent | `idea` | — |
 | [OP-741](op-741-sustainable-experimental-technology/README.md) | Sustainable experimental technology | W5 | — | Experimental R&D | Qualification dependent | `idea` | — |
 | [OP-742](op-742-multidisciplinary-invention-research/README.md) | Multidisciplinary invention research | W5 | — | Experimental R&D | Qualification dependent | `idea` | — |
+| [OP-857](op-857-multidimensional-blockchain-research-register-xyz/README.md) | Multidimensional blockchain research register (XYZ+) | W1 | £5–£25 per research pack | 1–5 days | 3–14 days after validation | `idea` | — |
+| [OP-858](op-858-on-chain-website-storage-feasibility-checklist/README.md) | On-chain website storage feasibility checklist | W1 | £5–£25 per research pack | 1–5 days | 3–14 days after validation | `idea` | — |
 
 ## Files in this folder
 
