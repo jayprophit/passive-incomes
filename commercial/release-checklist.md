@@ -34,3 +34,7 @@ Use the [product quality standard](../docs/product-quality-standard.md) and exac
 ## Cross-platform and full-stack completion
 
 Apply the [platform/stack gate](../quality/platform-support/README.md). Verify actual supported OS/device/host combinations, portable alternatives, exact tested formats and every applicable stack layer with version-bound records. Document exclusions and justified inapplicable layers. Do not market unqualified compatibility, CAD fabrication claims or a static demonstration as a fully working application.
+
+## First spreadsheet offer preflight
+
+Run `python3 scripts/pilot_launch_preflight.py` to reconcile the exact current OP-001, OP-010 and OP-011 delivery bytes, manifest, recorded native Calc scenarios and synthetic delivery receipts. The report identifies the remaining human, platform, checkout and release gates and never authorises a commercial release. See [pilot preflight](pilot-launch-preflight.md).
