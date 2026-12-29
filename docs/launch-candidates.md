@@ -21,6 +21,10 @@ These are proposed offers using existing prototype artifacts. The ranges and lau
 5. Test actual approved fulfilment process and refund/support route. Never use live payment details for a simulated test; use approved test environment.
 6. Record actual authorisation, launch URL, payment/fulfilment evidence and operating costs before marking an item **released** or recognising revenue.
 
+## Commercial recommendations
+
+See the [commercialisation roadmap](../commercial/README.md), [offer-candidate register](../commercial/offer-candidates.csv) and [release evidence checklist](../commercial/release-checklist.md). They extend this first-offer list with test pricing, existing asset references, proposed bundles, services, recurring models, distribution candidates and a conditional launch sequence; no offer is marked released or demand-validated.
+
 ## Next actions
 
 Start with one contractor or small-business offer, one creator offer and one reusable developer tool. Reuse public artifacts and collect evidence rather than creating duplicate products. An owner-approved paid sale, store or external marketing action still requires the actual distribution/payment setup and applicable approvals. No new business brand is assumed, and Sifdat remains retired.

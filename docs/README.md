@@ -8,6 +8,7 @@
 | Schema and status definitions | [Data dictionary](data-dictionary.md) |
 | Market evidence and limitations | [Market evidence](market-evidence.md) |
 | Revenue routes and methods | [Revenue models](revenue-models.md) |
+| Pricing hypotheses, offer register and first-sale roadmap | [Commercialisation roadmap](../commercial/README.md) |
 | Existing, absorbed and retired repositories | [Repository lineage](repository-lineage.md) |
 | Work coordination | [Agent instructions](../AGENTS.md) |
 
