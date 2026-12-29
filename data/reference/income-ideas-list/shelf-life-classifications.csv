@@ -1,0 +1,16 @@
+classification,typical_duration,examples
+Highly perishable,Hours to days,"Fresh fish, prepared food"
+Short shelf life,Days to weeks,"Fresh vegetables, bakery products"
+Medium shelf life,Weeks to months,Refrigerated and processed products
+Extended shelf life,Months to years,"Preserved foods, cosmetics"
+Long shelf life,Years,"Canned foods, specialist materials"
+Ultra-long shelf life,Decades under suitable conditions,Certain freeze-dried foods
+Indefinite storage potential,No fixed expiry under suitable conditions,"Pure salt, certain minerals"
+Limited operational lifespan,Operating hours or cycles,"Batteries, machinery"
+Renewable lifespan,Extended through servicing,"Vehicles, electronics"
+Reusable,Multiple usage cycles,"Containers, tools"
+Refillable,Replenishable contents,"Dispensers, cartridges"
+Regenerative,Biological or resource renewal,"Seeds, selected biological systems"
+Digital obsolescence,Compatibility-dependent,"Software, plugins"
+Contractual lifespan,Defined agreement period,"Licences, subscriptions"
+Seasonal lifespan,Demand-dependent,Seasonal merchandise

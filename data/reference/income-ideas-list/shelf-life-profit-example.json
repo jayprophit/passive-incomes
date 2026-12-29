@@ -1,0 +1,13 @@
+{
+  "illustrative_profit_per_inventory_batch_gbp": 2200,
+  "units_produced_or_purchased": 1000,
+  "cost_per_unit_gbp": 2,
+  "selling_price_per_unit_gbp": 5,
+  "expired_or_unsold_stock_pct": 10,
+  "additional_batch_expenses_gbp": 300,
+  "units_sold": 900,
+  "unsold_units": 100,
+  "gross_revenue_gbp": 4500,
+  "profit_margin_pct": 48.9,
+  "note": "Hypothetical batch economics from source conversation. Assumes no recovery value from unsold stock and excludes taxes and unentered expenses."
+}

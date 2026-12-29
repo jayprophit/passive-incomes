@@ -12,3 +12,16 @@ Complete ingestion of the ChatGPT conversation **“Income Ideas List”** (`htt
 
 ## Use rules
 The registers are planning/application data, not claims that entities were registered, assets acquired, patents filed, domains purchased or revenue earned. Legal definitions, jurisdictional rules, tax and licensing must be verified before implementation. No data rows were intentionally omitted; source conversation remains the authority for wording.
+
+
+## Refresh — 29 December 2026 (self-sustainable products, sustainable technologies, shelf-life/lifecycle)
+
+The page was re-read after update. The following complete additional data was ingested into the same directory by `scripts/ingest_income_ideas_update.py`:
+
+- **Self-sustainable products:** 25 self-sustainability capabilities; 30 physical products; buildings/infrastructure; 22 self-healing/reusable material technologies; 24 self-sustainable digital products; 24 self-funding products/businesses; 20 products with illustrative prices; assessment example/measurements; **SUS-001–SUS-040** modules; repository-wide sustainability requirements; integrated ecosystem example.
+- **Sustainable technologies:** 20 master sectors; all listed technologies across renewable energy, storage, agriculture/food, water, materials/biomaterials, manufacturing, construction, transport, computing/AI, waste recovery, carbon/environmental, marine and biomimicry; products/prices; business models; assessment example and 18 metrics; geographic intelligence; **STC-001–STC-060** modules; ecosystem integration; 20 permanent principles; 14-step sustainable commercial cycle.
+- **Products with a shelf life:** 15 shelf-life classifications; 25 consumable sectors; 26 preservation technologies; 20 long shelf-life products; 20 refillable/replenishable pairs; 14 lifespan/obsolescence types; 18 smart shelf-life technologies; 18 expiry/waste opportunities; 23 digital-product lifespan limitations; illustrative profit economics; 23 product ideas/prices; 28 registry fields; **LFC-001–LFC-040** modules; 14 lifecycle steps; six combined product portfolios.
+
+Current ingestion totals: **75 files** (73 CSV registers plus JSON/Markdown supplements) and **2,732 indexed rows/entries** (CSV data rows plus supplementary entries). All source caveats remain: illustrative prices/scores/examples are not verified forecasts; sustainability/shelf-life claims require measured evidence; no companies, IP rights, domains or products were registered/built.
+
+Use `python3 scripts/ingest_income_ideas_chat.py` and `python3 scripts/ingest_income_ideas_update.py` to reproduce.

@@ -1,0 +1,329 @@
+domain,technology,application_or_opportunity
+Renewable energy,Solar photovoltaics,Electricity generation
+Renewable energy,Solar thermal,Heating systems
+Renewable energy,Concentrated solar,Industrial heat and electricity
+Renewable energy,Transparent solar panels,Building-integrated generation
+Renewable energy,Flexible solar panels,Portable power products
+Renewable energy,Perovskite solar cells,Emerging photovoltaic products
+Renewable energy,Tandem solar cells,High-efficiency generation
+Renewable energy,Floating solar,Water-based generation
+Renewable energy,Agrivoltaics,Combined agriculture and solar generation
+Renewable energy,Onshore and offshore wind,Electricity generation
+Renewable energy,Vertical-axis wind turbines,Specialist wind applications
+Renewable energy,Airborne wind systems,Emerging generation
+Renewable energy,Micro and pico hydro,Small-scale electricity generation
+Renewable energy,Tidal energy,Marine electricity generation
+Renewable energy,Wave energy,Marine power systems
+Renewable energy,Geothermal energy,Heat and electricity
+Renewable energy,Ground-source heat pumps,Efficient heating
+Renewable energy,Air-source heat pumps,Efficient climate control
+Renewable energy,Biomass,Sustainable feedstock conversion
+Renewable energy,Biogas,Organic waste conversion
+Renewable energy,Green hydrogen,Renewable energy carrier
+Renewable energy,Nuclear fusion,Experimental energy research
+Renewable energy,Energy harvesting,Low-power devices
+Renewable energy,Waste heat recovery,Industrial efficiency
+Renewable energy,Regenerative braking,Transport energy recovery
+Renewable energy,Hybrid energy systems,Multiple generation sources
+Renewable energy,Virtual power plants,Aggregated energy services
+Renewable energy,Community microgrids,Local energy distribution
+Energy storage,Sodium-ion batteries,Alternative battery chemistry
+Energy storage,Solid-state batteries,Emerging energy storage
+Energy storage,Lithium iron phosphate,Long-life battery systems
+Energy storage,Iron-air batteries,Long-duration storage
+Energy storage,Flow batteries,Stationary storage
+Energy storage,Zinc-based batteries,Alternative electrochemical storage
+Energy storage,Supercapacitors,Rapid energy storage
+Energy storage,Flywheels,Mechanical storage
+Energy storage,Gravity batteries,Gravitational storage
+Energy storage,Pumped hydro,Large-scale storage
+Energy storage,Compressed air,Mechanical energy storage
+Energy storage,Liquid air,Long-duration storage
+Energy storage,Sand batteries,Thermal storage
+Energy storage,Molten salt,High-temperature thermal storage
+Energy storage,Phase-change materials,Thermal management
+Energy storage,Underground heat storage,Seasonal energy storage
+Energy storage,Second-life EV batteries,Equipment reuse
+Energy storage,Recyclable batteries,Circular energy storage
+Energy storage,Hydrogen storage,Chemical energy storage
+Energy storage,Hybrid storage,Combined storage technologies
+Sustainable agriculture and food,Aquaponics,Integrated fish and plant production
+Sustainable agriculture and food,Hydroponics,Soil-free cultivation
+Sustainable agriculture and food,Aeroponics,Nutrient mist cultivation
+Sustainable agriculture and food,Fogponics,Fine aerosol cultivation
+Sustainable agriculture and food,Electroculture,Controlled experimental research
+Sustainable agriculture and food,Magnetoculture,Experimental plant stimulation
+Sustainable agriculture and food,Vertical farming,Space-efficient production
+Sustainable agriculture and food,Precision agriculture,Resource optimisation
+Sustainable agriculture and food,Regenerative agriculture,Soil restoration
+Sustainable agriculture and food,Permaculture,Integrated ecological cultivation
+Sustainable agriculture and food,Agroforestry,Trees and crop production
+Sustainable agriculture and food,Food forests,Perennial food systems
+Sustainable agriculture and food,Biochar,Soil improvement
+Sustainable agriculture and food,Vermiculture,Organic nutrient recovery
+Sustainable agriculture and food,Mycoculture,Fungi production
+Sustainable agriculture and food,Algaculture,Algae production
+Sustainable agriculture and food,Seaweed farming,Marine biomass
+Sustainable agriculture and food,Insect farming,Permitted food and feed
+Sustainable agriculture and food,Biological pest control,Reduced chemical dependency
+Sustainable agriculture and food,Microbial fertilisers,Biological nutrient management
+Sustainable agriculture and food,Plant tissue culture,Efficient propagation
+Sustainable agriculture and food,Precision fermentation,Biological manufacturing
+Sustainable agriculture and food,Cellular agriculture,Emerging food production
+Sustainable agriculture and food,Smart irrigation,Reduced water consumption
+Sustainable agriculture and food,Agricultural robotics,Efficient farming operations
+Sustainable agriculture and food,Solar-powered greenhouses,Renewable cultivation
+Sustainable agriculture and food,Closed-loop cultivation,Resource recovery
+Sustainable agriculture and food,Drought-resistant crops,Climate resilience
+Sustainable agriculture and food,Agricultural waste conversion,Materials and energy
+Water technologies,Rainwater harvesting,Water collection
+Water technologies,Atmospheric water generation,Moisture extraction
+Water technologies,Fog harvesting,Atmospheric water collection
+Water technologies,Dew collection,Passive condensation recovery
+Water technologies,Solar desalination,Renewable water purification
+Water technologies,Reverse osmosis,Water treatment
+Water technologies,Forward osmosis,Membrane-based treatment
+Water technologies,Graphene membranes,Emerging filtration research
+Water technologies,Ceramic filtration,Water purification
+Water technologies,Biological filtration,Biological treatment
+Water technologies,Constructed wetlands,Wastewater treatment
+Water technologies,Greywater recycling,Appropriate water reuse
+Water technologies,Wastewater nutrient recovery,Fertiliser production
+Water technologies,Wastewater heat recovery,Thermal energy recovery
+Water technologies,Smart water meters,Consumption monitoring
+Water technologies,Leak detection,Water conservation
+Water technologies,Precision irrigation,Efficient agricultural water use
+Water technologies,Waterless sanitation,Reduced water consumption
+Water technologies,Water-efficient appliances,Domestic and commercial savings
+Water technologies,Closed-loop industrial water,Manufacturing water reuse
+Water technologies,Water recycling infrastructure,Resource recovery
+Water technologies,Ocean water purification,Freshwater production
+Sustainable materials and biomaterials,Mycelium composites,Packaging and construction
+Sustainable materials and biomaterials,Hempcrete,Building insulation
+Sustainable materials and biomaterials,Bamboo composites,Construction and products
+Sustainable materials and biomaterials,Cork,Insulation and consumer products
+Sustainable materials and biomaterials,Recycled aluminium,Manufacturing
+Sustainable materials and biomaterials,Recycled steel,Construction and engineering
+Sustainable materials and biomaterials,Recycled glass,Building and consumer products
+Sustainable materials and biomaterials,Recycled plastics,Manufacturing
+Sustainable materials and biomaterials,Bioplastics,Packaging and products
+Sustainable materials and biomaterials,Algae-based materials,Packaging and specialist products
+Sustainable materials and biomaterials,Seaweed-based materials,Films and biomaterials
+Sustainable materials and biomaterials,Cellulose nanofibres,Lightweight composites
+Sustainable materials and biomaterials,Bacterial cellulose,Textiles and specialist materials
+Sustainable materials and biomaterials,Bio-based resins,Composite manufacturing
+Sustainable materials and biomaterials,Bio-based adhesives,Sustainable assembly
+Sustainable materials and biomaterials,Geopolymer concrete,Alternative construction binders
+Sustainable materials and biomaterials,Low-carbon cement,Construction
+Sustainable materials and biomaterials,Recycled aggregate,Building materials
+Sustainable materials and biomaterials,Self-healing concrete,Infrastructure durability
+Sustainable materials and biomaterials,Self-healing polymers,Extended product lifespan
+Sustainable materials and biomaterials,Recyclable composites,Material recovery
+Sustainable materials and biomaterials,Phase-change materials,Thermal regulation
+Sustainable materials and biomaterials,Aerogels,High-performance insulation
+Sustainable materials and biomaterials,Biomimetic materials,Nature-inspired engineering
+Sustainable materials and biomaterials,Programmable materials,Adaptive products
+Sustainable materials and biomaterials,4D-printed materials,Responsive structures
+Sustainable materials and biomaterials,Biofabricated textiles,Emerging textile production
+Sustainable materials and biomaterials,Carbon-derived materials,Potential carbon utilisation
+Sustainable materials and biomaterials,Recovered electronic materials,Electronics manufacturing
+Sustainable materials and biomaterials,Critical mineral alternatives,Reduced supply dependencies
+Sustainable manufacturing,Additive manufacturing,Potential material waste reduction
+Sustainable manufacturing,3D printing,On-demand production
+Sustainable manufacturing,4D printing,Adaptive products
+Sustainable manufacturing,Distributed manufacturing,Localised production
+Sustainable manufacturing,Modular manufacturing,Reusable components
+Sustainable manufacturing,Remanufacturing,Product restoration
+Sustainable manufacturing,Robotic disassembly,Material recovery
+Sustainable manufacturing,Precision machining,Material efficiency
+Sustainable manufacturing,Near-net-shape manufacturing,Reduced machining waste
+Sustainable manufacturing,Low-temperature processing,Energy efficiency
+Sustainable manufacturing,Industrial heat recovery,Reusable thermal energy
+Sustainable manufacturing,Electric industrial furnaces,Electrified manufacturing
+Sustainable manufacturing,Renewable-powered factories,Reduced fossil energy dependence
+Sustainable manufacturing,Closed-loop manufacturing,Material recirculation
+Sustainable manufacturing,Industrial symbiosis,Shared waste and resources
+Sustainable manufacturing,Digital twins,Production optimisation
+Sustainable manufacturing,Predictive maintenance,Extended equipment lifespan
+Sustainable manufacturing,AI quality control,Reduced defective products
+Sustainable manufacturing,Design for disassembly,Easier recycling
+Sustainable manufacturing,Design for repair,Extended product life
+Sustainable manufacturing,Design for reuse,Repeated product use
+Sustainable manufacturing,Design for modularity,Replaceable components
+Sustainable manufacturing,On-demand production,Reduced excess inventory
+Sustainable manufacturing,Biological manufacturing,Biological production processes
+Sustainable manufacturing,Sustainable packaging,Reduced material consumption
+Sustainable construction and architecture,Passive house design,Reduced heating and cooling
+Sustainable construction and architecture,Net-zero buildings,Annual energy balancing
+Sustainable construction and architecture,Energy-positive buildings,Potential surplus generation
+Sustainable construction and architecture,Earthships,Integrated resource systems
+Sustainable construction and architecture,Modular buildings,Reusable construction components
+Sustainable construction and architecture,Prefabricated buildings,Controlled manufacturing
+Sustainable construction and architecture,3D-printed buildings,Alternative construction
+Sustainable construction and architecture,Earth construction,Locally sourced building materials
+Sustainable construction and architecture,Rammed earth,Thermal mass and construction
+Sustainable construction and architecture,Cross-laminated timber,Engineered timber structures
+Sustainable construction and architecture,Green roofs,Thermal and ecological benefits
+Sustainable construction and architecture,Living walls,Vegetation-integrated buildings
+Sustainable construction and architecture,Passive solar architecture,Natural heating
+Sustainable construction and architecture,Natural ventilation,Reduced mechanical cooling
+Sustainable construction and architecture,Radiative cooling,Passive heat rejection
+Sustainable construction and architecture,Smart windows,Adaptive solar control
+Sustainable construction and architecture,Building-integrated photovoltaics,Onsite electricity generation
+Sustainable construction and architecture,Thermal mass systems,Temperature regulation
+Sustainable construction and architecture,Heat recovery ventilation,Recovered thermal energy
+Sustainable construction and architecture,District heating,Shared thermal infrastructure
+Sustainable construction and architecture,District cooling,Shared cooling infrastructure
+Sustainable construction and architecture,Sustainable road materials,Infrastructure construction
+Sustainable construction and architecture,Permeable pavements,Stormwater management
+Sustainable construction and architecture,Floating buildings,Water-adaptive infrastructure
+Sustainable construction and architecture,Climate-resilient buildings,Extreme-weather adaptation
+Sustainable construction and architecture,Off-grid communities,Independent resource systems
+Sustainable transportation,Electric vehicles,Vehicles and related services
+Sustainable transportation,Electric bicycles,Personal transport
+Sustainable transportation,Electric motorcycles,Low-emission mobility
+Sustainable transportation,Electric public transport,Urban mobility
+Sustainable transportation,Hydrogen fuel-cell vehicles,Selected transport applications
+Sustainable transportation,Solar-assisted vehicles,Supplementary energy generation
+Sustainable transportation,Regenerative braking,Energy recovery
+Sustainable transportation,Vehicle-to-grid systems,Eligible grid services
+Sustainable transportation,Vehicle-to-home systems,Household backup power
+Sustainable transportation,Battery swapping,Infrastructure services
+Sustainable transportation,Smart EV charging,Charging optimisation
+Sustainable transportation,Renewable charging stations,Energy and charging services
+Sustainable transportation,Electric agricultural machinery,Farming equipment
+Sustainable transportation,Electric construction equipment,Industrial machinery
+Sustainable transportation,Electric marine vessels,Marine transportation
+Sustainable transportation,Wind-assisted shipping,Reduced fuel consumption
+Sustainable transportation,Sustainable aviation fuels,Aviation energy alternatives
+Sustainable transportation,Electric aviation,Emerging short-range aviation
+Sustainable transportation,Lightweight vehicle materials,Efficiency improvements
+Sustainable transportation,Autonomous logistics,Route and resource optimisation
+Sustainable transportation,Cargo bicycles,Local deliveries
+Sustainable transportation,Shared mobility,Improved vehicle utilisation
+Sustainable transportation,Railway electrification,Efficient mass transport
+Sustainable transportation,Smart traffic management,Reduced congestion
+"Sustainable computing, AI and digital infrastructure",Low-bit AI models,Reduced memory and computation
+"Sustainable computing, AI and digital infrastructure",Binary neural networks,Efficient inference
+"Sustainable computing, AI and digital infrastructure",Ternary neural networks,Reduced computational requirements
+"Sustainable computing, AI and digital infrastructure",Quantised AI models,Lower resource consumption
+"Sustainable computing, AI and digital infrastructure",Sparse neural networks,Reduced unnecessary computation
+"Sustainable computing, AI and digital infrastructure",Mixture-of-experts models,Selective computation
+"Sustainable computing, AI and digital infrastructure",Knowledge distillation,Smaller AI models
+"Sustainable computing, AI and digital infrastructure",Neuromorphic computing,Event-driven computation
+"Sustainable computing, AI and digital infrastructure",Photonic computing,Emerging efficient computation
+"Sustainable computing, AI and digital infrastructure",Reversible computing,Experimental energy-efficient computation
+"Sustainable computing, AI and digital infrastructure",Approximate computing,Efficiency where precision permits
+"Sustainable computing, AI and digital infrastructure",Edge AI,Reduced external data processing
+"Sustainable computing, AI and digital infrastructure",Local-first AI,Reduced cloud dependency
+"Sustainable computing, AI and digital infrastructure",Federated learning,Distributed model development
+"Sustainable computing, AI and digital infrastructure",Mesh computing,Shared computing resources
+"Sustainable computing, AI and digital infrastructure",Distributed inference,Resource sharing
+"Sustainable computing, AI and digital infrastructure",Virtual hardware,Efficient resource allocation
+"Sustainable computing, AI and digital infrastructure",Server virtualisation,Improved hardware utilisation
+"Sustainable computing, AI and digital infrastructure",Serverless computing,Demand-based resource use
+"Sustainable computing, AI and digital infrastructure",Low-power processors,Reduced electricity consumption
+"Sustainable computing, AI and digital infrastructure",Energy-aware scheduling,Efficient workload allocation
+"Sustainable computing, AI and digital infrastructure",Carbon-aware computing,Scheduling around energy carbon intensity
+"Sustainable computing, AI and digital infrastructure",Renewable-powered data centres,Sustainable hosting
+"Sustainable computing, AI and digital infrastructure",Liquid cooling,Efficient thermal management
+"Sustainable computing, AI and digital infrastructure",Immersion cooling,Data centre cooling
+"Sustainable computing, AI and digital infrastructure",Waste heat reuse,Heating buildings and greenhouses
+"Sustainable computing, AI and digital infrastructure",Sustainable blockchain protocols,Reduced consensus energy requirements
+"Sustainable computing, AI and digital infrastructure",Efficient Nostr infrastructure,Lightweight communications
+"Sustainable computing, AI and digital infrastructure",Offline-first applications,Reduced network dependency
+"Sustainable computing, AI and digital infrastructure",Refurbished computing hardware,Extended equipment lifespan
+"Sustainable computing, AI and digital infrastructure",Repairable electronics,Reduced electronic waste
+"Sustainable computing, AI and digital infrastructure",Green software engineering,Efficient application design
+Waste recovery and circular economy,Mechanical plastic recycling,Reusable polymers
+Waste recovery and circular economy,Chemical recycling,Chemical feedstocks
+Waste recovery and circular economy,Enzymatic recycling,Selected polymer recovery
+Waste recovery and circular economy,Electronic waste processing,Metals and components
+Waste recovery and circular economy,Urban mining,Materials from existing infrastructure
+Waste recovery and circular economy,Battery recycling,Critical minerals
+Waste recovery and circular economy,Solar panel recycling,"Glass, silicon and metals"
+Waste recovery and circular economy,Wind turbine recycling,Metals and composites
+Waste recovery and circular economy,Textile recycling,Fibres and materials
+Waste recovery and circular economy,Construction waste recycling,Building materials
+Waste recovery and circular economy,Food waste digestion,Biogas and nutrients
+Waste recovery and circular economy,Composting,Soil amendments
+Waste recovery and circular economy,Vermicomposting,Biological fertiliser
+Waste recovery and circular economy,Pyrolysis,Selected fuels and material outputs
+Waste recovery and circular economy,Gasification,Fuel gas and industrial feedstocks
+Waste recovery and circular economy,Waste heat recovery,Thermal energy
+Waste recovery and circular economy,Wastewater treatment,Water and nutrients
+Waste recovery and circular economy,Metal recovery,Reusable metals
+Waste recovery and circular economy,Industrial by-product recovery,Secondary raw materials
+Waste recovery and circular economy,Product refurbishment,Resale value
+Waste recovery and circular economy,Reverse logistics,Product and material recovery
+Waste recovery and circular economy,Refillable packaging,Repeated use
+Waste recovery and circular economy,Deposit-return systems,Material collection
+Waste recovery and circular economy,Product-as-a-service,Improved asset utilisation
+Waste recovery and circular economy,Repair marketplaces,Extended product lifespan
+Carbon and environmental technologies,Carbon capture and storage,Capture and geological storage
+Carbon and environmental technologies,Direct air capture,Atmospheric CO2 removal
+Carbon and environmental technologies,Carbon mineralisation,Stable mineral storage
+Carbon and environmental technologies,Carbon capture and utilisation,Carbon-derived products
+Carbon and environmental technologies,Biochar carbon storage,Potential durable carbon removal
+Carbon and environmental technologies,Enhanced rock weathering,Emerging carbon removal
+Carbon and environmental technologies,Reforestation,Forest restoration
+Carbon and environmental technologies,Afforestation,New forest establishment
+Carbon and environmental technologies,Agroforestry,Agricultural carbon management
+Carbon and environmental technologies,Peatland restoration,Ecosystem carbon preservation
+Carbon and environmental technologies,Mangrove restoration,Coastal ecosystems
+Carbon and environmental technologies,Seagrass restoration,Marine ecosystems
+Carbon and environmental technologies,Wetland restoration,Water and biodiversity
+Carbon and environmental technologies,Phytoremediation,Plant-assisted remediation
+Carbon and environmental technologies,Mycoremediation,Fungal-assisted remediation
+Carbon and environmental technologies,Bioremediation,Biological contaminant treatment
+Carbon and environmental technologies,Air pollution monitoring,Environmental intelligence
+Carbon and environmental technologies,Water pollution monitoring,Water quality protection
+Carbon and environmental technologies,Methane capture,Emissions reduction
+Carbon and environmental technologies,Methane leak detection,Infrastructure monitoring
+Carbon and environmental technologies,Environmental sensor networks,Distributed measurements
+Carbon and environmental technologies,Biodiversity monitoring,Ecosystem assessment
+Carbon and environmental technologies,Wildlife monitoring,Conservation technology
+Carbon and environmental technologies,Climate adaptation systems,Environmental resilience
+Carbon and environmental technologies,Verified carbon accounting,Environmental measurement
+Sustainable marine and ocean technologies,Sustainable aquaculture,Food production
+Sustainable marine and ocean technologies,Seaweed cultivation,Food and biomaterials
+Sustainable marine and ocean technologies,Integrated marine farming,Nutrient cycling
+Sustainable marine and ocean technologies,Ocean plastic recovery,Material recovery
+Sustainable marine and ocean technologies,Autonomous ocean monitoring,Environmental data
+Sustainable marine and ocean technologies,Marine renewable energy,Electricity generation
+Sustainable marine and ocean technologies,Floating solar,Water-based energy generation
+Sustainable marine and ocean technologies,Floating agriculture,Alternative cultivation
+Sustainable marine and ocean technologies,Seawater heat pumps,Thermal energy
+Sustainable marine and ocean technologies,Ocean thermal conversion,Emerging energy generation
+Sustainable marine and ocean technologies,Salinity gradient power,Emerging energy harvesting
+Sustainable marine and ocean technologies,Coral restoration technologies,Ecosystem recovery
+Sustainable marine and ocean technologies,Marine habitat monitoring,Environmental services
+Sustainable marine and ocean technologies,Biodegradable fishing equipment,Reduced persistent waste
+Sustainable marine and ocean technologies,Sustainable fishing technologies,Resource management
+Sustainable marine and ocean technologies,Marine robotics,Inspection and environmental research
+Biomimicry,Lotus leaves,Self-cleaning surfaces
+Biomimicry,Gecko feet,Reusable adhesion
+Biomimicry,Shark skin,Drag-reducing surfaces
+Biomimicry,Termite mounds,Passive ventilation
+Biomimicry,Honeycomb structures,Lightweight components
+Biomimicry,Spider silk,High-performance fibres
+Biomimicry,Mussel adhesion,Wet-environment adhesives
+Biomimicry,Butterfly wings,Structural colour
+Biomimicry,Desert beetles,Atmospheric water collection
+Biomimicry,Plant leaves,Solar energy conversion
+Biomimicry,Tree branching,Efficient distribution networks
+Biomimicry,Bone structures,Lightweight structural optimisation
+Biomimicry,Fish movement,Efficient propulsion
+Biomimicry,Bird wings,Aerodynamic optimisation
+Biomimicry,Fungal networks,Distributed network research
+Biomimicry,Biological tissue healing,Self-healing materials
+Biomimicry,Photosynthesis,Artificial photosynthesis research
+Biomimicry,Electric organisms,Bioelectric research
+Biomimicry,Microbial metabolism,Biological fuel cells
+Biomimicry,Cellular organisation,Modular manufacturing concepts
+Additional experimental research,Artificial photosynthesis,Experimental research
+Additional experimental research,Biohybrid robotics,Experimental research
+Additional experimental research,Living building materials,Experimental research
+Additional experimental research,Programmable matter,Experimental research
+Additional experimental research,Space-based renewable energy,Experimental research
+Additional experimental research,Biological computing,Experimental research

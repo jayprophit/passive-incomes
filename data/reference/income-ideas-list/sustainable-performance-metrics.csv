@@ -1,0 +1,19 @@
+metric,unit
+Energy consumption,kWh
+Renewable energy contribution,%
+Energy intensity,kWh per product
+Water consumption,Litres per product
+Water recovery,%
+Recycled material content,%
+Material recovery,%
+Carbon footprint,kg CO2e
+Product lifespan,Years or operating hours
+Repairability,Evidence-backed score
+Maintenance costs,Currency per year
+Waste generated,kg
+External resource dependency,%
+Operating costs,Currency per period
+Revenue,Currency per period
+Net profit,Currency per period
+Financial payback,Months or years
+Environmental payback,Impact-specific period
