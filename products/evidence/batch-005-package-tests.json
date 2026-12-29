@@ -1,0 +1,1875 @@
+{
+  "batch": "005",
+  "check_count": 466,
+  "checks": [
+    {
+      "name": "OP-745 deterministic package",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-745 exact and healthy ZIP",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-745 safe paths and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-745 semantic input associations",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-745 inline JavaScript syntax",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-745 browser/Node kernel parity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-745 independent scenario assertions",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-745 scenario case 1",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-745 scenario case 2",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-745 scenario case 3",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-747 deterministic package",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-747 exact and healthy ZIP",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-747 safe paths and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-747 semantic input associations",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-747 inline JavaScript syntax",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-747 browser/Node kernel parity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-747 independent scenario assertions",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-747 scenario case 1",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-747 scenario case 2",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-747 scenario case 3",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-751 deterministic package",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-751 exact and healthy ZIP",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-751 safe paths and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-751 semantic input associations",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-751 inline JavaScript syntax",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-751 browser/Node kernel parity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-751 independent scenario assertions",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-751 scenario case 1",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-751 scenario case 2",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-751 scenario case 3",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-755 deterministic package",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-755 exact and healthy ZIP",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-755 safe paths and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-755 semantic input associations",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-755 inline JavaScript syntax",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-755 browser/Node kernel parity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-755 independent scenario assertions",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-755 scenario case 1",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-755 scenario case 2",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-755 scenario case 3",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-761 deterministic package",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-761 exact and healthy ZIP",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-761 safe paths and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-761 semantic input associations",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-761 inline JavaScript syntax",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-761 browser/Node kernel parity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-761 independent scenario assertions",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-761 scenario case 1",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-761 scenario case 2",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-761 scenario case 3",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-762 deterministic package",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-762 exact and healthy ZIP",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-762 safe paths and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-762 semantic input associations",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-762 inline JavaScript syntax",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-762 browser/Node kernel parity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-762 independent scenario assertions",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-762 scenario case 1",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-762 scenario case 2",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-762 scenario case 3",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-763 deterministic package",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-763 exact and healthy ZIP",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-763 safe paths and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-763 semantic input associations",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-763 inline JavaScript syntax",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-763 browser/Node kernel parity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-763 independent scenario assertions",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-763 scenario case 1",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-763 scenario case 2",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-763 scenario case 3",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-746 deterministic package",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-746 exact and healthy ZIP",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-746 safe paths and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-746 Python syntax report.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-746 Python syntax validate.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-746 schema exact",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-746 valid linked examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-746 nonempty examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-746 blank records valid",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-746 blank row counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-746 grouped report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-746 independently expected metric values",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-746 empty report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-746 no fabricated blank results",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-746 duplicate IDs rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-746 unresolved references rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-746 negative number rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-749 deterministic package",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-749 exact and healthy ZIP",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-749 safe paths and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-749 Python syntax report.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-749 Python syntax validate.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-749 schema exact",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-749 valid linked examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-749 nonempty examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-749 blank records valid",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-749 blank row counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-749 grouped report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-749 independently expected metric values",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-749 empty report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-749 no fabricated blank results",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-749 duplicate IDs rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-749 unresolved references rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-749 negative number rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-750 deterministic package",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-750 exact and healthy ZIP",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-750 safe paths and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-750 Python syntax report.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-750 Python syntax validate.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-750 schema exact",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-750 valid linked examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-750 nonempty examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-750 blank records valid",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-750 blank row counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-750 grouped report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-750 independently expected metric values",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-750 empty report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-750 no fabricated blank results",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-750 duplicate IDs rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-750 unresolved references rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-750 negative number rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-752 deterministic package",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-752 exact and healthy ZIP",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-752 safe paths and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-752 Python syntax report.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-752 Python syntax validate.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-752 schema exact",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-752 valid linked examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-752 nonempty examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-752 blank records valid",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-752 blank row counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-752 grouped report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-752 independently expected metric values",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-752 empty report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-752 no fabricated blank results",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-752 duplicate IDs rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-752 unresolved references rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-752 negative number rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-756 deterministic package",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-756 exact and healthy ZIP",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-756 safe paths and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-756 Python syntax report.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-756 Python syntax validate.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-756 schema exact",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-756 valid linked examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-756 nonempty examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-756 blank records valid",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-756 blank row counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-756 grouped report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-756 independently expected metric values",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-756 empty report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-756 no fabricated blank results",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-756 duplicate IDs rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-756 unresolved references rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-756 negative number rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-757 deterministic package",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-757 exact and healthy ZIP",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-757 safe paths and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-757 Python syntax report.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-757 Python syntax validate.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-757 schema exact",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-757 valid linked examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-757 nonempty examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-757 blank records valid",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-757 blank row counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-757 grouped report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-757 independently expected metric values",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-757 empty report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-757 no fabricated blank results",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-757 duplicate IDs rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-757 unresolved references rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-760 deterministic package",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-760 exact and healthy ZIP",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-760 safe paths and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-760 Python syntax report.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-760 Python syntax validate.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-760 schema exact",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-760 valid linked examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-760 nonempty examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-760 blank records valid",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-760 blank row counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-760 grouped report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-760 independently expected metric values",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-760 empty report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-760 no fabricated blank results",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-760 duplicate IDs rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-760 unresolved references rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-764 deterministic package",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-764 exact and healthy ZIP",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-764 safe paths and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-764 Python syntax report.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-764 Python syntax validate.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-764 schema exact",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-764 valid linked examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-764 nonempty examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-764 blank records valid",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-764 blank row counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-764 grouped report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-764 independently expected metric values",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-764 empty report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-764 no fabricated blank results",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-764 duplicate IDs rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-764 unresolved references rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-764 negative number rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-765 deterministic package",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-765 exact and healthy ZIP",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-765 safe paths and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-765 Python syntax report.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-765 Python syntax validate.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-765 schema exact",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-765 valid linked examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-765 nonempty examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-765 blank records valid",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-765 blank row counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-765 grouped report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-765 independently expected metric values",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-765 empty report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-765 no fabricated blank results",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-765 duplicate IDs rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-765 unresolved references rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-766 deterministic package",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-766 exact and healthy ZIP",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-766 safe paths and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-766 Python syntax report.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-766 Python syntax validate.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-766 schema exact",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-766 valid linked examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-766 nonempty examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-766 blank records valid",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-766 blank row counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-766 grouped report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-766 independently expected metric values",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-766 empty report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-766 no fabricated blank results",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-766 duplicate IDs rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-766 unresolved references rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-767 deterministic package",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-767 exact and healthy ZIP",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-767 safe paths and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-767 Python syntax report.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-767 Python syntax validate.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-767 schema exact",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-767 valid linked examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-767 nonempty examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-767 blank records valid",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-767 blank row counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-767 grouped report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-767 independently expected metric values",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-767 empty report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-767 no fabricated blank results",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-767 duplicate IDs rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-767 unresolved references rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-767 negative number rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-777 deterministic package",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-777 exact and healthy ZIP",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-777 safe paths and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-777 Python syntax report.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-777 Python syntax validate.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-777 schema exact",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-777 valid linked examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-777 nonempty examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-777 blank records valid",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-777 blank row counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-777 grouped report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-777 independently expected metric values",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-777 empty report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-777 no fabricated blank results",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-777 duplicate IDs rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-777 unresolved references rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-778 deterministic package",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-778 exact and healthy ZIP",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-778 safe paths and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-778 Python syntax report.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-778 Python syntax validate.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-778 schema exact",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-778 valid linked examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-778 nonempty examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-778 blank records valid",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-778 blank row counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-778 grouped report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-778 independently expected metric values",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-778 empty report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-778 no fabricated blank results",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-778 duplicate IDs rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-778 unresolved references rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-779 deterministic package",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-779 exact and healthy ZIP",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-779 safe paths and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-779 Python syntax report.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-779 Python syntax validate.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-779 schema exact",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-779 valid linked examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-779 nonempty examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-779 blank records valid",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-779 blank row counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-779 grouped report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-779 independently expected metric values",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-779 empty report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-779 no fabricated blank results",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-779 duplicate IDs rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-779 unresolved references rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-779 negative number rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-781 deterministic package",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-781 exact and healthy ZIP",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-781 safe paths and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-781 Python syntax report.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-781 Python syntax validate.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-781 schema exact",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-781 valid linked examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-781 nonempty examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-781 blank records valid",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-781 blank row counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-781 grouped report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-781 independently expected metric values",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-781 empty report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-781 no fabricated blank results",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-781 duplicate IDs rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-781 unresolved references rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-781 negative number rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-782 deterministic package",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-782 exact and healthy ZIP",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-782 safe paths and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-782 Python syntax report.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-782 Python syntax validate.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-782 schema exact",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-782 valid linked examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-782 nonempty examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-782 blank records valid",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-782 blank row counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-782 grouped report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-782 independently expected metric values",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-782 empty report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-782 no fabricated blank results",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-782 duplicate IDs rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-782 unresolved references rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-782 negative number rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-783 deterministic package",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-783 exact and healthy ZIP",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-783 safe paths and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-783 Python syntax report.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-783 Python syntax validate.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-783 schema exact",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-783 valid linked examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-783 nonempty examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-783 blank records valid",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-783 blank row counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-783 grouped report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-783 independently expected metric values",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-783 empty report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-783 no fabricated blank results",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-783 duplicate IDs rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-783 unresolved references rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-783 negative number rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-788 deterministic package",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-788 exact and healthy ZIP",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-788 safe paths and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-788 Python syntax report.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-788 Python syntax validate.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-788 schema exact",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-788 valid linked examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-788 nonempty examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-788 blank records valid",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-788 blank row counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-788 grouped report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-788 independently expected metric values",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-788 empty report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-788 no fabricated blank results",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-788 duplicate IDs rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-788 unresolved references rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-788 negative number rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-789 deterministic package",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-789 exact and healthy ZIP",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-789 safe paths and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-789 Python syntax report.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-789 Python syntax validate.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-789 schema exact",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-789 valid linked examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-789 nonempty examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-789 blank records valid",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-789 blank row counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-789 grouped report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-789 independently expected metric values",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-789 empty report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-789 no fabricated blank results",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-789 duplicate IDs rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-789 unresolved references rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-789 negative number rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-790 deterministic package",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-790 exact and healthy ZIP",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-790 safe paths and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-790 Python syntax report.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-790 Python syntax validate.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-790 schema exact",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-790 valid linked examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-790 nonempty examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-790 blank records valid",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-790 blank row counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-790 grouped report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-790 independently expected metric values",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-790 empty report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-790 no fabricated blank results",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-790 duplicate IDs rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-790 unresolved references rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-790 negative number rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-791 deterministic package",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-791 exact and healthy ZIP",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-791 safe paths and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-791 Python syntax report.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-791 Python syntax validate.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-791 schema exact",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-791 valid linked examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-791 nonempty examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-791 blank records valid",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-791 blank row counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-791 grouped report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-791 independently expected metric values",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-791 empty report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-791 no fabricated blank results",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-791 duplicate IDs rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-791 unresolved references rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-792 deterministic package",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-792 exact and healthy ZIP",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-792 safe paths and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-792 Python syntax report.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-792 Python syntax validate.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-792 schema exact",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-792 valid linked examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-792 nonempty examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-792 blank records valid",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-792 blank row counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-792 grouped report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-792 independently expected metric values",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-792 empty report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-792 no fabricated blank results",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-792 duplicate IDs rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-792 unresolved references rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-792 negative number rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-793 deterministic package",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-793 exact and healthy ZIP",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-793 safe paths and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-793 Python syntax report.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-793 Python syntax validate.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-793 schema exact",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-793 valid linked examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-793 nonempty examples",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-793 blank records valid",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-793 blank row counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-793 grouped report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-793 independently expected metric values",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-793 empty report",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-793 no fabricated blank results",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-793 duplicate IDs rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-793 unresolved references rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-795 deterministic package",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-795 exact and healthy ZIP",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-795 safe paths and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-795 Python syntax repurpose.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-795 Python syntax test_repurpose.py",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-792 unsafe or contradictory state rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-778 unsafe or contradictory state rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-783 unsafe or contradictory state rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-749 unsafe or contradictory state rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-795 five repurposing unit tests",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-795 runnable local excerpt",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-795 pending human approval",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-795 overwrite prevented",
+      "result": "PASS"
+    }
+  ],
+  "qualification_limitations": [
+    "Neutral illustrative, offline research and administration tools only; no real purchase, financial or regulated execution, external supplier account, legal determination, orders, messages, or customer research.",
+    "No full cross-browser, native spreadsheet, accessibility, security, rights or delivery qualification.",
+    "All examples are synthetic; do not store actual private customer or financial information in the public repository."
+  ]
+}

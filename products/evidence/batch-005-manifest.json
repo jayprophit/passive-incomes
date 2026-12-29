@@ -1,0 +1,195 @@
+{
+  "batch": "005",
+  "date": "2026-12-29",
+  "stage": "prototype",
+  "check_count": 466,
+  "validation": "Deterministic package, functional calculators, record validators, report expected results and adverse inputs; not a commercial qualification.",
+  "files": {
+    "products/OP-745/OP-745_Fund_Fee_Comparison.zip": {
+      "sha256": "c3eab59f035f7c03545ff3e063ed45e5e71142d3888f14945955f39a5440e578",
+      "bytes": 4085,
+      "member_count": 6,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-747/OP-747_Fixed_Income_Sensitivity.zip": {
+      "sha256": "8839026143c86dc7e67f225d7317302cadbf9c6c871ff5967b9390eace7eff8b",
+      "bytes": 4045,
+      "member_count": 6,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-751/OP-751_Retirement_Savings_Scenario.zip": {
+      "sha256": "221f58beb21f741d704e16295a6e370542e68b284978ae288fb64908f3b4bffd",
+      "bytes": 4375,
+      "member_count": 6,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-755/OP-755_Rental_Occupancy_Scenario.zip": {
+      "sha256": "81f09610447b03ff8e546d80de01925d125045874aebab38c593b25be340719e",
+      "bytes": 4126,
+      "member_count": 6,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-761/OP-761_Founder_Equity_Dilution.zip": {
+      "sha256": "ca059777b491d123f229b4a0a895a1f54db880a745dae0fe28d6481372355ab2",
+      "bytes": 4036,
+      "member_count": 6,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-762/OP-762_Business_Valuation_Sensitivity.zip": {
+      "sha256": "5df945da1a1668ba662be9660c93d4cf3c8de1029e2fffef65bb82c4c32a3873",
+      "bytes": 4075,
+      "member_count": 6,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-763/OP-763_Franchise_Licensing_Economics.zip": {
+      "sha256": "cf2b2a97a7d55dbfc29e11075cc2d16d248c053893704fc85eb8394a31bb9ccc",
+      "bytes": 4199,
+      "member_count": 6,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-746/OP-746_Bond_Maturity_Ladder.zip": {
+      "sha256": "831f1faba49e76b3a18d8205d9e0a00a4f02f8645790f6bfd654586e77825e20",
+      "bytes": 4444,
+      "member_count": 10,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-749/OP-749_Distribution_Income_Calendar.zip": {
+      "sha256": "f5f0b110e5181401ee86a5df2dd64b6da74e44d9cdae7216b97240c8f0efb6f3",
+      "bytes": 4511,
+      "member_count": 10,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-750/OP-750_Investment_Transaction_Evidence.zip": {
+      "sha256": "9cc03039b0924079e3f7648218f1b8f263b8d4c569a5d653611f4d841e78b4c4",
+      "bytes": 4505,
+      "member_count": 10,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-752/OP-752_Account_Contribution_Register.zip": {
+      "sha256": "86bbb9f0a3bfccffa7509c7bacdcf6fd439b1ed0c319c57055e1a4c560426c81",
+      "bytes": 4502,
+      "member_count": 10,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-756/OP-756_Property_Refurbishment_Budget.zip": {
+      "sha256": "91fecd4073d7b7964da160b1083c53539cc183055055760b2acdfbc7345373a8",
+      "bytes": 4471,
+      "member_count": 10,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-757/OP-757_Property_Due_Diligence_Evidence.zip": {
+      "sha256": "b081d57ac2547450f0ff5de0830c5d2010aeca964b922644485f97c2d920e6ec",
+      "bytes": 4747,
+      "member_count": 11,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-760/OP-760_Business_Acquisition_Evidence.zip": {
+      "sha256": "dc170263f5e4efda3fe5f60ff3e7fbbe9a1d4e3aab829f02d8a2f82351551768",
+      "bytes": 4492,
+      "member_count": 10,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-764/OP-764_Collectible_Asset_Inventory.zip": {
+      "sha256": "34e1a780eb9635f6fe10199e46bf032265349c20fcd7ce5e7dec9c212c2ff04a",
+      "bytes": 4453,
+      "member_count": 10,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-765/OP-765_Alternative_Exposure_Research.zip": {
+      "sha256": "bc639c0dbd63afc5a669e5063413632d3beb8ba70744137a83af3a1df17c97d4",
+      "bytes": 4403,
+      "member_count": 10,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-766/OP-766_Private_Investment_Research.zip": {
+      "sha256": "e90a2b99a7b65d7d686977675ce9b581bd7ce59f0914c3cdfc101c6d026a1f38",
+      "bytes": 4384,
+      "member_count": 10,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-767/OP-767_Monetisation_Experiment_Tracker.zip": {
+      "sha256": "6bcb342d0c612d45a861ea7651f48840b4fbe1050bcf7e582a27ca8ddcd3f6da",
+      "bytes": 4569,
+      "member_count": 10,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-777/OP-777_Evergreen_Content_Briefs.zip": {
+      "sha256": "b530dc7c457fbdae217b2c2f81ac9f03b47406037d511361b9662db161ca7d86",
+      "bytes": 4712,
+      "member_count": 11,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-778/OP-778_Permission_Email_Operations.zip": {
+      "sha256": "6159754d3d0214e58d20f0bdcfdaf83719be0cac3d9ee6d839bd37b6e926929e",
+      "bytes": 4982,
+      "member_count": 11,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-779/OP-779_Community_Membership_Operations.zip": {
+      "sha256": "2e80d7348ba81354eb6906a3c5b44fb5464b131e53c58727d7476137c550560a",
+      "bytes": 4408,
+      "member_count": 10,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-781/OP-781_Course_Production_Licensing.zip": {
+      "sha256": "ee183d3bce687b16abee56d3efacdd784410a3902c422d968196461bbd64f455",
+      "bytes": 4738,
+      "member_count": 11,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-782/OP-782_Print_On_Demand_Operations.zip": {
+      "sha256": "2599e0f53f25c1f64c448f768713eac2ada440cdf6d0a248bcceb76688449e77",
+      "bytes": 4795,
+      "member_count": 11,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-783/OP-783_Supplier_Fulfilled_Ecommerce.zip": {
+      "sha256": "83c36cb4b71e615cc1bb218b3d7236fee4b424394319e7b181e08f96ff621e64",
+      "bytes": 4574,
+      "member_count": 10,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-788/OP-788_Domain_Website_Asset_Register.zip": {
+      "sha256": "b0ae48c6f611b8fc44abc10289351c7932c26186b77433155b1dbc92493e3f40",
+      "bytes": 4481,
+      "member_count": 10,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-789/OP-789_Royalty_Income_Statement.zip": {
+      "sha256": "c2c35856df91280d770932dd616849935002669795c1d0654259b0aab07f1c49",
+      "bytes": 4539,
+      "member_count": 10,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-790/OP-790_Digital_Agency_Delivery_Pack.zip": {
+      "sha256": "1ea0b5d6f07c8cb08a93176d511d5ce18c149264140bb95752bd660ea7be9d55",
+      "bytes": 4778,
+      "member_count": 11,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-791/OP-791_Business_SOP_Delegation.zip": {
+      "sha256": "ab300799dfd54a6c2b252eec6dd25583206135daeb8469f43dd69031f154fd4d",
+      "bytes": 4741,
+      "member_count": 11,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-792/OP-792_Product_Launch_Validation.zip": {
+      "sha256": "c16692985134c6074f34e69bb8e44177ffd0552924ce17bce2caace2c10a4b8c",
+      "bytes": 4598,
+      "member_count": 10,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-793/OP-793_Digital_Asset_Commercial_Rights.zip": {
+      "sha256": "3c322ed1b952807532c984b140c0d40185031b40e73812962a03b042b1ea3f66",
+      "bytes": 4733,
+      "member_count": 11,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-795/OP-795_Local_Content_Repurposing.zip": {
+      "sha256": "34fd89a3507291f653d8756737bba2d5ac39ea5a9afa5df8b71ed237c7316e26",
+      "bytes": 2706,
+      "member_count": 6,
+      "zip_integrity": "PASS"
+    }
+  }
+}

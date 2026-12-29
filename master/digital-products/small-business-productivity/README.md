@@ -4,7 +4,7 @@
 
 **Category:** [Digital products](../README.md) · **Subject:** Small business productivity  
 **Items:** 60 · **Waves:** W1: 60 · **Price span:** £3–£60  
-**Build status:** `idea`: 53, `prototype`: 7
+**Build status:** `idea`: 50, `prototype`: 10
 
 > Templates, trackers, printable resources, reference packs, original digital assets
 
@@ -68,10 +68,10 @@
 | [OP-290](op-290-engineering-calculation-tools/README.md) | Engineering calculation tools | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `idea` | — |
 | [OP-772](op-772-newsletter-editorial-and-subscriber-operations-toolkit/README.md) | Newsletter editorial and subscriber operations toolkit | W1 | £10–£40 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-772) |
 | [OP-773](op-773-affiliate-link-and-disclosure-management-toolkit/README.md) | Affiliate link and disclosure management toolkit | W1 | £5–£30 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-773) |
-| [OP-778](op-778-permission-based-email-campaign-operations-toolkit/README.md) | Permission-based email campaign operations toolkit | W1 | £10–£50 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `idea` | — |
+| [OP-778](op-778-permission-based-email-campaign-operations-toolkit/README.md) | Permission-based email campaign operations toolkit | W1 | £10–£50 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-778) |
 | [OP-787](op-787-website-monetisation-and-conversion-experiment-tracker/README.md) | Website monetisation and conversion experiment tracker | W1 | £10–£40 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-787) |
-| [OP-791](op-791-online-business-operating-procedures-and-delegation-library/README.md) | Online business operating procedures and delegation library | W1 | £15–£60 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `idea` | — |
-| [OP-792](op-792-online-product-validation-and-launch-experiment-manager/README.md) | Online product validation and launch experiment manager | W1 | £10–£40 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `idea` | — |
+| [OP-791](op-791-online-business-operating-procedures-and-delegation-library/README.md) | Online business operating procedures and delegation library | W1 | £15–£60 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-791) |
+| [OP-792](op-792-online-product-validation-and-launch-experiment-manager/README.md) | Online product validation and launch experiment manager | W1 | £10–£40 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-792) |
 
 ## Files in this folder
 

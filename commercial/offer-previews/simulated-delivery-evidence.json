@@ -1,0 +1,69 @@
+{
+  "scope": "No network, payment or real customer fulfilment",
+  "tests": [
+    {
+      "receipt": "SIMULATED-OP-001",
+      "artifact_sha256": "19a79b150293efd68d30a100034dadd169a7fb5004163e331487249abf214f3f",
+      "bytes": 19822,
+      "archive_entries": 8,
+      "result": "PASS",
+      "scope": "Local synthetic delivery only; not a sale, receipt of payment or actual customer delivery."
+    },
+    {
+      "receipt": "SIMULATED-OP-010",
+      "artifact_sha256": "803bb7f91832426155e96d3a10c9773c186cce35a1f093ef722ed6a29e194de5",
+      "bytes": 38349,
+      "archive_entries": 5,
+      "result": "PASS",
+      "scope": "Local synthetic delivery only; not a sale, receipt of payment or actual customer delivery."
+    },
+    {
+      "receipt": "SIMULATED-OP-011",
+      "artifact_sha256": "f2923e1ed28485c437c313552e16d1268cd848ffe93a9a1bf11856e9f41e307e",
+      "bytes": 71301,
+      "archive_entries": 6,
+      "result": "PASS",
+      "scope": "Local synthetic delivery only; not a sale, receipt of payment or actual customer delivery."
+    },
+    {
+      "receipt": "SIMULATED-OP-006",
+      "artifact_sha256": "67e5aae64fa041245f0cde074ad5ff54a3ae3cf4035c20227b790457444ff1e5",
+      "bytes": 7746,
+      "archive_entries": 15,
+      "result": "PASS",
+      "scope": "Local synthetic delivery only; not a sale, receipt of payment or actual customer delivery."
+    },
+    {
+      "receipt": "SIMULATED-OP-768",
+      "artifact_sha256": "bee39facb5b43eb56a6c8c1814838f4de887f28111d5377059c0155fa0cfd3c2",
+      "bytes": 2286,
+      "archive_entries": 7,
+      "result": "PASS",
+      "scope": "Local synthetic delivery only; not a sale, receipt of payment or actual customer delivery."
+    },
+    {
+      "receipt": "SIMULATED-OP-092",
+      "artifact_sha256": "e26842fefec634d22c5ccc8290e3830772286cb87bc9257639182bd088dfa033",
+      "bytes": 2530,
+      "archive_entries": 3,
+      "result": "PASS",
+      "scope": "Local synthetic delivery only; not a sale, receipt of payment or actual customer delivery."
+    },
+    {
+      "receipt": "SIMULATED-OP-784",
+      "artifact_sha256": "8acfad7e825c4dd6591f3e4d8e43c8c18c00d0db439c8ad5f11373ce407396a4",
+      "bytes": 2664,
+      "archive_entries": 7,
+      "result": "PASS",
+      "scope": "Local synthetic delivery only; not a sale, receipt of payment or actual customer delivery."
+    },
+    {
+      "receipt": "SIMULATED-OP-794",
+      "artifact_sha256": "74d25979913084df4691e80c5afcc828d199120a286d01c6f58397b1f9b00d9e",
+      "bytes": 3235,
+      "archive_entries": 5,
+      "result": "PASS",
+      "scope": "Local synthetic delivery only; not a sale, receipt of payment or actual customer delivery."
+    }
+  ]
+}

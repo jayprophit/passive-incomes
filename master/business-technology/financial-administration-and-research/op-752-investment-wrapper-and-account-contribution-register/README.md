@@ -27,12 +27,12 @@ source_entry_id: "SRC-EXT-20261229-010"
 provenance: "2026-12-29 user-directed expansion: investments, bonds, shares/equities, property, business and entrepreneurship"
 trace_resolution: "New granular opportunity"
 product_folder: "master/business-technology/financial-administration-and-research/op-752-investment-wrapper-and-account-contribution-register/"
-build_status: "idea"
-repository_built: null
-artifact_url: null
-built_by: null
-built_at: null
-build_notes: null
+build_status: "prototype"
+repository_built: "https://github.com/jayprophit/passive-incomes/tree/main/products/OP-752"
+artifact_url: "https://github.com/jayprophit/passive-incomes/blob/main/products/OP-752/OP-752_Account_Contribution_Register.zip"
+built_by: "Kai (AI-assisted)"
+built_at: "2026-12-29"
+build_notes: "Original package and applicable deterministic/functional checks passed; customer, rights, compatibility and actual delivery gates outstanding. Educational scenario or evidence administration only; no financial action, valuation opinion or regulatory determination."
 ---
 
 # OP-752 — Investment wrapper and account contribution register
@@ -101,12 +101,12 @@ build_notes: null
 
 | Field | Value |
 |---|---|
-| Build status | `idea` |
-| Repository built | _not yet built_ |
-| Artifact / app URL | _none_ |
-| Built by | — |
-| Built at | — |
-| Notes | — |
+| Build status | `prototype` |
+| Repository built | <https://github.com/jayprophit/passive-incomes/tree/main/products/OP-752> |
+| Artifact / app URL | <https://github.com/jayprophit/passive-incomes/blob/main/products/OP-752/OP-752_Account_Contribution_Register.zip> |
+| Built by | Kai (AI-assisted) |
+| Built at | 2026-12-29 |
+| Notes | Original package and applicable deterministic/functional checks passed; customer, rights, compatibility and actual delivery gates outstanding. Educational scenario or evidence administration only; no financial action, valuation opinion or regulatory determination. |
 
 **Is this built?** Add the repository URL (and optional app URL) to
 [`registry/built-products.csv`](../../../../registry/built-products.csv) and open a pull request,

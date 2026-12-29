@@ -12,7 +12,7 @@
 | Subjects | 5 |
 | Launch phases | W1 (2), W2 (1), W4 (38), W5 (27) |
 | Price span (listed prices) | £5–£1,000 |
-| Build status | `idea` (68) |
+| Build status | `idea` (66), `prototype` (2) |
 
 ## Subjects in this category
 
@@ -88,8 +88,8 @@
 | [OP-721](commerce-and-marketplaces/op-721-multi-provider-ai-services/README.md) | Multi-provider AI services | Commerce and marketplaces | W5 | — | `idea` |
 | [OP-722](commerce-and-marketplaces/op-722-business-creation-and-operation/README.md) | Business creation and operation | Commerce and marketplaces | W5 | — | `idea` |
 | [OP-724](commerce-and-marketplaces/op-724-hybrid-ecosystem-integration/README.md) | Hybrid ecosystem integration | Commerce and marketplaces | W5 | — | `idea` |
-| [OP-782](commerce-and-marketplaces/op-782-print-on-demand-supplier-and-design-sku-manager/README.md) | Print-on-demand supplier and design SKU manager | Commerce and marketplaces | W1 | £10–£50 per toolkit / licence | `idea` |
-| [OP-783](commerce-and-marketplaces/op-783-supplier-fulfilled-ecommerce-operations-toolkit/README.md) | Supplier-fulfilled ecommerce operations toolkit | Commerce and marketplaces | W1 | £10–£50 per toolkit / licence | `idea` |
+| [OP-782](commerce-and-marketplaces/op-782-print-on-demand-supplier-and-design-sku-manager/README.md) | Print-on-demand supplier and design SKU manager | Commerce and marketplaces | W1 | £10–£50 per toolkit / licence | `prototype` |
+| [OP-783](commerce-and-marketplaces/op-783-supplier-fulfilled-ecommerce-operations-toolkit/README.md) | Supplier-fulfilled ecommerce operations toolkit | Commerce and marketplaces | W1 | £10–£50 per toolkit / licence | `prototype` |
 | [OP-170](creative-audio/op-170-creative-design-game-and-music-marketplace/README.md) | Creative design, game and music marketplace | Creative audio | W4 | — | `idea` |
 | [OP-642](creative-audio/op-642-original-music-sound-marketplace/README.md) | Original music sound marketplace | Creative audio | W4 | — | `idea` |
 | [OP-655](publications-and-intellectual-property/op-655-books-and-guides-marketplace/README.md) | Books and guides marketplace | Publications and intellectual property | W4 | — | `idea` |

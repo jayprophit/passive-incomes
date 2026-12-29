@@ -2,9 +2,13 @@
 
 **Status: recommendations / planning only.** Snapshot: 29 December 2026, based on [passive-incomes at cedbd331acd5](https://github.com/jayprophit/passive-incomes/tree/cedbd331acd5addad2705610ee14ffebdf7873b7). Implementation authority remains the [live build register](../registry/built-products.csv) and [dashboard](../registry/BUILD_STATUS.md). This document does not sell, release, advertise, change licence, spend money or promote a build stage.
 
+## Batch 005 update (29 December 2026)
+
+The original snapshot and recommendations below remain intact. The live portfolio now contains **82 prototypes**, **2 specifications**, **711 ideas** and **0 released** entries. All 53 appended opportunities OP-743–OP-795 have prototype artifacts. The original 72 proposal rows were preserved and 31 additional individually linked proposals appended, for **103 candidate offers**. [Local offer preview](offer-previews/README.md) supports the first-sale shortlist with synthetic delivery checks. None of these changes validates a sale, customer demand, actual checkout, or a new licence.
+
 ## Start here
 
-- [Offer candidates (machine-readable CSV)](offer-candidates.csv): 72 proposals, each mapped to one or more existing permanent opportunity IDs and a proposed price, billing model, customer route, paid value and outstanding evidence.
+- [Offer candidates (machine-readable CSV)](offer-candidates.csv): 103 proposals (72 original + 31 appended), each mapped to one or more existing permanent opportunity IDs and a proposed price, billing model, customer route, paid value and outstanding evidence.
 - [Commercial release evidence checklist](release-checklist.md): record actual qualification and authorisation; never use a completed template as evidence by itself.
 - [Existing launch candidates](../docs/launch-candidates.md): source estimates and technical/customer gates.
 - [Product library](../products/README.md): canonical public prototype deliverables.

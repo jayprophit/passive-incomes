@@ -28,3 +28,7 @@ See the [commercialisation roadmap](../commercial/README.md), [offer-candidate r
 ## Next actions
 
 Start with one contractor or small-business offer, one creator offer and one reusable developer tool. Reuse public artifacts and collect evidence rather than creating duplicate products. An owner-approved paid sale, store or external marketing action still requires the actual distribution/payment setup and applicable approvals. No new business brand is assumed, and Sifdat remains retired.
+
+## Batch 005: offer preparation and synthetic fulfilment
+
+The [local offer-preview kit](../commercial/offer-previews/README.md) includes eight actual product cards (including OP-001 from the concurrent roadmap), proposed service concepts, source price ranges and offer-register test prices and downloads pointing to existing artifacts. [Simulated delivery evidence](../commercial/offer-previews/simulated-delivery-evidence.json) covers exact hashes, copying, ZIP extraction and synthetic delivery identifiers. It is not an actual checkout, release, receipt of payment or external customer evidence. All products remain prototypes until their documented gates are met.

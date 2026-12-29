@@ -11,6 +11,7 @@
 | I want to… | Open |
 |---|---|
 | Build or qualify the next item | [Prioritised build queue](registry/BUILD_QUEUE.md) |
+| View the eight non-transactional product offer previews | [Local product previews](commercial/offer-previews/README.md) |
 | Prepare the first sale without claiming release | [Commercial launch candidates](docs/launch-candidates.md) |
 | Plan pricing, bundles, channels and recurring revenue | [Commercialisation roadmap and offer register](commercial/README.md) |
 | Track actual implementation progress | [Live status dashboard](registry/BUILD_STATUS.md) |
@@ -32,7 +33,7 @@ The original catalogue paths and opportunity IDs are preserved. `master/` is the
 - **A public report** ([`REPORT.md`](REPORT.md)) summarising the portfolio, its structure, the delivery waves, the evidence and the caveats.
 - **A browsable master library** under [`master/`](master/README.md) — a **master** folder containing one folder per **category** (commercial division), one folder per **subject** (market segment) inside that, and one folder per **product** inside that. Each product folder holds its own `README.md` record.
 - **Machine-readable data** under [`data/`](data/README.md) — the original 921-row register, the live 795-row catalogue (742 original opportunities + 53 appended) and category/subject indexes.
-- **A product library** under [`products/`](products/README.md) — published build artifacts keyed by permanent opportunity ID. Batches 001–004 contain eight tested standalone workbooks, two bundles and 41 original ZIP packages with evidence (51 prototypes total); two existing canonical assets are specified and linked, not duplicated.
+- **A product library** under [`products/`](products/README.md) — published build artifacts keyed by permanent opportunity ID. Batches 001–005 contain eight tested standalone workbooks, two bundles and 72 original ZIP packages with evidence (82 prototypes total); two existing canonical assets are specified and linked, not duplicated. All 53 expanded investment, property, entrepreneurship and online-business opportunities now have prototypes.
 - **A build register** ([`registry/built-products.csv`](registry/built-products.csv)) — the place to record the repository or app that implements each item, so every entry can cite the repo that was built for it — with a [live build dashboard](registry/BUILD_STATUS.md) and an [existing-asset audit queue](registry/asset-audit-queue.csv).
 - **Reference registers** under [`docs/`](docs/) — market evidence, revenue models, repository lineage, methodology and a build guide.
 

@@ -86,6 +86,45 @@ Four new workbooks and one bundle that reuses OP-001 and those four workbooks. [
 
 [Canonical asset audit: OP-005 and OP-009](../docs/batch-004-asset-audit.md). Those entries are not included in the prototype total.
 
+
+## Batch 005 — expanded asset administration and online business completion
+
+| ID | Artifact | Stage |
+|---|---|---|
+| [OP-745](OP-745/README.md) | [OP-745_Fund_Fee_Comparison.zip](OP-745/OP-745_Fund_Fee_Comparison.zip) — Compare fee-only effects on two hypothetical constant-return scenarios. | Prototype |
+| [OP-747](OP-747/README.md) | [OP-747_Fixed_Income_Sensitivity.zip](OP-747/OP-747_Fixed_Income_Sensitivity.zip) — Explore the linear price sensitivity implied by user-supplied modified duration and yield change. | Prototype |
+| [OP-751](OP-751/README.md) | [OP-751_Retirement_Savings_Scenario.zip](OP-751/OP-751_Retirement_Savings_Scenario.zip) — Explore a hypothetical savings balance, two monthly contribution sources and inflation-adjusted value. | Prototype |
+| [OP-755](OP-755/README.md) | [OP-755_Rental_Occupancy_Scenario.zip](OP-755/OP-755_Rental_Occupancy_Scenario.zip) — Compare gross rent and cash expenses under a hypothetical occupancy rate. | Prototype |
+| [OP-761](OP-761/README.md) | [OP-761_Founder_Equity_Dilution.zip](OP-761/OP-761_Founder_Equity_Dilution.zip) — Explore simple illustrative ownership changes from a hypothetical new share issue. | Prototype |
+| [OP-762](OP-762/README.md) | [OP-762_Business_Valuation_Sensitivity.zip](OP-762/OP-762_Business_Valuation_Sensitivity.zip) — Evaluate illustrative enterprise value ranges from user-entered annual adjusted earnings and hypothetical multiples. | Prototype |
+| [OP-763](OP-763/README.md) | [OP-763_Franchise_Licensing_Economics.zip](OP-763/OP-763_Franchise_Licensing_Economics.zip) — Explore illustrative annual business contribution after assumed royalties, variable costs and fees. | Prototype |
+| [OP-746](OP-746/README.md) | [OP-746_Bond_Maturity_Ladder.zip](OP-746/OP-746_Bond_Maturity_Ladder.zip) — Bond maturity and redemption planning register. | Prototype |
+| [OP-749](OP-749/README.md) | [OP-749_Distribution_Income_Calendar.zip](OP-749/OP-749_Distribution_Income_Calendar.zip) — Distribution and income calendar with declared and received amounts separately. | Prototype |
+| [OP-750](OP-750/README.md) | [OP-750_Investment_Transaction_Evidence.zip](OP-750/OP-750_Investment_Transaction_Evidence.zip) — Investment transaction and evidence inventory with descriptive gross consideration. | Prototype |
+| [OP-752](OP-752/README.md) | [OP-752_Account_Contribution_Register.zip](OP-752/OP-752_Account_Contribution_Register.zip) — Investment-account and contribution administration records. | Prototype |
+| [OP-756](OP-756/README.md) | [OP-756_Property_Refurbishment_Budget.zip](OP-756/OP-756_Property_Refurbishment_Budget.zip) — Refurbishment tasks, contractor quotes and actual cash records. | Prototype |
+| [OP-757](OP-757/README.md) | [OP-757_Property_Due_Diligence_Evidence.zip](OP-757/OP-757_Property_Due_Diligence_Evidence.zip) — Property acquisition evidence and independent-review tracking. | Prototype |
+| [OP-760](OP-760/README.md) | [OP-760_Business_Acquisition_Evidence.zip](OP-760/OP-760_Business_Acquisition_Evidence.zip) — Business acquisition due-diligence evidence register. | Prototype |
+| [OP-764](OP-764/README.md) | [OP-764_Collectible_Asset_Inventory.zip](OP-764/OP-764_Collectible_Asset_Inventory.zip) — Collectible and precious-material inventory and provenance log. | Prototype |
+| [OP-765](OP-765/README.md) | [OP-765_Alternative_Exposure_Research.zip](OP-765/OP-765_Alternative_Exposure_Research.zip) — Commodity and alternative-asset exposure research register. | Prototype |
+| [OP-766](OP-766/README.md) | [OP-766_Private_Investment_Research.zip](OP-766/OP-766_Private_Investment_Research.zip) — Private equity and venture deal research evidence tracker. | Prototype |
+| [OP-767](OP-767/README.md) | [OP-767_Monetisation_Experiment_Tracker.zip](OP-767/OP-767_Monetisation_Experiment_Tracker.zip) — Business-model hypothesis and observed result manager. | Prototype |
+| [OP-777](OP-777/README.md) | [OP-777_Evergreen_Content_Briefs.zip](OP-777/OP-777_Evergreen_Content_Briefs.zip) — Original search-oriented content brief and refresh tracker. | Prototype |
+| [OP-778](OP-778/README.md) | [OP-778_Permission_Email_Operations.zip](OP-778/OP-778_Permission_Email_Operations.zip) — Permission-based email campaign preparation records. | Prototype |
+| [OP-779](OP-779/README.md) | [OP-779_Community_Membership_Operations.zip](OP-779/OP-779_Community_Membership_Operations.zip) — Membership tier, cohort and event operations manager. | Prototype |
+| [OP-781](OP-781/README.md) | [OP-781_Course_Production_Licensing.zip](OP-781/OP-781_Course_Production_Licensing.zip) — Online course module, lesson and licensing review register. | Prototype |
+| [OP-782](OP-782/README.md) | [OP-782_Print_On_Demand_Operations.zip](OP-782/OP-782_Print_On_Demand_Operations.zip) — Print-on-demand design SKU, supplier quote and sample-review register. | Prototype |
+| [OP-783](OP-783/README.md) | [OP-783_Supplier_Fulfilled_Ecommerce.zip](OP-783/OP-783_Supplier_Fulfilled_Ecommerce.zip) — Supplier fulfilled ecommerce SKU and synthetic order workflow tracker. | Prototype |
+| [OP-788](OP-788/README.md) | [OP-788_Domain_Website_Asset_Register.zip](OP-788/OP-788_Domain_Website_Asset_Register.zip) — Website and domain inventory with renewal and cost records. | Prototype |
+| [OP-789](OP-789/README.md) | [OP-789_Royalty_Income_Statement.zip](OP-789/OP-789_Royalty_Income_Statement.zip) — Royalty and licensing income statement reconciliation register. | Prototype |
+| [OP-790](OP-790/README.md) | [OP-790_Digital_Agency_Delivery_Pack.zip](OP-790/OP-790_Digital_Agency_Delivery_Pack.zip) — Digital agency productised service, case and delivery evidence pack. | Prototype |
+| [OP-791](OP-791/README.md) | [OP-791_Business_SOP_Delegation.zip](OP-791/OP-791_Business_SOP_Delegation.zip) — Online business operating procedure and delegation evidence library. | Prototype |
+| [OP-792](OP-792/README.md) | [OP-792_Product_Launch_Validation.zip](OP-792/OP-792_Product_Launch_Validation.zip) — Online product launch experiment and decision manager. | Prototype |
+| [OP-793](OP-793/README.md) | [OP-793_Digital_Asset_Commercial_Rights.zip](OP-793/OP-793_Digital_Asset_Commercial_Rights.zip) — Digital product licensing scope and evidence review pack. | Prototype |
+| [OP-795](OP-795/README.md) | [OP-795_Local_Content_Repurposing.zip](OP-795/OP-795_Local_Content_Repurposing.zip) — Local original-content outline/excerpt tool with approval checklist. | Prototype |
+
+31 packages; 466 local checks. [Manifest](evidence/batch-005-manifest.json) · [Tests](evidence/batch-005-package-tests.json) · [Generator](../scripts/build_batch005.py) · [Verifier](../scripts/verify_batch005.py). All 53 expanded opportunities OP-743–OP-795 now have locally verified prototype artifacts. No commercial-release claim.
+
 ### Storage and build rules
 
 - Store standalone public artifacts and their evidence at `products/OP-NNN/`; use one permanent ID and link any shared components.
