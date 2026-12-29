@@ -82,7 +82,7 @@ Four new workbooks and one bundle that reuses OP-001 and those four workbooks. [
 | [OP-759](OP-759/README.md) | [OP-759_Startup_Runway_Scenario.zip](OP-759/OP-759_Startup_Runway_Scenario.zip) — Offline simple startup cash burn and runway scenario calculator. | Prototype |
 | [OP-787](OP-787/README.md) | [OP-787_Conversion_Experiment_Scenario.zip](OP-787/OP-787_Conversion_Experiment_Scenario.zip) — Offline two-variant conversion comparison calculator. | Prototype |
 
-22 packages; 202 local checks. [Manifest](evidence/batch-004-manifest.json) · [Tests](evidence/batch-004-package-tests.json) · [Generator](../scripts/build_batch004.py) · [Verifier](../scripts/verify_batch004.py).
+22 packages; 202 local checks. [Manifest](evidence/batch-004-manifest.json) · [Tests](evidence/batch-004-package-tests.json) · [Generator](../scripts/build_batch004.py) · [Verifier](../scripts/verify_batch004.py). [Remote qualification evidence](evidence/batch-004-remote-qualification.json).
 
 [Canonical asset audit: OP-005 and OP-009](../docs/batch-004-asset-audit.md). Those entries are not included in the prototype total.
 

@@ -1,0 +1,48 @@
+{
+  "batch": "004",
+  "date": "2026-12-29",
+  "tested_commit": "24afdf27c79c9b594b7d2c76edce7d86d66755da",
+  "workflow_run": 52433139814,
+  "workflow_job": 162197454583,
+  "workflow_url": "https://github.com/jayprophit/passive-incomes/actions/runs/52433139814",
+  "result": "success",
+  "observed_tests": {
+    "total": 15,
+    "passed": 15,
+    "failed": 0,
+    "skipped": 0
+  },
+  "package_checks": 202,
+  "integrity": {
+    "immutable_source_rows": 921,
+    "opportunity_ids": 795,
+    "local_product_links": 51,
+    "artifact_hashes": 51
+  },
+  "native_chrome_smoke": [
+    {
+      "id": "OP-748",
+      "scope": "default render, zero-rate scenario and invalid-term rejection",
+      "result": "PASS"
+    },
+    {
+      "id": "OP-794",
+      "scope": "search interaction and result count",
+      "result": "PASS"
+    },
+    {
+      "id": "OP-094",
+      "scope": "form preview and HTML input rendered as text",
+      "result": "PASS"
+    },
+    {
+      "id": "OP-743",
+      "scope": "previous batch bond form cash-flow computation",
+      "result": "PASS"
+    }
+  ],
+  "limitations": [
+    "Actual Chrome runtime smoke tests on the hosted runner, not full cross-browser, mobile viewport, accessibility, extension installation, or native Excel qualification.",
+    "No commercial release, checkout, real customer demand, financial transaction, or external CMS installation tested."
+  ]
+}
