@@ -8,6 +8,7 @@ Copy into an approved private or appropriately redacted product evidence record.
 | Technical source | Canonical repository, path, exact revision, artifact/version/hash, bundle components |
 | Offer scope | What buyer receives, free edition disclosure, supported device/software and known limitations |
 | Packaging | Actual output files, clean install/open/demo with synthetic data, instructions and version |
+| Content and code refinement | [Quality record](../quality/README.md) for every component, material claim and exact artifact/revision; human-readable copy, substantiation, real functionality and separate verification evidence |
 | Technical qualification | Reproduction of item-specific functional, security, privacy, rights, accessibility and compatibility checks; record failed/untested cases |
 | Rights | Exact licence, rights ownership, original materials, third-party provenance; preserve already-granted licences |
 | Market validation | Actual consented buyer feedback, objections and willingness-to-pay observations; no invented demand |

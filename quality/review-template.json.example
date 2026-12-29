@@ -1,0 +1,45 @@
+{
+  "opportunity_id": "",
+  "artifact_sha256": "",
+  "source_revision": "",
+  "refined_by": "",
+  "verified_by": "",
+  "stages": {
+    "generate": {
+      "status": "pending",
+      "evidence": []
+    },
+    "deslop": {
+      "status": "pending",
+      "evidence": []
+    },
+    "deduplicate": {
+      "status": "pending",
+      "evidence": []
+    },
+    "ground": {
+      "status": "pending",
+      "evidence": []
+    },
+    "fact_check": {
+      "status": "pending",
+      "evidence": []
+    },
+    "refine": {
+      "status": "pending",
+      "evidence": []
+    },
+    "validate": {
+      "status": "pending",
+      "evidence": []
+    },
+    "verify": {
+      "status": "pending",
+      "evidence": []
+    },
+    "publish": {
+      "status": "pending",
+      "evidence": []
+    }
+  }
+}
