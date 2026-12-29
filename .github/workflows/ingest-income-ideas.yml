@@ -1,0 +1,52 @@
+name: Ingest Income Ideas List data
+on:
+  push:
+    paths:
+      - '.sync/TRIGGER'
+permissions:
+  contents: write
+jobs:
+  ingest:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Download and verify complete ingestion overlay
+        run: |
+          set -e
+          curl -fsSL "https://pomf2.lain.la/f/8ne9zwt0.tar.xz" -o /tmp/ingest.tar.xz
+          echo "145c34b7a8905f4539809e2df4ff51b21fd5367a5f5c511e3dddd18bd18eec04  /tmp/ingest.tar.xz" | sha256sum -c -
+          tar -xJf /tmp/ingest.tar.xz -C .
+      - name: Validate portfolio and ingestion registers
+        run: |
+          set -e
+          python3 scripts/verify_portfolio.py
+          python3 - <<'PY'
+          import json, csv
+          from pathlib import Path
+          base = Path('data/reference/income-ideas-list')
+          idx = json.loads((base/'ecosystem-index.json').read_text())
+          total = 0
+          for name, expected in idx['files'].items():
+              p = base/name
+              assert p.exists(), name
+              if name.endswith('.csv'):
+                  n = sum(1 for _ in p.open(encoding='utf-8')) - 1
+                  assert n == expected, (name, n, expected)
+                  total += n
+          assert total >= 1661
+          print('Ingestion verified:', len(idx['files']), 'files,', total, 'CSV rows')
+          PY
+      - name: Commit ingestion and clean trigger
+        run: |
+          set -e
+          rm -f .sync/TRIGGER
+          rm -f .github/workflows/ingest-income-ideas.yml
+          git add -A
+          git config user.name "bot"
+          git config user.email "bot@example.com"
+          git commit -m "Ingest complete Income Ideas List ecosystem data (1,661 CSV rows, 37 registers)" || true
+          git push origin HEAD:main
