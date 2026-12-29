@@ -21,7 +21,7 @@ The [first documented-example rehearsal](calc-rehearsal.json) recorded actual he
 
 All expected cells still contained formulas, matched the expected result, and exported with zero formula error cells. Inputs were typed Excel serial dates/times, numbers and text in temporary test fixtures. Formula caches were removed before native execution and fresh results were inspected. No original or delivery edition was modified.
 
-A first larger single-process adverse-case batch timed out after 240 seconds and did not establish full adverse-case coverage. The new runner isolates each conversion, records individual failures and supports bounded parallelism. This technical timeout is not evidence of a workbook defect or a pass.
+A first larger single-process adverse-case batch timed out after 240 seconds and did not establish full adverse-case coverage. The new runner isolates each conversion, records individual failures and supports bounded parallelism. This technical timeout is not evidence of a workbook defect or a pass. The subsequent [isolated adverse-case rehearsal](calc-adverse-rehearsal.json) executed eight scenarios and passed **63/63** additional cell checks with zero formula-error cells. Combined actual native evidence: **140/140** expected cells across 16 scenarios and eight unique workbooks. The timed-out earlier batch remains an unsuccessful run, superseded by the successful bounded retry.
 
 ## Reproduction
 

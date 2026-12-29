@@ -92,6 +92,8 @@ async function main() {
     const {sessionId}=await client.send('Target.attachToTarget',{targetId:target.targetId,flatten:true});
     const cmd=(method,params={})=>client.send(method,params,sessionId);
     await cmd('Page.enable');await cmd('Runtime.enable');await cmd('Network.enable');
+    await cmd('Page.bringToFront');
+    await cmd('Emulation.setFocusEmulationEnabled',{enabled:true});
     await cmd('Network.setBlockedURLs',{urls:['http://*','https://*']});
     // Downloads are real Chrome file-download events, not manual byte copies.
     await client.send('Browser.setDownloadBehavior',{behavior:'allowAndName',downloadPath:downloads,eventsEnabled:true});
@@ -109,6 +111,8 @@ async function main() {
       const r=await cmd('Page.navigate',{url});
       if(r.errorText)throw Error('Navigation error '+r.errorText);
       await waitFor(async()=>await evalJs('location.href')===url&&await evalJs('document.readyState')==='complete','navigation');
+      await cmd('Page.bringToFront');
+      await waitFor(async()=>await evalJs('document.hasFocus()'),'page focus');
     }
     async function viewport(width){
       await cmd('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:false});
@@ -122,18 +126,24 @@ async function main() {
       }
     }
     async function key(name,code,virtualKey){
-      for(const type of ['keyDown','keyUp'])await cmd('Input.dispatchKeyEvent',{type,key:name,code,windowsVirtualKeyCode:virtualKey,nativeVirtualKeyCode:virtualKey});
+      const base={key:name,code,windowsVirtualKeyCode:virtualKey,nativeVirtualKeyCode:virtualKey};
+      await cmd('Input.dispatchKeyEvent',{...base,type:'keyDown',...(name==='Enter'?{text:'\r',unmodifiedText:'\r'}:{})});
+      await cmd('Input.dispatchKeyEvent',{...base,type:'keyUp'});
     }
     async function focus(selector){invariant(await evalJs('(()=>{const e=document.querySelector('+JSON.stringify(selector)+');if(!e)return false;e.focus();return document.activeElement===e})()'),'Cannot focus '+selector);}
     async function click(selector){
       const pos=await evalJs('(()=>{const e=document.querySelector('+JSON.stringify(selector)+');if(!e)return null;e.scrollIntoView({block:"center"});const r=e.getBoundingClientRect();return {x:r.x+r.width/2,y:r.y+r.height/2}})()');
       invariant(pos,'Missing clickable element '+selector);
-      for(const type of ['mousePressed','mouseReleased'])await cmd('Input.dispatchMouseEvent',{type,...pos,button:'left',clickCount:1});
+      await cmd('Input.dispatchMouseEvent',{type:'mouseMoved',...pos});
+      invariant(await evalJs('document.elementFromPoint('+pos.x+','+pos.y+')?.closest('+JSON.stringify(selector)+')!==null'),'Download link is not hit-testable');
+      await cmd('Input.dispatchMouseEvent',{type:'mousePressed',...pos,button:'left',buttons:1,clickCount:1});
+      await cmd('Input.dispatchMouseEvent',{type:'mouseReleased',...pos,button:'left',buttons:0,clickCount:1});
     }
     const preview=path.join(ROOT,'commercial/offer-previews/index.html');
     await layouts(preview,'preview');await viewport(390);await navigate(preview);
     for(const category of ['Creator','Business','Developer','all']){
       const selector='[data-filter="'+category+'"]';await focus(selector);await key('Enter','Enter',13);
+      await sleep(150);
       const expected=category==='all'?offers.length:offers.filter(o=>o.category===category).length;
       const data=await evalJs('({count:document.querySelectorAll("article:not([hidden])").length,status:document.querySelector("#count").textContent,pressed:document.querySelector('+JSON.stringify(selector)+').getAttribute("aria-pressed")})');
       check(rows,'preview keyboard filter '+category,data.count===expected&&data.status===expected+' previews'&&data.pressed==='true',data);
@@ -151,7 +161,12 @@ async function main() {
       const href=await evalJs('document.querySelectorAll("article a.download")['+linkIndex+'].getAttribute("href")');
       const selector='article a.download[href='+JSON.stringify(href)+']';
       const from=client.events.length;await click(selector);
-      const began=await client.waitEvent('Browser.downloadWillBegin',from,e=>e.url===uri);
+      let began;
+      for(let i=0;i<120;i++){
+        const event=client.events.slice(from).find(e=>['Browser.downloadWillBegin','Page.downloadWillBegin'].includes(e.method)&&e.params.url===uri);
+        if(event){began=event.params;break}await sleep(100);
+      }
+      invariant(began,'Missing actual Chrome download start event for '+offer.id);
       await client.waitEvent('Browser.downloadProgress',from,e=>e.guid===began.guid&&e.state==='completed');
       const downloaded=await fs.readFile(path.join(downloads,began.guid));
       check(rows,'preview actual download '+offer.id,sha(downloaded)===expected&&downloaded.length===size,{sha256:sha(downloaded),bytes:downloaded.length,expected_sha256:expected});
@@ -168,7 +183,7 @@ async function main() {
       await layouts(p,oid);await viewport(320);await navigate(p);
       if(oid==='OP-092'){
         for(const [link,fragment] of [['nav a[href="#features"]','#features'],['nav a[href="#preview"]','#preview'],['a.button','#preview']]){
-          await focus(link);await key('Enter','Enter',13);
+          await focus(link);await key('Enter','Enter',13);await sleep(150);
           check(rows,oid+' keyboard navigation '+link,await evalJs('location.hash')===fragment);
         }
         check(rows,oid+' main heading and no payment form',await evalJs('document.querySelectorAll("h1").length===1 && !document.querySelector("form,iframe")'));
