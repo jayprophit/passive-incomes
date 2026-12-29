@@ -18,7 +18,11 @@
     "sha256": "19a79b150293efd68d30a100034dadd169a7fb5004163e331487249abf214f3f",
     "bytes": 19822,
     "checkout": "not enabled",
-    "delivery": "local rehearsal only"
+    "delivery": "local rehearsal only",
+    "delivery_path": "products/OP-001/delivery/OP-001_Delivery_Edition_v0.2.zip",
+    "delivery_sha256": "37320b04ba808537ac1be25996ba88c35ad779eba03f3a83bc637dca03a6a4e0",
+    "delivery_bytes": 14465,
+    "delivery_edition": "0.2"
   },
   {
     "id": "OP-010",
@@ -39,7 +43,11 @@
     "sha256": "803bb7f91832426155e96d3a10c9773c186cce35a1f093ef722ed6a29e194de5",
     "bytes": 38349,
     "checkout": "not enabled",
-    "delivery": "local rehearsal only"
+    "delivery": "local rehearsal only",
+    "delivery_path": "products/OP-010/delivery/OP-010_Delivery_Edition_v0.2.zip",
+    "delivery_sha256": "2832b05a5952503ddbb1c79866835ed24386f5f9f5c43c4a91266ff67a921800",
+    "delivery_bytes": 41162,
+    "delivery_edition": "0.2"
   },
   {
     "id": "OP-011",
@@ -60,7 +68,11 @@
     "sha256": "f2923e1ed28485c437c313552e16d1268cd848ffe93a9a1bf11856e9f41e307e",
     "bytes": 71301,
     "checkout": "not enabled",
-    "delivery": "local rehearsal only"
+    "delivery": "local rehearsal only",
+    "delivery_path": "products/OP-011/delivery/OP-011_Delivery_Edition_v0.2.zip",
+    "delivery_sha256": "03dec68a04952c98422a5c6945e205830619e5e34a2b8b4d896186dc8a6c0448",
+    "delivery_bytes": 74810,
+    "delivery_edition": "0.2"
   },
   {
     "id": "OP-006",
@@ -81,7 +93,11 @@
     "sha256": "67e5aae64fa041245f0cde074ad5ff54a3ae3cf4035c20227b790457444ff1e5",
     "bytes": 7746,
     "checkout": "not enabled",
-    "delivery": "local rehearsal only"
+    "delivery": "local rehearsal only",
+    "delivery_path": "products/OP-006/OP-006_AI_Engineering_Prompt_Pack.zip",
+    "delivery_sha256": "67e5aae64fa041245f0cde074ad5ff54a3ae3cf4035c20227b790457444ff1e5",
+    "delivery_bytes": 7746,
+    "delivery_edition": "original"
   },
   {
     "id": "OP-768",
@@ -102,7 +118,11 @@
     "sha256": "bee39facb5b43eb56a6c8c1814838f4de887f28111d5377059c0155fa0cfd3c2",
     "bytes": 2286,
     "checkout": "not enabled",
-    "delivery": "local rehearsal only"
+    "delivery": "local rehearsal only",
+    "delivery_path": "products/OP-768/OP-768_Creator_Editorial_and_Production_Kit.zip",
+    "delivery_sha256": "bee39facb5b43eb56a6c8c1814838f4de887f28111d5377059c0155fa0cfd3c2",
+    "delivery_bytes": 2286,
+    "delivery_edition": "original"
   },
   {
     "id": "OP-092",
@@ -123,7 +143,11 @@
     "sha256": "e26842fefec634d22c5ccc8290e3830772286cb87bc9257639182bd088dfa033",
     "bytes": 2530,
     "checkout": "not enabled",
-    "delivery": "local rehearsal only"
+    "delivery": "local rehearsal only",
+    "delivery_path": "products/OP-092/OP-092_Original_Landing_Page_Kit.zip",
+    "delivery_sha256": "e26842fefec634d22c5ccc8290e3830772286cb87bc9257639182bd088dfa033",
+    "delivery_bytes": 2530,
+    "delivery_edition": "original"
   },
   {
     "id": "OP-784",
@@ -144,7 +168,11 @@
     "sha256": "8acfad7e825c4dd6591f3e4d8e43c8c18c00d0db439c8ad5f11373ce407396a4",
     "bytes": 2664,
     "checkout": "not enabled",
-    "delivery": "local rehearsal only"
+    "delivery": "local rehearsal only",
+    "delivery_path": "products/OP-784/OP-784_Local_CMS_Plugin_Starter.zip",
+    "delivery_sha256": "8acfad7e825c4dd6591f3e4d8e43c8c18c00d0db439c8ad5f11373ce407396a4",
+    "delivery_bytes": 2664,
+    "delivery_edition": "original"
   },
   {
     "id": "OP-794",
@@ -165,6 +193,10 @@
     "sha256": "74d25979913084df4691e80c5afcc828d199120a286d01c6f58397b1f9b00d9e",
     "bytes": 3235,
     "checkout": "not enabled",
-    "delivery": "local rehearsal only"
+    "delivery": "local rehearsal only",
+    "delivery_path": "products/OP-794/OP-794_Local_Searchable_Knowledge_Base.zip",
+    "delivery_sha256": "74d25979913084df4691e80c5afcc828d199120a286d01c6f58397b1f9b00d9e",
+    "delivery_bytes": 3235,
+    "delivery_edition": "original"
   }
 ]

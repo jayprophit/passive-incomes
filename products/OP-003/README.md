@@ -1,20 +1,23 @@
 # OP-003 — Invoice generator and tracker
 
-**Version:** 0.1.0 · **Build status:** prototype · **Date:** 2026-12-28
+**Build stage: prototype · original artifact**
 
-[Download / open the artifact](OP-003_Invoice_Draft_and_Tracker.xlsx)
+Invoice draft and payment-tracking workbook.
 
-## Scope and use
+[Original artifact](OP-003_Invoice_Draft_and_Tracker.xlsx)
 
-Use the draft sheet for seller/customer details and line items; use the separate register for invoices and receipts. Enter the as-of date to classify payment status. This is a non-tax draft; verify applicable invoice requirements before issuing.
+[Delivery edition 0.2](delivery/OP-003_Delivery_Edition_v0.2.zip) — original workbook bytes, full licence, cell-by-cell synthetic examples.
 
-These are blank-input, public starter templates; do not commit customer records to this repository. Yellow worksheet cells are inputs and blue cells are calculated outputs.
+## First use
 
-## Qualification
+Use the versioned delivery edition and follow START_HERE.md in a private workbook copy. Worksheet(s): Invoice register, Invoice draft.
 
-Local formula/export checks passed; customer validation, native Excel compatibility, rights and checkout/delivery gates outstanding. See [batch evidence](../evidence/batch-001-manifest.json) and [formula checks](../evidence/batch-001-workbook-tests.json). No commercial launch or sales are asserted.
+This is a draft and register, not a qualified statutory invoice. Verify applicable requirements before issuing. Overdue status uses the as-of date.
 
-- SHA-256: `fd6dd88a87f7c7b8ecb520cafec45f3442f1bca5aff3bdb6566a4bc990d8ee0a`
-- Licence: [MIT](../../LICENSE)
-- Source catalogue: [Passive Incomes](https://github.com/jayprophit/passive-incomes), permanent opportunity ID OP-003.
-- [Live registry](../../registry/BUILD_STATUS.md)
+## Evidence and boundaries
+
+Local formula/export checks passed; customer validation, native Excel compatibility, rights and checkout/delivery gates outstanding.
+
+Original SHA-256: `fd6dd88a87f7c7b8ecb520cafec45f3442f1bca5aff3bdb6566a4bc990d8ee0a`
+
+[Artifact manifest](../evidence/batch-001-manifest.json) · [Recorded tests](../evidence/batch-001-workbook-tests.json) · [MIT licence](../../LICENSE) · [Quality standard](../../docs/product-quality-standard.md)

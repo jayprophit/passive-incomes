@@ -32,15 +32,27 @@ def offers():
         path=row["Artifact or app URL"][len(prefix):];artifact=(ROOT/path).resolve()
         if not artifact.is_relative_to(ROOT/"products"/oid) or path not in m:raise ValueError("Invalid artifact path")
         out.append({"id":oid,"title":title,"category":category,"stage":row["Build status"],"public_preview":free,"proposed_paid_value":paid,"limitations":limits,"estimated_price_low_gbp":source["Price low (£)"],"estimated_price_high_gbp":source["Price high (£)"],"test_price_low_gbp":proposal["price_low_gbp"],"test_price_high_gbp":proposal["price_high_gbp"],"offer_id":proposal["offer_id"],"billing_hypothesis":source["Billing unit / model"],"launch_hypothesis":source["Launch estimate"],"artifact_path":path,"sha256":m[path]["sha256"],"bytes":m[path]["bytes"],"checkout":"not enabled","delivery":"local rehearsal only"})
+    editions=json.loads((ROOT/"products/evidence/batch-006-delivery-editions.json").read_text())["editions"]
+    for item in out:
+        edition=editions.get(item["id"])
+        if edition:
+            if edition["original_artifact"]!=item["artifact_path"] or edition["original_sha256"]!=item["sha256"]:
+                raise ValueError("Edition provenance mismatch")
+            path=(ROOT/edition["path"]).resolve()
+            if not path.is_relative_to(ROOT/"products"/item["id"]/"delivery"):
+                raise ValueError("Invalid edition path")
+            item.update(delivery_path=edition["path"],delivery_sha256=edition["sha256"],delivery_bytes=edition["bytes"],delivery_edition="0.2")
+        else:
+            item.update(delivery_path=item["artifact_path"],delivery_sha256=item["sha256"],delivery_bytes=item["bytes"],delivery_edition="original")
     return out
 def rehearse(offer,source=None):
     """No real order, checkout, network or customer data; copy one exact ZIP privately."""
-    source=Path(source) if source is not None else ROOT/offer["artifact_path"]
+    source=Path(source) if source is not None else ROOT/offer["delivery_path"]
     if not source.is_file():raise ValueError("Missing artifact")
-    if source.stat().st_size!=offer["bytes"] or hashlib.sha256(source.read_bytes()).hexdigest()!=offer["sha256"]:raise ValueError("Artifact hash or byte count mismatch")
+    if source.stat().st_size!=offer["delivery_bytes"] or hashlib.sha256(source.read_bytes()).hexdigest()!=offer["delivery_sha256"]:raise ValueError("Artifact hash or byte count mismatch")
     with tempfile.TemporaryDirectory() as tmp:
-        dest=Path(tmp)/Path(offer["artifact_path"]).name;shutil.copyfile(source,dest)
-        if hashlib.sha256(dest.read_bytes()).hexdigest()!=offer["sha256"]:raise ValueError("Delivery copy mismatch")
+        dest=Path(tmp)/Path(offer["delivery_path"]).name;shutil.copyfile(source,dest)
+        if hashlib.sha256(dest.read_bytes()).hexdigest()!=offer["delivery_sha256"]:raise ValueError("Delivery copy mismatch")
         with zipfile.ZipFile(dest) as z:
             if z.testzip() is not None or any(Path(n).is_absolute() or ".." in Path(n).parts or "\\" in n for n in z.namelist()):raise ValueError("Unsafe package")
             names=z.namelist()
@@ -48,13 +60,14 @@ def rehearse(offer,source=None):
             extract=Path(tmp)/"extract";z.extractall(extract)
             for n in names:
                 if not n.endswith("/") and (extract/n).read_bytes()!=z.read(n):raise ValueError("Extraction mismatch")
-    return {"receipt":"SIMULATED-"+offer["id"],"artifact_sha256":offer["sha256"],"bytes":offer["bytes"],"archive_entries":len(names),"result":"PASS","scope":"Local synthetic delivery only; not a sale, receipt of payment or actual customer delivery."}
+    return {"receipt":"SIMULATED-"+offer["id"],"artifact_sha256":offer["sha256"],"delivery_sha256":offer["delivery_sha256"],"delivery_path":offer["delivery_path"],"bytes":offer["delivery_bytes"],"archive_entries":len(names),"result":"PASS","scope":"Local synthetic delivery only; not a sale, receipt of payment or actual customer delivery."}
 def render(items):
     def esc(x):return html.escape(str(x),quote=True)
     cards=[]
     for item in items:
-        path=os.path.relpath(ROOT/item["artifact_path"],OUT).replace(os.sep,"/")
-        cards.append(f"""<article class="offer" data-category="{esc(item['category'])}"><div class="meta">{esc(item['category'])} · {item['id']}</div><h2>{esc(item['title'])}</h2><p>{esc(item['public_preview'])}</p><p class="price">Test price: £{esc(item['test_price_low_gbp'])} (proposal)</p><p><strong>Paid service concept:</strong> {esc(item['proposed_paid_value'])}</p><p class="limits">{esc(item['limitations'])}</p><a class="download" href="{esc(path)}" download>Download public prototype</a></article>""")
+        path=os.path.relpath(ROOT/item["delivery_path"],OUT).replace(os.sep,"/")
+        label="Download licensed delivery edition" if item["delivery_edition"]!="original" else "Download public prototype"
+        cards.append(f"""<article class="offer" data-category="{esc(item['category'])}"><div class="meta">{esc(item['category'])} · {item['id']}</div><h2>{esc(item['title'])}</h2><p>{esc(item['public_preview'])}</p><p class="price">Test price: £{esc(item['test_price_low_gbp'])} (proposal)</p><p><strong>Paid service concept:</strong> {esc(item['proposed_paid_value'])}</p><p class="limits">{esc(item['limitations'])}</p><a class="download" href="{esc(path)}" download>{esc(label)}</a></article>""")
     return """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Passive Incomes — product previews</title>
 <style>*{box-sizing:border-box}body{margin:0;background:#f7f8f6;color:#192723;font:16px/1.55 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:40px 24px}h1{font-size:clamp(2rem,6vw,3.5rem);line-height:1.1;margin:0 0 16px}h2{font-size:1.3rem;line-height:1.25}.intro{max-width:740px}.filter{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0}button{padding:9px 16px;border:1px solid #b2c6bb;background:white;color:#174d43;border-radius:8px;font:inherit;cursor:pointer}button[aria-pressed=true]{background:#175e51;color:white;border-color:#175e51}button:focus-visible,a:focus-visible{outline:3px solid #bd7724;outline-offset:4px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,295px),1fr));gap:18px}article{background:white;border:1px solid #d1ded7;border-radius:14px;padding:24px;display:flex;flex-direction:column}article[hidden]{display:none}.meta,.limits{color:#4a645a;font-size:.9rem}.price{font-weight:700;color:#155d50}.download{display:inline-block;background:#175e51;color:white;padding:12px 16px;border-radius:8px;text-decoration:none;margin-top:auto;align-self:flex-start}.guide{max-width:760px;margin-top:32px}footer{margin-top:36px;color:#4a645a;font-size:.9rem}</style></head>
 <body><main><h1>Product previews</h1><p class="intro">Explore eight existing starter products and their proposed commercial service options. All are available public prototypes. The price ranges are planning estimates, not checkout prices. No purchase or payment is available on this page.</p>

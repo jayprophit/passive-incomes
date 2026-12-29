@@ -1,15 +1,21 @@
 # OP-099 — Technical calculation tools
 
-**Version:** 0.1.0 · **Stage:** Prototype · **Batch:** 004
+**Build stage: prototype · original artifact**
 
-Offline length, area and volume conversion calculator.
+Convert metre-based illustrative dimensions.
 
-[Download editable source and assets](OP-099_Engineering_Unit_Conversion.zip). Extract locally and follow the enclosed README.
+[Original artifact](OP-099_Engineering_Unit_Conversion.zip)
 
-SHA-256: `96117cd408b2d4c1e0d252de4b1feb74dbdfbc4b000cf68a7570ab53e56bfcbf`
+## First use
 
-## Qualification
+Open `index.html` locally and run `node test.cjs` for the supplied calculation examples.
+
+One synthetic kernel example: length=2, area=4, volume=0.5 → mm=2000, ft=6.561679790026246, cm2=40000, litres=500. Values are illustrative; full native compatibility is not established.
+
+## Evidence and boundaries
 
 Original package and applicable deterministic/functional checks passed; customer, rights, compatibility and delivery gates outstanding. Illustrative calculation, no external execution; native browser compatibility not fully qualified.
 
-[Manifest](../evidence/batch-004-manifest.json) · [Package tests](../evidence/batch-004-package-tests.json) · [MIT licence](../../LICENSE)
+Original SHA-256: `96117cd408b2d4c1e0d252de4b1feb74dbdfbc4b000cf68a7570ab53e56bfcbf`
+
+[Artifact manifest](../evidence/batch-004-manifest.json) · [Recorded tests](../evidence/batch-004-package-tests.json) · [MIT licence](../../LICENSE) · [Quality standard](../../docs/product-quality-standard.md)

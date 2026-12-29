@@ -1,15 +1,21 @@
 # OP-097 — Digital engineering notebooks
 
-**Version:** 0.1.0 · **Stage:** Prototype · **Batch:** 003
+**Build stage: prototype · original artifact**
 
-Requirements, experiment, design revision, instrument and failure-evidence worksheets.
+Engineering requirement, test and revision records.
 
-[Download source and assets](OP-097_Digital_Engineering_Notebook.zip). Extract into a local folder and follow the enclosed README.
+[Original artifact](OP-097_Digital_Engineering_Notebook.zip)
 
-SHA-256: `c38fca06f80db8fdd72091594a3c972c3eff8ba8568b2928b7a57bacac6f65c2`
+## First use
 
-## Qualification
+Record one synthetic requirement in `requirements.csv` and trace a test in `test-results.csv`.
+
+Use the design revision/failure records for actual observed evidence; blank templates are not engineering acceptance.
+
+## Evidence and boundaries
 
 Local deterministic package and relevant automated checks passed; customer, rights, compatibility and delivery qualification outstanding.
 
-[Batch manifest](../evidence/batch-003-manifest.json) · [Package tests](../evidence/batch-003-package-tests.json) · [MIT licence](../../LICENSE)
+Original SHA-256: `c38fca06f80db8fdd72091594a3c972c3eff8ba8568b2928b7a57bacac6f65c2`
+
+[Artifact manifest](../evidence/batch-003-manifest.json) · [Recorded tests](../evidence/batch-003-package-tests.json) · [MIT licence](../../LICENSE) · [Quality standard](../../docs/product-quality-standard.md)

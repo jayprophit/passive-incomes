@@ -1,15 +1,21 @@
 # OP-759 — Startup launch budget and runway scenario worksheet
 
-**Version:** 0.1.0 · **Stage:** Prototype · **Batch:** 004
+**Build stage: prototype · original artifact**
 
-Offline simple startup cash burn and runway scenario calculator.
+Use your own hypothetical constant monthly inflows and expenses.
 
-[Download editable source and assets](OP-759_Startup_Runway_Scenario.zip). Extract locally and follow the enclosed README.
+[Original artifact](OP-759_Startup_Runway_Scenario.zip)
 
-SHA-256: `312a67447dd69b1b789929b1bfe3a28f9f592692c49b186264257603015769a3`
+## First use
 
-## Qualification
+Open `index.html` locally and run `node test.cjs` for the supplied calculation examples.
+
+One synthetic kernel example: cash=5000, inflow=1000, outflow=2000 → burn=1000, months=5, surplus=0. Values are illustrative; full native compatibility is not established.
+
+## Evidence and boundaries
 
 Original package and applicable deterministic/functional checks passed; customer, rights, compatibility and delivery gates outstanding. Illustrative calculation, no external execution; native browser compatibility not fully qualified.
 
-[Manifest](../evidence/batch-004-manifest.json) · [Package tests](../evidence/batch-004-package-tests.json) · [MIT licence](../../LICENSE)
+Original SHA-256: `312a67447dd69b1b789929b1bfe3a28f9f592692c49b186264257603015769a3`
+
+[Artifact manifest](../evidence/batch-004-manifest.json) · [Recorded tests](../evidence/batch-004-package-tests.json) · [MIT licence](../../LICENSE) · [Quality standard](../../docs/product-quality-standard.md)

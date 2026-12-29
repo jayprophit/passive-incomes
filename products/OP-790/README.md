@@ -1,15 +1,21 @@
 # OP-790 — Digital agency service catalogue and delivery pack
 
-**Version:** 0.1.0 · **Stage:** Prototype · **Batch:** 005
+**Build stage: prototype · original artifact**
 
 Digital agency productised service, case and delivery evidence pack.
 
-[Download editable source and assets](OP-790_Digital_Agency_Delivery_Pack.zip). Extract locally and follow the enclosed README.
+[Original artifact](OP-790_Digital_Agency_Delivery_Pack.zip)
 
-SHA-256: `1ea0b5d6f07c8cb08a93176d511d5ce18c149264140bb95752bd660ea7be9d55`
+## First use
 
-## Qualification
+Copy the blank records from `templates/` to a private folder. The linked tables are `services.csv`, `work.csv`. Run `python validate.py example` before editing.
+
+The included synthetic example checks required IDs, fields and links. Run `python report.py example` to inspect delivery states. Results are entered records, not independent proof of rights, payment or compliance.
+
+## Evidence and boundaries
 
 Original package and applicable deterministic/functional checks passed; customer, rights, compatibility and actual delivery gates outstanding.
 
-[Manifest](../evidence/batch-005-manifest.json) · [Package tests](../evidence/batch-005-package-tests.json) · [MIT licence](../../LICENSE)
+Original SHA-256: `1ea0b5d6f07c8cb08a93176d511d5ce18c149264140bb95752bd660ea7be9d55`
+
+[Artifact manifest](../evidence/batch-005-manifest.json) · [Recorded tests](../evidence/batch-005-package-tests.json) · [MIT licence](../../LICENSE) · [Quality standard](../../docs/product-quality-standard.md)

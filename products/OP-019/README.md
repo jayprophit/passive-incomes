@@ -1,15 +1,21 @@
 # OP-019 — GitHub and engineering reference guides
 
-**Version:** 0.1.0 · **Stage:** Prototype · **Batch:** 004
+**Build stage: prototype · original artifact**
 
-Original local Git workflow guide and review record.
+Local Git review workflow and evidence record.
 
-[Download editable source and assets](OP-019_Git_Engineering_Reference.zip). Extract locally and follow the enclosed README.
+[Original artifact](OP-019_Git_Engineering_Reference.zip)
 
-SHA-256: `38c01ec4f87f80122d89eba8b4dd969fa177abf464bec362f547d5fd542fc0ae`
+## First use
 
-## Qualification
+Follow `workflow.md` in a disposable local Git repository; record the review in `review-record.csv`.
+
+Never rehearse on a valuable production branch. The basic Git sequence was executed on a temporary test repository.
+
+## Evidence and boundaries
 
 Original package and applicable deterministic/functional checks passed; customer, rights, compatibility and delivery gates outstanding.
 
-[Manifest](../evidence/batch-004-manifest.json) · [Package tests](../evidence/batch-004-package-tests.json) · [MIT licence](../../LICENSE)
+Original SHA-256: `38c01ec4f87f80122d89eba8b4dd969fa177abf464bec362f547d5fd542fc0ae`
+
+[Artifact manifest](../evidence/batch-004-manifest.json) · [Recorded tests](../evidence/batch-004-package-tests.json) · [MIT licence](../../LICENSE) · [Quality standard](../../docs/product-quality-standard.md)

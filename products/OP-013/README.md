@@ -1,15 +1,21 @@
 # OP-013 — Educational worksheets and workbooks
 
-**Version:** 0.1.0 · **Stage:** Prototype · **Batch:** 004
+**Build stage: prototype · original artifact**
 
-Twelve original, printable maths problems and answer key.
+Twelve printable maths problems with a separate answer key.
 
-[Download editable source and assets](OP-013_Everyday_Maths_Workbook.zip). Extract locally and follow the enclosed README.
+[Original artifact](OP-013_Everyday_Maths_Workbook.zip)
 
-SHA-256: `091ff514d343a31f422d24b8c3cd932155eb797728fd3a0089cfc23d8bf1f9c6`
+## First use
 
-## Qualification
+Open or print `worksheets.html`. Keep `answer-key.html` separate until the learner has attempted all twelve problems.
+
+Compare the learner's answers with the key and discuss working. Informal practice, not accredited assessment.
+
+## Evidence and boundaries
 
 Original package and applicable deterministic/functional checks passed; customer, rights, compatibility and delivery gates outstanding.
 
-[Manifest](../evidence/batch-004-manifest.json) · [Package tests](../evidence/batch-004-package-tests.json) · [MIT licence](../../LICENSE)
+Original SHA-256: `091ff514d343a31f422d24b8c3cd932155eb797728fd3a0089cfc23d8bf1f9c6`
+
+[Artifact manifest](../evidence/batch-004-manifest.json) · [Recorded tests](../evidence/batch-004-package-tests.json) · [MIT licence](../../LICENSE) · [Quality standard](../../docs/product-quality-standard.md)

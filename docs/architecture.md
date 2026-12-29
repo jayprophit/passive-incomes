@@ -83,3 +83,5 @@ The immutable 921-row source (742 opportunities) remains the foundation. Append-
 [Commercial launch candidates](launch-candidates.md) distinguish a proposed paid offer, demonstrable artifact, compatibility, rights, customer evidence and actual delivery. Canonical links at spec stage are not prototypes. See [Batch 004 asset audit](batch-004-asset-audit.md).
 
 [Local product-offer preview](../commercial/offer-previews/README.md) is a non-transactional, generated sales-preparation surface. It references eight actual prototype artifacts and checks exact-byte simulated delivery. No checkout, live payment, enterprise sales, marketing or customer records. [Offer generator](../scripts/build_pilot_offers.py).
+
+The [product quality standard](product-quality-standard.md) is a cross-cutting editorial, evidence and delivery gate. The [quality register](../registry/product-quality-register.csv) is separate from authoritative build stage. The versioned delivery editions preserve published original workbook bytes and are not new opportunity IDs.

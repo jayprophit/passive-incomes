@@ -1,15 +1,21 @@
 # OP-794 — Searchable product documentation and support knowledge-base kit
 
-**Version:** 0.1.0 · **Stage:** Prototype · **Batch:** 004
+**Build stage: prototype · original artifact**
 
-Offline search UI with original sample articles and unit-tested matching.
+Local searchable product-documentation kit.
 
-[Download editable source and assets](OP-794_Local_Searchable_Knowledge_Base.zip). Extract locally and follow the enclosed README.
+[Original artifact](OP-794_Local_Searchable_Knowledge_Base.zip)
 
-SHA-256: `74d25979913084df4691e80c5afcc828d199120a286d01c6f58397b1f9b00d9e`
+## First use
 
-## Qualification
+Open `index.html` locally and try a search, then adapt the included documentation content.
+
+The search model and browser interaction have smoke-test evidence. Check actual documentation scope, accessibility and deployment separately.
+
+## Evidence and boundaries
 
 Original package and applicable deterministic/functional checks passed; customer, rights, compatibility and delivery gates outstanding.
 
-[Manifest](../evidence/batch-004-manifest.json) · [Package tests](../evidence/batch-004-package-tests.json) · [MIT licence](../../LICENSE)
+Original SHA-256: `74d25979913084df4691e80c5afcc828d199120a286d01c6f58397b1f9b00d9e`
+
+[Artifact manifest](../evidence/batch-004-manifest.json) · [Recorded tests](../evidence/batch-004-package-tests.json) · [MIT licence](../../LICENSE) · [Quality standard](../../docs/product-quality-standard.md)

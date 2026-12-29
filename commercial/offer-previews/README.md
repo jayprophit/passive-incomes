@@ -1,6 +1,6 @@
 # Non-transactional offer preview
 
-Open `index.html` in a local clone of this repository. Download links resolve to the existing public prototype artifacts. Categories are filterable. This page is not deployed, has no checkout, sends nothing, and does not collect customer data. The prices are the original catalogue planning estimates, **not validated retail prices**. Public prototype downloads are available to anyone under their included terms; paid service ideas would supply genuine additional value rather than claim exclusivity.
+Open `index.html` in a local clone of this repository. Download links resolve to the three licensed v0.2 delivery editions (OP-001, OP-010 and OP-011) and the five other original public prototype artifacts. Original artifact paths and hashes are retained separately from delivery paths and hashes. Categories are filterable. This page is not deployed, has no checkout, sends nothing, and does not collect customer data. The prices are the original catalogue planning estimates, **not validated retail prices**. Public prototype downloads are available to anyone under their included terms; paid service ideas would supply genuine additional value rather than claim exclusivity.
 
 - [Buyer guide](buyer-guide.md): artifact-grounded product scope, example uses and limitations.
 - [Offline order and delivery rehearsal](checkout-rehearsal.md): synthetic SQLite state transitions and exact-byte delivery; no payment-provider integration.

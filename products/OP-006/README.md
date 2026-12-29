@@ -1,15 +1,21 @@
 # OP-006 — AI engineering prompt packs
 
-**Version:** 0.1.0 · **Stage:** Prototype · **Batch:** 003
+**Build stage: prototype · original artifact**
 
-Twelve reusable engineering prompts with input and evidence templates.
+Twelve reusable prompts for bounded engineering work.
 
-[Download source and assets](OP-006_AI_Engineering_Prompt_Pack.zip). Extract into a local folder and follow the enclosed README.
+[Original artifact](OP-006_AI_Engineering_Prompt_Pack.zip)
 
-SHA-256: `67e5aae64fa041245f0cde074ad5ff54a3ae3cf4035c20227b790457444ff1e5`
+## First use
 
-## Qualification
+Define a task in `PROMPT-INPUTS.md`, then choose one of the twelve prompts under `prompts/`.
+
+Use one prompt against a synthetic task and compare the answer to your actual scope and evidence. Prompts do not authorise execution.
+
+## Evidence and boundaries
 
 Local deterministic package and relevant automated checks passed; customer, rights, compatibility and delivery qualification outstanding.
 
-[Batch manifest](../evidence/batch-003-manifest.json) · [Package tests](../evidence/batch-003-package-tests.json) · [MIT licence](../../LICENSE)
+Original SHA-256: `67e5aae64fa041245f0cde074ad5ff54a3ae3cf4035c20227b790457444ff1e5`
+
+[Artifact manifest](../evidence/batch-003-manifest.json) · [Recorded tests](../evidence/batch-003-package-tests.json) · [MIT licence](../../LICENSE) · [Quality standard](../../docs/product-quality-standard.md)

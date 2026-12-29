@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Author** | Jonathan Powell ([@jayprophit](https://github.com/jayprophit)) |
-| **Version** | 1.6.0 |
+| **Version** | 1.7.0 |
 | **Date** | 29 December 2026 |
 | **Repository** | <https://github.com/jayprophit/passive-incomes> |
 | **Licence** | [MIT](LICENSE) |
@@ -16,7 +16,7 @@
 
 ## Operational system
 
-Current work is tracked in the [live build status](registry/BUILD_STATUS.md), [development queue](registry/BUILD_QUEUE.md) and [public product library](products/README.md). The [system architecture](docs/architecture.md) defines ownership, source integrity, artifact evidence, repository citations and release stages. The current register includes 795 opportunities (742 original plus 53 append-only additions) and 82 prototypes, with two existing canonical assets linked at specification stage. Batch 003 contains 19 locally checked packages; Batch 004 adds 22; Batch 005 adds the remaining 31 asset-administration and online-business packages, completing prototype coverage of all 53 append-only opportunities. Eight candidate offers have a local preview and simulated delivery test. See the [commercial coverage index](docs/asset-and-online-business-coverage.md). The source analysis below remains the original portfolio baseline, not actual sales evidence.
+Current work is tracked in the [live build status](registry/BUILD_STATUS.md), [development queue](registry/BUILD_QUEUE.md) and [public product library](products/README.md). The [system architecture](docs/architecture.md) defines ownership, source integrity, artifact evidence, repository citations and release stages. The current register includes 795 opportunities (742 original plus 53 append-only additions) and 82 prototypes, with two existing canonical assets linked at specification stage. Batch 003 contains 19 locally checked packages; Batch 004 adds 22; Batch 005 adds the remaining 31 asset-administration and online-business packages, completing prototype coverage of all 53 append-only opportunities. Eight candidate offers have a local preview and simulated delivery test. See the [commercial coverage index](docs/asset-and-online-business-coverage.md). Batch 006 adds a bounded quality audit of all 82 current artifacts, product-specific first-use guides, 795 quality records and ten versioned licensed spreadsheet delivery editions. Original artifact bytes and commercial build stages are unchanged. The source analysis below remains the original portfolio baseline, not actual sales evidence.
 
 ## 1. Executive summary
 

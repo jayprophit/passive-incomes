@@ -1,20 +1,23 @@
 # OP-101 — Mileage, fuel and vehicle expense calculator
 
-**Version:** 0.1.0 · **Build status:** prototype · **Date:** 2026-12-29
+**Build stage: prototype · original artifact**
 
-[Download / open the artifact](OP-101_Mileage_and_Vehicle_Expenses.xlsx)
+Mileage estimate and actual vehicle expenditure records.
 
-## Scope and use
+[Original artifact](OP-101_Mileage_and_Vehicle_Expenses.xlsx)
 
-Two registers for business/personal mileage and actual vehicle expenditure. Enter a rate if an estimate is wanted; costs and estimates are separate bases. Tracks fuel litres, amount and price per litre. No assumed statutory rates or tax advice.
+[Delivery edition 0.2](delivery/OP-101_Delivery_Edition_v0.2.zip) — original workbook bytes, full licence, cell-by-cell synthetic examples.
 
-Each workbook has 120 blank record rows per register. Yellow cells are editable inputs and blue cells calculate results. Keep actual employee, customer and business records private, outside this public repo.
+## First use
 
-## Qualification
+Use the versioned delivery edition and follow START_HERE.md in a private workbook copy. Worksheet(s): Mileage, Vehicle costs.
 
-52 batch formula checks passed; opened/re-saved blank copy in LibreOffice; native Excel, customer validation, rights and checkout/delivery outstanding. See [batch evidence](../evidence/batch-002-manifest.json) and [formula checks](../evidence/batch-002-workbook-tests.json).
+The chosen mileage rate is arbitrary for this example; actual spend and mileage estimates cannot be added as if independent costs. No tax claim.
 
-- SHA-256: `c10d0d3dc558f2f0487ef8441a3499b549526ce49e4d840bbf171e07f6cc0ab9`
-- Licence: [MIT](../../LICENSE)
-- Source catalogue: [Passive Incomes](https://github.com/jayprophit/passive-incomes), permanent opportunity ID OP-101.
-- [Live registry](../../registry/BUILD_STATUS.md)
+## Evidence and boundaries
+
+52 batch formula checks passed; opened/re-saved blank copy in LibreOffice; native Excel, customer validation, rights and checkout/delivery outstanding.
+
+Original SHA-256: `c10d0d3dc558f2f0487ef8441a3499b549526ce49e4d840bbf171e07f6cc0ab9`
+
+[Artifact manifest](../evidence/batch-002-manifest.json) · [Recorded tests](../evidence/batch-002-workbook-tests.json) · [MIT licence](../../LICENSE) · [Quality standard](../../docs/product-quality-standard.md)

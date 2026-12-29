@@ -112,9 +112,9 @@ class PilotCheckout:
         if type(size) is not int or not 0 < size <= 50_000_000:
             raise RehearsalError("Invalid artifact size")
         parts = relative.split("/")
-        if len(parts) != 3 or parts[:2] != ["products", op] or not parts[2].startswith(op + "_"):
+        if (parts[:2] != ["products", op] or not parts[-1].startswith(op + "_") or not (len(parts) == 3 or (len(parts) == 4 and parts[2] == "delivery" and parts[-1] == op + "_Delivery_Edition_v0.2.zip"))):
             raise RehearsalError("Artifact outside the permitted opportunity")
-        if Path(parts[2]).suffix not in (".xlsx", ".zip") or chr(92) in relative:
+        if Path(parts[-1]).suffix not in (".xlsx", ".zip") or chr(92) in relative:
             raise RehearsalError("Unsupported artifact type")
         path = self.root / relative
         if path.resolve() != path or not path.is_file():
@@ -138,9 +138,23 @@ class PilotCheckout:
             if amount != price_pence(item["test_price_high_gbp"]):
                 raise RehearsalError("Rehearsal requires an exact test quote")
             self.artifact(op, item["artifact_path"], item["sha256"], item["bytes"])
+            delivery_path=item.get("delivery_path",item["artifact_path"])
+            delivery_sha=item.get("delivery_sha256",item["sha256"])
+            delivery_bytes=item.get("delivery_bytes",item["bytes"])
+            self.artifact(op, delivery_path, delivery_sha, delivery_bytes)
+            if delivery_path != item["artifact_path"]:
+                import io, zipfile
+                try:
+                    with zipfile.ZipFile(io.BytesIO(self.artifact(op, delivery_path, delivery_sha, delivery_bytes))) as z:
+                        if z.read("LICENSE.txt") != (self.root / "LICENSE").read_bytes():
+                            raise RehearsalError("Delivery licence mismatch")
+                        if "START_HERE.md" not in z.namelist() or "examples.json" not in z.namelist():
+                            raise RehearsalError("Delivery instructions missing")
+                except (zipfile.BadZipFile, KeyError, OSError) as exc:
+                    raise RehearsalError("Invalid delivery edition") from exc
             result[offer] = {
                 "offer_id": offer, "op_id": op, "amount_pence": amount, "currency": "GBP",
-                "artifact_path": item["artifact_path"], "sha256": item["sha256"], "byte_count": item["bytes"],
+                "artifact_path": delivery_path, "sha256": delivery_sha, "byte_count": delivery_bytes,
             }
         if not result:
             raise RehearsalError("No eligible synthetic offers")

@@ -1,0 +1,164 @@
+#!/usr/bin/env python3
+"""Deterministic content/structure audit and concise product-facing start guides.
+Audits actual registered artifacts; does not infer AI authorship, legal rights or sales.
+"""
+from __future__ import annotations
+import ast,csv,hashlib,html.parser,io,json,re,zipfile
+from collections import Counter
+from pathlib import Path,PurePosixPath
+from xml.etree import ElementTree as ET
+from build_quality_delivery import ROOT,NOTES,EXAMPLES,BUNDLES,read_registry,artifact
+NS={"s":"http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
+HYPE=re.compile(r"\b(game.chang(?:er|ing)|revolutioni[sz]\w+|cutting.edge|seamless\w*|unlock the power|world.class|unparalleled|guaranteed|production.ready|fully compliant|certified|risk.free)\b",re.I)
+class HTML(html.parser.HTMLParser):
+    def __init__(self):super().__init__(convert_charrefs=True);self.ids=[];self.labels=[];self.lang=False
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if "id" in a:self.ids.append(a["id"])
+        if tag=="label" and "for" in a:self.labels.append(a["for"])
+        if tag=="html":self.lang=bool(a.get("lang"))
+MISC={
+"OP-006":("Define a task in `PROMPT-INPUTS.md`, then choose one of the twelve prompts under `prompts/`.","Use one prompt against a synthetic task and compare the answer to your actual scope and evidence. Prompts do not authorise execution."),
+"OP-007":("Open `workflow.json` and review `CHECKLIST.md` before running the included `gate.py` example.","Use `evidence-record.json` and `HANDOFF.md` to record a real bounded review; the example is not an autonomous production system."),
+"OP-012":("Choose an editable profile in `profiles/` and adapt `TASK.json` to your permitted roles.","Run the included `validate.py` using the package instructions. Role declarations are not proof that agents ran."),
+"OP-013":("Open or print `worksheets.html`. Keep `answer-key.html` separate until the learner has attempted all twelve problems.","Compare the learner's answers with the key and discuss working. Informal practice, not accredited assessment."),
+"OP-014":("Read `guide.html` or the editable `guide.md`, then use `experiment-worksheet.csv` to plan one small digital-product test.","Write one measurable hypothesis before collecting data; no revenue or customer demand is assumed."),
+"OP-015":("Choose one document, such as `project-brief.md` or `quote-scope.md`, and record follow-ups in `actions.csv`.","Replace every placeholder with verified facts. Templates are not contracts or regulatory certification."),
+"OP-016":("Import `sample-data.csv` into a private workbook and follow `reference.md`.","Compare the results with `examples.json`. The native Excel execution of these examples remains unqualified."),
+"OP-017":("Inspect dimensions in `dimensions.json` or edit `cable-organiser.scad`; import the supplied STL/3MF into a supported slicer.","Check dimensions, tolerances, material and real fit before printing. The original geometry was tested; no manufacture is claimed."),
+"OP-018":("Run the included Python task-summariser on `examples/tasks.json` and run its tests from the package README.","The starter is a local, narrow project example, not a deployed service."),
+"OP-019":("Follow `workflow.md` in a disposable local Git repository; record the review in `review-record.csv`.","Never rehearse on a valuable production branch. The basic Git sequence was executed on a temporary test repository."),
+"OP-090":("Extract the folder and open `START-HERE.md`, then copy the Markdown templates into your working vault.","Link a synthetic project, decision and source. No actual Obsidian plugin integration is implied."),
+"OP-091":("Open `planner.html` in a browser and print or save it locally.","The template contains seven days and a review block; nothing is sent or stored by the page."),
+"OP-092":("Open `index.html` locally and edit the original demo content and links.","Check preview navigation and test target viewport, keyboard and accessibility before real deployment; no checkout is included."),
+"OP-094":("Open `demo.html` and review the standalone `styles.css` components.","Try the sample form and disclosure. Input preview was tested as text in hosted Chrome; full accessibility compatibility is not claimed."),
+"OP-095":("Open `preview.html` to inspect the twelve original icons in `icons/`.","Use individual SVG source files and verify the chosen embedding context and accessibility labels."),
+"OP-097":("Record one synthetic requirement in `requirements.csv` and trace a test in `test-results.csv`.","Use the design revision/failure records for actual observed evidence; blank templates are not engineering acceptance."),
+"OP-098":("Run `python3 inventory.py PATH` against a disposable directory and inspect the output.","Compare the reported checksums with known files; keep confidential directories outside the input scope."),
+"OP-744":("Populate a private copy of `trades.csv` in date order and run `python3 ledger.py trades.csv`.","The included tests exercise transaction summaries. Corporate-action evidence does not establish tax basis or investment advice."),
+"OP-768":("Use the same Content_ID in `editorial-calendar.csv`, `asset-register.csv` and `performance.csv`.","Use `brief.md` and `publish-checklist.md` for one synthetic content item. No publishing, tracking, rights clearance or actual audience result."),
+"OP-773":("Track a synthetic programme in `offers.csv`, then link it in `links.csv` and `commissions.csv`.","Review disclosures and actual offers independently. The toolkit does not join programmes or create outbound affiliate links."),
+"OP-784":("Run `python host.py example.txt article.html --plugin tidy` in the extracted package.","Open the generated article and run the included unit tests. This is the included local host only; not a WordPress or third-party CMS plugin."),
+"OP-785":("Extract the folder and review `manifest.json` before using a supported extension-development environment.","Run `node test.cjs` for the checklist model. Native browser installation, permission review and extension-store acceptance remain open."),
+"OP-786":("Enter one candidate version in `release-manifest.json` and fill `compatibility.csv` with observed tests.","Verify dependencies and rights against the actual host. The blank manifest cannot authorise or prove a release."),
+"OP-794":("Open `index.html` locally and try a search, then adapt the included documentation content.","The search model and browser interaction have smoke-test evidence. Check actual documentation scope, accessibility and deployment separately."),
+"OP-795":("Run `python repurpose.py example.txt draft.json --max-chars 120` using the provided original sample.","Inspect the excerpt and outline; approval remains pending. Use only text you own or are authorised to transform; no automatic publication.")
+}
+def text(b):return b.decode("utf-8")
+def hashb(b):return hashlib.sha256(b).hexdigest()
+def manifest_index():
+    out={}
+    for p in sorted((ROOT/"products/evidence").glob("batch-*-manifest.json")):
+        d=json.loads(p.read_text());batch=p.name.split("-")[1]
+        for path,m in d["files"].items():
+            if path in out:raise ValueError("Duplicate manifest path")
+            out[path]=(batch,m)
+    return out
+def audit_workbook(data):
+    with zipfile.ZipFile(io.BytesIO(data)) as z:
+        if z.testzip() is not None:raise ValueError("Workbook ZIP integrity")
+        names=z.namelist()
+        if any(n.startswith("xl/externalLinks/") or "vbaProject" in n for n in names):raise ValueError("Unexpected external link/macro")
+        wb=ET.fromstring(z.read("xl/workbook.xml"));sheets=[s.get("name") for s in wb.findall(".//s:sheet",NS)]
+        formulas=0;errors=0
+        for n in names:
+            if n.startswith("xl/worksheets/sheet") and n.endswith(".xml"):
+                e=ET.fromstring(z.read(n));formulas+=len(e.findall(".//s:f",NS));errors+=len([c for c in e.findall(".//s:c",NS) if c.get("t")=="e"])
+        if errors or not formulas:raise ValueError("Workbook formula/error structure")
+        return {"sheets":sheets,"formula_cells":formulas,"cached_error_cells":errors}
+def audit_one(path):
+    data=path.read_bytes();flags=[];counts=Counter();names=[];readme="";license_inside=False;workbooks=[];schema={};reports=[];cases=[]
+    if path.suffix==".xlsx":
+        workbooks=[audit_workbook(data)];kind="spreadsheet"
+    else:
+        kind="ZIP package"
+        with zipfile.ZipFile(io.BytesIO(data)) as z:
+            names=sorted(z.namelist())
+            if z.testzip() is not None or len(names)!=len(set(n.casefold() for n in names)):raise ValueError("Invalid or duplicate archive entries")
+            for n in names:
+                p=PurePosixPath(n)
+                if p.is_absolute() or ".." in p.parts or "\\" in n:raise ValueError("Unsafe archive path")
+                b=z.read(n);ext=p.suffix.lower();counts[ext or "other"]+=1
+                if n=="LICENSE.txt":license_inside=b==(ROOT/"LICENSE").read_bytes()
+                if n=="README.md" or n=="START_HERE.txt":readme=text(b)
+                if n=="schema.json":schema=json.loads(b)
+                if n=="report-spec.json":reports=json.loads(b)
+                if n=="cases.json":cases=json.loads(b)
+                if ext==".py":ast.parse(text(b),filename=n)
+                if ext==".json":json.loads(b)
+                if ext==".csv":
+                    rs=list(csv.reader(io.StringIO(text(b))))
+                    if not rs or not rs[0] or len(set(rs[0]))!=len(rs[0]) or any(len(r)!=len(rs[0]) for r in rs):flags.append({"type":"CSV structure review","file":n})
+                if ext==".svg":ET.fromstring(b)
+                if ext==".xlsx":workbooks.append(audit_workbook(b))
+                if ext==".html":
+                    parser=HTML();parser.feed(text(b))
+                    if not parser.lang or len(set(parser.ids))!=len(parser.ids) or any(i not in parser.ids for i in parser.labels):flags.append({"type":"HTML semantic review","file":n})
+                if ext in {".md",".txt",".html"} and "LICENSE" not in n.upper():
+                    for i,line in enumerate(text(b).splitlines(),1):
+                        if HYPE.search(line):flags.append({"type":"wording review (not proof of unsupported claim)","file":n,"line":i})
+    return {"kind":kind,"members":names,"types":dict(sorted(counts.items())),"embedded_exact_mit_license":license_inside,"workbooks":workbooks,"readme":readme,"schema":schema,"report_specs":reports,"cases":cases,"flags":flags}
+def first_use(oid,a):
+    if oid in NOTES:
+        if oid in BUNDLES:
+            return ("Use the versioned delivery edition. Open each workbook separately and follow its cell-by-cell synthetic example.","Original bundle components are unchanged. "+NOTES[oid])
+        return ("Use the versioned delivery edition and follow START_HERE.md in a private workbook copy. Worksheet(s): "+", ".join(a["workbooks"][0]["sheets"])+".",NOTES[oid])
+    if oid in MISC:return MISC[oid]
+    if "schema.json" in a["members"]:
+        tables=", ".join("`"+x+"`" for x in a["schema"])
+        first="Copy the blank records from `templates/` to a private folder. The linked tables are "+tables+". Run `python validate.py example` before editing."
+        second="The included synthetic example checks required IDs, fields and links."
+        if "report.py" in a["members"]:
+            labels=", ".join(x["name"].replace("_"," ") for x in a["report_specs"])
+            second+=" Run `python report.py example` to inspect "+labels+"."
+        return first,second+" Results are entered records, not independent proof of rights, payment or compliance."
+    if "model.cjs" in a["members"] and a["cases"]:
+        c=next(x for x in a["cases"] if "expected" in x);desc=", ".join(k+"="+str(v) for k,v in c["input"].items());result=", ".join(k+"="+str(v) for k,v in c["expected"].items())
+        return ("Open `index.html` locally and run `node test.cjs` for the supplied calculation examples.","One synthetic kernel example: "+desc+" → "+result+". Values are illustrative; full native compatibility is not established.")
+    if "calc.js" in a["members"]:
+        details={"OP-743":"Enter nominal face value, coupon, payment frequency, maturity and purchase price.","OP-753":"Enter hypothetical property purchase, expenses, rental and financing assumptions.","OP-758":"Enter hypothetical price, variable cost and fixed cost to compare contribution.","OP-780":"Enter hypothetical subscribers, churn, signups, monthly fees and costs."}
+        return ("Open `index.html` locally. "+details[oid],"Run `node test.cjs` against the included model. No live prices, tax, trading or external execution.")
+    raise ValueError("Missing first-use review for "+oid)
+def description(a,oid,registry):
+    if oid in NOTES:
+        return {"OP-001":"Gross-pay and paid-hours workbook for recorded shifts.","OP-002":"Cash income and expenditure workbook.","OP-003":"Invoice draft and payment-tracking workbook.","OP-004":"12-month cash-flow and operating-result worksheet.","OP-008":"Separate job and action administration registers.","OP-101":"Mileage estimate and actual vehicle expenditure records.","OP-103":"Training record and expiry-reminder workbook.","OP-104":"Equipment inventory and service-reminder workbook.","OP-010":"Four independent starter finance workbooks.","OP-011":"Five independent contractor-administration workbooks."}[oid]
+    # The package's own short title and purpose are evidence; avoid copying generic boilerplate.
+    if oid in MISC:
+        return {"OP-006":"Twelve reusable prompts for bounded engineering work.","OP-007":"Local workflow specification, evidence checklist and gate example.","OP-012":"Three editable AI team configuration profiles.","OP-013":"Twelve printable maths problems with a separate answer key.","OP-014":"Original short guide to testing a digital-product offer.","OP-015":"Editable business scope, action and handover documents.","OP-016":"Ten spreadsheet formula examples and sample data.","OP-017":"Original parametric desk cable sorter with STL and 3MF geometry.","OP-018":"A small Python developer starter with a runnable CLI.","OP-019":"Local Git review workflow and evidence record.","OP-090":"Linked Markdown research and decision vault.","OP-091":"Printable seven-day planner.","OP-092":"Original standalone landing-page starter.","OP-094":"Original responsive CSS and HTML component examples.","OP-095":"Twelve original SVG utility icons.","OP-097":"Engineering requirement, test and revision records.","OP-098":"Read-only local checksum inventory utility.","OP-744":"Local share transaction evidence and cash-summary ledger.","OP-768":"Linked editorial, production and content performance records.","OP-773":"Affiliate offer, link, commission and review records.","OP-784":"Original allowlisted local static-content plugin example.","OP-785":"Storage-only checklist browser extension starter.","OP-786":"Plugin candidate, dependency, compatibility and licence review records.","OP-794":"Local searchable product-documentation kit.","OP-795":"Local outline and bounded excerpt utility."}[oid]
+    lines=a["readme"].splitlines();remaining=[x.strip() for x in lines if x.strip() and not x.startswith("#")]
+    return remaining[0] if remaining else registry[oid]["Opportunity"]
+def build():
+    registry=read_registry();m=manifest_index();editions=json.loads((ROOT/"products/evidence/batch-006-delivery-editions.json").read_text())["editions"]
+    rows=[];records=[];count=Counter()
+    for oid,r in registry.items():
+        stage=r["Build status"]
+        base={"Item ID":oid,"Opportunity":r["Opportunity"],"Build stage":stage,"Artifact SHA256":"","Quality stage":"planned; no artifact to review","First-use guide":"","Distribution licence":"","Review findings":"","Commercial acceptance":"not established"}
+        if stage=="spec":base["Quality stage"]="canonical asset linked; rights/content qualification outstanding"
+        if stage not in {"prototype","beta","built","released"}:rows.append(base);continue
+        if not r["Artifact or app URL"].startswith("https://github.com/jayprophit/passive-incomes/blob/main/products/"):
+            base["Quality stage"]="external canonical artifact; separate qualification required";rows.append(base);continue
+        p=artifact(r);rel=str(p.relative_to(ROOT));batch,meta=m[rel];sha=hashb(p.read_bytes())
+        if sha!=meta["sha256"] or p.stat().st_size!=meta["bytes"]:raise ValueError("Artifact integrity "+oid)
+        a=audit_one(p);first,check=first_use(oid,a);desc=description(a,oid,registry)
+        base["Artifact SHA256"]=sha;base["Quality stage"]="artifact structure/content scan; concise first-use guide"
+        base["First-use guide"]=f"products/{oid}/README.md"
+        base["Distribution licence"]="exact MIT text embedded" if a["embedded_exact_mit_license"] else "original relies on repository licence; v0.2 delivery edition includes full MIT text" if oid in editions else "review required"
+        base["Review findings"]="; ".join(x["type"]+": "+x["file"] for x in a["flags"]) or "No flags in bounded wording/structure scan; human review still required"
+        if oid in editions:base["Review findings"]+="; self-contained licence and example edition created"
+        rows.append(base);count["prototypes"]+=1;count["flagged_products"]+=bool(a["flags"]);count["original_embedded_licence"]+=a["embedded_exact_mit_license"];count["delivery_editions"]+=oid in editions
+        proof=next((path.name for path in sorted((ROOT/"products/evidence").glob("batch-"+batch+"-*-tests.json"))),None)
+        output=[f"# {oid} — {r['Opportunity']}","",f"**Build stage: {stage} · original artifact**", "",desc,"",f"[Original artifact]({p.name})"]
+        if oid in editions:
+            e=editions[oid];output+=["",f"[Delivery edition 0.2]({(ROOT/e['path']).relative_to(ROOT/'products'/oid).as_posix()}) — original workbook bytes, full licence, cell-by-cell synthetic examples."]
+        output+=["","## First use","",first,"",check,"","## Evidence and boundaries","",r["Notes"],"",f"Original SHA-256: `{sha}`","",f"[Artifact manifest](../evidence/batch-{batch}-manifest.json)"+(f" · [Recorded tests](../evidence/{proof})" if proof else "")+" · [MIT licence](../../LICENSE) · [Quality standard](../../docs/product-quality-standard.md)",""]
+        if a["flags"]:output+=["## Review flags","",base["Review findings"],""]
+        (ROOT/"products"/oid/"README.md").write_text("\n".join(output),encoding="utf-8")
+        # Exclude raw prose and underlying sensitive/local data from quality evidence.
+        records.append({"id":oid,"artifact":rel,"sha256":sha,"batch":batch,"kind":a["kind"],"member_count":len(a["members"]),"file_type_counts":a["types"],"workbooks":a["workbooks"],"embedded_exact_mit_license":a["embedded_exact_mit_license"],"delivery_edition":editions.get(oid,{}).get("path"),"first_use":first,"example_or_check":check,"flags":a["flags"],"review_limit":"bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"})
+    reg=ROOT/"registry/product-quality-register.csv"
+    with reg.open("w",encoding="utf-8",newline="") as f:
+        w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
+    evidence={"batch":"006","date":"2026-12-29","registered_opportunities":len(rows),"prototype_artifacts_reviewed":count["prototypes"],"original_packages_with_embedded_license":count["original_embedded_licence"],"delivery_editions":count["delivery_editions"],"flagged_products":count["flagged_products"],"scope":"No original artifact bytes or statuses changed. Static syntax/structure and bounded wording scan; not an AI-authorship detector, full security audit, human fact-check or commercial release.","records":records}
+    (ROOT/"products/evidence/batch-006-quality-audit.json").write_text(json.dumps(evidence,indent=2,ensure_ascii=False)+"\n")
+    print(f"PASS: {len(rows)} quality rows; {count['prototypes']} current artifacts reviewed; {count['delivery_editions']} licensed delivery editions; {count['flagged_products']} review flags")
+if __name__=="__main__":build()

@@ -1,0 +1,193 @@
+{
+  "batch": "006",
+  "date": "2026-12-29",
+  "edition_count": 10,
+  "editions": {
+    "OP-001": {
+      "path": "products/OP-001/delivery/OP-001_Delivery_Edition_v0.2.zip",
+      "sha256": "37320b04ba808537ac1be25996ba88c35ad779eba03f3a83bc637dca03a6a4e0",
+      "bytes": 14465,
+      "original_artifact": "products/OP-001/OP-001_Timesheet_and_Gross_Pay.xlsx",
+      "original_sha256": "19a79b150293efd68d30a100034dadd169a7fb5004163e331487249abf214f3f",
+      "components": {
+        "OP-001_Timesheet_and_Gross_Pay.xlsx": {
+          "path": "products/OP-001/OP-001_Timesheet_and_Gross_Pay.xlsx",
+          "sha256": "19a79b150293efd68d30a100034dadd169a7fb5004163e331487249abf214f3f",
+          "bytes": 19822
+        }
+      },
+      "scope": "Versioned packaging and worked examples only; original workbook bytes unchanged."
+    },
+    "OP-002": {
+      "path": "products/OP-002/delivery/OP-002_Delivery_Edition_v0.2.zip",
+      "sha256": "b019c65d03ef6215ab498992c4e952f9a95e171377f98b4ca67be363facc6508",
+      "bytes": 11471,
+      "original_artifact": "products/OP-002/OP-002_Income_and_Expenditure.xlsx",
+      "original_sha256": "aa4cbb746edf12df58dc526f87810d0986dbfad7395b7304268f162f5d192e88",
+      "components": {
+        "OP-002_Income_and_Expenditure.xlsx": {
+          "path": "products/OP-002/OP-002_Income_and_Expenditure.xlsx",
+          "sha256": "aa4cbb746edf12df58dc526f87810d0986dbfad7395b7304268f162f5d192e88",
+          "bytes": 14087
+        }
+      },
+      "scope": "Versioned packaging and worked examples only; original workbook bytes unchanged."
+    },
+    "OP-003": {
+      "path": "products/OP-003/delivery/OP-003_Delivery_Edition_v0.2.zip",
+      "sha256": "a9955b1de9f6162ca02d7c692f4fbb9ecf22d65fe7ca9b124e624ef683fa4ac9",
+      "bytes": 13379,
+      "original_artifact": "products/OP-003/OP-003_Invoice_Draft_and_Tracker.xlsx",
+      "original_sha256": "fd6dd88a87f7c7b8ecb520cafec45f3442f1bca5aff3bdb6566a4bc990d8ee0a",
+      "components": {
+        "OP-003_Invoice_Draft_and_Tracker.xlsx": {
+          "path": "products/OP-003/OP-003_Invoice_Draft_and_Tracker.xlsx",
+          "sha256": "fd6dd88a87f7c7b8ecb520cafec45f3442f1bca5aff3bdb6566a4bc990d8ee0a",
+          "bytes": 17985
+        }
+      },
+      "scope": "Versioned packaging and worked examples only; original workbook bytes unchanged."
+    },
+    "OP-004": {
+      "path": "products/OP-004/delivery/OP-004_Delivery_Edition_v0.2.zip",
+      "sha256": "7009bfa7d70951cc3d19478c17dfcf128f1091a0886a1db5af92c81108fcf89d",
+      "bytes": 7524,
+      "original_artifact": "products/OP-004/OP-004_Cash_Flow_and_Profit.xlsx",
+      "original_sha256": "38a90634215401c7f7498f5a8a6b9be8896acd9d0db94608a2cd5876496f3788",
+      "components": {
+        "OP-004_Cash_Flow_and_Profit.xlsx": {
+          "path": "products/OP-004/OP-004_Cash_Flow_and_Profit.xlsx",
+          "sha256": "38a90634215401c7f7498f5a8a6b9be8896acd9d0db94608a2cd5876496f3788",
+          "bytes": 6027
+        }
+      },
+      "scope": "Versioned packaging and worked examples only; original workbook bytes unchanged."
+    },
+    "OP-008": {
+      "path": "products/OP-008/delivery/OP-008_Delivery_Edition_v0.2.zip",
+      "sha256": "fbe04bb0c942d359bf230e3da392348a87160f6ed95e09d3ca622166ea06c87d",
+      "bytes": 19729,
+      "original_artifact": "products/OP-008/OP-008_Construction_Administration.xlsx",
+      "original_sha256": "0e60a860d2da5f25514aadd1e1146fb5c2cd067c705f7d9367679d5fc5564620",
+      "components": {
+        "OP-008_Construction_Administration.xlsx": {
+          "path": "products/OP-008/OP-008_Construction_Administration.xlsx",
+          "sha256": "0e60a860d2da5f25514aadd1e1146fb5c2cd067c705f7d9367679d5fc5564620",
+          "bytes": 37499
+        }
+      },
+      "scope": "Versioned packaging and worked examples only; original workbook bytes unchanged."
+    },
+    "OP-010": {
+      "path": "products/OP-010/delivery/OP-010_Delivery_Edition_v0.2.zip",
+      "sha256": "2832b05a5952503ddbb1c79866835ed24386f5f9f5c43c4a91266ff67a921800",
+      "bytes": 41162,
+      "original_artifact": "products/OP-010/OP-010_Business_Finance_Starter_Bundle.zip",
+      "original_sha256": "803bb7f91832426155e96d3a10c9773c186cce35a1f093ef722ed6a29e194de5",
+      "components": {
+        "OP-001_Timesheet_and_Gross_Pay.xlsx": {
+          "path": "products/OP-001/OP-001_Timesheet_and_Gross_Pay.xlsx",
+          "sha256": "19a79b150293efd68d30a100034dadd169a7fb5004163e331487249abf214f3f",
+          "bytes": 19822
+        },
+        "OP-002_Income_and_Expenditure.xlsx": {
+          "path": "products/OP-002/OP-002_Income_and_Expenditure.xlsx",
+          "sha256": "aa4cbb746edf12df58dc526f87810d0986dbfad7395b7304268f162f5d192e88",
+          "bytes": 14087
+        },
+        "OP-003_Invoice_Draft_and_Tracker.xlsx": {
+          "path": "products/OP-003/OP-003_Invoice_Draft_and_Tracker.xlsx",
+          "sha256": "fd6dd88a87f7c7b8ecb520cafec45f3442f1bca5aff3bdb6566a4bc990d8ee0a",
+          "bytes": 17985
+        },
+        "OP-004_Cash_Flow_and_Profit.xlsx": {
+          "path": "products/OP-004/OP-004_Cash_Flow_and_Profit.xlsx",
+          "sha256": "38a90634215401c7f7498f5a8a6b9be8896acd9d0db94608a2cd5876496f3788",
+          "bytes": 6027
+        }
+      },
+      "scope": "Versioned packaging and worked examples only; original workbook bytes unchanged."
+    },
+    "OP-011": {
+      "path": "products/OP-011/delivery/OP-011_Delivery_Edition_v0.2.zip",
+      "sha256": "03dec68a04952c98422a5c6945e205830619e5e34a2b8b4d896186dc8a6c0448",
+      "bytes": 74810,
+      "original_artifact": "products/OP-011/OP-011_Contractor_Administration_Bundle.zip",
+      "original_sha256": "f2923e1ed28485c437c313552e16d1268cd848ffe93a9a1bf11856e9f41e307e",
+      "components": {
+        "OP-001_Timesheet_and_Gross_Pay.xlsx": {
+          "path": "products/OP-001/OP-001_Timesheet_and_Gross_Pay.xlsx",
+          "sha256": "19a79b150293efd68d30a100034dadd169a7fb5004163e331487249abf214f3f",
+          "bytes": 19822
+        },
+        "OP-008_Construction_Administration.xlsx": {
+          "path": "products/OP-008/OP-008_Construction_Administration.xlsx",
+          "sha256": "0e60a860d2da5f25514aadd1e1146fb5c2cd067c705f7d9367679d5fc5564620",
+          "bytes": 37499
+        },
+        "OP-101_Mileage_and_Vehicle_Expenses.xlsx": {
+          "path": "products/OP-101/OP-101_Mileage_and_Vehicle_Expenses.xlsx",
+          "sha256": "c10d0d3dc558f2f0487ef8441a3499b549526ce49e4d840bbf171e07f6cc0ab9",
+          "bytes": 34680
+        },
+        "OP-103_Training_and_Certification_Register.xlsx": {
+          "path": "products/OP-103/OP-103_Training_and_Certification_Register.xlsx",
+          "sha256": "f8044180a43f6ffa37a48d958cef4cee07bdd350c286b0a269a2c9071fd6f999",
+          "bytes": 23048
+        },
+        "OP-104_Equipment_and_Asset_Register.xlsx": {
+          "path": "products/OP-104/OP-104_Equipment_and_Asset_Register.xlsx",
+          "sha256": "ac1040e9cd4e59cd6d90be3f09e8f5f25c7ee0b5a2314098b46aa81025f7338f",
+          "bytes": 19871
+        }
+      },
+      "scope": "Versioned packaging and worked examples only; original workbook bytes unchanged."
+    },
+    "OP-101": {
+      "path": "products/OP-101/delivery/OP-101_Delivery_Edition_v0.2.zip",
+      "sha256": "081f30e400e1e05f9b260942581c647c4f99bd3776ff95016316c946db1de5ec",
+      "bytes": 21763,
+      "original_artifact": "products/OP-101/OP-101_Mileage_and_Vehicle_Expenses.xlsx",
+      "original_sha256": "c10d0d3dc558f2f0487ef8441a3499b549526ce49e4d840bbf171e07f6cc0ab9",
+      "components": {
+        "OP-101_Mileage_and_Vehicle_Expenses.xlsx": {
+          "path": "products/OP-101/OP-101_Mileage_and_Vehicle_Expenses.xlsx",
+          "sha256": "c10d0d3dc558f2f0487ef8441a3499b549526ce49e4d840bbf171e07f6cc0ab9",
+          "bytes": 34680
+        }
+      },
+      "scope": "Versioned packaging and worked examples only; original workbook bytes unchanged."
+    },
+    "OP-103": {
+      "path": "products/OP-103/delivery/OP-103_Delivery_Edition_v0.2.zip",
+      "sha256": "802953e5a8ae2efa23d3b502b9b0c7a1f3eb9a4c5a476d49b56aac8f7676fdcd",
+      "bytes": 14100,
+      "original_artifact": "products/OP-103/OP-103_Training_and_Certification_Register.xlsx",
+      "original_sha256": "f8044180a43f6ffa37a48d958cef4cee07bdd350c286b0a269a2c9071fd6f999",
+      "components": {
+        "OP-103_Training_and_Certification_Register.xlsx": {
+          "path": "products/OP-103/OP-103_Training_and_Certification_Register.xlsx",
+          "sha256": "f8044180a43f6ffa37a48d958cef4cee07bdd350c286b0a269a2c9071fd6f999",
+          "bytes": 23048
+        }
+      },
+      "scope": "Versioned packaging and worked examples only; original workbook bytes unchanged."
+    },
+    "OP-104": {
+      "path": "products/OP-104/delivery/OP-104_Delivery_Edition_v0.2.zip",
+      "sha256": "5dfc145a05712562f78d65a23eeeb7e17c64c56b44e40182811a3d86f8302b1d",
+      "bytes": 12482,
+      "original_artifact": "products/OP-104/OP-104_Equipment_and_Asset_Register.xlsx",
+      "original_sha256": "ac1040e9cd4e59cd6d90be3f09e8f5f25c7ee0b5a2314098b46aa81025f7338f",
+      "components": {
+        "OP-104_Equipment_and_Asset_Register.xlsx": {
+          "path": "products/OP-104/OP-104_Equipment_and_Asset_Register.xlsx",
+          "sha256": "ac1040e9cd4e59cd6d90be3f09e8f5f25c7ee0b5a2314098b46aa81025f7338f",
+          "bytes": 19871
+        }
+      },
+      "scope": "Versioned packaging and worked examples only; original workbook bytes unchanged."
+    }
+  },
+  "commercial_status": "prototype; no native Excel or actual commercial delivery assertion"
+}

@@ -15,6 +15,7 @@
 | View the eight non-transactional product offer previews | [Local product previews](commercial/offer-previews/README.md) |
 | Prepare the first sale without claiming release | [Commercial launch candidates](docs/launch-candidates.md) |
 | Plan pricing, bundles, channels and recurring revenue | [Commercialisation roadmap and offer register](commercial/README.md) |
+| Review product refinement and qualification | [Quality standard](docs/product-quality-standard.md) · [Quality register](registry/product-quality-register.csv) |
 | Track actual implementation progress | [Live status dashboard](registry/BUILD_STATUS.md) |
 | Open generated workbooks, design packs and software | [Product library](products/README.md) |
 | Recover and cite existing project capabilities | [Existing-asset audit queue](registry/asset-audit-queue.csv) |

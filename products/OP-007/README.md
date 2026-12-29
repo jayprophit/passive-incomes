@@ -1,15 +1,21 @@
 # OP-007 — Autonomous development workflow templates
 
-**Version:** 0.1.0 · **Stage:** Prototype · **Batch:** 003
+**Build stage: prototype · original artifact**
 
-Editable workflow definition, stage checklist, handoff and offline transition validation.
+Local workflow specification, evidence checklist and gate example.
 
-[Download source and assets](OP-007_Autonomous_Development_Workflow_Templates.zip). Extract into a local folder and follow the enclosed README.
+[Original artifact](OP-007_Autonomous_Development_Workflow_Templates.zip)
 
-SHA-256: `d3170612f733bb70380c9d8d742846b8c09423f90a95d3df3bfc25f5d00d835e`
+## First use
 
-## Qualification
+Open `workflow.json` and review `CHECKLIST.md` before running the included `gate.py` example.
+
+Use `evidence-record.json` and `HANDOFF.md` to record a real bounded review; the example is not an autonomous production system.
+
+## Evidence and boundaries
 
 Local deterministic package and relevant automated checks passed; customer, rights, compatibility and delivery qualification outstanding.
 
-[Batch manifest](../evidence/batch-003-manifest.json) · [Package tests](../evidence/batch-003-package-tests.json) · [MIT licence](../../LICENSE)
+Original SHA-256: `d3170612f733bb70380c9d8d742846b8c09423f90a95d3df3bfc25f5d00d835e`
+
+[Artifact manifest](../evidence/batch-003-manifest.json) · [Recorded tests](../evidence/batch-003-package-tests.json) · [MIT licence](../../LICENSE) · [Quality standard](../../docs/product-quality-standard.md)

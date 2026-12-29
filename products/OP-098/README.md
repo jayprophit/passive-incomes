@@ -1,15 +1,21 @@
 # OP-098 — Automation scripts and boilerplates
 
-**Version:** 0.1.0 · **Stage:** Prototype · **Batch:** 003
+**Build stage: prototype · original artifact**
 
-Runnable read-only artifact inventory and SHA-256 manifest utility.
+Read-only local checksum inventory utility.
 
-[Download source and assets](OP-098_Local_Automation_Checksum_Toolkit.zip). Extract into a local folder and follow the enclosed README.
+[Original artifact](OP-098_Local_Automation_Checksum_Toolkit.zip)
 
-SHA-256: `f100c72361c117cd70e83b8818aa7e6f7cf5caecf45a8a4c651ac69355a331b9`
+## First use
 
-## Qualification
+Run `python3 inventory.py PATH` against a disposable directory and inspect the output.
+
+Compare the reported checksums with known files; keep confidential directories outside the input scope.
+
+## Evidence and boundaries
 
 Local deterministic package and relevant automated checks passed; customer, rights, compatibility and delivery qualification outstanding.
 
-[Batch manifest](../evidence/batch-003-manifest.json) · [Package tests](../evidence/batch-003-package-tests.json) · [MIT licence](../../LICENSE)
+Original SHA-256: `f100c72361c117cd70e83b8818aa7e6f7cf5caecf45a8a4c651ac69355a331b9`
+
+[Artifact manifest](../evidence/batch-003-manifest.json) · [Recorded tests](../evidence/batch-003-package-tests.json) · [MIT licence](../../LICENSE) · [Quality standard](../../docs/product-quality-standard.md)

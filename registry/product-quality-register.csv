@@ -1,0 +1,796 @@
+Item ID,Opportunity,Build stage,Artifact SHA256,Quality stage,First-use guide,Distribution licence,Review findings,Commercial acceptance
+OP-001,Timesheet and pay tracker,prototype,19a79b150293efd68d30a100034dadd169a7fb5004163e331487249abf214f3f,artifact structure/content scan; concise first-use guide,products/OP-001/README.md,original relies on repository licence; v0.2 delivery edition includes full MIT text,No flags in bounded wording/structure scan; human review still required; self-contained licence and example edition created,not established
+OP-002,Income and expenditure tracker,prototype,aa4cbb746edf12df58dc526f87810d0986dbfad7395b7304268f162f5d192e88,artifact structure/content scan; concise first-use guide,products/OP-002/README.md,original relies on repository licence; v0.2 delivery edition includes full MIT text,No flags in bounded wording/structure scan; human review still required; self-contained licence and example edition created,not established
+OP-003,Invoice generator and tracker,prototype,fd6dd88a87f7c7b8ecb520cafec45f3442f1bca5aff3bdb6566a4bc990d8ee0a,artifact structure/content scan; concise first-use guide,products/OP-003/README.md,original relies on repository licence; v0.2 delivery edition includes full MIT text,No flags in bounded wording/structure scan; human review still required; self-contained licence and example edition created,not established
+OP-004,Cash flow and profit calculator,prototype,38a90634215401c7f7498f5a8a6b9be8896acd9d0db94608a2cd5876496f3788,artifact structure/content scan; concise first-use guide,products/OP-004/README.md,original relies on repository licence; v0.2 delivery edition includes full MIT text,No flags in bounded wording/structure scan; human review still required; self-contained licence and example edition created,not established
+OP-005,MAT digital reference book,spec,,canonical asset linked; rights/content qualification outstanding,,,,not established
+OP-006,AI engineering prompt packs,prototype,67e5aae64fa041245f0cde074ad5ff54a3ae3cf4035c20227b790457444ff1e5,artifact structure/content scan; concise first-use guide,products/OP-006/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-007,Autonomous development workflow templates,prototype,d3170612f733bb70380c9d8d742846b8c09423f90a95d3df3bfc25f5d00d835e,artifact structure/content scan; concise first-use guide,products/OP-007/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-008,Construction administration templates,prototype,0e60a860d2da5f25514aadd1e1146fb5c2cd067c705f7d9367679d5fc5564620,artifact structure/content scan; concise first-use guide,products/OP-008/README.md,original relies on repository licence; v0.2 delivery edition includes full MIT text,No flags in bounded wording/structure scan; human review still required; self-contained licence and example edition created,not established
+OP-009,Original Poietek sound packs,spec,,canonical asset linked; rights/content qualification outstanding,,,,not established
+OP-010,Business finance spreadsheet bundle,prototype,803bb7f91832426155e96d3a10c9773c186cce35a1f093ef722ed6a29e194de5,artifact structure/content scan; concise first-use guide,products/OP-010/README.md,original relies on repository licence; v0.2 delivery edition includes full MIT text,No flags in bounded wording/structure scan; human review still required; self-contained licence and example edition created,not established
+OP-011,Contractor management bundle,prototype,f2923e1ed28485c437c313552e16d1268cd848ffe93a9a1bf11856e9f41e307e,artifact structure/content scan; concise first-use guide,products/OP-011/README.md,original relies on repository licence; v0.2 delivery edition includes full MIT text,No flags in bounded wording/structure scan; human review still required; self-contained licence and example edition created,not established
+OP-012,AI agent team configuration packs,prototype,6a37a08d4b39ecf0b84eae5b66a863ce846050093623236d913dbbba1a955420,artifact structure/content scan; concise first-use guide,products/OP-012/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-013,Educational worksheets and workbooks,prototype,091ff514d343a31f422d24b8c3cd932155eb797728fd3a0089cfc23d8bf1f9c6,artifact structure/content scan; concise first-use guide,products/OP-013/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-014,Original PDF guides and e-books,prototype,432695de070b3804c454979e2fa3482aa463e74cbc349870cb9cd0664affa490,artifact structure/content scan; concise first-use guide,products/OP-014/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-015,Business document template bundles,prototype,5076cf9cd5abb1a276be4d716159e17cad63e192b35b6434cfe0c09637e12dc5,artifact structure/content scan; concise first-use guide,products/OP-015/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-016,Excel formula and reference toolkit,prototype,9492798b8c138541ce85e51acab65b05d2e9478a980dcaacc1a0f30ac1d072ae,artifact structure/content scan; concise first-use guide,products/OP-016/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-017,"Original CAD, STL and 3MF designs",prototype,213d188fe3c3d40763c52fb29423bb4ca6ebcfed4117294ff0519552f054d34e,artifact structure/content scan; concise first-use guide,products/OP-017/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-018,Developer starter kits,prototype,da2b8538f6b4608e018f1d9b8eb1e398e8ac55558b1bf3c0f9ddc186e68fb2d8,artifact structure/content scan; concise first-use guide,products/OP-018/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-019,GitHub and engineering reference guides,prototype,38c01ec4f87f80122d89eba8b4dd969fa177abf464bec362f547d5fd542fc0ae,artifact structure/content scan; concise first-use guide,products/OP-019/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-089,Notion business and project templates,prototype,bc9f726a80ec25941ab214afdceab8f9c1cdaad37cfbe9af2463bfb5a2fb658e,artifact structure/content scan; concise first-use guide,products/OP-089/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-090,Obsidian research vault templates,prototype,540c813bdf07892cb7dc8a57952460e0753adf23dacda2f2f4c7fb054a57d3b0,artifact structure/content scan; concise first-use guide,products/OP-090/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-091,Digital planners and printable reference cards,prototype,6e2a15ced034bd91beb01022c17c2c56632c77951368b0b8f0fa9d0a43b43783,artifact structure/content scan; concise first-use guide,products/OP-091/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-092,Website templates and landing-page kits,prototype,e26842fefec634d22c5ccc8290e3830772286cb87bc9257639182bd088dfa033,artifact structure/content scan; concise first-use guide,products/OP-092/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-093,Presentation templates,idea,,planned; no artifact to review,,,,not established
+OP-094,UI component libraries,prototype,2b8588198c9fc5e55a61cd8e7150116841b89cf6e4b4d4940615da43f10f45b1,artifact structure/content scan; concise first-use guide,products/OP-094/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-095,"Original icons, SVG and illustrations",prototype,095bced6d6bc2555ab0b7b4087c9b26756ac6a1ecba56ddc91609020796504e9,artifact structure/content scan; concise first-use guide,products/OP-095/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-096,Laser cutting and CNC design files,idea,,planned; no artifact to review,,,,not established
+OP-097,Digital engineering notebooks,prototype,c38fca06f80db8fdd72091594a3c972c3eff8ba8568b2928b7a57bacac6f65c2,artifact structure/content scan; concise first-use guide,products/OP-097/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-098,Automation scripts and boilerplates,prototype,f100c72361c117cd70e83b8818aa7e6f7cf5caecf45a8a4c651ac69355a331b9,artifact structure/content scan; concise first-use guide,products/OP-098/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-099,Technical calculation tools,prototype,96117cd408b2d4c1e0d252de4b1feb74dbdfbc4b000cf68a7570ab53e56bfcbf,artifact structure/content scan; concise first-use guide,products/OP-099/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-100,Original game asset packs,idea,,planned; no artifact to review,,,,not established
+OP-101,"Mileage, fuel and vehicle expense calculator",prototype,c10d0d3dc558f2f0487ef8441a3499b549526ce49e4d840bbf171e07f6cc0ab9,artifact structure/content scan; concise first-use guide,products/OP-101/README.md,original relies on repository licence; v0.2 delivery edition includes full MIT text,No flags in bounded wording/structure scan; human review still required; self-contained licence and example edition created,not established
+OP-102,Property and accommodation payment tracker,idea,,planned; no artifact to review,,,,not established
+OP-103,Training and certification register,prototype,f8044180a43f6ffa37a48d958cef4cee07bdd350c286b0a269a2c9071fd6f999,artifact structure/content scan; concise first-use guide,products/OP-103/README.md,original relies on repository licence; v0.2 delivery edition includes full MIT text,No flags in bounded wording/structure scan; human review still required; self-contained licence and example edition created,not established
+OP-104,Equipment and asset register,prototype,ac1040e9cd4e59cd6d90be3f09e8f5f25c7ee0b5a2314098b46aa81025f7338f,artifact structure/content scan; concise first-use guide,products/OP-104/README.md,original relies on repository licence; v0.2 delivery edition includes full MIT text,No flags in bounded wording/structure scan; human review still required; self-contained licence and example edition created,not established
+OP-105,STEM experiment guides and revision packs,idea,,planned; no artifact to review,,,,not established
+OP-106,The Architecture of Shadows reference publication,idea,,planned; no artifact to review,,,,not established
+OP-176,Adjustable hourly rates,idea,,planned; no artifact to review,,,,not established
+OP-177,Adjustable 10-hour and 12-hour shifts,idea,,planned; no artifact to review,,,,not established
+OP-178,Variable times and shift allocation,idea,,planned; no artifact to review,,,,not established
+OP-179,Day and night shift tracker,idea,,planned; no artifact to review,,,,not established
+OP-180,Overtime calculator,idea,,planned; no artifact to review,,,,not established
+OP-181,Weekly earnings roll-up,idea,,planned; no artifact to review,,,,not established
+OP-182,Monthly earnings roll-up,idea,,planned; no artifact to review,,,,not established
+OP-183,Quarterly earnings roll-up,idea,,planned; no artifact to review,,,,not established
+OP-184,Four-month earnings roll-up,idea,,planned; no artifact to review,,,,not established
+OP-185,Annual earnings roll-up,idea,,planned; no artifact to review,,,,not established
+OP-186,PAYE deduction estimator,idea,,planned; no artifact to review,,,,not established
+OP-187,CIS deduction estimator,idea,,planned; no artifact to review,,,,not established
+OP-188,Mileage tracker,idea,,planned; no artifact to review,,,,not established
+OP-189,Vehicle fuel expense register,idea,,planned; no artifact to review,,,,not established
+OP-190,Earnings and overtime calculator,idea,,planned; no artifact to review,,,,not established
+OP-191,Cash flow forecasting,idea,,planned; no artifact to review,,,,not established
+OP-192,Profit and loss dashboard,idea,,planned; no artifact to review,,,,not established
+OP-193,Complete small business management suite,idea,,planned; no artifact to review,,,,not established
+OP-194,Self-employed earnings calculator,idea,,planned; no artifact to review,,,,not established
+OP-195,Site diary,idea,,planned; no artifact to review,,,,not established
+OP-196,Site reporting templates,idea,,planned; no artifact to review,,,,not established
+OP-197,Shift planning dashboard,idea,,planned; no artifact to review,,,,not established
+OP-198,Supervisor administration bundle,idea,,planned; no artifact to review,,,,not established
+OP-199,Complete construction administration bundle,idea,,planned; no artifact to review,,,,not established
+OP-200,Customised company edition,idea,,planned; no artifact to review,,,,not established
+OP-201,Contractor job management dashboard,idea,,planned; no artifact to review,,,,not established
+OP-202,Staff training tracker,idea,,planned; no artifact to review,,,,not established
+OP-203,Equipment maintenance register,idea,,planned; no artifact to review,,,,not established
+OP-204,Excel-compatible workbook,idea,,planned; no artifact to review,,,,not established
+OP-205,Google Sheets-compatible workbook,idea,,planned; no artifact to review,,,,not established
+OP-206,Excel functions A–Z reference,idea,,planned; no artifact to review,,,,not established
+OP-207,Excel keyboard shortcuts guide,idea,,planned; no artifact to review,,,,not established
+OP-208,Excel formula examples and templates,idea,,planned; no artifact to review,,,,not established
+OP-209,Self-updating workbook database,idea,,planned; no artifact to review,,,,not established
+OP-210,Formula builder,idea,,planned; no artifact to review,,,,not established
+OP-211,Searchable Excel reference interface,idea,,planned; no artifact to review,,,,not established
+OP-212,Prorated accommodation charge calculator,idea,,planned; no artifact to review,,,,not established
+OP-213,Property condition checklist,idea,,planned; no artifact to review,,,,not established
+OP-214,Key handover record,idea,,planned; no artifact to review,,,,not established
+OP-215,Incident log,idea,,planned; no artifact to review,,,,not established
+OP-216,Outstanding money statement,idea,,planned; no artifact to review,,,,not established
+OP-217,Payment request template,idea,,planned; no artifact to review,,,,not established
+OP-218,Service record,idea,,planned; no artifact to review,,,,not established
+OP-219,Early vacate agreement record,idea,,planned; no artifact to review,,,,not established
+OP-220,Abandoned belongings administrative checklist,idea,,planned; no artifact to review,,,,not established
+OP-221,Notice terminating permission to occupy,idea,,planned; no artifact to review,,,,not established
+OP-222,Occupancy termination record,idea,,planned; no artifact to review,,,,not established
+OP-223,Early-vacate agreement template,idea,,planned; no artifact to review,,,,not established
+OP-224,Abandoned belongings notice,idea,,planned; no artifact to review,,,,not established
+OP-225,AI project management templates,idea,,planned; no artifact to review,,,,not established
+OP-226,Complete developer engineering toolkit,idea,,planned; no artifact to review,,,,not established
+OP-227,Commercial engineering team edition,idea,,planned; no artifact to review,,,,not established
+OP-228,Engineering handoff templates,idea,,planned; no artifact to review,,,,not established
+OP-229,Requirements-to-blocks mapping templates,idea,,planned; no artifact to review,,,,not established
+OP-230,Continuous improvement loop templates,idea,,planned; no artifact to review,,,,not established
+OP-231,Verification evidence templates,idea,,planned; no artifact to review,,,,not established
+OP-232,Software acceptance criteria templates,idea,,planned; no artifact to review,,,,not established
+OP-233,Project percentage tracker,idea,,planned; no artifact to review,,,,not established
+OP-234,Engineering project dashboard,idea,,planned; no artifact to review,,,,not established
+OP-235,Reusable engineering harness,idea,,planned; no artifact to review,,,,not established
+OP-236,Software architecture specification templates,idea,,planned; no artifact to review,,,,not established
+OP-237,STL design files,idea,,planned; no artifact to review,,,,not established
+OP-238,STEP design files,idea,,planned; no artifact to review,,,,not established
+OP-239,3MF design files,idea,,planned; no artifact to review,,,,not established
+OP-240,SVG design files,idea,,planned; no artifact to review,,,,not established
+OP-241,DXF design files,idea,,planned; no artifact to review,,,,not established
+OP-242,Household organisation designs,idea,,planned; no artifact to review,,,,not established
+OP-243,Workshop equipment designs,idea,,planned; no artifact to review,,,,not established
+OP-244,Modular storage designs,idea,,planned; no artifact to review,,,,not established
+OP-245,Electronics enclosure designs,idea,,planned; no artifact to review,,,,not established
+OP-246,Construction accessory designs,idea,,planned; no artifact to review,,,,not established
+OP-247,Educational model designs,idea,,planned; no artifact to review,,,,not established
+OP-248,Robotics component designs,idea,,planned; no artifact to review,,,,not established
+OP-249,Sustainable technology designs,idea,,planned; no artifact to review,,,,not established
+OP-250,Commercial manufacturing design licences,idea,,planned; no artifact to review,,,,not established
+OP-251,Design bundles,idea,,planned; no artifact to review,,,,not established
+OP-252,Notion templates,idea,,planned; no artifact to review,,,,not established
+OP-253,Obsidian vault templates,idea,,planned; no artifact to review,,,,not established
+OP-254,Business templates,idea,,planned; no artifact to review,,,,not established
+OP-255,Personal productivity templates,idea,,planned; no artifact to review,,,,not established
+OP-256,Research templates,idea,,planned; no artifact to review,,,,not established
+OP-257,Project management templates,idea,,planned; no artifact to review,,,,not established
+OP-258,Digital planners,idea,,planned; no artifact to review,,,,not established
+OP-259,Printable posters,idea,,planned; no artifact to review,,,,not established
+OP-260,Printable charts,idea,,planned; no artifact to review,,,,not established
+OP-261,Printable reference cards,idea,,planned; no artifact to review,,,,not established
+OP-262,Landing-page templates,idea,,planned; no artifact to review,,,,not established
+OP-263,Business website templates,idea,,planned; no artifact to review,,,,not established
+OP-264,Business presentation templates,idea,,planned; no artifact to review,,,,not established
+OP-265,Educational presentation templates,idea,,planned; no artifact to review,,,,not established
+OP-266,Engineering presentation templates,idea,,planned; no artifact to review,,,,not established
+OP-267,Web UI component library,idea,,planned; no artifact to review,,,,not established
+OP-268,Mobile UI component library,idea,,planned; no artifact to review,,,,not established
+OP-269,Desktop UI component library,idea,,planned; no artifact to review,,,,not established
+OP-270,Original SVG packs,idea,,planned; no artifact to review,,,,not established
+OP-271,Original icon packs,idea,,planned; no artifact to review,,,,not established
+OP-272,Science stock illustrations,idea,,planned; no artifact to review,,,,not established
+OP-273,Industry stock illustrations,idea,,planned; no artifact to review,,,,not established
+OP-274,Education stock illustrations,idea,,planned; no artifact to review,,,,not established
+OP-275,Laser cutting files,idea,,planned; no artifact to review,,,,not established
+OP-276,CNC machining files,idea,,planned; no artifact to review,,,,not established
+OP-277,Engineering design notebook,idea,,planned; no artifact to review,,,,not established
+OP-278,Engineering test notebook,idea,,planned; no artifact to review,,,,not established
+OP-279,Experiment notebook,idea,,planned; no artifact to review,,,,not established
+OP-280,Python automation scripts,idea,,planned; no artifact to review,,,,not established
+OP-281,JavaScript automation scripts,idea,,planned; no artifact to review,,,,not established
+OP-282,Shell automation scripts,idea,,planned; no artifact to review,,,,not established
+OP-283,Software boilerplates,idea,,planned; no artifact to review,,,,not established
+OP-284,Web app starter kits,idea,,planned; no artifact to review,,,,not established
+OP-285,Original game characters,idea,,planned; no artifact to review,,,,not established
+OP-286,Original game environments,idea,,planned; no artifact to review,,,,not established
+OP-287,Original game UI assets,idea,,planned; no artifact to review,,,,not established
+OP-288,Math calculation tools,idea,,planned; no artifact to review,,,,not established
+OP-289,Physics calculation tools,idea,,planned; no artifact to review,,,,not established
+OP-290,Engineering calculation tools,idea,,planned; no artifact to review,,,,not established
+OP-521,Primary reading workbook,idea,,planned; no artifact to review,,,,not established
+OP-522,Primary writing workbook,idea,,planned; no artifact to review,,,,not established
+OP-523,Spelling workbook,idea,,planned; no artifact to review,,,,not established
+OP-524,Primary mathematics workbook,idea,,planned; no artifact to review,,,,not established
+OP-525,Secondary science resources,idea,,planned; no artifact to review,,,,not established
+OP-526,Applied STEM resources,idea,,planned; no artifact to review,,,,not established
+OP-527,Home education curriculum planning,idea,,planned; no artifact to review,,,,not established
+OP-528,Home education worksheets,idea,,planned; no artifact to review,,,,not established
+OP-529,Adult digital literacy,idea,,planned; no artifact to review,,,,not established
+OP-530,Workplace skills guides,idea,,planned; no artifact to review,,,,not established
+OP-531,Construction training revision,idea,,planned; no artifact to review,,,,not established
+OP-532,Construction knowledge resources,idea,,planned; no artifact to review,,,,not established
+OP-533,Interactive programming courses,idea,,planned; no artifact to review,,,,not established
+OP-534,AI engineering courses,idea,,planned; no artifact to review,,,,not established
+OP-535,AI automation courses,idea,,planned; no artifact to review,,,,not established
+OP-536,Entrepreneurship resources,idea,,planned; no artifact to review,,,,not established
+OP-537,Business management education,idea,,planned; no artifact to review,,,,not established
+OP-538,Budgeting and money management education,idea,,planned; no artifact to review,,,,not established
+OP-539,Electronics lessons,idea,,planned; no artifact to review,,,,not established
+OP-540,Robotics lessons,idea,,planned; no artifact to review,,,,not established
+OP-541,Engineering design lessons,idea,,planned; no artifact to review,,,,not established
+OP-542,Language vocabulary practice,idea,,planned; no artifact to review,,,,not established
+OP-543,Language translation practice,idea,,planned; no artifact to review,,,,not established
+OP-544,Professional training management,idea,,planned; no artifact to review,,,,not established
+OP-545,Competency tracking system,idea,,planned; no artifact to review,,,,not established
+OP-546,Metric measurement worksheets,idea,,planned; no artifact to review,,,,not established
+OP-547,Imperial measurement worksheets,idea,,planned; no artifact to review,,,,not established
+OP-548,Decision-making skills,idea,,planned; no artifact to review,,,,not established
+OP-549,Respectful communication,idea,,planned; no artifact to review,,,,not established
+OP-550,Group work skills,idea,,planned; no artifact to review,,,,not established
+OP-551,Independent working skills,idea,,planned; no artifact to review,,,,not established
+OP-552,Professional development resources,idea,,planned; no artifact to review,,,,not established
+OP-020,Custom spreadsheet development,idea,,planned; no artifact to review,,,,not established
+OP-021,Custom business dashboard,idea,,planned; no artifact to review,,,,not established
+OP-022,Small business website,idea,,planned; no artifact to review,,,,not established
+OP-023,E-commerce website service,idea,,planned; no artifact to review,,,,not established
+OP-024,Business document automation,idea,,planned; no artifact to review,,,,not established
+OP-025,AI chatbot and FAQ assistant,idea,,planned; no artifact to review,,,,not established
+OP-026,Repository and software audit,idea,,planned; no artifact to review,,,,not established
+OP-027,Custom business workflow automation,idea,,planned; no artifact to review,,,,not established
+OP-028,AI engineering agent setup,idea,,planned; no artifact to review,,,,not established
+OP-029,Custom CAD design,idea,,planned; no artifact to review,,,,not established
+OP-030,Custom business management application,idea,,planned; no artifact to review,,,,not established
+OP-031,Resource-efficiency assessment,idea,,planned; no artifact to review,,,,not established
+OP-032,Software maintenance and support,idea,,planned; no artifact to review,,,,not established
+OP-033,Managed AI automation,idea,,planned; no artifact to review,,,,not established
+OP-034,Materials comparison tool,idea,,planned; no artifact to review,,,,not established
+OP-035,Materials database downloads,idea,,planned; no artifact to review,,,,not established
+OP-036,Music project health checker,idea,,planned; no artifact to review,,,,not established
+OP-037,Audio sample management utility,idea,,planned; no artifact to review,,,,not established
+OP-038,Music project archive utility,idea,,planned; no artifact to review,,,,not established
+OP-039,Software repository audit tool,idea,,planned; no artifact to review,,,,not established
+OP-040,Software testing and verification toolkit,idea,,planned; no artifact to review,,,,not established
+OP-041,Business document Q&A assistant,idea,,planned; no artifact to review,,,,not established
+OP-042,Automated website generator,idea,,planned; no artifact to review,,,,not established
+OP-043,Online invoice management,idea,,planned; no artifact to review,,,,not established
+OP-044,Business financial dashboard,idea,,planned; no artifact to review,,,,not established
+OP-045,Contractor management application,idea,,planned; no artifact to review,,,,not established
+OP-046,Digital product generation tool,idea,,planned; no artifact to review,,,,not established
+OP-047,Local AI team installer,idea,,planned; no artifact to review,,,,not established
+OP-048,Agent communication toolkit,idea,,planned; no artifact to review,,,,not established
+OP-049,AI provider integration SDK,idea,,planned; no artifact to review,,,,not established
+OP-050,Browser productivity extensions,idea,,planned; no artifact to review,,,,not established
+OP-051,Standalone audio editor,idea,,planned; no artifact to review,,,,not established
+OP-052,Original virtual instruments and plugins,idea,,planned; no artifact to review,,,,not established
+OP-053,DAW project exchange utility,idea,,planned; no artifact to review,,,,not established
+OP-054,Resource-efficiency diagnostics software,idea,,planned; no artifact to review,,,,not established
+OP-055,Scientific reference API,idea,,planned; no artifact to review,,,,not established
+OP-056,Personal AI assistant,idea,,planned; no artifact to review,,,,not established
+OP-107,Roadworks planning and reports,idea,,planned; no artifact to review,,,,not established
+OP-108,Staff and subcontractor allocation,idea,,planned; no artifact to review,,,,not established
+OP-109,Construction quantity and cost estimation,idea,,planned; no artifact to review,,,,not established
+OP-110,"Tender, quotations and equipment hire management",idea,,planned; no artifact to review,,,,not established
+OP-111,Asset inspection and defect records,idea,,planned; no artifact to review,,,,not established
+OP-112,Fleet management and vehicle maintenance,idea,,planned; no artifact to review,,,,not established
+OP-113,Delivery route planning and dispatch,idea,,planned; no artifact to review,,,,not established
+OP-114,Rail incident research and pattern tracker,idea,,planned; no artifact to review,,,,not established
+OP-116,Chemistry and chemical properties reference,idea,,planned; no artifact to review,,,,not established
+OP-117,Physics and mathematics simulators,idea,,planned; no artifact to review,,,,not established
+OP-118,"Mineral, geology and astronomy reference tools",idea,,planned; no artifact to review,,,,not established
+OP-120,"Archaeology, history and source timelines",idea,,planned; no artifact to review,,,,not established
+OP-122,Environmental impact calculators,idea,,planned; no artifact to review,,,,not established
+OP-124,Waste and resource reduction dashboard,idea,,planned; no artifact to review,,,,not established
+OP-126,Energy use and solar assessment calculators,idea,,planned; no artifact to review,,,,not established
+OP-127,Battery storage and water monitoring dashboard,idea,,planned; no artifact to review,,,,not established
+OP-130,Original PCB and electronics project designs,idea,,planned; no artifact to review,,,,not established
+OP-131,"Original workshop jigs, fixtures and storage designs",idea,,planned; no artifact to review,,,,not established
+OP-132,Modular robotics and household accessories,idea,,planned; no artifact to review,,,,not established
+OP-136,IoT sensor monitoring dashboards,idea,,planned; no artifact to review,,,,not established
+OP-141,Photography editing tools and original presets,idea,,planned; no artifact to review,,,,not established
+OP-142,"Original motion, animation and video templates",idea,,planned; no artifact to review,,,,not established
+OP-143,"Original 3D models, textures and storyboards",idea,,planned; no artifact to review,,,,not established
+OP-146,Personal data vault and privacy-focused local AI tool,idea,,planned; no artifact to review,,,,not established
+OP-147,Software dependency and security auditing dashboard,idea,,planned; no artifact to review,,,,not established
+OP-151,"Programming, AI and digital literacy courses",idea,,planned; no artifact to review,,,,not established
+OP-152,Applied STEM and home education learning application,idea,,planned; no artifact to review,,,,not established
+OP-153,Entrepreneurship and financial literacy courses,idea,,planned; no artifact to review,,,,not established
+OP-154,Language practice and professional development tools,idea,,planned; no artifact to review,,,,not established
+OP-165,Subscription tracker and personal budget dashboard,idea,,planned; no artifact to review,,,,not established
+OP-166,Portfolio tracker and paper-trading simulator,idea,,planned; no artifact to review,,,,not established
+OP-291,Traffic management equipment inventory,idea,,planned; no artifact to review,,,,not established
+OP-292,Roadworks planning,idea,,planned; no artifact to review,,,,not established
+OP-293,Roadworks reporting,idea,,planned; no artifact to review,,,,not established
+OP-294,Staff allocation,idea,,planned; no artifact to review,,,,not established
+OP-295,Subcontractor allocation,idea,,planned; no artifact to review,,,,not established
+OP-296,Training tracking,idea,,planned; no artifact to review,,,,not established
+OP-297,Certification tracking,idea,,planned; no artifact to review,,,,not established
+OP-298,Construction cost estimator,idea,,planned; no artifact to review,,,,not established
+OP-299,Material quantity calculator,idea,,planned; no artifact to review,,,,not established
+OP-300,Tender management,idea,,planned; no artifact to review,,,,not established
+OP-301,Quotation management,idea,,planned; no artifact to review,,,,not established
+OP-302,Asset inspection record,idea,,planned; no artifact to review,,,,not established
+OP-303,Fleet management,idea,,planned; no artifact to review,,,,not established
+OP-304,Vehicle maintenance tracker,idea,,planned; no artifact to review,,,,not established
+OP-305,Delivery route planner,idea,,planned; no artifact to review,,,,not established
+OP-306,Defect reporting,idea,,planned; no artifact to review,,,,not established
+OP-307,Equipment hire management,idea,,planned; no artifact to review,,,,not established
+OP-308,Weather monitoring,idea,,planned; no artifact to review,,,,not established
+OP-309,Environmental monitoring,idea,,planned; no artifact to review,,,,not established
+OP-310,Site induction record,idea,,planned; no artifact to review,,,,not established
+OP-311,Contractor job allocation,idea,,planned; no artifact to review,,,,not established
+OP-312,Roadworks reporting dashboard,idea,,planned; no artifact to review,,,,not established
+OP-313,Railway infrastructure analytics,idea,,planned; no artifact to review,,,,not established
+OP-314,Railway weather monitoring research,idea,,planned; no artifact to review,,,,not established
+OP-315,Railway CCTV analytics research,idea,,planned; no artifact to review,,,,not established
+OP-316,Railway automation research,idea,,planned; no artifact to review,,,,not established
+OP-317,Building information modelling tools,idea,,planned; no artifact to review,,,,not established
+OP-318,Chemistry chemical property reference,idea,,planned; no artifact to review,,,,not established
+OP-319,Chemical reaction reference,idea,,planned; no artifact to review,,,,not established
+OP-320,Physics equation library,idea,,planned; no artifact to review,,,,not established
+OP-321,Physics educational simulator,idea,,planned; no artifact to review,,,,not established
+OP-322,Mathematics calculators,idea,,planned; no artifact to review,,,,not established
+OP-323,Interactive maths learning applications,idea,,planned; no artifact to review,,,,not established
+OP-324,Biological knowledge database,idea,,planned; no artifact to review,,,,not established
+OP-325,Astronomical reference,idea,,planned; no artifact to review,,,,not established
+OP-326,Astronomy simulation application,idea,,planned; no artifact to review,,,,not established
+OP-327,Geological reference,idea,,planned; no artifact to review,,,,not established
+OP-328,Mineral database,idea,,planned; no artifact to review,,,,not established
+OP-329,Archaeology historical evidence database,idea,,planned; no artifact to review,,,,not established
+OP-330,Historical research database,idea,,planned; no artifact to review,,,,not established
+OP-331,Interactive historical timelines,idea,,planned; no artifact to review,,,,not established
+OP-332,Environmental science calculator,idea,,planned; no artifact to review,,,,not established
+OP-333,Environmental impact assessment calculator,idea,,planned; no artifact to review,,,,not established
+OP-334,Materials science material selection engine,idea,,planned; no artifact to review,,,,not established
+OP-335,Nanotechnology research discovery,idea,,planned; no artifact to review,,,,not established
+OP-336,Nanotechnology literature mapping,idea,,planned; no artifact to review,,,,not established
+OP-337,Genetics educational genomic analysis,idea,,planned; no artifact to review,,,,not established
+OP-338,Engineering standards reference,idea,,planned; no artifact to review,,,,not established
+OP-339,Engineering calculation utilities,idea,,planned; no artifact to review,,,,not established
+OP-340,Quantum computing educational simulator,idea,,planned; no artifact to review,,,,not established
+OP-341,Quantum computing research environment,idea,,planned; no artifact to review,,,,not established
+OP-342,MAT student edition,idea,,planned; no artifact to review,,,,not established
+OP-343,MAT professional edition,idea,,planned; no artifact to review,,,,not established
+OP-344,Materials property reference,idea,,planned; no artifact to review,,,,not established
+OP-345,Materials comparison database,idea,,planned; no artifact to review,,,,not established
+OP-346,Isotope reference,idea,,planned; no artifact to review,,,,not established
+OP-347,Ion reference,idea,,planned; no artifact to review,,,,not established
+OP-348,Atomic states reference,idea,,planned; no artifact to review,,,,not established
+OP-349,Electronic states reference,idea,,planned; no artifact to review,,,,not established
+OP-350,Molecules reference,idea,,planned; no artifact to review,,,,not established
+OP-351,Compounds reference,idea,,planned; no artifact to review,,,,not established
+OP-352,Allotropes reference,idea,,planned; no artifact to review,,,,not established
+OP-353,Crystal structures reference,idea,,planned; no artifact to review,,,,not established
+OP-354,Amorphous materials reference,idea,,planned; no artifact to review,,,,not established
+OP-355,Composite materials reference,idea,,planned; no artifact to review,,,,not established
+OP-356,Plasma reference,idea,,planned; no artifact to review,,,,not established
+OP-357,Phases reference,idea,,planned; no artifact to review,,,,not established
+OP-358,Nanostructures reference,idea,,planned; no artifact to review,,,,not established
+OP-359,Manufactured materials reference,idea,,planned; no artifact to review,,,,not established
+OP-360,Biological material relationships reference,idea,,planned; no artifact to review,,,,not established
+OP-361,Material environments reference,idea,,planned; no artifact to review,,,,not established
+OP-362,Materials processes reference,idea,,planned; no artifact to review,,,,not established
+OP-363,Material transformations reference,idea,,planned; no artifact to review,,,,not established
+OP-364,Energy pathways reference,idea,,planned; no artifact to review,,,,not established
+OP-365,Spectra reference,idea,,planned; no artifact to review,,,,not established
+OP-366,Fields reference,idea,,planned; no artifact to review,,,,not established
+OP-367,Time-dependent material behaviour,idea,,planned; no artifact to review,,,,not established
+OP-368,Applications reference,idea,,planned; no artifact to review,,,,not established
+OP-369,Scientific evidence database,idea,,planned; no artifact to review,,,,not established
+OP-370,Experiment reference,idea,,planned; no artifact to review,,,,not established
+OP-371,Scientific source index,idea,,planned; no artifact to review,,,,not established
+OP-372,Reverse materials property search,idea,,planned; no artifact to review,,,,not established
+OP-373,Waste reduction assessment tools,idea,,planned; no artifact to review,,,,not established
+OP-374,Industrial surplus marketplace,idea,,planned; no artifact to review,,,,not established
+OP-375,Recycled material exchange,idea,,planned; no artifact to review,,,,not established
+OP-376,Energy consumption dashboard,idea,,planned; no artifact to review,,,,not established
+OP-377,Solar installation planning calculator,idea,,planned; no artifact to review,,,,not established
+OP-378,Battery storage assessment tool,idea,,planned; no artifact to review,,,,not established
+OP-379,Water consumption monitoring,idea,,planned; no artifact to review,,,,not established
+OP-380,Environmental impact reports,idea,,planned; no artifact to review,,,,not established
+OP-381,Product lifecycle database,idea,,planned; no artifact to review,,,,not established
+OP-382,Repair marketplace,idea,,planned; no artifact to review,,,,not established
+OP-383,Maintenance marketplace,idea,,planned; no artifact to review,,,,not established
+OP-384,Sustainable manufacturing designs,idea,,planned; no artifact to review,,,,not established
+OP-385,Energy-saving monitoring devices,idea,,planned; no artifact to review,,,,not established
+OP-386,Resource optimisation software,idea,,planned; no artifact to review,,,,not established
+OP-387,Industrial equipment resale platform,idea,,planned; no artifact to review,,,,not established
+OP-388,Renewable energy assessment,idea,,planned; no artifact to review,,,,not established
+OP-389,Water efficiency analysis,idea,,planned; no artifact to review,,,,not established
+OP-390,Agricultural irrigation monitoring,idea,,planned; no artifact to review,,,,not established
+OP-391,Recycling material sorting analytics,idea,,planned; no artifact to review,,,,not established
+OP-392,Circular economy procurement register,idea,,planned; no artifact to review,,,,not established
+OP-393,Industrial surplus assessment,idea,,planned; no artifact to review,,,,not established
+OP-394,Waste audit service,idea,,planned; no artifact to review,,,,not established
+OP-395,3D printing original parts,idea,,planned; no artifact to review,,,,not established
+OP-396,3D printed accessories,idea,,planned; no artifact to review,,,,not established
+OP-397,3D printed modular designs,idea,,planned; no artifact to review,,,,not established
+OP-398,PCB designs,idea,,planned; no artifact to review,,,,not established
+OP-399,Electronics development kits,idea,,planned; no artifact to review,,,,not established
+OP-400,Modular robotic components,idea,,planned; no artifact to review,,,,not established
+OP-401,Original tools,idea,,planned; no artifact to review,,,,not established
+OP-402,Manufacturing fixtures,idea,,planned; no artifact to review,,,,not established
+OP-403,Workshop storage systems,idea,,planned; no artifact to review,,,,not established
+OP-404,Smart home sensors,idea,,planned; no artifact to review,,,,not established
+OP-405,Smart home controllers,idea,,planned; no artifact to review,,,,not established
+OP-406,Home automation devices,idea,,planned; no artifact to review,,,,not established
+OP-407,Construction equipment accessories,idea,,planned; no artifact to review,,,,not established
+OP-408,Consumer household inventions,idea,,planned; no artifact to review,,,,not established
+OP-409,Organisational inventions,idea,,planned; no artifact to review,,,,not established
+OP-410,Wearable device accessories,idea,,planned; no artifact to review,,,,not established
+OP-411,Experimental wearable sensors,idea,,planned; no artifact to review,,,,not established
+OP-412,Repairable modular products,idea,,planned; no artifact to review,,,,not established
+OP-413,Reusable modular products,idea,,planned; no artifact to review,,,,not established
+OP-414,Manufacturing jigs,idea,,planned; no artifact to review,,,,not established
+OP-415,Production aids,idea,,planned; no artifact to review,,,,not established
+OP-416,Audio hardware interfaces,idea,,planned; no artifact to review,,,,not established
+OP-417,Audio hardware controllers,idea,,planned; no artifact to review,,,,not established
+OP-418,STEM experiment kits,idea,,planned; no artifact to review,,,,not established
+OP-438,Original sample libraries,idea,,planned; no artifact to review,,,,not established
+OP-439,Original sound design recipes,idea,,planned; no artifact to review,,,,not established
+OP-440,Original music instruments,idea,,planned; no artifact to review,,,,not established
+OP-441,Original presets,idea,,planned; no artifact to review,,,,not established
+OP-442,Audio recording tools,idea,,planned; no artifact to review,,,,not established
+OP-443,Audio production plugins,idea,,planned; no artifact to review,,,,not established
+OP-444,Photography editing tools,idea,,planned; no artifact to review,,,,not established
+OP-445,Photography original presets,idea,,planned; no artifact to review,,,,not established
+OP-446,Video editing applications,idea,,planned; no artifact to review,,,,not established
+OP-447,Video effects,idea,,planned; no artifact to review,,,,not established
+OP-448,Motion templates,idea,,planned; no artifact to review,,,,not established
+OP-449,Graphics design assets,idea,,planned; no artifact to review,,,,not established
+OP-450,Graphics software,idea,,planned; no artifact to review,,,,not established
+OP-451,Original animation packs,idea,,planned; no artifact to review,,,,not established
+OP-452,Animation software tools,idea,,planned; no artifact to review,,,,not established
+OP-453,Game engine plugins,idea,,planned; no artifact to review,,,,not established
+OP-454,Original game assets,idea,,planned; no artifact to review,,,,not established
+OP-455,Film storyboards,idea,,planned; no artifact to review,,,,not established
+OP-456,Film production tools,idea,,planned; no artifact to review,,,,not established
+OP-457,Film editing tools,idea,,planned; no artifact to review,,,,not established
+OP-458,3D models,idea,,planned; no artifact to review,,,,not established
+OP-459,Original textures,idea,,planned; no artifact to review,,,,not established
+OP-460,3D rendering tools,idea,,planned; no artifact to review,,,,not established
+OP-461,Original books,idea,,planned; no artifact to review,,,,not established
+OP-462,Original magazines,idea,,planned; no artifact to review,,,,not established
+OP-463,Interactive publications,idea,,planned; no artifact to review,,,,not established
+OP-464,Creative AI original content tools,idea,,planned; no artifact to review,,,,not established
+OP-465,Original virtual reality experiences,idea,,planned; no artifact to review,,,,not established
+OP-466,Original augmented reality experiences,idea,,planned; no artifact to review,,,,not established
+OP-467,Original procedural one-shot kit,idea,,planned; no artifact to review,,,,not established
+OP-468,Preset library,idea,,planned; no artifact to review,,,,not established
+OP-469,Audio project creation tool,idea,,planned; no artifact to review,,,,not established
+OP-470,Local audio media persistence,idea,,planned; no artifact to review,,,,not established
+OP-471,Waveform display utility,idea,,planned; no artifact to review,,,,not established
+OP-472,Clip editing utility,idea,,planned; no artifact to review,,,,not established
+OP-473,Playback and seek utility,idea,,planned; no artifact to review,,,,not established
+OP-474,Track-linked console,idea,,planned; no artifact to review,,,,not established
+OP-475,Offline audio rendering,idea,,planned; no artifact to review,,,,not established
+OP-476,PCM WAV export,idea,,planned; no artifact to review,,,,not established
+OP-477,Audio recording service,idea,,planned; no artifact to review,,,,not established
+OP-478,Crash recovery,idea,,planned; no artifact to review,,,,not established
+OP-479,Virtual modular rack,idea,,planned; no artifact to review,,,,not established
+OP-480,Missing audio file finder,idea,,planned; no artifact to review,,,,not established
+OP-481,Duplicate audio file finder,idea,,planned; no artifact to review,,,,not established
+OP-482,Unused audio assets checker,idea,,planned; no artifact to review,,,,not established
+OP-483,MIDI diagnostics,idea,,planned; no artifact to review,,,,not established
+OP-484,Audio device diagnostics,idea,,planned; no artifact to review,,,,not established
+OP-485,Source-safe project intake,idea,,planned; no artifact to review,,,,not established
+OP-486,Project file fingerprinting,idea,,planned; no artifact to review,,,,not established
+OP-487,Project backup copy,idea,,planned; no artifact to review,,,,not established
+OP-488,Neutral session manifest,idea,,planned; no artifact to review,,,,not established
+OP-489,Asset exchange package,idea,,planned; no artifact to review,,,,not established
+OP-490,MPC XPJ read-only project translator,idea,,planned; no artifact to review,,,,not established
+OP-491,Cubase exchange guide,idea,,planned; no artifact to review,,,,not established
+OP-492,Reason exchange guide,idea,,planned; no artifact to review,,,,not established
+OP-493,MIDI route check,idea,,planned; no artifact to review,,,,not established
+OP-494,Timing and drift calculation,idea,,planned; no artifact to review,,,,not established
+OP-495,Stem validation,idea,,planned; no artifact to review,,,,not established
+OP-496,Controller scaling,idea,,planned; no artifact to review,,,,not established
+OP-497,Mixer and automation plans,idea,,planned; no artifact to review,,,,not established
+OP-498,Personal data vault,idea,,planned; no artifact to review,,,,not established
+OP-499,Password management integrations,idea,,planned; no artifact to review,,,,not established
+OP-500,Encrypted file storage,idea,,planned; no artifact to review,,,,not established
+OP-501,Secure messaging,idea,,planned; no artifact to review,,,,not established
+OP-502,Privacy-focused local AI,idea,,planned; no artifact to review,,,,not established
+OP-503,Digital identity management,idea,,planned; no artifact to review,,,,not established
+OP-504,Security assessment dashboards,idea,,planned; no artifact to review,,,,not established
+OP-505,Software dependency auditing,idea,,planned; no artifact to review,,,,not established
+OP-506,Secure software development tools,idea,,planned; no artifact to review,,,,not established
+OP-507,Backup systems,idea,,planned; no artifact to review,,,,not established
+OP-508,Recovery systems,idea,,planned; no artifact to review,,,,not established
+OP-509,Device management,idea,,planned; no artifact to review,,,,not established
+OP-510,Software supply-chain verification,idea,,planned; no artifact to review,,,,not established
+OP-511,Secure AI agent execution,idea,,planned; no artifact to review,,,,not established
+OP-512,Cryptographic attestation services,idea,,planned; no artifact to review,,,,not established
+OP-513,Access control,idea,,planned; no artifact to review,,,,not established
+OP-514,Governance tooling,idea,,planned; no artifact to review,,,,not established
+OP-515,Security evidence archive,idea,,planned; no artifact to review,,,,not established
+OP-516,Cryptographic attestation verification,idea,,planned; no artifact to review,,,,not established
+OP-517,Keyless issuance adapter,idea,,planned; no artifact to review,,,,not established
+OP-518,Signed update management,idea,,planned; no artifact to review,,,,not established
+OP-519,Local firewall management,idea,,planned; no artifact to review,,,,not established
+OP-520,Sandbox policy tooling,idea,,planned; no artifact to review,,,,not established
+OP-588,Personal finance dashboard,idea,,planned; no artifact to review,,,,not established
+OP-589,Business expense management,idea,,planned; no artifact to review,,,,not established
+OP-590,Subscription tracking,idea,,planned; no artifact to review,,,,not established
+OP-591,Invoice automation,idea,,planned; no artifact to review,,,,not established
+OP-592,Budgeting tools,idea,,planned; no artifact to review,,,,not established
+OP-593,Financial education application,idea,,planned; no artifact to review,,,,not established
+OP-594,Portfolio tracking,idea,,planned; no artifact to review,,,,not established
+OP-595,Market data analysis,idea,,planned; no artifact to review,,,,not established
+OP-596,Business valuation calculator,idea,,planned; no artifact to review,,,,not established
+OP-597,Crowdfunding infrastructure,idea,,planned; no artifact to review,,,,not established
+OP-598,Loyalty systems,idea,,planned; no artifact to review,,,,not established
+OP-599,Digital asset inventory,idea,,planned; no artifact to review,,,,not established
+OP-600,Bookkeeping automation,idea,,planned; no artifact to review,,,,not established
+OP-601,Procurement platform,idea,,planned; no artifact to review,,,,not established
+OP-602,Supplier management,idea,,planned; no artifact to review,,,,not established
+OP-603,Business performance analytics,idea,,planned; no artifact to review,,,,not established
+OP-604,Business/personal ledger separation,idea,,planned; no artifact to review,,,,not established
+OP-605,Treasury reserves tracker,idea,,planned; no artifact to review,,,,not established
+OP-606,Capital allocation simulator,idea,,planned; no artifact to review,,,,not established
+OP-607,Business reinvestment tracker,idea,,planned; no artifact to review,,,,not established
+OP-608,Fee and slippage simulator,idea,,planned; no artifact to review,,,,not established
+OP-609,Portfolio risk dashboard,idea,,planned; no artifact to review,,,,not established
+OP-057,Standalone IDE and coding assistant,idea,,planned; no artifact to review,,,,not established
+OP-058,AI software development workspace,idea,,planned; no artifact to review,,,,not established
+OP-059,Multi-agent orchestration platform,idea,,planned; no artifact to review,,,,not established
+OP-060,AI project management platform,idea,,planned; no artifact to review,,,,not established
+OP-061,Digital business operating system,idea,,planned; no artifact to review,,,,not established
+OP-062,Digital educational platform,idea,,planned; no artifact to review,,,,not established
+OP-063,E-commerce storefront platform,idea,,planned; no artifact to review,,,,not established
+OP-064,Specialist directories and marketplaces,idea,,planned; no artifact to review,,,,not established
+OP-065,Job search and recruitment platform,idea,,planned; no artifact to review,,,,not established
+OP-066,Original property strategy game,idea,,planned; no artifact to review,,,,not established
+OP-067,Original football card game,idea,,planned; no artifact to review,,,,not established
+OP-068,Professional materials intelligence,idea,,planned; no artifact to review,,,,not established
+OP-069,Scientific research assistant,idea,,planned; no artifact to review,,,,not established
+OP-070,Professional DAW,idea,,planned; no artifact to review,,,,not established
+OP-071,Universal music hardware integration,idea,,planned; no artifact to review,,,,not established
+OP-072,Business intelligence and forecasting,idea,,planned; no artifact to review,,,,not established
+OP-073,AI knowledge management platform,idea,,planned; no artifact to review,,,,not established
+OP-074,AI document and creative office suite,idea,,planned; no artifact to review,,,,not established
+OP-075,Developer cloud and execution services,idea,,planned; no artifact to review,,,,not established
+OP-076,Hosted AI interoperability platform,idea,,planned; no artifact to review,,,,not established
+OP-115,"BIM, infrastructure and digital twin tools",idea,,planned; no artifact to review,,,,not established
+OP-119,Biology and educational genomics tools,idea,,planned; no artifact to review,,,,not established
+OP-121,Nanotechnology literature and discovery maps,idea,,planned; no artifact to review,,,,not established
+OP-123,Quantum education simulators,idea,,planned; no artifact to review,,,,not established
+OP-125,Industrial surplus and recycled materials exchange,idea,,planned; no artifact to review,,,,not established
+OP-128,Product lifecycle and circularity database,idea,,planned; no artifact to review,,,,not established
+OP-129,"Repair, maintenance and used equipment marketplace",idea,,planned; no artifact to review,,,,not established
+OP-133,Physical STEM and microcontroller experiment kits,idea,,planned; no artifact to review,,,,not established
+OP-134,Smart home sensors and wearables,idea,,planned; no artifact to review,,,,not established
+OP-135,Custom audio hardware interfaces and controllers,idea,,planned; no artifact to review,,,,not established
+OP-137,IoT device fleet management,idea,,planned; no artifact to review,,,,not established
+OP-138,Robotics development and simulation framework,idea,,planned; no artifact to review,,,,not established
+OP-139,Industrial condition monitoring and predictive maintenance,idea,,planned; no artifact to review,,,,not established
+OP-140,Machine vision and edge AI tools,idea,,planned; no artifact to review,,,,not established
+OP-144,"Video, animation and graphic editing applications",idea,,planned; no artifact to review,,,,not established
+OP-145,Original AR and VR experiences,idea,,planned; no artifact to review,,,,not established
+OP-148,"Encrypted file storage, backup and recovery",idea,,planned; no artifact to review,,,,not established
+OP-149,Cryptographic attestation and secure agent execution,idea,,planned; no artifact to review,,,,not established
+OP-150,Device access control and governance,idea,,planned; no artifact to review,,,,not established
+OP-155,Retail stock and point-of-sale administration,idea,,planned; no artifact to review,,,,not established
+OP-156,"Hospitality, events and booking tools",idea,,planned; no artifact to review,,,,not established
+OP-157,Automotive workshop records and maintenance,idea,,planned; no artifact to review,,,,not established
+OP-158,Agricultural crop and equipment monitoring,idea,,planned; no artifact to review,,,,not established
+OP-159,Property maintenance and occupancy administration,idea,,planned; no artifact to review,,,,not established
+OP-160,Legal and healthcare administrative workflows,idea,,planned; no artifact to review,,,,not established
+OP-161,Insurance claims document administration,idea,,planned; no artifact to review,,,,not established
+OP-162,Manufacturing production and quality management,idea,,planned; no artifact to review,,,,not established
+OP-163,Research experiment and evidence management,idea,,planned; no artifact to review,,,,not established
+OP-164,Charity fundraising and local business CRM,idea,,planned; no artifact to review,,,,not established
+OP-167,"Procurement, supplier and performance analytics",idea,,planned; no artifact to review,,,,not established
+OP-168,Loyalty and crowdfunding infrastructure,idea,,planned; no artifact to review,,,,not established
+OP-169,"AI, software, API and workflow marketplace",idea,,planned; no artifact to review,,,,not established
+OP-170,"Creative design, game and music marketplace",idea,,planned; no artifact to review,,,,not established
+OP-171,"Education, research and knowledge marketplace",idea,,planned; no artifact to review,,,,not established
+OP-172,Freelance and custom manufacturing marketplace,idea,,planned; no artifact to review,,,,not established
+OP-419,Arduino project kits,idea,,planned; no artifact to review,,,,not established
+OP-420,ESP32 project kits,idea,,planned; no artifact to review,,,,not established
+OP-421,Raspberry Pi project kits,idea,,planned; no artifact to review,,,,not established
+OP-422,Sensor monitoring dashboard,idea,,planned; no artifact to review,,,,not established
+OP-423,IoT device management software,idea,,planned; no artifact to review,,,,not established
+OP-424,Home automation controllers,idea,,planned; no artifact to review,,,,not established
+OP-425,Robotics programming tools,idea,,planned; no artifact to review,,,,not established
+OP-426,Virtual robotics simulators,idea,,planned; no artifact to review,,,,not established
+OP-427,Digital twins,idea,,planned; no artifact to review,,,,not established
+OP-428,Industrial condition monitoring,idea,,planned; no artifact to review,,,,not established
+OP-429,Predictive maintenance applications,idea,,planned; no artifact to review,,,,not established
+OP-430,Educational robot kits,idea,,planned; no artifact to review,,,,not established
+OP-431,Edge AI devices,idea,,planned; no artifact to review,,,,not established
+OP-432,Machine vision applications,idea,,planned; no artifact to review,,,,not established
+OP-433,Remote equipment monitoring,idea,,planned; no artifact to review,,,,not established
+OP-434,Autonomous systems development frameworks,idea,,planned; no artifact to review,,,,not established
+OP-435,Robotics hardware prototypes,idea,,planned; no artifact to review,,,,not established
+OP-436,Agricultural robot prototype,idea,,planned; no artifact to review,,,,not established
+OP-437,Industrial sensor kit,idea,,planned; no artifact to review,,,,not established
+OP-553,Retail stock management,idea,,planned; no artifact to review,,,,not established
+OP-554,Retail sales management,idea,,planned; no artifact to review,,,,not established
+OP-555,Hospitality booking management,idea,,planned; no artifact to review,,,,not established
+OP-556,Hospitality operational management,idea,,planned; no artifact to review,,,,not established
+OP-557,Automotive vehicle records,idea,,planned; no artifact to review,,,,not established
+OP-558,Automotive workshop management,idea,,planned; no artifact to review,,,,not established
+OP-559,Agricultural crop monitoring,idea,,planned; no artifact to review,,,,not established
+OP-560,Agricultural equipment monitoring,idea,,planned; no artifact to review,,,,not established
+OP-561,Property maintenance records,idea,,planned; no artifact to review,,,,not established
+OP-562,Tenancy administration,idea,,planned; no artifact to review,,,,not established
+OP-563,Financial recordkeeping,idea,,planned; no artifact to review,,,,not established
+OP-564,Financial analytics,idea,,planned; no artifact to review,,,,not established
+OP-565,Business bookkeeping,idea,,planned; no artifact to review,,,,not established
+OP-566,Legal document organisation,idea,,planned; no artifact to review,,,,not established
+OP-567,Legal workflow management,idea,,planned; no artifact to review,,,,not established
+OP-568,Healthcare non-diagnostic scheduling,idea,,planned; no artifact to review,,,,not established
+OP-569,Healthcare records administration,idea,,planned; no artifact to review,,,,not established
+OP-570,Recruitment candidate management,idea,,planned; no artifact to review,,,,not established
+OP-571,Recruitment application management,idea,,planned; no artifact to review,,,,not established
+OP-572,Manufacturing production management,idea,,planned; no artifact to review,,,,not established
+OP-573,Manufacturing quality management,idea,,planned; no artifact to review,,,,not established
+OP-574,Logistics delivery management,idea,,planned; no artifact to review,,,,not established
+OP-575,Warehouse management,idea,,planned; no artifact to review,,,,not established
+OP-576,Insurance document administration,idea,,planned; no artifact to review,,,,not established
+OP-577,Insurance claims administration,idea,,planned; no artifact to review,,,,not established
+OP-578,Telecommunications network management,idea,,planned; no artifact to review,,,,not established
+OP-579,Telecommunications service management,idea,,planned; no artifact to review,,,,not established
+OP-580,Research experiment management,idea,,planned; no artifact to review,,,,not established
+OP-581,Research evidence management,idea,,planned; no artifact to review,,,,not established
+OP-582,Charity fundraising management,idea,,planned; no artifact to review,,,,not established
+OP-583,Charity project management,idea,,planned; no artifact to review,,,,not established
+OP-584,Event ticketing,idea,,planned; no artifact to review,,,,not established
+OP-585,Event organiser tools,idea,,planned; no artifact to review,,,,not established
+OP-586,Local business CRM,idea,,planned; no artifact to review,,,,not established
+OP-587,Local business automation,idea,,planned; no artifact to review,,,,not established
+OP-632,AI agent marketplace,idea,,planned; no artifact to review,,,,not established
+OP-633,AI tool marketplace,idea,,planned; no artifact to review,,,,not established
+OP-634,AI workflow marketplace,idea,,planned; no artifact to review,,,,not established
+OP-635,Software app marketplace,idea,,planned; no artifact to review,,,,not established
+OP-636,Plugin marketplace,idea,,planned; no artifact to review,,,,not established
+OP-637,Extension marketplace,idea,,planned; no artifact to review,,,,not established
+OP-638,API and data-access marketplace,idea,,planned; no artifact to review,,,,not established
+OP-639,CAD marketplace,idea,,planned; no artifact to review,,,,not established
+OP-640,STL marketplace,idea,,planned; no artifact to review,,,,not established
+OP-641,Digital design marketplace,idea,,planned; no artifact to review,,,,not established
+OP-642,Original music sound marketplace,idea,,planned; no artifact to review,,,,not established
+OP-643,Original instrument marketplace,idea,,planned; no artifact to review,,,,not established
+OP-644,Course marketplace,idea,,planned; no artifact to review,,,,not established
+OP-645,Teaching resources marketplace,idea,,planned; no artifact to review,,,,not established
+OP-646,Research dataset marketplace,idea,,planned; no artifact to review,,,,not established
+OP-647,Reference materials marketplace,idea,,planned; no artifact to review,,,,not established
+OP-648,Engineering design marketplace,idea,,planned; no artifact to review,,,,not established
+OP-649,Calculation tools marketplace,idea,,planned; no artifact to review,,,,not established
+OP-650,Freelance professional services marketplace,idea,,planned; no artifact to review,,,,not established
+OP-651,Industrial materials and surplus marketplace,idea,,planned; no artifact to review,,,,not established
+OP-652,Original game asset marketplace,idea,,planned; no artifact to review,,,,not established
+OP-653,Cloud hosting marketplace,idea,,planned; no artifact to review,,,,not established
+OP-654,Computing service marketplace,idea,,planned; no artifact to review,,,,not established
+OP-655,Books and guides marketplace,idea,,planned; no artifact to review,,,,not established
+OP-656,Publication marketplace,idea,,planned; no artifact to review,,,,not established
+OP-657,Custom fabrication marketplace,idea,,planned; no artifact to review,,,,not established
+OP-658,Online classified listings,idea,,planned; no artifact to review,,,,not established
+OP-659,E-commerce retail marketplace,idea,,planned; no artifact to review,,,,not established
+OP-660,Digital asset storefront,idea,,planned; no artifact to review,,,,not established
+OP-661,Job and recruitment marketplace,idea,,planned; no artifact to review,,,,not established
+OP-662,Writer standalone document editor,idea,,planned; no artifact to review,,,,not established
+OP-663,Sheets standalone spreadsheet app,idea,,planned; no artifact to review,,,,not established
+OP-664,Slides standalone presentation app,idea,,planned; no artifact to review,,,,not established
+OP-665,Canvas standalone visual document app,idea,,planned; no artifact to review,,,,not established
+OP-666,Recorder standalone recording app,idea,,planned; no artifact to review,,,,not established
+OP-667,Notes standalone app,idea,,planned; no artifact to review,,,,not established
+OP-668,Local document processing,idea,,planned; no artifact to review,,,,not established
+OP-669,Spreadsheet formula engine,idea,,planned; no artifact to review,,,,not established
+OP-670,Visual application builder,idea,,planned; no artifact to review,,,,not established
+OP-671,Workflow scheduler,idea,,planned; no artifact to review,,,,not established
+OP-672,Connector marketplace,idea,,planned; no artifact to review,,,,not established
+OP-673,API connector SDK,idea,,planned; no artifact to review,,,,not established
+OP-674,Shared asset exchange,idea,,planned; no artifact to review,,,,not established
+OP-675,Graph knowledge tool,idea,,planned; no artifact to review,,,,not established
+OP-676,Task manager,idea,,planned; no artifact to review,,,,not established
+OP-677,Inbox and briefing tool,idea,,planned; no artifact to review,,,,not established
+OP-678,App builder,idea,,planned; no artifact to review,,,,not established
+OP-679,Forms,idea,,planned; no artifact to review,,,,not established
+OP-680,Portals,idea,,planned; no artifact to review,,,,not established
+OP-681,Dashboards,idea,,planned; no artifact to review,,,,not established
+OP-682,CRM,idea,,planned; no artifact to review,,,,not established
+OP-683,ERP,idea,,planned; no artifact to review,,,,not established
+OP-684,Accounting application,idea,,planned; no artifact to review,,,,not established
+OP-685,Marketing application,idea,,planned; no artifact to review,,,,not established
+OP-686,Procurement application,idea,,planned; no artifact to review,,,,not established
+OP-687,Personal assistant,idea,,planned; no artifact to review,,,,not established
+OP-688,Cross-device file portability,idea,,planned; no artifact to review,,,,not established
+OP-689,Mobile application,idea,,planned; no artifact to review,,,,not established
+OP-690,Tablet/iPad application,idea,,planned; no artifact to review,,,,not established
+OP-691,Desktop application,idea,,planned; no artifact to review,,,,not established
+OP-692,Web/PWA application,idea,,planned; no artifact to review,,,,not established
+OP-693,Watch application,idea,,planned; no artifact to review,,,,not established
+OP-694,Glasses interface,idea,,planned; no artifact to review,,,,not established
+OP-695,TV interface,idea,,planned; no artifact to review,,,,not established
+OP-696,Car interface,idea,,planned; no artifact to review,,,,not established
+OP-697,Smart-ring interface,idea,,planned; no artifact to review,,,,not established
+OP-698,Virtual cloud dashboard,idea,,planned; no artifact to review,,,,not established
+OP-699,Local/remote execution utility,idea,,planned; no artifact to review,,,,not established
+OP-077,Autonomous business creation platform,idea,,planned; no artifact to review,,,,not established
+OP-078,Unified AI platform,idea,,planned; no artifact to review,,,,not established
+OP-079,AI model ecosystem,idea,,planned; no artifact to review,,,,not established
+OP-080,Aetherius Store,idea,,planned; no artifact to review,,,,not established
+OP-081,Aetherius Cloud,idea,,planned; no artifact to review,,,,not established
+OP-082,Aetherius Network,idea,,planned; no artifact to review,,,,not established
+OP-083,Sovereign identity and decentralised communications,idea,,planned; no artifact to review,,,,not established
+OP-084,"Graphics, audio, video and game engines",idea,,planned; no artifact to review,,,,not established
+OP-085,Autonomous financial research tools,idea,,planned; no artifact to review,,,,not established
+OP-086,Cross-device operating system,idea,,planned; no artifact to review,,,,not established
+OP-087,Persistent digital organism,idea,,planned; no artifact to review,,,,not established
+OP-088,"Binary, ternary and quantum architecture",idea,,planned; no artifact to review,,,,not established
+OP-173,Cloud compute marketplace and federated deployment,idea,,planned; no artifact to review,,,,not established
+OP-174,Virtual low-bit hardware and accelerated computation research,idea,,planned; no artifact to review,,,,not established
+OP-175,Independent simulation and experimental research platform,idea,,planned; no artifact to review,,,,not established
+OP-610,Algorithmic trading research,idea,,planned; no artifact to review,,,,not established
+OP-611,Flash and low latency trading research,idea,,planned; no artifact to review,,,,not established
+OP-612,High-frequency trading research,idea,,planned; no artifact to review,,,,not established
+OP-613,Scalping research,idea,,planned; no artifact to review,,,,not established
+OP-614,Cross-exchange research,idea,,planned; no artifact to review,,,,not established
+OP-615,Cross-market research,idea,,planned; no artifact to review,,,,not established
+OP-616,Arbitrage simulation,idea,,planned; no artifact to review,,,,not established
+OP-617,Day trading simulation,idea,,planned; no artifact to review,,,,not established
+OP-618,Swing trading simulation,idea,,planned; no artifact to review,,,,not established
+OP-619,Position trading simulation,idea,,planned; no artifact to review,,,,not established
+OP-620,Grid strategy simulation,idea,,planned; no artifact to review,,,,not established
+OP-621,Momentum strategy simulation,idea,,planned; no artifact to review,,,,not established
+OP-622,Mean-reversion simulation,idea,,planned; no artifact to review,,,,not established
+OP-623,Market-making simulation,idea,,planned; no artifact to review,,,,not established
+OP-624,Copy-trading research,idea,,planned; no artifact to review,,,,not established
+OP-625,Dollar-cost averaging simulation,idea,,planned; no artifact to review,,,,not established
+OP-626,Dividend research,idea,,planned; no artifact to review,,,,not established
+OP-627,Yield modelling,idea,,planned; no artifact to review,,,,not established
+OP-628,Hedging research,idea,,planned; no artifact to review,,,,not established
+OP-629,Buy-sell-hold portfolio simulation,idea,,planned; no artifact to review,,,,not established
+OP-630,Realised profit accounting,idea,,planned; no artifact to review,,,,not established
+OP-631,Risk limits and stress testing,idea,,planned; no artifact to review,,,,not established
+OP-700,Decentralised social platform,idea,,planned; no artifact to review,,,,not established
+OP-701,Sovereign identity,idea,,planned; no artifact to review,,,,not established
+OP-702,Decentralised communication,idea,,planned; no artifact to review,,,,not established
+OP-703,Nostr integration,idea,,planned; no artifact to review,,,,not established
+OP-704,Blossom-compatible file storage,idea,,planned; no artifact to review,,,,not established
+OP-705,Media streaming,idea,,planned; no artifact to review,,,,not established
+OP-706,Live streaming,idea,,planned; no artifact to review,,,,not established
+OP-707,Blogging and news,idea,,planned; no artifact to review,,,,not established
+OP-708,Community membership,idea,,planned; no artifact to review,,,,not established
+OP-709,E-learning communities,idea,,planned; no artifact to review,,,,not established
+OP-710,Social networking,idea,,planned; no artifact to review,,,,not established
+OP-711,Events and ticketing platform,idea,,planned; no artifact to review,,,,not established
+OP-712,Professional job search,idea,,planned; no artifact to review,,,,not established
+OP-713,Lightning commerce and tips,idea,,planned; no artifact to review,,,,not established
+OP-714,Independent GitHub alternative,idea,,planned; no artifact to review,,,,not established
+OP-715,Repository hosting,idea,,planned; no artifact to review,,,,not established
+OP-716,Free-first self-hosted cloud,idea,,planned; no artifact to review,,,,not established
+OP-717,Virtual cloud,idea,,planned; no artifact to review,,,,not established
+OP-718,External hosting integration,idea,,planned; no artifact to review,,,,not established
+OP-719,Independent AI workforce,idea,,planned; no artifact to review,,,,not established
+OP-720,Local-first AI orchestration,idea,,planned; no artifact to review,,,,not established
+OP-721,Multi-provider AI services,idea,,planned; no artifact to review,,,,not established
+OP-722,Business creation and operation,idea,,planned; no artifact to review,,,,not established
+OP-723,Business treasury and reinvestment,idea,,planned; no artifact to review,,,,not established
+OP-724,Hybrid ecosystem integration,idea,,planned; no artifact to review,,,,not established
+OP-725,Historical sound-frequency source database and evidence index,idea,,planned; no artifact to review,,,,not established
+OP-726,"Rife historical frequency data (research only, no medical claims)",idea,,planned; no artifact to review,,,,not established
+OP-727,Tesla historical technology research,idea,,planned; no artifact to review,,,,not established
+OP-728,Gateway historical research,idea,,planned; no artifact to review,,,,not established
+OP-729,Schumann resonance scientific research,idea,,planned; no artifact to review,,,,not established
+OP-730,Original experimental sound frequency device research,idea,,planned; no artifact to review,,,,not established
+OP-731,BitNet low-bit model research,idea,,planned; no artifact to review,,,,not established
+OP-732,Binary 1-bit weight and activation research,idea,,planned; no artifact to review,,,,not established
+OP-733,Ternary weight model research,idea,,planned; no artifact to review,,,,not established
+OP-734,Low-bit software accelerator research,idea,,planned; no artifact to review,,,,not established
+OP-735,Bit packing and SIMD emulation research,idea,,planned; no artifact to review,,,,not established
+OP-736,Quantum computing simulation,idea,,planned; no artifact to review,,,,not established
+OP-737,Virtual hardware simulation,idea,,planned; no artifact to review,,,,not established
+OP-738,Nested VM mesh computing,idea,,planned; no artifact to review,,,,not established
+OP-739,CRISPR sequencing research information tools,idea,,planned; no artifact to review,,,,not established
+OP-740,AI-native kernel architecture,idea,,planned; no artifact to review,,,,not established
+OP-741,Sustainable experimental technology,idea,,planned; no artifact to review,,,,not established
+OP-742,Multidisciplinary invention research,idea,,planned; no artifact to review,,,,not established
+OP-743,Bond and gilt cash-flow scenario calculator,prototype,16f549c0ef8580bdc4118d94df6f1377eaf1436ffc85a9caa2cb106717917b54,artifact structure/content scan; concise first-use guide,products/OP-743/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-744,Shares and equities transaction ledger,prototype,5b9679d65873e7304c6844094a6fe853ddcb3b36e21a1de1170ce90a919f51ed,artifact structure/content scan; concise first-use guide,products/OP-744/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-745,"ETF, index and investment fund comparison worksheet",prototype,c3eab59f035f7c03545ff3e063ed45e5e71142d3888f14945955f39a5440e578,artifact structure/content scan; concise first-use guide,products/OP-745/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-746,Bond maturity ladder and reinvestment planner,prototype,831f1faba49e76b3a18d8205d9e0a00a4f02f8645790f6bfd654586e77825e20,artifact structure/content scan; concise first-use guide,products/OP-746/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-747,Fixed-income duration and interest-rate sensitivity sandbox,prototype,8839026143c86dc7e67f225d7317302cadbf9c6c871ff5967b9390eace7eff8b,artifact structure/content scan; concise first-use guide,products/OP-747/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-748,Cash savings and deposit interest scenario calculator,prototype,735bb86f25c790a98304dad66a64a099c491e6705e47bd310a956018667756ee,artifact structure/content scan; concise first-use guide,products/OP-748/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-749,Investment income and distribution calendar,prototype,f5f0b110e5181401ee86a5df2dd64b6da74e44d9cdae7216b97240c8f0efb6f3,artifact structure/content scan; concise first-use guide,products/OP-749/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-750,Investment transaction evidence and cost-basis export,prototype,9cc03039b0924079e3f7648218f1b8f263b8d4c569a5d653611f4d841e78b4c4,artifact structure/content scan; concise first-use guide,products/OP-750/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-751,Pension contribution and retirement scenario explorer,prototype,221f58beb21f741d704e16295a6e370542e68b284978ae288fb64908f3b4bffd,artifact structure/content scan; concise first-use guide,products/OP-751/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-752,Investment wrapper and account contribution register,prototype,86bbb9f0a3bfccffa7509c7bacdcf6fd439b1ed0c319c57055e1a4c560426c81,artifact structure/content scan; concise first-use guide,products/OP-752/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-753,Property acquisition and rental cash-flow scenario calculator,prototype,353d6f5784a093f82f45575632aa9f2c55d9b6a41a1121a63a6b7b6b40c61278,artifact structure/content scan; concise first-use guide,products/OP-753/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-754,Mortgage amortisation and repayment scenario explorer,prototype,2b5f7fe677dd748813281c1f8543e147177b1c01f4c80b9d4c808134111e17cc,artifact structure/content scan; concise first-use guide,products/OP-754/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-755,"Rental void, operating cost and occupancy scenario planner",prototype,81f09610447b03ff8e546d80de01925d125045874aebab38c593b25be340719e,artifact structure/content scan; concise first-use guide,products/OP-755/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-756,Property refurbishment budget and staged cash tracker,prototype,91fecd4073d7b7964da160b1083c53539cc183055055760b2acdfbc7345373a8,artifact structure/content scan; concise first-use guide,products/OP-756/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-757,Property acquisition evidence and due-diligence checklist,prototype,b081d57ac2547450f0ff5de0830c5d2010aeca964b922644485f97c2d920e6ec,artifact structure/content scan; concise first-use guide,products/OP-757/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-758,Startup unit economics and break-even scenario calculator,prototype,3d482657841a391092560aa7ac000d020c0c1f75a091ffbce6127463f7e3498f,artifact structure/content scan; concise first-use guide,products/OP-758/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-759,Startup launch budget and runway scenario worksheet,prototype,312a67447dd69b1b789929b1bfe3a28f9f592692c49b186264257603015769a3,artifact structure/content scan; concise first-use guide,products/OP-759/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-760,Business acquisition and due-diligence evidence register,prototype,dc170263f5e4efda3fe5f60ff3e7fbbe9a1d4e3aab829f02d8a2f82351551768,artifact structure/content scan; concise first-use guide,products/OP-760/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-761,Founder equity and cap-table dilution scenario sandbox,prototype,ca059777b491d123f229b4a0a895a1f54db880a745dae0fe28d6481372355ab2,artifact structure/content scan; concise first-use guide,products/OP-761/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-762,Business valuation assumptions and sensitivity worksheet,prototype,5df945da1a1668ba662be9660c93d4cf3c8de1029e2fffef65bb82c4c32a3873,artifact structure/content scan; concise first-use guide,products/OP-762/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-763,Franchise and licensing business scenario planner,prototype,cf2b2a97a7d55dbfc29e11075cc2d16d248c053893704fc85eb8394a31bb9ccc,artifact structure/content scan; concise first-use guide,products/OP-763/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-764,Precious metals and collectible asset inventory,prototype,34e1a780eb9635f6fe10199e46bf032265349c20fcd7ce5e7dec9c212c2ff04a,artifact structure/content scan; concise first-use guide,products/OP-764/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-765,Commodity and alternative asset exposure research register,prototype,bc639c0dbd63afc5a669e5063413632d3beb8ba70744137a83af3a1df17c97d4,artifact structure/content scan; concise first-use guide,products/OP-765/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-766,Private equity and venture capital deal research register,prototype,e90a2b99a7b65d7d686977675ce9b581bd7ce59f0914c3cdfc101c6d026a1f38,artifact structure/content scan; concise first-use guide,products/OP-766/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-767,Business model and monetisation experiment tracker,prototype,6bcb342d0c612d45a861ea7651f48840b4fbe1050bcf7e582a27ca8ddcd3f6da,artifact structure/content scan; concise first-use guide,products/OP-767/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-768,Content editorial calendar and production manager,prototype,bee39facb5b43eb56a6c8c1814838f4de887f28111d5377059c0155fa0cfd3c2,artifact structure/content scan; concise first-use guide,products/OP-768/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-769,Creator content rights and licence inventory,prototype,99a1bc5776b35bd0d596d5ba7c01e100644022d727882e33f2f7aa903a0d3e9d,artifact structure/content scan; concise first-use guide,products/OP-769/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-770,Video publishing and channel performance analysis templates,prototype,9d3a760fa7dd9668b17dcc4520637f0e12be3dbf569c8dcd7062de2ea98302c6,artifact structure/content scan; concise first-use guide,products/OP-770/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-771,Podcast production and episode asset workflow pack,prototype,1ce68203b7f3b21ecc91cf8eada052881d25cd4d4ab065fe05ca3acd8a7e0ca1,artifact structure/content scan; concise first-use guide,products/OP-771/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-772,Newsletter editorial and subscriber operations toolkit,prototype,135103dc2285dec63b3d309a65795dcf240a2f44a37deba6b8a9ab1c33d096f0,artifact structure/content scan; concise first-use guide,products/OP-772/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-773,Affiliate link and disclosure management toolkit,prototype,7978e65affa40cb8cbf511c50c61d2d98926ab55d6ffa4c108f96d0099b8fda1,artifact structure/content scan; concise first-use guide,products/OP-773/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-774,Creator sponsorship and campaign deliverables manager,prototype,5a164e117982914b06a14c711adc67408208961f16cf46b30ede7c744b2da544,artifact structure/content scan; concise first-use guide,products/OP-774/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-775,Digital product SKU and fulfilment workflow register,prototype,1dff38025f619f33ddf72a617659dc91581924223cdbca60d9110ba38437ab7b,artifact structure/content scan; concise first-use guide,products/OP-775/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-776,Advertising and creator revenue reconciliation dashboard,prototype,fce9b47e645000ca4a7b203474bba37ada9749e5a0fc630d5546a7a636e37c36,artifact structure/content scan; concise first-use guide,products/OP-776/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-777,Search and evergreen content brief templates,prototype,b530dc7c457fbdae217b2c2f81ac9f03b47406037d511361b9662db161ca7d86,artifact structure/content scan; concise first-use guide,products/OP-777/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-778,Permission-based email campaign operations toolkit,prototype,6159754d3d0214e58d20f0bdcfdaf83719be0cac3d9ee6d839bd37b6e926929e,artifact structure/content scan; concise first-use guide,products/OP-778/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-779,Online community and membership operations manager,prototype,2e80d7348ba81354eb6906a3c5b44fb5464b131e53c58727d7476137c550560a,artifact structure/content scan; concise first-use guide,products/OP-779/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-780,Subscription and micro-SaaS unit economics model,prototype,3c20bc00cf068d13e80b02d5f36d60a375da04c8ae938bd2f58c0b49724cd44e,artifact structure/content scan; concise first-use guide,products/OP-780/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-781,Online course production and licensing manager,prototype,ee183d3bce687b16abee56d3efacdd784410a3902c422d968196461bbd64f455,artifact structure/content scan; concise first-use guide,products/OP-781/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-782,Print-on-demand supplier and design SKU manager,prototype,2599e0f53f25c1f64c448f768713eac2ada440cdf6d0a248bcceb76688449e77,artifact structure/content scan; concise first-use guide,products/OP-782/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-783,Supplier-fulfilled ecommerce operations toolkit,prototype,83c36cb4b71e615cc1bb218b3d7236fee4b424394319e7b181e08f96ff621e64,artifact structure/content scan; concise first-use guide,products/OP-783/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-784,Plugin starter kit for content management systems,prototype,8acfad7e825c4dd6591f3e4d8e43c8c18c00d0db439c8ad5f11373ce407396a4,artifact structure/content scan; concise first-use guide,products/OP-784/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-785,Browser extension starter and permission review kit,prototype,e58861087a8f535d25da6fc6254ccfa7ba294056f4fad56b1ba82b7c2bfd478f,artifact structure/content scan; concise first-use guide,products/OP-785/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-786,"Plugin release, compatibility and licence management toolkit",prototype,e1c1fc04a89369e5c0a496b86c4b532d83832d8f7b423cb6cbf7e3c2119cafc8,artifact structure/content scan; concise first-use guide,products/OP-786/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-787,Website monetisation and conversion experiment tracker,prototype,d46a18918d2f7d2e4610782eed4e2da0789262ac91d7909ebbf36c1e03d40d0c,artifact structure/content scan; concise first-use guide,products/OP-787/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-788,Domain name and website asset register,prototype,b0ae48c6f611b8fc44abc10289351c7932c26186b77433155b1dbc92493e3f40,artifact structure/content scan; concise first-use guide,products/OP-788/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-789,Digital royalty and licensing income statement tracker,prototype,c2c35856df91280d770932dd616849935002669795c1d0654259b0aab07f1c49,artifact structure/content scan; concise first-use guide,products/OP-789/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-790,Digital agency service catalogue and delivery pack,prototype,1ea0b5d6f07c8cb08a93176d511d5ce18c149264140bb95752bd660ea7be9d55,artifact structure/content scan; concise first-use guide,products/OP-790/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-791,Online business operating procedures and delegation library,prototype,ab300799dfd54a6c2b252eec6dd25583206135daeb8469f43dd69031f154fd4d,artifact structure/content scan; concise first-use guide,products/OP-791/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-792,Online product validation and launch experiment manager,prototype,c16692985134c6074f34e69bb8e44177ffd0552924ce17bce2caace2c10a4b8c,artifact structure/content scan; concise first-use guide,products/OP-792/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-793,Digital asset licensing and commercial rights review pack,prototype,3c322ed1b952807532c984b140c0d40185031b40e73812962a03b042b1ea3f66,artifact structure/content scan; concise first-use guide,products/OP-793/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-794,Searchable product documentation and support knowledge-base kit,prototype,74d25979913084df4691e80c5afcc828d199120a286d01c6f58397b1f9b00d9e,artifact structure/content scan; concise first-use guide,products/OP-794/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-795,Local content repurposing and publishing checklist pack,prototype,34fd89a3507291f653d8756737bba2d5ac39ea5a9afa5df8b71ed237c7316e26,artifact structure/content scan; concise first-use guide,products/OP-795/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established

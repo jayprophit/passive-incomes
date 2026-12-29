@@ -125,6 +125,10 @@ Four new workbooks and one bundle that reuses OP-001 and those four workbooks. [
 
 31 packages; 466 local checks. [Manifest](evidence/batch-005-manifest.json) · [Tests](evidence/batch-005-package-tests.json) · [Generator](../scripts/build_batch005.py) · [Verifier](../scripts/verify_batch005.py). [Remote qualification evidence](evidence/batch-005-remote-qualification.json). All 53 expanded opportunities OP-743–OP-795 now have locally verified prototype artifacts. No commercial-release claim.
 
+## Batch 006 — product quality and delivery refinement
+
+All 82 current product READMEs now give product-specific first-use guidance; every registered opportunity has a [quality record](../registry/product-quality-register.csv). [Bounded audit evidence](evidence/batch-006-quality-audit.json) · [Quality standard](../docs/product-quality-standard.md). Ten [versioned delivery editions](evidence/batch-006-delivery-editions.json) include complete MIT licence and cell-by-cell examples alongside unchanged workbook bytes. No new product IDs or commercial releases are claimed.
+
 ### Storage and build rules
 
 - Store standalone public artifacts and their evidence at `products/OP-NNN/`; use one permanent ID and link any shared components.

@@ -32,3 +32,7 @@ Start with one contractor or small-business offer, one creator offer and one reu
 ## Batch 005: offer preparation and synthetic fulfilment
 
 The [local offer-preview kit](../commercial/offer-previews/README.md) includes eight actual product cards (including OP-001 from the concurrent roadmap), proposed service concepts, source price ranges and offer-register test prices and downloads pointing to existing artifacts. [Simulated delivery evidence](../commercial/offer-previews/simulated-delivery-evidence.json) covers exact hashes, copying, ZIP extraction and synthetic delivery identifiers. It is not an actual checkout, release, receipt of payment or external customer evidence. All products remain prototypes until their documented gates are met.
+
+## Delivery refinement
+
+The v0.2 licensed editions of the three spreadsheet pilot offers preserve the original workbook bytes and add a full licence, first-use guide and worked examples. See the [delivery manifest](../products/evidence/batch-006-delivery-editions.json) and [quality standard](product-quality-standard.md). Synthetic delivery uses the exact edition hash; native Excel execution, buyer validation and live fulfilment remain separate gates.

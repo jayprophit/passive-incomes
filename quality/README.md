@@ -58,3 +58,7 @@ Genesis, Ergynth, Aetherius ONE, Aetherius OS, Hive Mind, Agent-Bridge, Agent-Br
 ## Initial evidence baseline
 
 The [29 December 2026 audit and persistent per-ID queue](baselines/2026-12-29/README.md) record the first full hosted screening result and the subsequent OP-089 flag disposition. Use fresh reports for new changes.
+ 
+## Batch 006 implementation
+
+See the [quality implementation guide](../docs/product-quality-standard.md), [per-ID quality register](../registry/product-quality-register.csv), [bounded audit](../products/evidence/batch-006-quality-audit.json), and [licensed edition manifest](../products/evidence/batch-006-delivery-editions.json). These are partial, reproducible screening and editorial/package improvements, not completed independent review records.

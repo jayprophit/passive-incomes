@@ -1,15 +1,21 @@
 # OP-774 — Creator sponsorship and campaign deliverables manager
 
-**Version:** 0.1.0 · **Stage:** Prototype · **Batch:** 004
+**Build stage: prototype · original artifact**
 
 Sponsorship offer, deliverable and payment-evidence records.
 
-[Download editable source and assets](OP-774_Sponsorship_Deliverables_Manager.zip). Extract locally and follow the enclosed README.
+[Original artifact](OP-774_Sponsorship_Deliverables_Manager.zip)
 
-SHA-256: `5a164e117982914b06a14c711adc67408208961f16cf46b30ede7c744b2da544`
+## First use
 
-## Qualification
+Copy the blank records from `templates/` to a private folder. The linked tables are `offers.csv`, `deliverables.csv`, `receipts.csv`. Run `python validate.py example` before editing.
+
+The included synthetic example checks required IDs, fields and links. Results are entered records, not independent proof of rights, payment or compliance.
+
+## Evidence and boundaries
 
 Original package and applicable deterministic/functional checks passed; customer, rights, compatibility and delivery gates outstanding.
 
-[Manifest](../evidence/batch-004-manifest.json) · [Package tests](../evidence/batch-004-package-tests.json) · [MIT licence](../../LICENSE)
+Original SHA-256: `5a164e117982914b06a14c711adc67408208961f16cf46b30ede7c744b2da544`
+
+[Artifact manifest](../evidence/batch-004-manifest.json) · [Recorded tests](../evidence/batch-004-package-tests.json) · [MIT licence](../../LICENSE) · [Quality standard](../../docs/product-quality-standard.md)

@@ -6,6 +6,10 @@
 
 The original snapshot and recommendations below remain intact. The live portfolio now contains **82 prototypes**, **2 specifications**, **711 ideas** and **0 released** entries. All 53 appended opportunities OP-743–OP-795 have prototype artifacts. The original 72 proposal rows were preserved and 31 additional individually linked proposals appended, for **103 candidate offers**. [Local offer preview](offer-previews/README.md) supports the first-sale shortlist with synthetic delivery checks. None of these changes validates a sale, customer demand, actual checkout, or a new licence.
 
+## Batch 006 quality update
+
+[Product quality and editorial standard](../docs/product-quality-standard.md) · [795-ID quality register](../registry/product-quality-register.csv) · [Ten versioned spreadsheet delivery editions](../products/evidence/batch-006-delivery-editions.json). All 82 current prototype artifacts received a bounded structure/content scan and a concrete first-use guide. No commercial status or original artefact bytes changed. The delivery editions package the full repository licence and independently calculated worked-example expectations; native Excel and real buyer acceptance still require evidence.
+
 ## Start here
 
 - [Offer candidates (machine-readable CSV)](offer-candidates.csv): 103 proposals (72 original + 31 appended), each mapped to one or more existing permanent opportunity IDs and a proposed price, billing model, customer route, paid value and outstanding evidence.

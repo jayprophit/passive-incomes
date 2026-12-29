@@ -140,10 +140,12 @@ class PilotCheckoutTests(unittest.TestCase):
         p.mkdir(parents=True)
         source = ROOT / "commercial/offer-previews/offers.json"
         shutil.copyfile(source, p / "offers.json")
+        shutil.copyfile(ROOT / "LICENSE", dest / "LICENSE")
         for offer in json.loads(source.read_text()):
-            path = Path(offer["artifact_path"])
-            (dest / path.parent).mkdir(parents=True, exist_ok=True)
-            shutil.copyfile(ROOT / path, dest / path)
+            for name in {offer["artifact_path"], offer.get("delivery_path",offer["artifact_path"])}:
+                path = Path(name)
+                (dest / path.parent).mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(ROOT / path, dest / path)
         return dest
 
     def test_tampered_artifact_rejected_and_authorised_state_preserved(self):

@@ -26,5 +26,19 @@ class Batch005Tests(unittest.TestCase):
     def test_tampered_delivery_rejected(self):
         item=offers()[0]
         with tempfile.TemporaryDirectory() as d:
-            p=Path(d)/"tampered.zip";data=bytearray((ROOT/item["artifact_path"]).read_bytes());data[-1]^=1;p.write_bytes(data)
+            p=Path(d)/"tampered.zip";data=bytearray((ROOT/item["delivery_path"]).read_bytes());data[-1]^=1;p.write_bytes(data)
             with self.assertRaisesRegex(ValueError,"hash"):rehearse(item,p)
+    def test_preview_routes_licensed_editions(self):
+        import hashlib, zipfile
+        items=offers()
+        revised=[x for x in items if x["delivery_edition"]=="0.2"]
+        self.assertEqual({x["id"] for x in revised},{"OP-001","OP-010","OP-011"})
+        for x in items:
+            self.assertEqual(hashlib.sha256((ROOT/x["artifact_path"]).read_bytes()).hexdigest(),x["sha256"])
+            self.assertEqual(hashlib.sha256((ROOT/x["delivery_path"]).read_bytes()).hexdigest(),x["delivery_sha256"])
+            if x in revised:
+                with zipfile.ZipFile(ROOT/x["delivery_path"]) as z:
+                    self.assertEqual(z.read("LICENSE.txt"),(ROOT/"LICENSE").read_bytes())
+                    self.assertIn("START_HERE.md",z.namelist())
+            else:
+                self.assertEqual(x["artifact_path"],x["delivery_path"])

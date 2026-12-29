@@ -1,0 +1,1866 @@
+{
+  "batch": "006",
+  "date": "2026-12-29",
+  "registered_opportunities": 795,
+  "prototype_artifacts_reviewed": 82,
+  "original_packages_with_embedded_license": 72,
+  "delivery_editions": 10,
+  "flagged_products": 0,
+  "scope": "No original artifact bytes or statuses changed. Static syntax/structure and bounded wording scan; not an AI-authorship detector, full security audit, human fact-check or commercial release.",
+  "records": [
+    {
+      "id": "OP-001",
+      "artifact": "products/OP-001/OP-001_Timesheet_and_Gross_Pay.xlsx",
+      "sha256": "19a79b150293efd68d30a100034dadd169a7fb5004163e331487249abf214f3f",
+      "batch": "001",
+      "kind": "spreadsheet",
+      "member_count": 0,
+      "file_type_counts": {},
+      "workbooks": [
+        {
+          "sheets": [
+            "Timesheet"
+          ],
+          "formula_cells": 483,
+          "cached_error_cells": 0
+        }
+      ],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": "products/OP-001/delivery/OP-001_Delivery_Edition_v0.2.zip",
+      "first_use": "Use the versioned delivery edition and follow START_HERE.md in a private workbook copy. Worksheet(s): Timesheet.",
+      "example_or_check": "Gross pay is not net pay, payroll or tax. Equal start/end is zero. Enter a real date and time, not text; verify overtime rules against your own agreement.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-002",
+      "artifact": "products/OP-002/OP-002_Income_and_Expenditure.xlsx",
+      "sha256": "aa4cbb746edf12df58dc526f87810d0986dbfad7395b7304268f162f5d192e88",
+      "batch": "001",
+      "kind": "spreadsheet",
+      "member_count": 0,
+      "file_type_counts": {},
+      "workbooks": [
+        {
+          "sheets": [
+            "Cash ledger"
+          ],
+          "formula_cells": 484,
+          "cached_error_cells": 0
+        }
+      ],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": "products/OP-002/delivery/OP-002_Delivery_Edition_v0.2.zip",
+      "first_use": "Use the versioned delivery edition and follow START_HERE.md in a private workbook copy. Worksheet(s): Cash ledger.",
+      "example_or_check": "Enter actual cash once. Income/expenditure is not taxable profit or accrual accounting.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-003",
+      "artifact": "products/OP-003/OP-003_Invoice_Draft_and_Tracker.xlsx",
+      "sha256": "fd6dd88a87f7c7b8ecb520cafec45f3442f1bca5aff3bdb6566a4bc990d8ee0a",
+      "batch": "001",
+      "kind": "spreadsheet",
+      "member_count": 0,
+      "file_type_counts": {},
+      "workbooks": [
+        {
+          "sheets": [
+            "Invoice register",
+            "Invoice draft"
+          ],
+          "formula_cells": 396,
+          "cached_error_cells": 0
+        }
+      ],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": "products/OP-003/delivery/OP-003_Delivery_Edition_v0.2.zip",
+      "first_use": "Use the versioned delivery edition and follow START_HERE.md in a private workbook copy. Worksheet(s): Invoice register, Invoice draft.",
+      "example_or_check": "This is a draft and register, not a qualified statutory invoice. Verify applicable requirements before issuing. Overdue status uses the as-of date.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-004",
+      "artifact": "products/OP-004/OP-004_Cash_Flow_and_Profit.xlsx",
+      "sha256": "38a90634215401c7f7498f5a8a6b9be8896acd9d0db94608a2cd5876496f3788",
+      "batch": "001",
+      "kind": "spreadsheet",
+      "member_count": 0,
+      "file_type_counts": {},
+      "workbooks": [
+        {
+          "sheets": [
+            "Forecast"
+          ],
+          "formula_cells": 62,
+          "cached_error_cells": 0
+        }
+      ],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": "products/OP-004/delivery/OP-004_Delivery_Edition_v0.2.zip",
+      "first_use": "Use the versioned delivery edition and follow START_HERE.md in a private workbook copy. Worksheet(s): Forecast.",
+      "example_or_check": "Opening cash and recognised income are separate inputs. The year-end outputs remain blank until the twelve-month record is complete.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-006",
+      "artifact": "products/OP-006/OP-006_AI_Engineering_Prompt_Pack.zip",
+      "sha256": "67e5aae64fa041245f0cde074ad5ff54a3ae3cf4035c20227b790457444ff1e5",
+      "batch": "003",
+      "kind": "ZIP package",
+      "member_count": 15,
+      "file_type_counts": {
+        ".md": 14,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Define a task in `PROMPT-INPUTS.md`, then choose one of the twelve prompts under `prompts/`.",
+      "example_or_check": "Use one prompt against a synthetic task and compare the answer to your actual scope and evidence. Prompts do not authorise execution.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-007",
+      "artifact": "products/OP-007/OP-007_Autonomous_Development_Workflow_Templates.zip",
+      "sha256": "d3170612f733bb70380c9d8d742846b8c09423f90a95d3df3bfc25f5d00d835e",
+      "batch": "003",
+      "kind": "ZIP package",
+      "member_count": 7,
+      "file_type_counts": {
+        ".json": 2,
+        ".md": 3,
+        ".py": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open `workflow.json` and review `CHECKLIST.md` before running the included `gate.py` example.",
+      "example_or_check": "Use `evidence-record.json` and `HANDOFF.md` to record a real bounded review; the example is not an autonomous production system.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-008",
+      "artifact": "products/OP-008/OP-008_Construction_Administration.xlsx",
+      "sha256": "0e60a860d2da5f25514aadd1e1146fb5c2cd067c705f7d9367679d5fc5564620",
+      "batch": "002",
+      "kind": "spreadsheet",
+      "member_count": 0,
+      "file_type_counts": {},
+      "workbooks": [
+        {
+          "sheets": [
+            "Job register",
+            "Action register"
+          ],
+          "formula_cells": 603,
+          "cached_error_cells": 0
+        }
+      ],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": "products/OP-008/delivery/OP-008_Delivery_Edition_v0.2.zip",
+      "first_use": "Use the versioned delivery edition and follow START_HERE.md in a private workbook copy. Worksheet(s): Job register, Action register.",
+      "example_or_check": "Record and review job/action evidence. This is not safety planning, site authorisation or regulatory certification.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-010",
+      "artifact": "products/OP-010/OP-010_Business_Finance_Starter_Bundle.zip",
+      "sha256": "803bb7f91832426155e96d3a10c9773c186cce35a1f093ef722ed6a29e194de5",
+      "batch": "001",
+      "kind": "ZIP package",
+      "member_count": 5,
+      "file_type_counts": {
+        ".txt": 1,
+        ".xlsx": 4
+      },
+      "workbooks": [
+        {
+          "sheets": [
+            "Timesheet"
+          ],
+          "formula_cells": 483,
+          "cached_error_cells": 0
+        },
+        {
+          "sheets": [
+            "Cash ledger"
+          ],
+          "formula_cells": 484,
+          "cached_error_cells": 0
+        },
+        {
+          "sheets": [
+            "Invoice register",
+            "Invoice draft"
+          ],
+          "formula_cells": 396,
+          "cached_error_cells": 0
+        },
+        {
+          "sheets": [
+            "Forecast"
+          ],
+          "formula_cells": 62,
+          "cached_error_cells": 0
+        }
+      ],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": "products/OP-010/delivery/OP-010_Delivery_Edition_v0.2.zip",
+      "first_use": "Use the versioned delivery edition. Open each workbook separately and follow its cell-by-cell synthetic example.",
+      "example_or_check": "Original bundle components are unchanged. Use the four workbooks separately. Do not add recorded invoice totals to cash receipts again; record each event once. No integrated accounting system.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-011",
+      "artifact": "products/OP-011/OP-011_Contractor_Administration_Bundle.zip",
+      "sha256": "f2923e1ed28485c437c313552e16d1268cd848ffe93a9a1bf11856e9f41e307e",
+      "batch": "002",
+      "kind": "ZIP package",
+      "member_count": 6,
+      "file_type_counts": {
+        ".txt": 1,
+        ".xlsx": 5
+      },
+      "workbooks": [
+        {
+          "sheets": [
+            "Timesheet"
+          ],
+          "formula_cells": 483,
+          "cached_error_cells": 0
+        },
+        {
+          "sheets": [
+            "Job register",
+            "Action register"
+          ],
+          "formula_cells": 603,
+          "cached_error_cells": 0
+        },
+        {
+          "sheets": [
+            "Mileage",
+            "Vehicle costs"
+          ],
+          "formula_cells": 846,
+          "cached_error_cells": 0
+        },
+        {
+          "sheets": [
+            "Training register"
+          ],
+          "formula_cells": 362,
+          "cached_error_cells": 0
+        },
+        {
+          "sheets": [
+            "Asset register"
+          ],
+          "formula_cells": 242,
+          "cached_error_cells": 0
+        }
+      ],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": "products/OP-011/delivery/OP-011_Delivery_Edition_v0.2.zip",
+      "first_use": "Use the versioned delivery edition. Open each workbook separately and follow its cell-by-cell synthetic example.",
+      "example_or_check": "Original bundle components are unchanged. Use the five workbooks separately and keep consistent job/person/vehicle/asset labels. No automatic integration, safety or competency certification.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-012",
+      "artifact": "products/OP-012/OP-012_AI_Agent_Team_Configuration_Pack.zip",
+      "sha256": "6a37a08d4b39ecf0b84eae5b66a863ce846050093623236d913dbbba1a955420",
+      "batch": "003",
+      "kind": "ZIP package",
+      "member_count": 7,
+      "file_type_counts": {
+        ".json": 4,
+        ".md": 1,
+        ".py": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Choose an editable profile in `profiles/` and adapt `TASK.json` to your permitted roles.",
+      "example_or_check": "Run the included `validate.py` using the package instructions. Role declarations are not proof that agents ran.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-013",
+      "artifact": "products/OP-013/OP-013_Everyday_Maths_Workbook.zip",
+      "sha256": "091ff514d343a31f422d24b8c3cd932155eb797728fd3a0089cfc23d8bf1f9c6",
+      "batch": "004",
+      "kind": "ZIP package",
+      "member_count": 5,
+      "file_type_counts": {
+        ".html": 2,
+        ".json": 1,
+        ".md": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open or print `worksheets.html`. Keep `answer-key.html` separate until the learner has attempted all twelve problems.",
+      "example_or_check": "Compare the learner's answers with the key and discuss working. Informal practice, not accredited assessment.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-014",
+      "artifact": "products/OP-014/OP-014_Small_Digital_Product_Field_Guide.zip",
+      "sha256": "432695de070b3804c454979e2fa3482aa463e74cbc349870cb9cd0664affa490",
+      "batch": "004",
+      "kind": "ZIP package",
+      "member_count": 5,
+      "file_type_counts": {
+        ".csv": 1,
+        ".html": 1,
+        ".md": 2,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Read `guide.html` or the editable `guide.md`, then use `experiment-worksheet.csv` to plan one small digital-product test.",
+      "example_or_check": "Write one measurable hypothesis before collecting data; no revenue or customer demand is assumed.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-015",
+      "artifact": "products/OP-015/OP-015_Business_Document_Template_Bundle.zip",
+      "sha256": "5076cf9cd5abb1a276be4d716159e17cad63e192b35b6434cfe0c09637e12dc5",
+      "batch": "003",
+      "kind": "ZIP package",
+      "member_count": 10,
+      "file_type_counts": {
+        ".csv": 1,
+        ".md": 8,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Choose one document, such as `project-brief.md` or `quote-scope.md`, and record follow-ups in `actions.csv`.",
+      "example_or_check": "Replace every placeholder with verified facts. Templates are not contracts or regulatory certification.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-016",
+      "artifact": "products/OP-016/OP-016_Spreadsheet_Formula_Reference.zip",
+      "sha256": "9492798b8c138541ce85e51acab65b05d2e9478a980dcaacc1a0f30ac1d072ae",
+      "batch": "004",
+      "kind": "ZIP package",
+      "member_count": 5,
+      "file_type_counts": {
+        ".csv": 1,
+        ".json": 1,
+        ".md": 2,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Import `sample-data.csv` into a private workbook and follow `reference.md`.",
+      "example_or_check": "Compare the results with `examples.json`. The native Excel execution of these examples remains unqualified.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-017",
+      "artifact": "products/OP-017/OP-017_Original_CAD_Cable_Organiser.zip",
+      "sha256": "213d188fe3c3d40763c52fb29423bb4ca6ebcfed4117294ff0519552f054d34e",
+      "batch": "003",
+      "kind": "ZIP package",
+      "member_count": 6,
+      "file_type_counts": {
+        ".3mf": 1,
+        ".json": 1,
+        ".md": 1,
+        ".scad": 1,
+        ".stl": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Inspect dimensions in `dimensions.json` or edit `cable-organiser.scad`; import the supplied STL/3MF into a supported slicer.",
+      "example_or_check": "Check dimensions, tolerances, material and real fit before printing. The original geometry was tested; no manufacture is claimed.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-018",
+      "artifact": "products/OP-018/OP-018_Developer_Starter_Kit.zip",
+      "sha256": "da2b8538f6b4608e018f1d9b8eb1e398e8ac55558b1bf3c0f9ddc186e68fb2d8",
+      "batch": "003",
+      "kind": "ZIP package",
+      "member_count": 9,
+      "file_type_counts": {
+        ".json": 1,
+        ".md": 1,
+        ".py": 4,
+        ".toml": 1,
+        ".txt": 1,
+        "other": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Run the included Python task-summariser on `examples/tasks.json` and run its tests from the package README.",
+      "example_or_check": "The starter is a local, narrow project example, not a deployed service.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-019",
+      "artifact": "products/OP-019/OP-019_Git_Engineering_Reference.zip",
+      "sha256": "38c01ec4f87f80122d89eba8b4dd969fa177abf464bec362f547d5fd542fc0ae",
+      "batch": "004",
+      "kind": "ZIP package",
+      "member_count": 4,
+      "file_type_counts": {
+        ".csv": 1,
+        ".md": 2,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Follow `workflow.md` in a disposable local Git repository; record the review in `review-record.csv`.",
+      "example_or_check": "Never rehearse on a valuable production branch. The basic Git sequence was executed on a temporary test repository.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-089",
+      "artifact": "products/OP-089/OP-089_Business_Project_Import_Templates.zip",
+      "sha256": "bc9f726a80ec25941ab214afdceab8f9c1cdaad37cfbe9af2463bfb5a2fb658e",
+      "batch": "004",
+      "kind": "ZIP package",
+      "member_count": 8,
+      "file_type_counts": {
+        ".csv": 4,
+        ".json": 1,
+        ".md": 1,
+        ".py": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Copy the blank records from `templates/` to a private folder. The linked tables are `projects.csv`, `tasks.csv`. Run `python validate.py example` before editing.",
+      "example_or_check": "The included synthetic example checks required IDs, fields and links. Results are entered records, not independent proof of rights, payment or compliance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-090",
+      "artifact": "products/OP-090/OP-090_Research_Vault_Markdown_Templates.zip",
+      "sha256": "540c813bdf07892cb7dc8a57952460e0753adf23dacda2f2f4c7fb054a57d3b0",
+      "batch": "003",
+      "kind": "ZIP package",
+      "member_count": 12,
+      "file_type_counts": {
+        ".md": 11,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Extract the folder and open `START-HERE.md`, then copy the Markdown templates into your working vault.",
+      "example_or_check": "Link a synthetic project, decision and source. No actual Obsidian plugin integration is implied.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-091",
+      "artifact": "products/OP-091/OP-091_Weekly_Printable_Planner.zip",
+      "sha256": "6e2a15ced034bd91beb01022c17c2c56632c77951368b0b8f0fa9d0a43b43783",
+      "batch": "004",
+      "kind": "ZIP package",
+      "member_count": 3,
+      "file_type_counts": {
+        ".html": 1,
+        ".md": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open `planner.html` in a browser and print or save it locally.",
+      "example_or_check": "The template contains seven days and a review block; nothing is sent or stored by the page.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-092",
+      "artifact": "products/OP-092/OP-092_Original_Landing_Page_Kit.zip",
+      "sha256": "e26842fefec634d22c5ccc8290e3830772286cb87bc9257639182bd088dfa033",
+      "batch": "004",
+      "kind": "ZIP package",
+      "member_count": 3,
+      "file_type_counts": {
+        ".html": 1,
+        ".md": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open `index.html` locally and edit the original demo content and links.",
+      "example_or_check": "Check preview navigation and test target viewport, keyboard and accessibility before real deployment; no checkout is included.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-094",
+      "artifact": "products/OP-094/OP-094_Original_UI_Component_Starter.zip",
+      "sha256": "2b8588198c9fc5e55a61cd8e7150116841b89cf6e4b4d4940615da43f10f45b1",
+      "batch": "004",
+      "kind": "ZIP package",
+      "member_count": 4,
+      "file_type_counts": {
+        ".css": 1,
+        ".html": 1,
+        ".md": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open `demo.html` and review the standalone `styles.css` components.",
+      "example_or_check": "Try the sample form and disclosure. Input preview was tested as text in hosted Chrome; full accessibility compatibility is not claimed.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-095",
+      "artifact": "products/OP-095/OP-095_Original_Utility_SVG_Icon_Pack.zip",
+      "sha256": "095bced6d6bc2555ab0b7b4087c9b26756ac6a1ecba56ddc91609020796504e9",
+      "batch": "003",
+      "kind": "ZIP package",
+      "member_count": 15,
+      "file_type_counts": {
+        ".html": 1,
+        ".md": 1,
+        ".svg": 12,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open `preview.html` to inspect the twelve original icons in `icons/`.",
+      "example_or_check": "Use individual SVG source files and verify the chosen embedding context and accessibility labels.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-097",
+      "artifact": "products/OP-097/OP-097_Digital_Engineering_Notebook.zip",
+      "sha256": "c38fca06f80db8fdd72091594a3c972c3eff8ba8568b2928b7a57bacac6f65c2",
+      "batch": "003",
+      "kind": "ZIP package",
+      "member_count": 7,
+      "file_type_counts": {
+        ".csv": 3,
+        ".md": 3,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Record one synthetic requirement in `requirements.csv` and trace a test in `test-results.csv`.",
+      "example_or_check": "Use the design revision/failure records for actual observed evidence; blank templates are not engineering acceptance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-098",
+      "artifact": "products/OP-098/OP-098_Local_Automation_Checksum_Toolkit.zip",
+      "sha256": "f100c72361c117cd70e83b8818aa7e6f7cf5caecf45a8a4c651ac69355a331b9",
+      "batch": "003",
+      "kind": "ZIP package",
+      "member_count": 4,
+      "file_type_counts": {
+        ".md": 1,
+        ".py": 2,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Run `python3 inventory.py PATH` against a disposable directory and inspect the output.",
+      "example_or_check": "Compare the reported checksums with known files; keep confidential directories outside the input scope.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-099",
+      "artifact": "products/OP-099/OP-099_Engineering_Unit_Conversion.zip",
+      "sha256": "96117cd408b2d4c1e0d252de4b1feb74dbdfbc4b000cf68a7570ab53e56bfcbf",
+      "batch": "004",
+      "kind": "ZIP package",
+      "member_count": 6,
+      "file_type_counts": {
+        ".cjs": 2,
+        ".html": 1,
+        ".json": 1,
+        ".md": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open `index.html` locally and run `node test.cjs` for the supplied calculation examples.",
+      "example_or_check": "One synthetic kernel example: length=2, area=4, volume=0.5 → mm=2000, ft=6.561679790026246, cm2=40000, litres=500. Values are illustrative; full native compatibility is not established.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-101",
+      "artifact": "products/OP-101/OP-101_Mileage_and_Vehicle_Expenses.xlsx",
+      "sha256": "c10d0d3dc558f2f0487ef8441a3499b549526ce49e4d840bbf171e07f6cc0ab9",
+      "batch": "002",
+      "kind": "spreadsheet",
+      "member_count": 0,
+      "file_type_counts": {},
+      "workbooks": [
+        {
+          "sheets": [
+            "Mileage",
+            "Vehicle costs"
+          ],
+          "formula_cells": 846,
+          "cached_error_cells": 0
+        }
+      ],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": "products/OP-101/delivery/OP-101_Delivery_Edition_v0.2.zip",
+      "first_use": "Use the versioned delivery edition and follow START_HERE.md in a private workbook copy. Worksheet(s): Mileage, Vehicle costs.",
+      "example_or_check": "The chosen mileage rate is arbitrary for this example; actual spend and mileage estimates cannot be added as if independent costs. No tax claim.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-103",
+      "artifact": "products/OP-103/OP-103_Training_and_Certification_Register.xlsx",
+      "sha256": "f8044180a43f6ffa37a48d958cef4cee07bdd350c286b0a269a2c9071fd6f999",
+      "batch": "002",
+      "kind": "spreadsheet",
+      "member_count": 0,
+      "file_type_counts": {},
+      "workbooks": [
+        {
+          "sheets": [
+            "Training register"
+          ],
+          "formula_cells": 362,
+          "cached_error_cells": 0
+        }
+      ],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": "products/OP-103/delivery/OP-103_Delivery_Edition_v0.2.zip",
+      "first_use": "Use the versioned delivery edition and follow START_HERE.md in a private workbook copy. Worksheet(s): Training register.",
+      "example_or_check": "An expiry date and evidence marker do not prove competence, licence authenticity or authorisation to work.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-104",
+      "artifact": "products/OP-104/OP-104_Equipment_and_Asset_Register.xlsx",
+      "sha256": "ac1040e9cd4e59cd6d90be3f09e8f5f25c7ee0b5a2314098b46aa81025f7338f",
+      "batch": "002",
+      "kind": "spreadsheet",
+      "member_count": 0,
+      "file_type_counts": {},
+      "workbooks": [
+        {
+          "sheets": [
+            "Asset register"
+          ],
+          "formula_cells": 242,
+          "cached_error_cells": 0
+        }
+      ],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": "products/OP-104/delivery/OP-104_Delivery_Edition_v0.2.zip",
+      "first_use": "Use the versioned delivery edition and follow START_HERE.md in a private workbook copy. Worksheet(s): Asset register.",
+      "example_or_check": "Purchase cost is not current value; service reminders do not establish equipment safety or inspection compliance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-743",
+      "artifact": "products/OP-743/OP-743_Bond_and_Gilt_Cashflow_Calculator.zip",
+      "sha256": "16f549c0ef8580bdc4118d94df6f1377eaf1436ffc85a9caa2cb106717917b54",
+      "batch": "003",
+      "kind": "ZIP package",
+      "member_count": 5,
+      "file_type_counts": {
+        ".cjs": 1,
+        ".html": 1,
+        ".js": 1,
+        ".md": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open `index.html` locally. Enter nominal face value, coupon, payment frequency, maturity and purchase price.",
+      "example_or_check": "Run `node test.cjs` against the included model. No live prices, tax, trading or external execution.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-744",
+      "artifact": "products/OP-744/OP-744_Shares_and_Equities_Transaction_Ledger.zip",
+      "sha256": "5b9679d65873e7304c6844094a6fe853ddcb3b36e21a1de1170ce90a919f51ed",
+      "batch": "003",
+      "kind": "ZIP package",
+      "member_count": 6,
+      "file_type_counts": {
+        ".csv": 2,
+        ".md": 1,
+        ".py": 2,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Populate a private copy of `trades.csv` in date order and run `python3 ledger.py trades.csv`.",
+      "example_or_check": "The included tests exercise transaction summaries. Corporate-action evidence does not establish tax basis or investment advice.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-745",
+      "artifact": "products/OP-745/OP-745_Fund_Fee_Comparison.zip",
+      "sha256": "c3eab59f035f7c03545ff3e063ed45e5e71142d3888f14945955f39a5440e578",
+      "batch": "005",
+      "kind": "ZIP package",
+      "member_count": 6,
+      "file_type_counts": {
+        ".cjs": 2,
+        ".html": 1,
+        ".json": 1,
+        ".md": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open `index.html` locally and run `node test.cjs` for the supplied calculation examples.",
+      "example_or_check": "One synthetic kernel example: start=100, gross=0, feeA=0, feeB=10, years=1 → a=100, b=90, difference=10. Values are illustrative; full native compatibility is not established.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-746",
+      "artifact": "products/OP-746/OP-746_Bond_Maturity_Ladder.zip",
+      "sha256": "831f1faba49e76b3a18d8205d9e0a00a4f02f8645790f6bfd654586e77825e20",
+      "batch": "005",
+      "kind": "ZIP package",
+      "member_count": 10,
+      "file_type_counts": {
+        ".csv": 4,
+        ".json": 2,
+        ".md": 1,
+        ".py": 2,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Copy the blank records from `templates/` to a private folder. The linked tables are `issuers.csv`, `holdings.csv`. Run `python validate.py example` before editing.",
+      "example_or_check": "The included synthetic example checks required IDs, fields and links. Run `python report.py example` to inspect nominal redemption by currency date. Results are entered records, not independent proof of rights, payment or compliance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-747",
+      "artifact": "products/OP-747/OP-747_Fixed_Income_Sensitivity.zip",
+      "sha256": "8839026143c86dc7e67f225d7317302cadbf9c6c871ff5967b9390eace7eff8b",
+      "batch": "005",
+      "kind": "ZIP package",
+      "member_count": 6,
+      "file_type_counts": {
+        ".cjs": 2,
+        ".html": 1,
+        ".json": 1,
+        ".md": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open `index.html` locally and run `node test.cjs` for the supplied calculation examples.",
+      "example_or_check": "One synthetic kernel example: value=1000, duration=5, shift=1 → changePct=-5, change=-50, scenario=950. Values are illustrative; full native compatibility is not established.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-748",
+      "artifact": "products/OP-748/OP-748_Savings_Deposit_Scenario.zip",
+      "sha256": "735bb86f25c790a98304dad66a64a099c491e6705e47bd310a956018667756ee",
+      "batch": "004",
+      "kind": "ZIP package",
+      "member_count": 6,
+      "file_type_counts": {
+        ".cjs": 2,
+        ".html": 1,
+        ".json": 1,
+        ".md": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open `index.html` locally and run `node test.cjs` for the supplied calculation examples.",
+      "example_or_check": "One synthetic kernel example: start=1000, monthly=100, rate=0, months=12 → contributions=2200, balance=2200, interest=0. Values are illustrative; full native compatibility is not established.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-749",
+      "artifact": "products/OP-749/OP-749_Distribution_Income_Calendar.zip",
+      "sha256": "f5f0b110e5181401ee86a5df2dd64b6da74e44d9cdae7216b97240c8f0efb6f3",
+      "batch": "005",
+      "kind": "ZIP package",
+      "member_count": 10,
+      "file_type_counts": {
+        ".csv": 4,
+        ".json": 2,
+        ".md": 1,
+        ".py": 2,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Copy the blank records from `templates/` to a private folder. The linked tables are `assets.csv`, `distributions.csv`. Run `python validate.py example` before editing.",
+      "example_or_check": "The included synthetic example checks required IDs, fields and links. Run `python report.py example` to inspect expected by due date, received by due date. Results are entered records, not independent proof of rights, payment or compliance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-750",
+      "artifact": "products/OP-750/OP-750_Investment_Transaction_Evidence.zip",
+      "sha256": "9cc03039b0924079e3f7648218f1b8f263b8d4c569a5d653611f4d841e78b4c4",
+      "batch": "005",
+      "kind": "ZIP package",
+      "member_count": 10,
+      "file_type_counts": {
+        ".csv": 4,
+        ".json": 2,
+        ".md": 1,
+        ".py": 2,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Copy the blank records from `templates/` to a private folder. The linked tables are `assets.csv`, `trades.csv`. Run `python validate.py example` before editing.",
+      "example_or_check": "The included synthetic example checks required IDs, fields and links. Run `python report.py example` to inspect gross consideration, recorded fees. Results are entered records, not independent proof of rights, payment or compliance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-751",
+      "artifact": "products/OP-751/OP-751_Retirement_Savings_Scenario.zip",
+      "sha256": "221f58beb21f741d704e16295a6e370542e68b284978ae288fb64908f3b4bffd",
+      "batch": "005",
+      "kind": "ZIP package",
+      "member_count": 6,
+      "file_type_counts": {
+        ".cjs": 2,
+        ".html": 1,
+        ".json": 1,
+        ".md": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open `index.html` locally and run `node test.cjs` for the supplied calculation examples.",
+      "example_or_check": "One synthetic kernel example: start=100, personal=10, other=5, returnRate=0, inflation=0, months=12 → contributions=280, nominal=280, real=280. Values are illustrative; full native compatibility is not established.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-752",
+      "artifact": "products/OP-752/OP-752_Account_Contribution_Register.zip",
+      "sha256": "86bbb9f0a3bfccffa7509c7bacdcf6fd439b1ed0c319c57055e1a4c560426c81",
+      "batch": "005",
+      "kind": "ZIP package",
+      "member_count": 10,
+      "file_type_counts": {
+        ".csv": 4,
+        ".json": 2,
+        ".md": 1,
+        ".py": 2,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Copy the blank records from `templates/` to a private folder. The linked tables are `accounts.csv`, `contributions.csv`. Run `python validate.py example` before editing.",
+      "example_or_check": "The included synthetic example checks required IDs, fields and links. Run `python report.py example` to inspect contribution by account period currency. Results are entered records, not independent proof of rights, payment or compliance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-753",
+      "artifact": "products/OP-753/OP-753_Property_Rental_Cashflow_Scenario.zip",
+      "sha256": "353d6f5784a093f82f45575632aa9f2c55d9b6a41a1121a63a6b7b6b40c61278",
+      "batch": "003",
+      "kind": "ZIP package",
+      "member_count": 5,
+      "file_type_counts": {
+        ".cjs": 1,
+        ".html": 1,
+        ".js": 1,
+        ".md": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open `index.html` locally. Enter hypothetical property purchase, expenses, rental and financing assumptions.",
+      "example_or_check": "Run `node test.cjs` against the included model. No live prices, tax, trading or external execution.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-754",
+      "artifact": "products/OP-754/OP-754_Mortgage_Repayment_Scenario.zip",
+      "sha256": "2b5f7fe677dd748813281c1f8543e147177b1c01f4c80b9d4c808134111e17cc",
+      "batch": "004",
+      "kind": "ZIP package",
+      "member_count": 6,
+      "file_type_counts": {
+        ".cjs": 2,
+        ".html": 1,
+        ".json": 1,
+        ".md": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open `index.html` locally and run `node test.cjs` for the supplied calculation examples.",
+      "example_or_check": "One synthetic kernel example: principal=12000, rate=0, months=12 → monthly=1000, total=12000, interest=0. Values are illustrative; full native compatibility is not established.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-755",
+      "artifact": "products/OP-755/OP-755_Rental_Occupancy_Scenario.zip",
+      "sha256": "81f09610447b03ff8e546d80de01925d125045874aebab38c593b25be340719e",
+      "batch": "005",
+      "kind": "ZIP package",
+      "member_count": 6,
+      "file_type_counts": {
+        ".cjs": 2,
+        ".html": 1,
+        ".json": 1,
+        ".md": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open `index.html` locally and run `node test.cjs` for the supplied calculation examples.",
+      "example_or_check": "One synthetic kernel example: rent=1000, occupancy=50, monthlyFixed=100, monthlyOccupied=50, annualOther=100 → occupied=6, gross=6000, costs=1600, net=4400. Values are illustrative; full native compatibility is not established.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-756",
+      "artifact": "products/OP-756/OP-756_Property_Refurbishment_Budget.zip",
+      "sha256": "91fecd4073d7b7964da160b1083c53539cc183055055760b2acdfbc7345373a8",
+      "batch": "005",
+      "kind": "ZIP package",
+      "member_count": 10,
+      "file_type_counts": {
+        ".csv": 4,
+        ".json": 2,
+        ".md": 1,
+        ".py": 2,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Copy the blank records from `templates/` to a private folder. The linked tables are `projects.csv`, `costs.csv`. Run `python validate.py example` before editing.",
+      "example_or_check": "The included synthetic example checks required IDs, fields and links. Run `python report.py example` to inspect budget, quotes, paid. Results are entered records, not independent proof of rights, payment or compliance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-757",
+      "artifact": "products/OP-757/OP-757_Property_Due_Diligence_Evidence.zip",
+      "sha256": "b081d57ac2547450f0ff5de0830c5d2010aeca964b922644485f97c2d920e6ec",
+      "batch": "005",
+      "kind": "ZIP package",
+      "member_count": 11,
+      "file_type_counts": {
+        ".csv": 4,
+        ".json": 2,
+        ".md": 2,
+        ".py": 2,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Copy the blank records from `templates/` to a private folder. The linked tables are `properties.csv`, `reviews.csv`. Run `python validate.py example` before editing.",
+      "example_or_check": "The included synthetic example checks required IDs, fields and links. Run `python report.py example` to inspect evidence status by area. Results are entered records, not independent proof of rights, payment or compliance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-758",
+      "artifact": "products/OP-758/OP-758_Startup_Unit_Economics_and_Breakeven.zip",
+      "sha256": "3d482657841a391092560aa7ac000d020c0c1f75a091ffbce6127463f7e3498f",
+      "batch": "003",
+      "kind": "ZIP package",
+      "member_count": 5,
+      "file_type_counts": {
+        ".cjs": 1,
+        ".html": 1,
+        ".js": 1,
+        ".md": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open `index.html` locally. Enter hypothetical price, variable cost and fixed cost to compare contribution.",
+      "example_or_check": "Run `node test.cjs` against the included model. No live prices, tax, trading or external execution.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-759",
+      "artifact": "products/OP-759/OP-759_Startup_Runway_Scenario.zip",
+      "sha256": "312a67447dd69b1b789929b1bfe3a28f9f592692c49b186264257603015769a3",
+      "batch": "004",
+      "kind": "ZIP package",
+      "member_count": 6,
+      "file_type_counts": {
+        ".cjs": 2,
+        ".html": 1,
+        ".json": 1,
+        ".md": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open `index.html` locally and run `node test.cjs` for the supplied calculation examples.",
+      "example_or_check": "One synthetic kernel example: cash=5000, inflow=1000, outflow=2000 → burn=1000, months=5, surplus=0. Values are illustrative; full native compatibility is not established.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-760",
+      "artifact": "products/OP-760/OP-760_Business_Acquisition_Evidence.zip",
+      "sha256": "dc170263f5e4efda3fe5f60ff3e7fbbe9a1d4e3aab829f02d8a2f82351551768",
+      "batch": "005",
+      "kind": "ZIP package",
+      "member_count": 10,
+      "file_type_counts": {
+        ".csv": 4,
+        ".json": 2,
+        ".md": 1,
+        ".py": 2,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Copy the blank records from `templates/` to a private folder. The linked tables are `candidates.csv`, `evidence.csv`. Run `python validate.py example` before editing.",
+      "example_or_check": "The included synthetic example checks required IDs, fields and links. Run `python report.py example` to inspect evidence completion by area. Results are entered records, not independent proof of rights, payment or compliance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-761",
+      "artifact": "products/OP-761/OP-761_Founder_Equity_Dilution.zip",
+      "sha256": "ca059777b491d123f229b4a0a895a1f54db880a745dae0fe28d6481372355ab2",
+      "batch": "005",
+      "kind": "ZIP package",
+      "member_count": 6,
+      "file_type_counts": {
+        ".cjs": 2,
+        ".html": 1,
+        ".json": 1,
+        ".md": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open `index.html` locally and run `node test.cjs` for the supplied calculation examples.",
+      "example_or_check": "One synthetic kernel example: existing=1000, founder=700, newShares=250 → total=1250, before=70, after=56, change=-14. Values are illustrative; full native compatibility is not established.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-762",
+      "artifact": "products/OP-762/OP-762_Business_Valuation_Sensitivity.zip",
+      "sha256": "5df945da1a1668ba662be9660c93d4cf3c8de1029e2fffef65bb82c4c32a3873",
+      "batch": "005",
+      "kind": "ZIP package",
+      "member_count": 6,
+      "file_type_counts": {
+        ".cjs": 2,
+        ".html": 1,
+        ".json": 1,
+        ".md": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open `index.html` locally and run `node test.cjs` for the supplied calculation examples.",
+      "example_or_check": "One synthetic kernel example: earnings=20000, low=2, high=4, cash=5000, debt=10000 → lowEV=40000, highEV=80000, lowEquity=35000, highEquity=75000. Values are illustrative; full native compatibility is not established.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-763",
+      "artifact": "products/OP-763/OP-763_Franchise_Licensing_Economics.zip",
+      "sha256": "cf2b2a97a7d55dbfc29e11075cc2d16d248c053893704fc85eb8394a31bb9ccc",
+      "batch": "005",
+      "kind": "ZIP package",
+      "member_count": 6,
+      "file_type_counts": {
+        ".cjs": 2,
+        ".html": 1,
+        ".json": 1,
+        ".md": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open `index.html` locally and run `node test.cjs` for the supplied calculation examples.",
+      "example_or_check": "One synthetic kernel example: sales=10000, variable=40, royalty=10, fixed=2000, setup=1000 → royalties=1000, operating=3000, firstYear=2000, effectiveMargin=30. Values are illustrative; full native compatibility is not established.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-764",
+      "artifact": "products/OP-764/OP-764_Collectible_Asset_Inventory.zip",
+      "sha256": "34e1a780eb9635f6fe10199e46bf032265349c20fcd7ce5e7dec9c212c2ff04a",
+      "batch": "005",
+      "kind": "ZIP package",
+      "member_count": 10,
+      "file_type_counts": {
+        ".csv": 4,
+        ".json": 2,
+        ".md": 1,
+        ".py": 2,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Copy the blank records from `templates/` to a private folder. The linked tables are `items.csv`, `costs.csv`. Run `python validate.py example` before editing.",
+      "example_or_check": "The included synthetic example checks required IDs, fields and links. Run `python report.py example` to inspect recorded cost by currency type. Results are entered records, not independent proof of rights, payment or compliance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-765",
+      "artifact": "products/OP-765/OP-765_Alternative_Exposure_Research.zip",
+      "sha256": "bc639c0dbd63afc5a669e5063413632d3beb8ba70744137a83af3a1df17c97d4",
+      "batch": "005",
+      "kind": "ZIP package",
+      "member_count": 10,
+      "file_type_counts": {
+        ".csv": 4,
+        ".json": 2,
+        ".md": 1,
+        ".py": 2,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Copy the blank records from `templates/` to a private folder. The linked tables are `research.csv`, `risks.csv`. Run `python validate.py example` before editing.",
+      "example_or_check": "The included synthetic example checks required IDs, fields and links. Run `python report.py example` to inspect research risks. Results are entered records, not independent proof of rights, payment or compliance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-766",
+      "artifact": "products/OP-766/OP-766_Private_Investment_Research.zip",
+      "sha256": "e90a2b99a7b65d7d686977675ce9b581bd7ce59f0914c3cdfc101c6d026a1f38",
+      "batch": "005",
+      "kind": "ZIP package",
+      "member_count": 10,
+      "file_type_counts": {
+        ".csv": 4,
+        ".json": 2,
+        ".md": 1,
+        ".py": 2,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Copy the blank records from `templates/` to a private folder. The linked tables are `deals.csv`, `questions.csv`. Run `python validate.py example` before editing.",
+      "example_or_check": "The included synthetic example checks required IDs, fields and links. Run `python report.py example` to inspect questions by deal state. Results are entered records, not independent proof of rights, payment or compliance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-767",
+      "artifact": "products/OP-767/OP-767_Monetisation_Experiment_Tracker.zip",
+      "sha256": "6bcb342d0c612d45a861ea7651f48840b4fbe1050bcf7e582a27ca8ddcd3f6da",
+      "batch": "005",
+      "kind": "ZIP package",
+      "member_count": 10,
+      "file_type_counts": {
+        ".csv": 4,
+        ".json": 2,
+        ".md": 1,
+        ".py": 2,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Copy the blank records from `templates/` to a private folder. The linked tables are `experiments.csv`, `results.csv`. Run `python validate.py example` before editing.",
+      "example_or_check": "The included synthetic example checks required IDs, fields and links. Run `python report.py example` to inspect observed outcomes. Results are entered records, not independent proof of rights, payment or compliance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-768",
+      "artifact": "products/OP-768/OP-768_Creator_Editorial_and_Production_Kit.zip",
+      "sha256": "bee39facb5b43eb56a6c8c1814838f4de887f28111d5377059c0155fa0cfd3c2",
+      "batch": "003",
+      "kind": "ZIP package",
+      "member_count": 7,
+      "file_type_counts": {
+        ".csv": 3,
+        ".md": 3,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Use the same Content_ID in `editorial-calendar.csv`, `asset-register.csv` and `performance.csv`.",
+      "example_or_check": "Use `brief.md` and `publish-checklist.md` for one synthetic content item. No publishing, tracking, rights clearance or actual audience result.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-769",
+      "artifact": "products/OP-769/OP-769_Creator_Rights_Inventory.zip",
+      "sha256": "99a1bc5776b35bd0d596d5ba7c01e100644022d727882e33f2f7aa903a0d3e9d",
+      "batch": "004",
+      "kind": "ZIP package",
+      "member_count": 8,
+      "file_type_counts": {
+        ".csv": 4,
+        ".json": 1,
+        ".md": 1,
+        ".py": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Copy the blank records from `templates/` to a private folder. The linked tables are `assets.csv`, `uses.csv`. Run `python validate.py example` before editing.",
+      "example_or_check": "The included synthetic example checks required IDs, fields and links. Results are entered records, not independent proof of rights, payment or compliance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-770",
+      "artifact": "products/OP-770/OP-770_Video_Performance_Scenario.zip",
+      "sha256": "9d3a760fa7dd9668b17dcc4520637f0e12be3dbf569c8dcd7062de2ea98302c6",
+      "batch": "004",
+      "kind": "ZIP package",
+      "member_count": 7,
+      "file_type_counts": {
+        ".cjs": 2,
+        ".html": 1,
+        ".json": 1,
+        ".md": 2,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open `index.html` locally and run `node test.cjs` for the supplied calculation examples.",
+      "example_or_check": "One synthetic kernel example: impressions=10000, clicks=500, views=800, minutes=2000, subs=12 → ctr=5, average=2.5, rate=1.5. Values are illustrative; full native compatibility is not established.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-771",
+      "artifact": "products/OP-771/OP-771_Podcast_Production_Workflow.zip",
+      "sha256": "1ce68203b7f3b21ecc91cf8eada052881d25cd4d4ab065fe05ca3acd8a7e0ca1",
+      "batch": "004",
+      "kind": "ZIP package",
+      "member_count": 9,
+      "file_type_counts": {
+        ".csv": 4,
+        ".json": 1,
+        ".md": 2,
+        ".py": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Copy the blank records from `templates/` to a private folder. The linked tables are `episodes.csv`, `assets.csv`. Run `python validate.py example` before editing.",
+      "example_or_check": "The included synthetic example checks required IDs, fields and links. Results are entered records, not independent proof of rights, payment or compliance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-772",
+      "artifact": "products/OP-772/OP-772_Newsletter_Editorial_Operations.zip",
+      "sha256": "135103dc2285dec63b3d309a65795dcf240a2f44a37deba6b8a9ab1c33d096f0",
+      "batch": "004",
+      "kind": "ZIP package",
+      "member_count": 10,
+      "file_type_counts": {
+        ".csv": 6,
+        ".json": 1,
+        ".md": 1,
+        ".py": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Copy the blank records from `templates/` to a private folder. The linked tables are `issues.csv`, `stories.csv`, `metrics.csv`. Run `python validate.py example` before editing.",
+      "example_or_check": "The included synthetic example checks required IDs, fields and links. Results are entered records, not independent proof of rights, payment or compliance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-773",
+      "artifact": "products/OP-773/OP-773_Affiliate_Link_and_Disclosure_Kit.zip",
+      "sha256": "7978e65affa40cb8cbf511c50c61d2d98926ab55d6ffa4c108f96d0099b8fda1",
+      "batch": "003",
+      "kind": "ZIP package",
+      "member_count": 6,
+      "file_type_counts": {
+        ".csv": 3,
+        ".md": 2,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Track a synthetic programme in `offers.csv`, then link it in `links.csv` and `commissions.csv`.",
+      "example_or_check": "Review disclosures and actual offers independently. The toolkit does not join programmes or create outbound affiliate links.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-774",
+      "artifact": "products/OP-774/OP-774_Sponsorship_Deliverables_Manager.zip",
+      "sha256": "5a164e117982914b06a14c711adc67408208961f16cf46b30ede7c744b2da544",
+      "batch": "004",
+      "kind": "ZIP package",
+      "member_count": 10,
+      "file_type_counts": {
+        ".csv": 6,
+        ".json": 1,
+        ".md": 1,
+        ".py": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Copy the blank records from `templates/` to a private folder. The linked tables are `offers.csv`, `deliverables.csv`, `receipts.csv`. Run `python validate.py example` before editing.",
+      "example_or_check": "The included synthetic example checks required IDs, fields and links. Results are entered records, not independent proof of rights, payment or compliance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-775",
+      "artifact": "products/OP-775/OP-775_Digital_SKU_Fulfilment_Register.zip",
+      "sha256": "1dff38025f619f33ddf72a617659dc91581924223cdbca60d9110ba38437ab7b",
+      "batch": "004",
+      "kind": "ZIP package",
+      "member_count": 8,
+      "file_type_counts": {
+        ".csv": 4,
+        ".json": 1,
+        ".md": 1,
+        ".py": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Copy the blank records from `templates/` to a private folder. The linked tables are `products.csv`, `fulfilment.csv`. Run `python validate.py example` before editing.",
+      "example_or_check": "The included synthetic example checks required IDs, fields and links. Results are entered records, not independent proof of rights, payment or compliance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-776",
+      "artifact": "products/OP-776/OP-776_Creator_Advertising_Reconciliation.zip",
+      "sha256": "fce9b47e645000ca4a7b203474bba37ada9749e5a0fc630d5546a7a636e37c36",
+      "batch": "004",
+      "kind": "ZIP package",
+      "member_count": 6,
+      "file_type_counts": {
+        ".cjs": 2,
+        ".html": 1,
+        ".json": 1,
+        ".md": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open `index.html` locally and run `node test.cjs` for the supplied calculation examples.",
+      "example_or_check": "One synthetic kernel example: gross=300, fees=25, refunds=5, paid=240, expense=30 → net=270, difference=30, contribution=240. Values are illustrative; full native compatibility is not established.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-777",
+      "artifact": "products/OP-777/OP-777_Evergreen_Content_Briefs.zip",
+      "sha256": "b530dc7c457fbdae217b2c2f81ac9f03b47406037d511361b9662db161ca7d86",
+      "batch": "005",
+      "kind": "ZIP package",
+      "member_count": 11,
+      "file_type_counts": {
+        ".csv": 4,
+        ".json": 2,
+        ".md": 2,
+        ".py": 2,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Copy the blank records from `templates/` to a private folder. The linked tables are `briefs.csv`, `sections.csv`. Run `python validate.py example` before editing.",
+      "example_or_check": "The included synthetic example checks required IDs, fields and links. Run `python report.py example` to inspect brief completion. Results are entered records, not independent proof of rights, payment or compliance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-778",
+      "artifact": "products/OP-778/OP-778_Permission_Email_Operations.zip",
+      "sha256": "6159754d3d0214e58d20f0bdcfdaf83719be0cac3d9ee6d839bd37b6e926929e",
+      "batch": "005",
+      "kind": "ZIP package",
+      "member_count": 11,
+      "file_type_counts": {
+        ".csv": 4,
+        ".json": 2,
+        ".md": 2,
+        ".py": 2,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Copy the blank records from `templates/` to a private folder. The linked tables are `segments.csv`, `campaigns.csv`. Run `python validate.py example` before editing.",
+      "example_or_check": "The included synthetic example checks required IDs, fields and links. Run `python report.py example` to inspect campaign review status. Results are entered records, not independent proof of rights, payment or compliance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-779",
+      "artifact": "products/OP-779/OP-779_Community_Membership_Operations.zip",
+      "sha256": "2e80d7348ba81354eb6906a3c5b44fb5464b131e53c58727d7476137c550560a",
+      "batch": "005",
+      "kind": "ZIP package",
+      "member_count": 10,
+      "file_type_counts": {
+        ".csv": 4,
+        ".json": 2,
+        ".md": 1,
+        ".py": 2,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Copy the blank records from `templates/` to a private folder. The linked tables are `tiers.csv`, `events.csv`. Run `python validate.py example` before editing.",
+      "example_or_check": "The included synthetic example checks required IDs, fields and links. Run `python report.py example` to inspect attendance by tier state. Results are entered records, not independent proof of rights, payment or compliance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-780",
+      "artifact": "products/OP-780/OP-780_Subscription_and_MicroSaaS_Economics.zip",
+      "sha256": "3c20bc00cf068d13e80b02d5f36d60a375da04c8ae938bd2f58c0b49724cd44e",
+      "batch": "003",
+      "kind": "ZIP package",
+      "member_count": 5,
+      "file_type_counts": {
+        ".cjs": 1,
+        ".html": 1,
+        ".js": 1,
+        ".md": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open `index.html` locally. Enter hypothetical subscribers, churn, signups, monthly fees and costs.",
+      "example_or_check": "Run `node test.cjs` against the included model. No live prices, tax, trading or external execution.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-781",
+      "artifact": "products/OP-781/OP-781_Course_Production_Licensing.zip",
+      "sha256": "ee183d3bce687b16abee56d3efacdd784410a3902c422d968196461bbd64f455",
+      "batch": "005",
+      "kind": "ZIP package",
+      "member_count": 11,
+      "file_type_counts": {
+        ".csv": 4,
+        ".json": 2,
+        ".md": 2,
+        ".py": 2,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Copy the blank records from `templates/` to a private folder. The linked tables are `modules.csv`, `lessons.csv`. Run `python validate.py example` before editing.",
+      "example_or_check": "The included synthetic example checks required IDs, fields and links. Run `python report.py example` to inspect planned minutes by module rights. Results are entered records, not independent proof of rights, payment or compliance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-782",
+      "artifact": "products/OP-782/OP-782_Print_On_Demand_Operations.zip",
+      "sha256": "2599e0f53f25c1f64c448f768713eac2ada440cdf6d0a248bcceb76688449e77",
+      "batch": "005",
+      "kind": "ZIP package",
+      "member_count": 11,
+      "file_type_counts": {
+        ".csv": 4,
+        ".json": 2,
+        ".md": 2,
+        ".py": 2,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Copy the blank records from `templates/` to a private folder. The linked tables are `designs.csv`, `quotes.csv`. Run `python validate.py example` before editing.",
+      "example_or_check": "The included synthetic example checks required IDs, fields and links. Run `python report.py example` to inspect quoted item cost, quoted freight. Results are entered records, not independent proof of rights, payment or compliance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-783",
+      "artifact": "products/OP-783/OP-783_Supplier_Fulfilled_Ecommerce.zip",
+      "sha256": "83c36cb4b71e615cc1bb218b3d7236fee4b424394319e7b181e08f96ff621e64",
+      "batch": "005",
+      "kind": "ZIP package",
+      "member_count": 10,
+      "file_type_counts": {
+        ".csv": 4,
+        ".json": 2,
+        ".md": 1,
+        ".py": 2,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Copy the blank records from `templates/` to a private folder. The linked tables are `suppliers.csv`, `orders.csv`. Run `python validate.py example` before editing.",
+      "example_or_check": "The included synthetic example checks required IDs, fields and links. Run `python report.py example` to inspect order count by state, recorded supplier cost. Results are entered records, not independent proof of rights, payment or compliance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-784",
+      "artifact": "products/OP-784/OP-784_Local_CMS_Plugin_Starter.zip",
+      "sha256": "8acfad7e825c4dd6591f3e4d8e43c8c18c00d0db439c8ad5f11373ce407396a4",
+      "batch": "004",
+      "kind": "ZIP package",
+      "member_count": 7,
+      "file_type_counts": {
+        ".json": 1,
+        ".md": 1,
+        ".py": 3,
+        ".txt": 2
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Run `python host.py example.txt article.html --plugin tidy` in the extracted package.",
+      "example_or_check": "Open the generated article and run the included unit tests. This is the included local host only; not a WordPress or third-party CMS plugin.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-785",
+      "artifact": "products/OP-785/OP-785_Browser_Extension_Local_Focus_Starter.zip",
+      "sha256": "e58861087a8f535d25da6fc6254ccfa7ba294056f4fad56b1ba82b7c2bfd478f",
+      "batch": "003",
+      "kind": "ZIP package",
+      "member_count": 8,
+      "file_type_counts": {
+        ".cjs": 1,
+        ".css": 1,
+        ".html": 1,
+        ".js": 2,
+        ".json": 1,
+        ".md": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Extract the folder and review `manifest.json` before using a supported extension-development environment.",
+      "example_or_check": "Run `node test.cjs` for the checklist model. Native browser installation, permission review and extension-store acceptance remain open.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-786",
+      "artifact": "products/OP-786/OP-786_Plugin_Release_and_Compatibility_Kit.zip",
+      "sha256": "e1c1fc04a89369e5c0a496b86c4b532d83832d8f7b423cb6cbf7e3c2119cafc8",
+      "batch": "003",
+      "kind": "ZIP package",
+      "member_count": 7,
+      "file_type_counts": {
+        ".csv": 2,
+        ".json": 1,
+        ".md": 3,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Enter one candidate version in `release-manifest.json` and fill `compatibility.csv` with observed tests.",
+      "example_or_check": "Verify dependencies and rights against the actual host. The blank manifest cannot authorise or prove a release.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-787",
+      "artifact": "products/OP-787/OP-787_Conversion_Experiment_Scenario.zip",
+      "sha256": "d46a18918d2f7d2e4610782eed4e2da0789262ac91d7909ebbf36c1e03d40d0c",
+      "batch": "004",
+      "kind": "ZIP package",
+      "member_count": 6,
+      "file_type_counts": {
+        ".cjs": 2,
+        ".html": 1,
+        ".json": 1,
+        ".md": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open `index.html` locally and run `node test.cjs` for the supplied calculation examples.",
+      "example_or_check": "One synthetic kernel example: nA=1000, cA=50, nB=1000, cB=65 → rateA=5, rateB=6.5, difference=1.5. Values are illustrative; full native compatibility is not established.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-788",
+      "artifact": "products/OP-788/OP-788_Domain_Website_Asset_Register.zip",
+      "sha256": "b0ae48c6f611b8fc44abc10289351c7932c26186b77433155b1dbc92493e3f40",
+      "batch": "005",
+      "kind": "ZIP package",
+      "member_count": 10,
+      "file_type_counts": {
+        ".csv": 4,
+        ".json": 2,
+        ".md": 1,
+        ".py": 2,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Copy the blank records from `templates/` to a private folder. The linked tables are `assets.csv`, `renewals.csv`. Run `python validate.py example` before editing.",
+      "example_or_check": "The included synthetic example checks required IDs, fields and links. Run `python report.py example` to inspect estimated cost by due currency. Results are entered records, not independent proof of rights, payment or compliance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-789",
+      "artifact": "products/OP-789/OP-789_Royalty_Income_Statement.zip",
+      "sha256": "c2c35856df91280d770932dd616849935002669795c1d0654259b0aab07f1c49",
+      "batch": "005",
+      "kind": "ZIP package",
+      "member_count": 10,
+      "file_type_counts": {
+        ".csv": 4,
+        ".json": 2,
+        ".md": 1,
+        ".py": 2,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Copy the blank records from `templates/` to a private folder. The linked tables are `licences.csv`, `statements.csv`. Run `python validate.py example` before editing.",
+      "example_or_check": "The included synthetic example checks required IDs, fields and links. Run `python report.py example` to inspect gross, deductions, cash received. Results are entered records, not independent proof of rights, payment or compliance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-790",
+      "artifact": "products/OP-790/OP-790_Digital_Agency_Delivery_Pack.zip",
+      "sha256": "1ea0b5d6f07c8cb08a93176d511d5ce18c149264140bb95752bd660ea7be9d55",
+      "batch": "005",
+      "kind": "ZIP package",
+      "member_count": 11,
+      "file_type_counts": {
+        ".csv": 4,
+        ".json": 2,
+        ".md": 2,
+        ".py": 2,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Copy the blank records from `templates/` to a private folder. The linked tables are `services.csv`, `work.csv`. Run `python validate.py example` before editing.",
+      "example_or_check": "The included synthetic example checks required IDs, fields and links. Run `python report.py example` to inspect delivery states. Results are entered records, not independent proof of rights, payment or compliance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-791",
+      "artifact": "products/OP-791/OP-791_Business_SOP_Delegation.zip",
+      "sha256": "ab300799dfd54a6c2b252eec6dd25583206135daeb8469f43dd69031f154fd4d",
+      "batch": "005",
+      "kind": "ZIP package",
+      "member_count": 11,
+      "file_type_counts": {
+        ".csv": 4,
+        ".json": 2,
+        ".md": 2,
+        ".py": 2,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Copy the blank records from `templates/` to a private folder. The linked tables are `procedures.csv`, `steps.csv`. Run `python validate.py example` before editing.",
+      "example_or_check": "The included synthetic example checks required IDs, fields and links. Run `python report.py example` to inspect step review status. Results are entered records, not independent proof of rights, payment or compliance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-792",
+      "artifact": "products/OP-792/OP-792_Product_Launch_Validation.zip",
+      "sha256": "c16692985134c6074f34e69bb8e44177ffd0552924ce17bce2caace2c10a4b8c",
+      "batch": "005",
+      "kind": "ZIP package",
+      "member_count": 10,
+      "file_type_counts": {
+        ".csv": 4,
+        ".json": 2,
+        ".md": 1,
+        ".py": 2,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Copy the blank records from `templates/` to a private folder. The linked tables are `offers.csv`, `tests.csv`. Run `python validate.py example` before editing.",
+      "example_or_check": "The included synthetic example checks required IDs, fields and links. Run `python report.py example` to inspect test sample size, test observed success. Results are entered records, not independent proof of rights, payment or compliance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-793",
+      "artifact": "products/OP-793/OP-793_Digital_Asset_Commercial_Rights.zip",
+      "sha256": "3c322ed1b952807532c984b140c0d40185031b40e73812962a03b042b1ea3f66",
+      "batch": "005",
+      "kind": "ZIP package",
+      "member_count": 11,
+      "file_type_counts": {
+        ".csv": 4,
+        ".json": 2,
+        ".md": 2,
+        ".py": 2,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Copy the blank records from `templates/` to a private folder. The linked tables are `assets.csv`, `reviews.csv`. Run `python validate.py example` before editing.",
+      "example_or_check": "The included synthetic example checks required IDs, fields and links. Run `python report.py example` to inspect rights review status. Results are entered records, not independent proof of rights, payment or compliance.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-794",
+      "artifact": "products/OP-794/OP-794_Local_Searchable_Knowledge_Base.zip",
+      "sha256": "74d25979913084df4691e80c5afcc828d199120a286d01c6f58397b1f9b00d9e",
+      "batch": "004",
+      "kind": "ZIP package",
+      "member_count": 5,
+      "file_type_counts": {
+        ".cjs": 2,
+        ".html": 1,
+        ".md": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open `index.html` locally and try a search, then adapt the included documentation content.",
+      "example_or_check": "The search model and browser interaction have smoke-test evidence. Check actual documentation scope, accessibility and deployment separately.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-795",
+      "artifact": "products/OP-795/OP-795_Local_Content_Repurposing.zip",
+      "sha256": "34fd89a3507291f653d8756737bba2d5ac39ea5a9afa5df8b71ed237c7316e26",
+      "batch": "005",
+      "kind": "ZIP package",
+      "member_count": 6,
+      "file_type_counts": {
+        ".md": 2,
+        ".py": 2,
+        ".txt": 2
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Run `python repurpose.py example.txt draft.json --max-chars 120` using the provided original sample.",
+      "example_or_check": "Inspect the excerpt and outline; approval remains pending. Use only text you own or are authorised to transform; no automatic publication.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    }
+  ]
+}

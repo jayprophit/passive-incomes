@@ -26,3 +26,7 @@ Copy into an approved private or appropriately redacted product evidence record.
 - [ ] Correct system updated: build stages via the canonical registry; actual commercial release and accounting evidence separately.
 
 If any item fails, record blocker/resolution, retain evidence and retest. A public prototype, licence, demo, planned price or document does not prove readiness, paid sales or profit.
+
+## Mandatory editorial and product-quality evidence
+
+Use the [product quality standard](../docs/product-quality-standard.md) and exact-ID [quality register](../registry/product-quality-register.csv). Verify source claims, remove generic filler and duplicated scope, ground compatibility in actual tests, provide a concrete first-use check and qualified delivery package. A bounded scan, documentation revision or simulated delivery is not independent factual, native spreadsheet or commercial acceptance.

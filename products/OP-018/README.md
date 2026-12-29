@@ -1,15 +1,21 @@
 # OP-018 — Developer starter kits
 
-**Version:** 0.1.0 · **Stage:** Prototype · **Batch:** 003
+**Build stage: prototype · original artifact**
 
-Runnable Python standard-library example, tests, CLI and repository structure.
+A small Python developer starter with a runnable CLI.
 
-[Download source and assets](OP-018_Developer_Starter_Kit.zip). Extract into a local folder and follow the enclosed README.
+[Original artifact](OP-018_Developer_Starter_Kit.zip)
 
-SHA-256: `da2b8538f6b4608e018f1d9b8eb1e398e8ac55558b1bf3c0f9ddc186e68fb2d8`
+## First use
 
-## Qualification
+Run the included Python task-summariser on `examples/tasks.json` and run its tests from the package README.
+
+The starter is a local, narrow project example, not a deployed service.
+
+## Evidence and boundaries
 
 Local deterministic package and relevant automated checks passed; customer, rights, compatibility and delivery qualification outstanding.
 
-[Batch manifest](../evidence/batch-003-manifest.json) · [Package tests](../evidence/batch-003-package-tests.json) · [MIT licence](../../LICENSE)
+Original SHA-256: `da2b8538f6b4608e018f1d9b8eb1e398e8ac55558b1bf3c0f9ddc186e68fb2d8`
+
+[Artifact manifest](../evidence/batch-003-manifest.json) · [Recorded tests](../evidence/batch-003-package-tests.json) · [MIT licence](../../LICENSE) · [Quality standard](../../docs/product-quality-standard.md)

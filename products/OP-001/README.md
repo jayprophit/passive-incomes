@@ -1,20 +1,23 @@
 # OP-001 — Timesheet and pay tracker
 
-**Version:** 0.1.0 · **Build status:** prototype · **Date:** 2026-12-28
+**Build stage: prototype · original artifact**
 
-[Download / open the artifact](OP-001_Timesheet_and_Gross_Pay.xlsx)
+Gross-pay and paid-hours workbook for recorded shifts.
 
-## Scope and use
+[Original artifact](OP-001_Timesheet_and_Gross_Pay.xlsx)
 
-Enter shift date, start/end, break minutes, hourly rate, overtime hours and rate. Calculates overnight shifts, paid hours, standard hours and gross pay; flags incomplete or invalid entries. No net pay, tax or payroll deductions.
+[Delivery edition 0.2](delivery/OP-001_Delivery_Edition_v0.2.zip) — original workbook bytes, full licence, cell-by-cell synthetic examples.
 
-These are blank-input, public starter templates; do not commit customer records to this repository. Yellow worksheet cells are inputs and blue cells are calculated outputs.
+## First use
 
-## Qualification
+Use the versioned delivery edition and follow START_HERE.md in a private workbook copy. Worksheet(s): Timesheet.
 
-Local formula/export checks passed; customer validation, native Excel compatibility, rights and checkout/delivery gates outstanding. See [batch evidence](../evidence/batch-001-manifest.json) and [formula checks](../evidence/batch-001-workbook-tests.json). No commercial launch or sales are asserted.
+Gross pay is not net pay, payroll or tax. Equal start/end is zero. Enter a real date and time, not text; verify overtime rules against your own agreement.
 
-- SHA-256: `19a79b150293efd68d30a100034dadd169a7fb5004163e331487249abf214f3f`
-- Licence: [MIT](../../LICENSE)
-- Source catalogue: [Passive Incomes](https://github.com/jayprophit/passive-incomes), permanent opportunity ID OP-001.
-- [Live registry](../../registry/BUILD_STATUS.md)
+## Evidence and boundaries
+
+Local formula/export checks passed; customer validation, native Excel compatibility, rights and checkout/delivery gates outstanding.
+
+Original SHA-256: `19a79b150293efd68d30a100034dadd169a7fb5004163e331487249abf214f3f`
+
+[Artifact manifest](../evidence/batch-001-manifest.json) · [Recorded tests](../evidence/batch-001-workbook-tests.json) · [MIT licence](../../LICENSE) · [Quality standard](../../docs/product-quality-standard.md)
