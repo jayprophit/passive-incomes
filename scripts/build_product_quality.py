@@ -160,6 +160,9 @@ def audit_one(path):
                         if HYPE.search(line):flags.append({"type":"wording review (not proof of unsupported claim)","file":n,"line":i})
     return {"kind":kind,"members":names,"types":dict(sorted(counts.items())),"embedded_exact_mit_license":license_inside,"workbooks":workbooks,"readme":readme,"schema":schema,"report_specs":reports,"cases":cases,"flags":flags}
 def first_use(oid,a):
+    if {"example.json", "ledger.py", "reports.py"}.issubset(a["members"]):
+        from build_shiftbook import instructions
+        return instructions(int(oid[3:]))
     if oid in NOTES:
         if oid in BUNDLES:
             return ("Use the versioned delivery edition. Open each workbook separately and follow its cell-by-cell synthetic example.","Original bundle components are unchanged. "+NOTES[oid])

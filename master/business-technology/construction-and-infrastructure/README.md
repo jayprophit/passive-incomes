@@ -4,7 +4,7 @@
 
 **Category:** [Business technology](../README.md) · **Subject:** Construction and infrastructure  
 **Items:** 69 · **Waves:** W1: 37, W3: 32 · **Price span:** £4.99–£100  
-**Build status:** `idea`: 61, `prototype`: 8
+**Build status:** `idea`: 47, `prototype`: 22
 
 > Ergynth, construction, transport, rail, finance, property, retail, logistics, health administration
 
@@ -17,28 +17,28 @@
 | [OP-101](op-101-mileage-fuel-and-vehicle-expense-calculator/README.md) | Mileage, fuel and vehicle expense calculator | W1 | £5–£20 per licence | 1–3 days | 2–5 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-101) |
 | [OP-103](op-103-training-and-certification-register/README.md) | Training and certification register | W1 | £10–£50 per licence | 1–3 days | 2–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-103) |
 | [OP-104](op-104-equipment-and-asset-register/README.md) | Equipment and asset register | W1 | £10–£50 per licence | 1–3 days | 2–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-104) |
-| [OP-176](op-176-adjustable-hourly-rates/README.md) | Adjustable hourly rates | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
-| [OP-177](op-177-adjustable-10-hour-and-12-hour-shifts/README.md) | Adjustable 10-hour and 12-hour shifts | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
-| [OP-178](op-178-variable-times-and-shift-allocation/README.md) | Variable times and shift allocation | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
-| [OP-179](op-179-day-and-night-shift-tracker/README.md) | Day and night shift tracker | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
-| [OP-180](op-180-overtime-calculator/README.md) | Overtime calculator | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
-| [OP-181](op-181-weekly-earnings-roll-up/README.md) | Weekly earnings roll-up | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
-| [OP-182](op-182-monthly-earnings-roll-up/README.md) | Monthly earnings roll-up | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
-| [OP-183](op-183-quarterly-earnings-roll-up/README.md) | Quarterly earnings roll-up | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
-| [OP-184](op-184-four-month-earnings-roll-up/README.md) | Four-month earnings roll-up | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
-| [OP-185](op-185-annual-earnings-roll-up/README.md) | Annual earnings roll-up | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
+| [OP-176](op-176-adjustable-hourly-rates/README.md) | Adjustable hourly rates | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-176) |
+| [OP-177](op-177-adjustable-10-hour-and-12-hour-shifts/README.md) | Adjustable 10-hour and 12-hour shifts | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-177) |
+| [OP-178](op-178-variable-times-and-shift-allocation/README.md) | Variable times and shift allocation | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-178) |
+| [OP-179](op-179-day-and-night-shift-tracker/README.md) | Day and night shift tracker | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-179) |
+| [OP-180](op-180-overtime-calculator/README.md) | Overtime calculator | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-180) |
+| [OP-181](op-181-weekly-earnings-roll-up/README.md) | Weekly earnings roll-up | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-181) |
+| [OP-182](op-182-monthly-earnings-roll-up/README.md) | Monthly earnings roll-up | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-182) |
+| [OP-183](op-183-quarterly-earnings-roll-up/README.md) | Quarterly earnings roll-up | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-183) |
+| [OP-184](op-184-four-month-earnings-roll-up/README.md) | Four-month earnings roll-up | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-184) |
+| [OP-185](op-185-annual-earnings-roll-up/README.md) | Annual earnings roll-up | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-185) |
 | [OP-186](op-186-paye-deduction-estimator/README.md) | PAYE deduction estimator | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
 | [OP-187](op-187-cis-deduction-estimator/README.md) | CIS deduction estimator | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
-| [OP-188](op-188-mileage-tracker/README.md) | Mileage tracker | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
-| [OP-189](op-189-vehicle-fuel-expense-register/README.md) | Vehicle fuel expense register | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
-| [OP-190](op-190-earnings-and-overtime-calculator/README.md) | Earnings and overtime calculator | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
+| [OP-188](op-188-mileage-tracker/README.md) | Mileage tracker | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-188) |
+| [OP-189](op-189-vehicle-fuel-expense-register/README.md) | Vehicle fuel expense register | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-189) |
+| [OP-190](op-190-earnings-and-overtime-calculator/README.md) | Earnings and overtime calculator | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-190) |
 | [OP-191](op-191-cash-flow-forecasting/README.md) | Cash flow forecasting | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
 | [OP-192](op-192-profit-and-loss-dashboard/README.md) | Profit and loss dashboard | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
 | [OP-193](op-193-complete-small-business-management-suite/README.md) | Complete small business management suite | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
 | [OP-194](op-194-self-employed-earnings-calculator/README.md) | Self-employed earnings calculator | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
 | [OP-195](op-195-site-diary/README.md) | Site diary | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
 | [OP-196](op-196-site-reporting-templates/README.md) | Site reporting templates | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
-| [OP-197](op-197-shift-planning-dashboard/README.md) | Shift planning dashboard | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
+| [OP-197](op-197-shift-planning-dashboard/README.md) | Shift planning dashboard | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-197) |
 | [OP-198](op-198-supervisor-administration-bundle/README.md) | Supervisor administration bundle | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
 | [OP-199](op-199-complete-construction-administration-bundle/README.md) | Complete construction administration bundle | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
 | [OP-200](op-200-customised-company-edition/README.md) | Customised company edition | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |

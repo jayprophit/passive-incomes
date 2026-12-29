@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "shifts": [
+    {"id":"sample-1","site":"West yard","date":"2026-12-31","start":"19:00","end":"07:00","kind":"night","state":"worked","breakMin":30,"rate":1800,"after":480,"factor":150,"miles10":155,"fuel":3200},
+    {"id":"sample-2","site":"East depot","date":"2027-01-01","start":"09:00","end":"19:00","kind":"day","state":"worked","breakMin":60,"rate":1600,"after":480,"factor":100,"miles10":84,"fuel":0},
+    {"id":"sample-3","site":"West yard","date":"2027-01-04","start":"07:00","end":"17:00","kind":"day","state":"planned","breakMin":0,"rate":1700,"after":480,"factor":150,"miles10":155,"fuel":0}
+  ]
+}
