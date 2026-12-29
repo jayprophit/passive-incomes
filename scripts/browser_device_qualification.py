@@ -39,7 +39,7 @@ with sync_playwright() as p:
                 else:
                     raise RuntimeError("Server not ready")
                 for engine in ("chromium", "firefox", "webkit"):
-                    browser = getattr(p, engine).Launch()
+                    browser = getattr(p, engine).launch()
                     try:
                         for name, width, height, touch in [
                             ("desktop", 1440, 900, False),
