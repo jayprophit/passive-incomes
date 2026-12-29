@@ -36,28 +36,28 @@ OP-103,Training and certification register,prototype,f8044180a43f6ffa37a48d958ce
 OP-104,Equipment and asset register,prototype,ac1040e9cd4e59cd6d90be3f09e8f5f25c7ee0b5a2314098b46aa81025f7338f,artifact structure/content scan; concise first-use guide,products/OP-104/README.md,original relies on repository licence; v0.2 delivery edition includes full MIT text,No flags in bounded wording/structure scan; human review still required; self-contained licence and example edition created,not established
 OP-105,STEM experiment guides and revision packs,idea,,planned; no artifact to review,,,,not established
 OP-106,The Architecture of Shadows reference publication,idea,,planned; no artifact to review,,,,not established
-OP-176,Adjustable hourly rates,idea,,planned; no artifact to review,,,,not established
-OP-177,Adjustable 10-hour and 12-hour shifts,idea,,planned; no artifact to review,,,,not established
-OP-178,Variable times and shift allocation,idea,,planned; no artifact to review,,,,not established
-OP-179,Day and night shift tracker,idea,,planned; no artifact to review,,,,not established
-OP-180,Overtime calculator,idea,,planned; no artifact to review,,,,not established
-OP-181,Weekly earnings roll-up,idea,,planned; no artifact to review,,,,not established
-OP-182,Monthly earnings roll-up,idea,,planned; no artifact to review,,,,not established
-OP-183,Quarterly earnings roll-up,idea,,planned; no artifact to review,,,,not established
-OP-184,Four-month earnings roll-up,idea,,planned; no artifact to review,,,,not established
-OP-185,Annual earnings roll-up,idea,,planned; no artifact to review,,,,not established
+OP-176,Adjustable hourly rates,prototype,87f2052e470d899d96df10e21f2d994f383304fd356618c233fa5c40216917ab,artifact structure/content scan; concise first-use guide,products/OP-176/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-177,Adjustable 10-hour and 12-hour shifts,prototype,d67057f5b55f7ef8805605768c42c85483596fda9b49d80d41ea63e605ea843c,artifact structure/content scan; concise first-use guide,products/OP-177/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-178,Variable times and shift allocation,prototype,8e732c7b5bf052c2d908963dbe935454010b5018281c57807ffe810c78a019bb,artifact structure/content scan; concise first-use guide,products/OP-178/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-179,Day and night shift tracker,prototype,97755a23710a8e2bbc5955624f199bfc780c8fcac60aecf5edf2173858f9e8ed,artifact structure/content scan; concise first-use guide,products/OP-179/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-180,Overtime calculator,prototype,b90fe003944f8f1b2e5b2a2427d1b55b5fb8208648c9e638a2c1fd52e89411c0,artifact structure/content scan; concise first-use guide,products/OP-180/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-181,Weekly earnings roll-up,prototype,9a056278c25e462ad7d605b71ed8bd94163a765a7b4001d67e5758580f3f773f,artifact structure/content scan; concise first-use guide,products/OP-181/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-182,Monthly earnings roll-up,prototype,366e4fc5ddf5b7ae82e1b56f4a373a684c3176eac793daf7aee6fc05efc8789b,artifact structure/content scan; concise first-use guide,products/OP-182/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-183,Quarterly earnings roll-up,prototype,687d167f4e128579946012f35b10b19953a0199b82c9a7116b9bde0219e48a38,artifact structure/content scan; concise first-use guide,products/OP-183/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-184,Four-month earnings roll-up,prototype,5dac15f1b14045bb2b5bc8db19ca496626fe62359c4e583466b4866d9bdc1d30,artifact structure/content scan; concise first-use guide,products/OP-184/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-185,Annual earnings roll-up,prototype,013efc9552960ceb0f7b21434d97d7fbd19603f2d6e78ef091d7fd7848864710,artifact structure/content scan; concise first-use guide,products/OP-185/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-186,PAYE deduction estimator,idea,,planned; no artifact to review,,,,not established
 OP-187,CIS deduction estimator,idea,,planned; no artifact to review,,,,not established
-OP-188,Mileage tracker,idea,,planned; no artifact to review,,,,not established
-OP-189,Vehicle fuel expense register,idea,,planned; no artifact to review,,,,not established
-OP-190,Earnings and overtime calculator,idea,,planned; no artifact to review,,,,not established
+OP-188,Mileage tracker,prototype,396dc828c9d2dd600812e6a86d509c568bca0d76d4b586791aa8801df51a5ee5,artifact structure/content scan; concise first-use guide,products/OP-188/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-189,Vehicle fuel expense register,prototype,f90428a5e50b638ec091cdb40a2e68eb1eee87792f071b1be7e4691ffb55718d,artifact structure/content scan; concise first-use guide,products/OP-189/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-190,Earnings and overtime calculator,prototype,6fb7e1d6e93c464219253a8c5e51a963b8573631977873945e10265a9017f371,artifact structure/content scan; concise first-use guide,products/OP-190/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-191,Cash flow forecasting,idea,,planned; no artifact to review,,,,not established
 OP-192,Profit and loss dashboard,idea,,planned; no artifact to review,,,,not established
 OP-193,Complete small business management suite,idea,,planned; no artifact to review,,,,not established
 OP-194,Self-employed earnings calculator,idea,,planned; no artifact to review,,,,not established
 OP-195,Site diary,idea,,planned; no artifact to review,,,,not established
 OP-196,Site reporting templates,idea,,planned; no artifact to review,,,,not established
-OP-197,Shift planning dashboard,idea,,planned; no artifact to review,,,,not established
+OP-197,Shift planning dashboard,prototype,67c74ac435d32bf49cc15860f36c8f4bf21fd4ccd771635db8ca9867d04071cc,artifact structure/content scan; concise first-use guide,products/OP-197/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-198,Supervisor administration bundle,idea,,planned; no artifact to review,,,,not established
 OP-199,Complete construction administration bundle,idea,,planned; no artifact to review,,,,not established
 OP-200,Customised company edition,idea,,planned; no artifact to review,,,,not established

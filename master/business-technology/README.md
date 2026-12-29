@@ -12,7 +12,7 @@
 | Subjects | 7 |
 | Launch phases | W1 (88), W2 (6), W3 (72), W4 (49), W5 (1) |
 | Price span (listed prices) | £4–£2,500 |
-| Build status | `idea` (150), `prototype` (66) |
+| Build status | `idea` (136), `prototype` (80) |
 
 ## Subjects in this category
 
@@ -108,28 +108,28 @@
 | [OP-101](construction-and-infrastructure/op-101-mileage-fuel-and-vehicle-expense-calculator/README.md) | Mileage, fuel and vehicle expense calculator | Construction and infrastructure | W1 | £5–£20 per licence | `prototype` |
 | [OP-103](construction-and-infrastructure/op-103-training-and-certification-register/README.md) | Training and certification register | Construction and infrastructure | W1 | £10–£50 per licence | `prototype` |
 | [OP-104](construction-and-infrastructure/op-104-equipment-and-asset-register/README.md) | Equipment and asset register | Construction and infrastructure | W1 | £10–£50 per licence | `prototype` |
-| [OP-176](construction-and-infrastructure/op-176-adjustable-hourly-rates/README.md) | Adjustable hourly rates | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
-| [OP-177](construction-and-infrastructure/op-177-adjustable-10-hour-and-12-hour-shifts/README.md) | Adjustable 10-hour and 12-hour shifts | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
-| [OP-178](construction-and-infrastructure/op-178-variable-times-and-shift-allocation/README.md) | Variable times and shift allocation | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
-| [OP-179](construction-and-infrastructure/op-179-day-and-night-shift-tracker/README.md) | Day and night shift tracker | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
-| [OP-180](construction-and-infrastructure/op-180-overtime-calculator/README.md) | Overtime calculator | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
-| [OP-181](construction-and-infrastructure/op-181-weekly-earnings-roll-up/README.md) | Weekly earnings roll-up | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
-| [OP-182](construction-and-infrastructure/op-182-monthly-earnings-roll-up/README.md) | Monthly earnings roll-up | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
-| [OP-183](construction-and-infrastructure/op-183-quarterly-earnings-roll-up/README.md) | Quarterly earnings roll-up | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
-| [OP-184](construction-and-infrastructure/op-184-four-month-earnings-roll-up/README.md) | Four-month earnings roll-up | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
-| [OP-185](construction-and-infrastructure/op-185-annual-earnings-roll-up/README.md) | Annual earnings roll-up | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-176](construction-and-infrastructure/op-176-adjustable-hourly-rates/README.md) | Adjustable hourly rates | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `prototype` |
+| [OP-177](construction-and-infrastructure/op-177-adjustable-10-hour-and-12-hour-shifts/README.md) | Adjustable 10-hour and 12-hour shifts | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `prototype` |
+| [OP-178](construction-and-infrastructure/op-178-variable-times-and-shift-allocation/README.md) | Variable times and shift allocation | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `prototype` |
+| [OP-179](construction-and-infrastructure/op-179-day-and-night-shift-tracker/README.md) | Day and night shift tracker | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `prototype` |
+| [OP-180](construction-and-infrastructure/op-180-overtime-calculator/README.md) | Overtime calculator | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `prototype` |
+| [OP-181](construction-and-infrastructure/op-181-weekly-earnings-roll-up/README.md) | Weekly earnings roll-up | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `prototype` |
+| [OP-182](construction-and-infrastructure/op-182-monthly-earnings-roll-up/README.md) | Monthly earnings roll-up | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `prototype` |
+| [OP-183](construction-and-infrastructure/op-183-quarterly-earnings-roll-up/README.md) | Quarterly earnings roll-up | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `prototype` |
+| [OP-184](construction-and-infrastructure/op-184-four-month-earnings-roll-up/README.md) | Four-month earnings roll-up | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `prototype` |
+| [OP-185](construction-and-infrastructure/op-185-annual-earnings-roll-up/README.md) | Annual earnings roll-up | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `prototype` |
 | [OP-186](construction-and-infrastructure/op-186-paye-deduction-estimator/README.md) | PAYE deduction estimator | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
 | [OP-187](construction-and-infrastructure/op-187-cis-deduction-estimator/README.md) | CIS deduction estimator | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
-| [OP-188](construction-and-infrastructure/op-188-mileage-tracker/README.md) | Mileage tracker | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
-| [OP-189](construction-and-infrastructure/op-189-vehicle-fuel-expense-register/README.md) | Vehicle fuel expense register | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
-| [OP-190](construction-and-infrastructure/op-190-earnings-and-overtime-calculator/README.md) | Earnings and overtime calculator | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-188](construction-and-infrastructure/op-188-mileage-tracker/README.md) | Mileage tracker | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `prototype` |
+| [OP-189](construction-and-infrastructure/op-189-vehicle-fuel-expense-register/README.md) | Vehicle fuel expense register | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `prototype` |
+| [OP-190](construction-and-infrastructure/op-190-earnings-and-overtime-calculator/README.md) | Earnings and overtime calculator | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `prototype` |
 | [OP-191](construction-and-infrastructure/op-191-cash-flow-forecasting/README.md) | Cash flow forecasting | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
 | [OP-192](construction-and-infrastructure/op-192-profit-and-loss-dashboard/README.md) | Profit and loss dashboard | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
 | [OP-193](construction-and-infrastructure/op-193-complete-small-business-management-suite/README.md) | Complete small business management suite | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
 | [OP-194](construction-and-infrastructure/op-194-self-employed-earnings-calculator/README.md) | Self-employed earnings calculator | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
 | [OP-195](construction-and-infrastructure/op-195-site-diary/README.md) | Site diary | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
 | [OP-196](construction-and-infrastructure/op-196-site-reporting-templates/README.md) | Site reporting templates | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
-| [OP-197](construction-and-infrastructure/op-197-shift-planning-dashboard/README.md) | Shift planning dashboard | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-197](construction-and-infrastructure/op-197-shift-planning-dashboard/README.md) | Shift planning dashboard | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `prototype` |
 | [OP-198](construction-and-infrastructure/op-198-supervisor-administration-bundle/README.md) | Supervisor administration bundle | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
 | [OP-199](construction-and-infrastructure/op-199-complete-construction-administration-bundle/README.md) | Complete construction administration bundle | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
 | [OP-200](construction-and-infrastructure/op-200-customised-company-edition/README.md) | Customised company edition | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |

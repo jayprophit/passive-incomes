@@ -5,13 +5,14 @@
 [![Public report](https://img.shields.io/badge/public_report-REPORT.md-blue)](REPORT.md)
 [![Catalogue](https://img.shields.io/badge/catalogue-835_opportunities-green)](master/README.md)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
-[![Build yield](https://img.shields.io/badge/build_yield-130%2F835_prototypes-orange)](docs/gap-analysis.md)
+[![Build yield](https://img.shields.io/badge/build_yield-156%2F835_prototypes-orange)](registry/BUILD_STATUS.md)
 [![Cross-platform](https://img.shields.io/badge/platforms-Windows_%7C_macOS_%7C_Linux_%7C_iOS_%7C_Android-blue)](docs/platform-compatibility.md)
 
 ## Start here
 
 | I want to… | Open |
 |---|---|
+| Record shifts, compare overtime and export reports | [Shiftbook and 13 report components](docs/shiftbook.md) |
 | Build or qualify the next item | [Prioritised build queue](registry/BUILD_QUEUE.md) |
 | Screen and refine every product | [Quality and verification standard](quality/README.md) |
 | View the eight non-transactional product offer previews | [Local product previews](commercial/offer-previews/README.md) |
@@ -37,17 +38,17 @@ The original catalogue paths and opportunity IDs are preserved. `master/` is the
 - **A public report** ([`REPORT.md`](REPORT.md)) summarising the portfolio, its structure, the delivery waves, the evidence and the caveats.
 - **A browsable master library** under [`master/`](master/README.md) — a **master** folder containing one folder per **category** (commercial division), one folder per **subject** (market segment) inside that, and one folder per **product** inside that. Each product folder holds its own `README.md` record.
 - **Machine-readable data** under [`data/`](data/README.md) — the original 921-row register, the live 835-row catalogue (742 original opportunities + 93 appended) and category/subject indexes.
-- **A product library** under [`products/`](products/README.md) — published build artifacts keyed by permanent opportunity ID. Batches 001–011 contain the original workbooks, bundles, template/design/online-business packages and quality refinements; **Batch 007** adds 8 further prototypes (OP-043 and OP-045 full-stack cross-platform PWA apps; OP-052 WebAudio plugin/instrument pack; OP-100 game asset pack; OP-142 motion templates; OP-251 CAD/STL/DXF design bundle; OP-270 SVG icons/stock images; OP-438 synthesized sample library), for **138 prototypes total**; two existing canonical assets are specified and linked, not duplicated. Batch 008 adds 20 further prototypes (OP-796–OP-815: contract/policy starter packs, two full-stack apps, stock/visual/audio/motion asset packs and business blueprints); Batch 009 adds 12 validation/data/API/DePIN/automation/localisation/agent/build-once prototypes (OP-816–OP-827); Batch 010 adds 8 blockchain/crypto/fiat/NFT/DeFi/staking/mining/paper-trading prototypes (OP-828–OP-835). All 93 appended opportunities have prototypes.
+- **A product library** under [`products/`](products/README.md) — published build artifacts keyed by permanent opportunity ID. Batches 001–011 contain the original workbooks, bundles, template/design/online-business packages and quality refinements; **Batch 007** adds 8 further prototypes (OP-043 and OP-045 full-stack cross-platform PWA apps; OP-052 WebAudio plugin/instrument pack; OP-100 game asset pack; OP-142 motion templates; OP-251 CAD/STL/DXF design bundle; OP-270 SVG icons/stock images; OP-438 synthesized sample library), as part of the first 138 prototype entries; two existing canonical assets are specified and linked, not duplicated. Batch 008 adds 20 further prototypes (OP-796–OP-815: contract/policy starter packs, two full-stack apps, stock/visual/audio/motion asset packs and business blueprints); Batch 009 adds 12 validation/data/API/DePIN/automation/localisation/agent/build-once prototypes (OP-816–OP-827); Batch 010 adds 8 blockchain/crypto/fiat/NFT/DeFi/staking/mining/paper-trading prototypes (OP-828–OP-835). All 93 appended opportunities have prototypes.
 - **Engineering knowledge layer:** see [`engineering-knowledge/`](engineering-knowledge/README.md) for source, building-block, requirement, gap, work-package and traceability registries (adapted Universal Document-to-Architecture protocol; existing authoritative registries remain authoritative).
 - **Cross-platform and full-stack:** see [`docs/platform-compatibility.md`](docs/platform-compatibility.md) (OS/device/browser matrix), [`docs/fullstack-architecture.md`](docs/fullstack-architecture.md) (PWA + Python stdlib API + SQLite pattern) and [`design-library/`](design-library/README.md) (templates, blueprints, schematics, designs and multiple-choice matrices).
 - **A build register** ([`registry/built-products.csv`](registry/built-products.csv)) — the place to record the repository or app that implements each item, so every entry can cite the repo that was built for it — with a [live build dashboard](registry/BUILD_STATUS.md) and an [existing-asset audit queue](registry/asset-audit-queue.csv).
 - **Reference registers** under [`docs/`](docs/) — market evidence, revenue models, repository lineage, methodology and a build guide.
 
-Every opportunity has a permanent ID, `OP-001` through `OP-835`, so it can be referenced, discussed, built and cited without ambiguity. Current live yield: **138 prototypes, 2 specifications, 695 ideas, 0 commercial releases**.
+Every opportunity has a permanent ID, `OP-001` through `OP-835`, so it can be referenced, discussed, built and cited without ambiguity. Current coverage includes **156 prototype entries, 2 specifications, 677 ideas and 0 commercial releases**. Several components share an implementation.
 
 ### What this repository is not
 
-It is **not** a claim that 835 products are launched, ready or validated. Nothing here is marked as commercially launched. The [live build dashboard](registry/BUILD_STATUS.md) tracks actual prototypes separately: **138 prototypes, 2 specs, 695 ideas, 0 beta/built/released**. The original portfolio snapshot's commercial status column says `Not started` for 718 items and `Audit required` for 24. Prices, timelines, adoption horizons and market theses are **planning estimates and hypotheses** drawn from the source portfolio. See [Scope, caveats and responsible use](#scope-caveats-and-responsible-use).
+It is **not** a claim that 835 products are launched, ready or validated. Nothing here is marked as commercially launched. The [live build dashboard](registry/BUILD_STATUS.md) tracks actual prototypes separately: **156 prototypes, 2 specs, 677 ideas, 0 beta/built/released**. The original portfolio snapshot's commercial status column says `Not started` for 718 items and `Audit required` for 24. Prices, timelines, adoption horizons and market theses are **planning estimates and hypotheses** drawn from the source portfolio. See [Scope, caveats and responsible use](#scope-caveats-and-responsible-use).
 
 ---
 
@@ -66,7 +67,7 @@ The original 921-row Excel/CSV snapshot is unchanged. The append-only intake add
 ### v3.0.0 additions — product-business foundations, hardening and gap closure
 
 - **Production hardening:** all 7 built full-stack apps (OP-043, OP-045, OP-803, OP-804, OP-816, OP-819, OP-828) gained optional auth, security headers/CSP, rate limiting, TLS option, fail-closed startup validation, validated JSON restore and production tests. Not externally audited or penetration-tested — see [`docs/production-hardening.md`](docs/production-hardening.md).
-- **All catalogue gaps covered at topic level:** Batch 011 builds 8 existing opportunities across the previously zero-coverage categories/subjects — Sustainability (OP-054, OP-124), Scientific intelligence (OP-034, OP-055), Infrastructure (OP-048, OP-136), Research & development (OP-085, OP-088). Now **138 prototypes / 835 opportunities (16.53%)**, all 14 categories and 19 subjects with ≥1 prototype, 695 ideas, 2 specs, 0 releases.
+- **All catalogue gaps covered at topic level:** Batch 011 builds 8 existing opportunities across the previously zero-coverage categories/subjects — Sustainability (OP-054, OP-124), Scientific intelligence (OP-034, OP-055), Infrastructure (OP-048, OP-136), Research & development (OP-085, OP-088). At Batch 011, **138 prototypes / 835 opportunities (16.53%)**, all 14 categories and 19 subjects with ≥1 prototype, 695 ideas, 2 specs, 0 releases.
 - **Verification:** [`verification/`](verification/README.md) claims register, source register, 98 creator-platform rows and 23 blockchain-model rows pending primary-source/legal review; offline checker only.
 - **Legal/rights/privacy/compliance/governance/consensus:** [`legal/`](legal/README.md) policy templates, data/IP registers, compliance register, UK/EU/US starting checklists, charter, consensus/decision model, incident response. **Not legal advice.**
 - **Commercial infrastructure:** [`commerce/`](commerce/README.md) product hypotheses, pricing calculator, licence-key tool, support/refund/SLA, launch plan, analytics/tax templates.

@@ -27,12 +27,12 @@ source_entry_id: "SRC-0181"
 provenance: "Initial digital products and spreadsheet components; Detailed feed ingestion"
 trace_resolution: "New granular opportunity"
 product_folder: "master/business-technology/construction-and-infrastructure/op-181-weekly-earnings-roll-up/"
-build_status: "idea"
-repository_built: null
-artifact_url: null
-built_by: null
-built_at: null
-build_notes: null
+build_status: "prototype"
+repository_built: "https://github.com/jayprophit/passive-incomes/tree/main/products/OP-181"
+artifact_url: "https://github.com/jayprophit/passive-incomes/blob/main/products/OP-181/OP-181_Shiftbook_Report_v0.1.0.zip"
+built_by: "Kai (AI-assisted)"
+built_at: "2026-12-29"
+build_notes: "Shiftbook component for weekly earnings roll-up. Tested the extracted command and browser calculation against synthetic shifts. Physical device, independent, rights, customer and delivery checks remain open."
 ---
 
 # OP-181 — Weekly earnings roll-up
@@ -101,12 +101,12 @@ build_notes: null
 
 | Field | Value |
 |---|---|
-| Build status | `idea` |
-| Repository built | _not yet built_ |
-| Artifact / app URL | _none_ |
-| Built by | — |
-| Built at | — |
-| Notes | — |
+| Build status | `prototype` |
+| Repository built | <https://github.com/jayprophit/passive-incomes/tree/main/products/OP-181> |
+| Artifact / app URL | <https://github.com/jayprophit/passive-incomes/blob/main/products/OP-181/OP-181_Shiftbook_Report_v0.1.0.zip> |
+| Built by | Kai (AI-assisted) |
+| Built at | 2026-12-29 |
+| Notes | Shiftbook component for weekly earnings roll-up. Tested the extracted command and browser calculation against synthetic shifts. Physical device, independent, rights, customer and delivery checks remain open. |
 
 **Is this built?** Add the repository URL (and optional app URL) to
 [`registry/built-products.csv`](../../../../registry/built-products.csv) and open a pull request,

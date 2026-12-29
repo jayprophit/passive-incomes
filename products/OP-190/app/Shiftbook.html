@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="book-key" content="">
+<meta name="theme-color" content="#142d3e">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Shiftbook · Hours and earnings</title>
+<style>
+:root{--ink:#132d40;--muted:#526a78;--bg:#f2f5f6;--edge:#d7e2e6;--sun:#ffab54;--sea:#087c70;--paper:white;--radius:18px;font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-variant-numeric:tabular-nums}
+*{box-sizing:border-box}body,h1,h2,h3,p,dl,dd{margin:0}button,input,select{font:inherit;color:inherit;max-width:100%;min-width:0}
+button,select,summary{cursor:pointer}button,select,input{border:1px solid #bfced4;background:#fff;min-height:44px;padding:9px 14px;border-radius:10px}
+button{font-weight:650;font-size:.9rem;display:inline-flex;align-items:center;justify-content:center;gap:7px;transition:background .15s}
+button:hover{background:#eaf2f3}button:disabled{opacity:.5;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #1276b2;outline-offset:3px}
+button.primary{background:var(--ink);color:white;border-color:var(--ink)}button.primary:hover{background:#23516c}
+button.sun{background:var(--sun);color:#192d39;border-color:transparent}button.sun:hover{background:#ffbf77}
+button.text{background:none;border-color:transparent;color:var(--sea)}button.text:hover{background:#edf6f5}
+.glyph{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{width:min(1100px,92%);margin:auto}.flex,.split,.cluster,.brand{display:flex;align-items:center;gap:12px}.split{justify-content:space-between}.cluster{gap:7px;flex-wrap:wrap}
+header{background:white;border-bottom:1px solid var(--edge)}header .wrap{min-height:76px}.brand{font-size:1.35rem;font-weight:800;letter-spacing:-.06em;gap:9px}.brand svg{width:35px;height:35px}
+small,.note,.muted{color:var(--muted);font-size:.86rem}#mode{font-size:.78rem;background:#edf5f3;border-radius:20px;padding:6px 11px;display:inline-flex;align-items:center;gap:7px;color:#226960;font-weight:600}
+#mode:before{content:'';display:inline-block;width:7px;height:7px;border-radius:100%;background:var(--sea)}
+main{padding:28px 0}h1,h2,h3{letter-spacing:-.04em;line-height:1.18}h1{font-size:clamp(1.65rem,3.4vw,2.15rem)}h2{font-size:1.22rem}h3{font-size:1.02rem}
+label{font-weight:600;font-size:.88rem;min-width:0;display:grid;gap:5px}label input,label select{font-weight:450;font-size:1rem;width:100%;padding:8px 10px}
+.kicker{font-size:.72rem;color:var(--muted);letter-spacing:.12em;text-transform:uppercase;font-weight:750;margin-bottom:5px}
+.period{margin-bottom:22px;gap:16px;flex-wrap:wrap}.period .cluster{gap:6px}.period select{font-weight:600;font-size:.9rem}.icon{padding:10px;min-width:44px}
+#add{margin-left:8px}#notice,#exampleBar{padding:13px 18px;background:#fff1df;border-radius:12px;margin-bottom:18px;font-size:.9rem}
+#notice{background:#fbe9e4;color:#882d19;overflow-wrap:anywhere}
+#exampleBar button{min-height:36px;padding:6px 12px}#exampleBar{border:1px solid #f5d4aa}
+.summary{display:grid;grid-template-columns:1.05fr 1.5fr;gap:16px}
+.panel{background:white;border:1px solid var(--edge);border-radius:var(--radius);overflow:hidden;min-width:0}
+.hero{background:var(--ink);color:white;position:relative;padding:25px 26px 23px;isolation:isolate;border:0;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+.hero svg.art{position:absolute;top:-10px;right:-28px;z-index:-1;width:47%;max-width:224px;opacity:.95}
+.hero .kicker{color:#c3d5df}.hero #gross{font-size:clamp(2rem,4vw,2.85rem);font-weight:720;line-height:1.2;letter-spacing:-.05em;overflow-wrap:anywhere;text-shadow:0 1px 4px #142d3e}
+.hero p{color:#cadddf;font-size:.86rem;margin-top:5px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;border-top:1px solid #ffffff30;padding-top:16px}
+dt{font-size:.8rem;color:var(--muted)}dd{font-weight:670;font-size:1.15rem;letter-spacing:-.025em;overflow-wrap:anywhere}.hero dt{color:#c3d5df}.hero dd{font-size:1.28rem}
+.chartbox{padding:22px 24px 18px;display:flex;flex-direction:column}.legend{display:flex;align-items:center;gap:13px;font-size:.77rem;color:var(--muted)}
+.dot{width:10px;height:10px;display:inline-block;border-radius:3px;margin-right:6px;background:var(--sea)}.forecast{background:#f5a14b}
+#chart{display:flex;flex:1;align-items:stretch;gap:5px;margin:20px 0 12px;min-height:114px}
+.bin{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:.75rem;color:var(--muted);position:relative}
+.bin b{font-size:.74rem;font-weight:650;color:var(--ink)}.track{display:flex;justify-content:flex-start;flex-direction:column-reverse;flex:1;background:#f0f4f5;min-height:64px;width:min(74%,38px);border-radius:6px;overflow:hidden}
+.track i{background:var(--sea)}.track i+ i{background:repeating-linear-gradient(-45deg,#ffad56 0 4px,#ffcf94 4px 6px)}
+#plannedLine{font-size:.85rem;border-top:1px solid var(--edge);padding-top:12px;line-height:1.5;color:var(--muted)}
+#plannedLine strong{color:var(--ink)}
+#stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--edge);margin-top:16px}#stats div{background:white;padding:16px 20px}
+.log{margin-top:24px}#logHead{padding:18px 22px;flex-wrap:wrap}.pill{font-size:.76rem;color:var(--sea);background:#e6f4f0;border-radius:6px;padding:4px 8px;font-weight:650}.pill.plan{background:#fff0da;color:#88450c}
+.row{display:grid;grid-template-columns:minmax(0,1.4fr) 1fr 1fr .85fr 1fr auto;align-items:center;gap:12px;border-top:1px solid var(--edge);padding:14px 22px;font-size:.94rem}
+.row small,.row strong{display:block;overflow-wrap:anywhere}.row strong{font-weight:650}.row .amount{text-align:right;overflow-wrap:anywhere}
+.row .date{display:flex;align-items:center;gap:11px;min-width:0}.tile{background:#edf2f6;color:var(--ink);width:43px;border-radius:10px;text-align:center;flex:none;font-weight:650;padding:5px 0}
+.tile small{font-size:.67rem;display:block;text-transform:uppercase;line-height:1.25}.tag{font-size:.76rem;color:var(--muted)}.row .pill{justify-self:start}.row .icon{border-color:transparent}
+#empty{text-align:center;padding:28px 22px 32px;border-top:1px solid var(--edge)}#empty p{margin:6px 0 14px;font-size:.93rem;color:var(--muted)}
+footer{padding:20px 0 32px}summary{font-weight:650;color:var(--ink);padding:9px 0}footer p{max-width:84ch;margin:8px 0}
+dialog{padding:0;width:min(540px,95vw);border:0;border-radius:20px;box-shadow:0 25px 80px #122b4044;color:inherit;max-height:92vh;max-height:92dvh}
+dialog::backdrop{background:#112c3fa8}body:has(dialog[open]){overflow:hidden}.inner{padding:20px 24px 24px}dialog h2{font-size:1.45rem}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 14px;margin-top:12px}.wide{grid-column:1/-1}
+input[type=date],input[type=time]{min-height:44px;display:block}input::-webkit-date-and-time-value{text-align:left}
+dialog .split{flex-wrap:wrap}dialog .cluster button{flex:1}.presets{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.presets button{font-size:.8rem;padding:5px 13px;min-height:38px}
+#estimate{margin:14px 0;display:block;border-radius:10px;padding:12px 14px;background:#e9f4f2;color:#115e55;font-weight:600;font-size:.94rem}
+.danger,button.danger{color:#a12c20}.error{color:#962617;font-size:.9rem;margin:10px 0}.error:empty{display:none}#file{padding:10px;margin:10px 0}#dataDialog h3{margin:17px 0 5px}#dataDialog .cluster{margin-top:10px}#dataDialog p{margin:8px 0}
+[hidden]{display:none!important}.sr{position:absolute;clip:rect(0,0,0,0);width:1px;height:1px;overflow:hidden}
+@media(max-width:850px){.summary{grid-template-columns:1fr 1.2fr}.chartbox,.hero{padding:19px}.wrap{width:94%}.row{grid-template-columns:1.4fr 1fr 1fr .85fr 1fr auto;gap:8px;padding:12px 15px}.row .date{gap:8px}.row small{font-size:.78rem}#stats div{padding:13px}.hero svg.art{width:43%}#chart{gap:2px}.chartbox .split{flex-wrap:wrap}}
+@media(max-width:700px){.wrap{width:92%}#mode{display:none}header .wrap{min-height:64px}.brand{font-size:1.17rem}.brand svg{width:30px;height:30px}header .cluster{gap:2px}header button{padding:7px 10px;font-size:.83rem}main{padding:20px 0}.summary{grid-template-columns:1fr;gap:12px}.hero{padding:21px;gap:16px}.hero #gross{font-size:2.35rem}.hero svg.art{width:43%}.period{margin-bottom:15px;gap:12px}.period .cluster{width:100%}.period select{flex:1;max-width:150px}.period button,.period select{padding:8px 10px}#add{margin-left:auto}#stats{grid-template-columns:1fr 1fr;margin-top:12px}#stats div{padding:12px 16px}.chartbox{padding:17px 18px}.chartbox .split{gap:8px}#chart{min-height:100px;margin:12px 0}.track{min-height:54px}.row{grid-template-columns:minmax(0,1fr) auto auto;gap:5px 8px;padding:14px 15px}.row .date{grid-column:1;grid-row:1}.row .times{grid-column:1;grid-row:2}.row .hours{grid-column:2;grid-row:2;text-align:right}.row .amount{grid-column:2;grid-row:1}.row .pill{grid-column:1;grid-row:3}.row .icon{grid-column:3;grid-row:1/3;padding:8px}.row .tile{display:none}#logHead{padding:14px 15px}.log{margin-top:15px}.inner{padding:16px}.fields{gap:11px}.hideSmall{display:none}.legend{gap:9px}small,.note{font-size:.81rem}.bin b{font-size:.66rem}.bin{font-size:.66rem}.bin.dense b{visibility:hidden}#exampleBar{font-size:.8rem;gap:8px}#exampleBar button{flex-shrink:0}h2{font-size:1.1rem}}
+@media(max-width:380px){.brand{font-size:1.05rem}header button{padding:6px 8px}.period select,.period button{padding:7px}.period .cluster{gap:4px}#add .glyph{display:none}.hero svg.art{opacity:.55}#stats dd{font-size:1rem}.row{grid-template-columns:minmax(0,1fr) minmax(0,.88fr) 44px}.row>*{min-width:0}#logHead .cluster{width:100%}#logHead button{flex:1}}
+@media print{header button,button,.period .cluster,#mode,footer details,.chartbox,#notice{display:none!important}.summary{display:block}.hero,.hero dt,.hero p,.hero #gross{color:#111;text-shadow:none;background:white}.art{display:none}.row{break-inside:avoid;grid-template-columns:1.3fr 1fr .8fr .8fr 1fr}.panel{overflow:visible}.wrap{width:100%}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="dl" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="pencil" viewBox="0 0 24 24"><path d="M4 16 16 4q1-1 2 0l2 2q1 1 0 2L8 20l-5 1zM14 6l4 4"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+</defs></svg>
+<header><div class="wrap split">
+<div class="flex"><div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#132d40"/><path d="M8 21a10 10 0 0 1 20 0" fill="#ffab54"/><path d="M7 24h22m-17 4h12" stroke="white" stroke-width="2" stroke-linecap="round"/><path d="M18 14v6l4-2" stroke="#132d40" stroke-width="2" fill="none" stroke-linecap="round"/></svg>Shiftbook</div><span id="mode">Local book</span></div>
+<div class="cluster"><button id="demo" class="text">Try example</button><button id="data"><svg class="glyph" aria-hidden="true"><use href="#dl"/></svg>Backups</button></div></div></header>
+<main class="wrap">
+<div id="notice" role="alert" hidden></div>
+<div id="exampleBar" class="split" hidden><span><strong>Example shifts</strong> · Changes stay in this preview.</span><button id="exitDemo">Exit example</button></div>
+<div class="split period"><div><div id="rangeTitle" class="kicker">My shifts</div><h1 id="range" aria-live="polite">This week</h1></div>
+<div class="cluster"><select id="span" aria-label="Report period"><option value="week">Weekly</option><option value="month">Monthly</option><option value="quarter">Quarterly</option><option value="four">4 months</option><option value="year">Annual</option></select>
+<button id="prev" class="icon" aria-label="Previous period"><svg class="glyph" style="transform:rotate(180deg)" aria-hidden="true"><use href="#arrow"/></svg></button><button id="today">Today</button><button id="next" class="icon" aria-label="Next period"><svg class="glyph" aria-hidden="true"><use href="#arrow"/></svg></button>
+<button class="primary" id="add"><svg class="glyph" aria-hidden="true"><use href="#plus"/></svg>Add shift</button></div></div>
+<section class="summary" aria-label="Earnings and hours">
+<div class="panel hero"><svg class="art" viewBox="0 0 200 166" aria-hidden="true"><circle cx="111" cy="77" r="53" fill="#ffac57"/><path d="M25 107 81 78l18 8 72-41 31 10v120H0z" fill="#376278"/><path d="M0 121 82 94l35 15 68-42 25 15v90H0z" fill="#224459"/><path d="m0 101 68 18 49 4 33-14 52-5v68H0" fill="#132d40"/><path d="M145 122q11-3 44-7M152 130l40-7" stroke="#497083" stroke-width="2" fill="none"/></svg>
+<div><div class="kicker">Estimated gross pay</div><div id="gross">£0.00</div><p id="workedLine">No worked shifts</p></div>
+<dl class="facts"><div><dt>Paid hours</dt><dd id="paid">0h</dd></div><div><dt>Overtime included</dt><dd id="ot">0h</dd></div></dl></div>
+<div class="panel chartbox"><div class="split"><h2>Paid hours</h2><div class="legend"><span><i class="dot"></i>Worked</span><span><i class="dot forecast"></i>Planned</span></div></div>
+<div id="chart" role="list" aria-label="Paid hours by interval"></div><div id="plannedLine"></div></div>
+</section>
+<dl id="stats" class="panel"><div><dt>Day shifts</dt><dd id="day"></dd></div><div><dt>Night shifts</dt><dd id="night"></dd></div><div><dt>Miles travelled</dt><dd id="miles"></dd></div><div><dt>Fuel recorded</dt><dd id="fuel"></dd></div></dl>
+<section class="panel log"><div class="split" id="logHead"><div class="flex"><h2>Shift log</h2><span class="pill" id="count">0</span></div><div class="cluster"><button id="reports">Reports</button><button id="print">Print</button><button id="export"><svg class="glyph" aria-hidden="true"><use href="#dl"/></svg>Export CSV</button></div></div>
+<div id="rows"></div><div id="empty"><h3>No shifts in this period</h3><p>Enter a start time, a finish time and your rate to see gross pay.</p><button class="sun" id="first">Add a shift</button></div></section>
+<footer class="note"><p id="storage"></p>
+<details><summary>How are these figures calculated?</summary>
+<p>Worked shifts count towards gross pay. Planned shifts stay separate until you edit their status. Each shift belongs to its start date. Weeks start on Monday. Quarters and four-month periods start in January. Day and night are labels you choose.</p>
+<p>Finish earlier than start means the next day. Times are wall-clock hours. Check shifts that cross a clock change separately. The unpaid break comes off first. Only minutes above the per-shift threshold use the overtime percentage. For example, 150% means time and a half. Set 100% for a flat rate. Each shift rounds to the nearest penny, with half pennies rounded up.</p>
+<p>Fuel is a separate expense. Miles and fuel do not reduce gross pay. Check your agreement before relying on estimates. Payroll, tax, holiday pay and deductions are outside this tool.</p></details></footer>
+</main>
+<dialog id="editor" aria-labelledby="formTitle"><form id="shiftForm" class="inner">
+<div class="split"><h2 id="formTitle">Add shift</h2><button type="button" class="icon" id="close" aria-label="Cancel edit"><svg class="glyph" aria-hidden="true"><use href="#cross"/></svg></button></div>
+<div class="fields">
+<label class="wide">Site or job<input id="site" required maxlength="60" autocomplete="off" placeholder="e.g. North depot"></label>
+<label>Start date<input id="date" type="date" min="1900-01-01" max="2099-12-31" required></label>
+<label>Status<select id="state"><option value="worked">Worked</option><option value="planned">Planned</option></select></label>
+<label>Start<input id="start" type="time" value="07:00" required></label><label>Finish<input id="end" type="time" value="19:00" required></label>
+<div class="wide presets"><span class="note">Set length</span><button type="button" id="ten">10 hours</button><button type="button" id="twelve">12 hours</button><span class="note" id="overnight"></span></div>
+<label>Shift type<select id="kind"><option value="day">Day</option><option value="night">Night</option></select></label>
+<label>Unpaid break (min)<input id="breakMin" type="number" value="0" min="0" max="1438" step="1" inputmode="numeric" required></label>
+<label>Hourly rate (£)<input id="rate" type="number" min="0.01" max="9999.99" step=".01" inputmode="decimal" placeholder="0.00" required></label>
+<label>Overtime after (h)<input id="after" type="number" min="0" max="24" step=".25" inputmode="decimal" value="8" required></label>
+<label>Overtime rate (%)<input id="factor" type="number" min="100" max="500" step="1" inputmode="numeric" value="100" required></label>
+<div class="note" style="align-self:end">100% for flat pay.<br>150% for time and a half.</div>
+</div>
+<details id="travel"><summary>Travel and fuel</summary><div class="fields"><label>Distance (miles)<input id="distance" type="number" min="0" max="9999.9" step="0.1" inputmode="decimal" value="0" required></label>
+<label>Fuel spent (£)<input id="cost" type="number" min="0" max="9999.99" step=".01" inputmode="decimal" value="0" required></label></div></details>
+<output id="estimate" aria-live="polite"></output><p class="error" id="formError" role="alert"></p>
+<div class="split"><button class="text danger" id="remove" type="button">Delete shift</button><button class="primary" id="save">Save shift</button></div>
+</form></dialog>
+<dialog id="reportsDialog" aria-labelledby="reportsTitle"><div class="inner">
+<div class="split"><h2 id="reportsTitle">Reports</h2><button class="icon" id="closeReports" aria-label="Close reports"><svg class="glyph" aria-hidden="true"><use href="#cross"/></svg></button></div>
+<div class="fields"><label class="wide">Report<select id="reportCode">
+<option value="181">Weekly earnings</option><option value="182">Monthly earnings</option><option value="183">Quarterly earnings</option><option value="184">Four-month earnings</option><option value="185">Annual earnings</option>
+<option value="176">Compare hourly rates</option><option value="177">Compare 10 and 12 hours</option>
+<option value="178">Hours by site</option><option value="179">Day and night shifts</option><option value="180">Overtime premium</option>
+<option value="188">Mileage log</option><option value="189">Fuel expenses</option><option value="197">Planned shifts and gaps</option>
+</select></label>
+<label class="wide">Include<select id="scope"><option value="all">All dates</option><option value="shown">Displayed period</option></select></label>
+<label class="wide" id="comparisonLabel" hidden>Compare with (£ per hour)<input id="comparison" type="number" step=".01" min=".01" max="9999.99" inputmode="decimal" placeholder="0.00"></label>
+<p class="note wide" id="description"></p>
+<p class="error wide" role="alert" id="reportError"></p>
+<button class="primary wide" id="runReport">Download report CSV</button></div></div></dialog>
+<dialog id="dataDialog" aria-labelledby="backupTitle"><div class="inner"><div class="split"><h2 id="backupTitle">Backups</h2><button class="icon" id="closeData" aria-label="Close backups"><svg class="glyph" aria-hidden="true"><use href="#cross"/></svg></button></div>
+<p class="note" id="info"></p><h3>Save a copy</h3><p class="note">The JSON file contains all shifts, including plans. Keep this unencrypted copy private. A CSV covers the displayed period only.</p>
+<div class="cluster"><button class="primary" id="backup">Download JSON</button></div>
+<div id="restorePane"><h3>Restore a backup</h3><p class="note">This replaces the whole book after confirmation. Download your current copy first.</p><label>Choose a Shiftbook JSON file<input id="file" type="file" accept=".json,application/json"></label>
+<button id="restore">Check and restore</button><p class="error" role="alert" id="dataError"></p></div>
+</div></dialog>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const put=(id,value)=>{$(id).textContent=value};
+const pad=n=>String(n).padStart(2,'0');
+const money=n=>new Intl.NumberFormat('en-GB',{style:'currency',currency:'GBP'}).format(n/100);
+const hours=m=>Math.floor(m/60)+'h'+(m%60?' '+m%60+'m':'');
+const sum=(rows,key)=>rows.reduce((acc,s)=>acc+s[key],0);
+const iso=d=>d.toISOString().slice(0,10);
+const day=s=>new Date(s+'T00:00:00Z');
+const plus=(s,n)=>iso(new Date(+day(s)+86400000*n));
+const month=(s,n)=>{const d=day(s);d.setUTCMonth(d.getUTCMonth()+n,1);return iso(d)};
+const fmt=(s,opts)=>day(s).toLocaleDateString('en-GB',{...opts,timeZone:'UTC'});
+const now=()=>{const d=new Date();return [d.getFullYear(),pad(d.getMonth()+1),pad(d.getDate())].join('-')};
+const blank=()=>({version:1,shifts:[]});
+const key=document.querySelector('meta[name="book-key"]').content, localKey='shiftbook-v1';
+let book=blank(), revision=0, snapshot=null, mode='Loading', anchor=now(), editing=null;
+let demoBook=null, beforeDemo=null, visible=[], busy=false, locked=false;
+const current=()=>demoBook||book;
+const requireValue=(ok,msg)=>{if(!ok)throw Error(msg)};
+const spanSize={week:0,month:1,quarter:3,four:4,year:12};
+const validDate=s=>typeof s==='string' && /^(19|20)\d\d-\d\d-\d\d$/.test(s) && Number.isFinite(+day(s)) && iso(day(s))===s;
+function period(s,unit){
+  const size=spanSize[unit], d=day(s);
+  const first=size?month(s,-(d.getUTCMonth()%size)):plus(s,-((d.getUTCDay()+6)%7));
+  return {first,limit:size?month(first,size):plus(first,7)};
+}
+function label(first,limit,unit){
+  const last=plus(limit,-1), dateFormat={day:'numeric',month:'short'}, full={...dateFormat,year:'numeric'};
+  const same=first.slice(0,4)===last.slice(0,4);
+  if(unit==='year')return first.slice(0,4);
+  if(unit==='month')return fmt(first,{month:'long',year:'numeric'});
+  if(unit==='week')return fmt(first,!same?full:(first.slice(0,7)===last.slice(0,7)?{day:'numeric'}:dateFormat))+' – '+fmt(last,full);
+  return fmt(first,{month:'short'})+' – '+fmt(last,{month:'short',year:'numeric'});
+}
+function clock(t){
+  requireValue(typeof t==='string'&&/^([01]\d|2[0-3]):[0-5]\d$/.test(t),'Use a valid start and finish.');
+  return Number(t.slice(0,2))*60+Number(t.slice(3));
+}
+const limits={rate:[1,999999],breakMin:[0,1438],after:[0,1440],factor:[100,500],miles10:[0,99999],fuel:[0,999999]};
+const fields=['id','site','date','kind','start','end','state',...Object.keys(limits)];
+function calculate(s){
+  requireValue(s&&typeof s==='object'&&Object.keys(s).length===fields.length&&fields.every(k=>Object.hasOwn(s,k)),'Unexpected or missing shift fields.');
+  requireValue(typeof s.id==='string'&&/^[a-zA-Z0-9_-]{1,64}$/.test(s.id),'Invalid shift identifier.');
+  requireValue(validDate(s.date),'Use a real date between 1900 and 2099.');
+  requireValue(typeof s.site==='string'&&s.site.trim()&&[...s.site].length<=60&&!/[\p{Cc}\p{Cs}\p{Cf}\p{Zl}\p{Zp}]/u.test(s.site),'Enter a site or job of up to 60 characters.');
+  requireValue(['day','night'].includes(s.kind)&&['worked','planned'].includes(s.state),'Check shift type and status.');
+  for(const [k,[low,high]] of Object.entries(limits)){
+    requireValue(Number.isInteger(s[k])&&s[k]>=low&&s[k]<=high,'Check your rate, hours, mileage and expenses.');
+  }
+  requireValue(s.after%15===0,'Overtime thresholds must use quarter hours.');
+  const start=clock(s.start),duration=(clock(s.end)-start+1440)%1440;
+  const minutes=duration-s.breakMin,ot=Math.max(0,minutes-s.after);
+  requireValue(minutes>0,'Start and finish must differ and the break must be shorter than the shift.');
+  const gross=Math.floor((s.rate*((minutes-ot)*100+ot*s.factor)+3000)/6000);
+  const begin=+day(s.date)/60000+start;
+  return {...s,begin,finish:begin+duration,minutes,ot,gross};
+}
+function validate(doc){
+  requireValue(doc&&typeof doc==='object'&&Object.keys(doc).sort().join('|')==='shifts|version'&&Object.keys(doc).length===2&&doc.version===1&&
+    Array.isArray(doc.shifts)&&doc.shifts.length<=3000,'Choose a version 1 Shiftbook backup with at most 3,000 shifts.');
+  const rows=doc.shifts.map(calculate).sort((a,b)=>a.begin-b.begin);
+  requireValue(new Set(rows.map(s=>s.id)).size===rows.length,'Duplicate shift identifier.');
+  for(let i=1;i<rows.length;i++)requireValue(rows[i-1].finish<=rows[i].begin,'Shifts overlap on '+rows[i].date+'. Edit the existing shift or change the times.');
+  return rows;
+}
+function report(code,rows,comparison){
+  const result=[],worked=rows.filter(s=>s.state==='worked');
+  const gbp=p=>(p/100).toFixed(2);
+  const whatIf=(r,minutes,rate=r.rate)=>Math.floor((rate*(minutes*100+Math.max(0,minutes-r.after)*(r.factor-100))+3000)/6000);
+  const unit={181:'week',182:'month',183:'quarter',184:'four',185:'year'}[code];
+  if(unit||code===178||code===179){
+    const name=unit?unit+'_starting':(code===178?'site':'shift_type');
+    result.push([name,'worked_count','paid_min','overtime_min','gross_gbp','planned_count','planned_gbp','worked_miles','worked_fuel_gbp']);
+    const groups=new Map();
+    for(const r of rows){
+      const k=unit?period(r.date,unit).first:(code===178?r.site:r.kind);
+      if(!groups.has(k))groups.set(k,[]);
+      groups.get(k).push(r);
+    }
+    for(const k of [...groups.keys()].sort()){
+      const a=groups.get(k).filter(r=>r.state==='worked'),b=groups.get(k).filter(r=>r.state==='planned');
+      result.push([k,a.length,sum(a,'minutes'),sum(a,'ot'),gbp(sum(a,'gross')),b.length,gbp(sum(b,'gross')),
+                   (sum(a,'miles10')/10).toFixed(1),gbp(sum(a,'fuel'))]);
+    }
+  }else if(code===176){
+    requireValue(Number.isInteger(comparison)&&comparison>0&&comparison<=999999,'Enter a comparison rate between £0.01 and £9,999.99.');
+    result.push(['date','site','original_rate_gbp','new_rate_gbp','gross_gbp','scenario_gbp','change_gbp']);
+    for(const r of worked){
+      const alternative=whatIf(r,r.minutes,comparison);
+      result.push([r.date,r.site,gbp(r.rate),gbp(comparison),gbp(r.gross),gbp(alternative),gbp(alternative-r.gross)]);
+    }
+  }else if(code===177){
+    result.push(['date','site','start','length_h','finish','next_day','paid_min','scenario_gbp','note']);
+    for(const r of rows)for(const length of [10,12]){
+      const end=clock(r.start)+length*60,paid=length*60-r.breakMin;
+      result.push([r.date,r.site,r.start,length,pad(Math.floor(end/60)%24)+':'+pad(end%60),Number(end>=1440),
+        Math.max(0,paid),paid>0?gbp(whatIf(r,paid)):'',paid>0?'scenario':'break covers entire scenario']);
+    }
+  }else if(code===180){
+    result.push(['date','site','regular_min','overtime_min','overtime_percent','flat_gbp','premium_gbp','gross_gbp']);
+    for(const r of worked){
+      const base=Math.floor((r.rate*r.minutes+30)/60);
+      result.push([r.date,r.site,r.minutes-r.ot,r.ot,r.factor,gbp(base),gbp(r.gross-base),gbp(r.gross)]);
+    }
+  }else if(code===188||code===189){
+    const miles=code===188;
+    result.push(['date','site','start',...(miles?['miles','cumulative_miles']:['fuel_gbp','cumulative_fuel_gbp'])]);
+    let running=0;
+    for(const r of worked){
+      if(!miles&&!r.fuel)continue;
+      const value=miles?r.miles10:r.fuel;running+=value;
+      result.push([r.date,r.site,r.start,...[value,running].map(n=>miles?(n/10).toFixed(1):gbp(n))]);
+    }
+  }else if(code===197){
+    result.push(['date','site','start','finish','next_day','paid_min','gap_since_previous_min','planned_gbp']);
+    rows.forEach((r,i)=>{if(r.state==='planned')result.push([r.date,r.site,r.start,r.end,Number(r.end<r.start),
+      r.minutes,i?r.begin-rows[i-1].finish:'',gbp(r.gross)])});
+  }else throw Error('Choose a report.');
+  return result;
+}
+async function request(data){
+  const opts={headers:{'X-Shiftbook-Key':key},cache:'no-store'};
+  if(data!==undefined){
+    opts.method='PUT';opts.body=data;opts.headers['If-Match']=String(revision);
+    opts.headers['Content-Type']='application/json';
+  }
+  const r=await fetch('/api/book',opts);
+  const result=await r.json();
+  requireValue(r.ok,result.error||'Could not reach the local book.');
+  return result;
+}
+function warn(message){put('notice',message);$('notice').hidden=!message}
+async function load(){
+  try{
+    if(key){
+      const response=await request();validate(response.book);
+      book=response.book;revision=response.revision;mode='Local database';
+    }else{
+      try{
+        snapshot=localStorage.getItem(localKey);
+        if(snapshot===null){localStorage.setItem(localKey+'-check','1');localStorage.removeItem(localKey+'-check')}
+        mode='This browser';
+      }catch{mode='This session';warn('Storage unavailable. Download a JSON backup before closing this page.')}
+      if(snapshot!==null){const saved=JSON.parse(snapshot);validate(saved);book=saved}
+    }
+    const last=validate(book).at(-1);
+    if(last)anchor=last.date;
+  }catch{locked=true;mode='Read error';warn('Could not open the saved book. Changes are blocked to protect the original. Check the saved data or restart the local service.')}
+  render();
+}
+async function persist(next){
+  requireValue(!busy&&!locked,'Wait for the book to finish saving.');
+  validate(next);
+  const body=JSON.stringify(next);
+  requireValue(new Blob([body]).size<=2000000,'Book exceeds 2 MB.');
+  if(demoBook){demoBook=next;return}
+  busy=true;
+  try{
+    if(key){
+      const response=await request(body);revision=response.revision;
+    }else if(mode==='This browser'){
+      const saveLocal=()=>{
+        requireValue(localStorage.getItem(localKey)===snapshot,'Another tab changed your book. Reload before editing.');
+        localStorage.setItem(localKey,body);snapshot=body;
+      };
+      if(navigator.locks)await navigator.locks.request(localKey,saveLocal);else saveLocal();
+    }
+    book=next;
+  }finally{busy=false}
+}
+function element(tag,cls,content){
+  const el=document.createElement(tag);
+  if(cls)el.className=cls;
+  if(content!==undefined)el.textContent=content;
+  return el;
+}
+function chart(rows,first,limit,unit){
+  const bins=[];
+  for(let i=first;i<limit;){
+    let next,caption;
+    if(unit==='week'){next=plus(i,1);caption=fmt(i,{weekday:'short'})}
+    else if(unit==='month'){next=plus(i,7);caption=i.slice(8)+'–'+plus(next>limit?limit:next,-1).slice(8)}
+    else{next=month(i,1);caption=fmt(i,{month:unit==='year'?'narrow':'short'})}
+    const group=rows.filter(s=>s.date>=i&&s.date<next);
+    const worked=sum(group.filter(s=>s.state==='worked'),'minutes'),planned=sum(group,'minutes')-worked;
+    bins.push({caption,worked,planned,from:i});i=next;
+  }
+  const high=Math.max(60,...bins.map(b=>b.worked+b.planned));
+  $('chart').replaceChildren();
+  bins.forEach(b=>{
+    const box=element('div','bin'+(bins.length>7?' dense':''));
+    box.setAttribute('role','listitem');
+    box.title=b.from+' · '+hours(b.worked)+' worked · '+hours(b.planned)+' planned';
+    box.setAttribute('aria-label',box.title);
+    const track=element('div','track');
+    for(const m of [b.worked,b.planned]){
+      const segment=element('i');segment.style.height=(100*m/high)+'%';track.append(segment);
+    }
+    const v=b.worked+b.planned;
+    box.append(element('b','',v?String(Number((v/60).toFixed(1))):'–'),track,element('span','',b.caption));
+    $('chart').append(box);
+  });
+}
+function drawRow(s){
+  const row=element('div','row'), date=element('div','date'),tile=element('div','tile');
+  tile.append(element('small','',fmt(s.date,{month:'short'})),s.date.slice(-2));
+  const site=element('div'),times=element('div','times'),paid=element('div','hours'),amount=element('div','amount');
+  site.append(element('strong','',s.site),element('small','',fmt(s.date,{weekday:'short',day:'numeric',month:'short'})+' · '+(s.kind==='day'?'Day':'Night')));
+  date.append(tile,site);
+  times.append(element('span','',s.start+' – '+s.end+(s.end<s.start?' +1':'')),element('small','',s.breakMin?s.breakMin+' min break':'No break'));
+  paid.append(element('strong','',hours(s.minutes)),element('small','',hours(s.ot)+' overtime'));
+  const plan=s.state==='planned';
+  amount.append(element('strong','',money(s.gross)),element('small','',money(s.rate)+'/h'));
+  const edit=element('button','icon');
+  edit.setAttribute('aria-label','Edit '+s.site+' on '+s.date);edit.title='Edit shift';
+  edit.innerHTML='<svg class="glyph" aria-hidden="true"><use href="#pencil"/></svg>';
+  edit.onclick=()=>openShift(s.id);
+  row.append(date,times,paid,element('span',plan?'pill plan':'pill',plan?'Planned':'Worked'),amount,edit);
+  $('rows').append(row);
+}
+function render(){
+  const unit=$('span').value,{first,limit}=period(anchor,unit);
+  visible=validate(current()).filter(s=>s.date>=first&&s.date<limit);
+  const worked=visible.filter(s=>s.state==='worked'),planned=visible.filter(s=>s.state==='planned');
+  put('range',label(first,limit,unit));
+  put('rangeTitle',demoBook?'Example shifts':'My shifts');
+  put('gross',money(sum(worked,'gross')));put('paid',hours(sum(worked,'minutes')));put('ot',hours(sum(worked,'ot')));
+  put('workedLine',worked.length+' worked shift'+(worked.length===1?'':'s')+' · Before deductions');
+  for(const kind of ['day','night']){
+    const shifts=worked.filter(s=>s.kind===kind);
+    put(kind,shifts.length+' · '+hours(sum(shifts,'minutes')));
+  }
+  put('miles',(sum(worked,'miles10')/10).toLocaleString('en-GB',{maximumFractionDigits:1})+' mi');
+  put('fuel',money(sum(worked,'fuel')));put('count',visible.length);
+  chart(visible,first,limit,unit);
+  $('plannedLine').replaceChildren(element('strong','',planned.length+' planned · '+hours(sum(planned,'minutes'))),
+      ' · '+money(sum(planned,'gross'))+' excluded from worked pay');
+  $('rows').replaceChildren();visible.slice().reverse().forEach(drawRow);
+  $('empty').hidden=!!visible.length;
+  $('demo').hidden=!!demoBook;$('exampleBar').hidden=!demoBook;
+  put('mode',demoBook?'Example':mode);
+  put('storage',demoBook?'Example mode · Your own book stays separate.':mode+' · Keep a private JSON backup. Gross pay excludes deductions.');
+  $('prev').disabled=first<='1900-01-01';$('next').disabled=limit>'2099-12-31';
+  $('export').disabled=!visible.length;$('print').disabled=!visible.length;
+  for(const id of ['add','first','data','demo','reports'])$(id).disabled=locked||busy;
+}
+function navigate(delta){
+  const unit=$('span').value,{first,limit}=period(anchor,unit);
+  const target=delta>0?limit:plus(first,-1);
+  if(validDate(target)){anchor=period(target,unit).first;render()}
+}
+$('prev').onclick=()=>navigate(-1);$('next').onclick=()=>navigate(1);
+$('today').onclick=()=>{anchor=now();render()};$('span').onchange=render;
+function scaled(id,scale){
+  const v=$(id).value.trim();
+  requireValue(/^\d+(?:\.\d+)?$/.test(v),'Enter non-negative numbers in each field.');
+  const value=Number(v)*scale;
+  requireValue(Math.abs(value-Math.round(value))<1e-7,'Check the number of decimal places.');
+  return Math.round(value);
+}
+function draft(){
+  return {id:editing||'draft',date:$('date').value,site:$('site').value.trim(),
+    start:$('start').value,end:$('end').value,state:$('state').value,kind:$('kind').value,
+    rate:scaled('rate',100),breakMin:scaled('breakMin',1),after:scaled('after',60),
+    factor:scaled('factor',1),miles10:scaled('distance',10),fuel:scaled('cost',100)};
+}
+function preview(){
+  put('overnight',$('end').value&&$('end').value<$('start').value?'Next day':'');
+  try{
+    const row=calculate(draft());
+    put('estimate',money(row.gross)+(row.state==='planned'?' planned':' gross')+' · '+hours(row.minutes)+' paid · '+hours(row.ot)+' overtime');
+  }catch(e){put('estimate',$('site').value&&$('rate').value?e.message:'Enter your site and rate for a live estimate.')}
+}
+function openShift(id=null){
+  editing=id;
+  const s=current().shifts.find(r=>r.id===id);
+  $('shiftForm').reset();$('travel').open=false;put('formError','');
+  $('remove').hidden=!s;put('formTitle',s?'Edit shift':'Add shift');
+  const recent=current().shifts.at(-1);
+  const values=s||{date:anchor,state:anchor>now()?'planned':'worked',rate:recent?.rate,after:recent?.after,factor:recent?.factor};
+  for(const k of ['date','site','state','kind','start','end','breakMin','factor'])if(values[k]!==undefined)$(k).value=values[k];
+  if(values.rate)$('rate').value=(values.rate/100).toFixed(2);
+  if(values.after!==undefined)$('after').value=values.after/60;
+  if(s){$('distance').value=s.miles10/10;$('cost').value=(s.fuel/100).toFixed(2);$('travel').open=!!(s.miles10||s.fuel)}
+  preview();$('editor').showModal();$('editor').scrollTop=0;
+}
+$('add').onclick=$('first').onclick=()=>openShift();
+$('close').onclick=()=>$('editor').close();
+$('date').onchange=()=>{if(!editing&&validDate($('date').value)){$('state').value=$('date').value>now()?'planned':'worked';preview()}};
+$('shiftForm').oninput=()=>{put('formError','');preview()};
+$('shiftForm').addEventListener('invalid',e=>{if($('travel').contains(e.target))$('travel').open=true},true);
+for(const [id,n] of [['ten',10],['twelve',12]])$(id).onclick=()=>{
+  if(!$('start').value){$('start').reportValidity();return}
+  const t=clock($('start').value)+n*60;
+  $('end').value=pad(Math.floor(t/60)%24)+':'+pad(t%60);preview();
+};
+async function change(remove){
+  if(busy)return;
+  $('save').disabled=$('remove').disabled=true;
+  try{
+    const next={version:1,shifts:current().shifts.filter(s=>s.id!==editing)};
+    let row;
+    if(!remove){
+      row=draft();if(!editing)row.id=Array.from(crypto.getRandomValues(new Uint8Array(12)),v=>v.toString(16).padStart(2,'0')).join('');
+      next.shifts.push(row);
+    }
+    await persist(next);if(row)anchor=row.date;
+    $('editor').close();render();
+  }catch(e){put('formError',e.message||'Unable to save shift.')}
+  finally{$('save').disabled=$('remove').disabled=false}
+}
+$('shiftForm').onsubmit=e=>{e.preventDefault();change(false)};
+$('remove').onclick=()=>{if(editing&&confirm('Delete this shift from the book?'))change(true)};
+$('demo').onclick=()=>{
+  beforeDemo={anchor,unit:$('span').value};anchor=now();$('span').value='week';
+  const monday=period(anchor,'week').first;
+  demoBook=blank();
+  const examples=[['North depot','07:00','17:00',30,1700,124,0],['Riverside','07:00','19:00',60,1700,182,3200],
+                  ['East gate','19:00','05:00',30,1900,236,0],['East gate','19:00','07:00',60,1900,236,0],
+                  ['North depot','09:00','17:00',30,1700,124,0],['Riverside','08:00','18:00',30,1700,182,0]];
+  examples.forEach(([site,start,end,breakMin,rate,miles10,fuel],i)=>{
+    demoBook.shifts.push({id:'sample-'+i,site,start,end,breakMin,rate,miles10,fuel,date:plus(monday,i),
+        state:i<4?'worked':'planned',kind:start==='19:00'?'night':'day',after:480,factor:150});
+  });render();
+};
+$('exitDemo').onclick=()=>{demoBook=null;anchor=beforeDemo.anchor;$('span').value=beforeDemo.unit;render()};
+function download(name,content,type){
+  const url=URL.createObjectURL(new Blob([content],{type}));
+  const a=element('a');a.href=url;a.download=(demoBook?'Example-':'')+name;document.body.append(a);
+  a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);
+}
+function csvCell(value){
+  let s=String(value);
+  if(!/^-\d+\.\d{2}$/.test(s)&&/^\s*[=+@\-＝＋＠－]/u.test(s))s="'"+s;
+  return '"'+s.replace(/"/g,'""')+'"';
+}
+$('export').onclick=()=>{
+  const table=[['Start date','Site','Status','Type','Start','Finish date','Finish','Unpaid min','GBP per hour','Overtime after min','Overtime percent','Paid min','Overtime min','Worked gross GBP','Planned gross GBP','Miles','Fuel GBP']];
+  for(const s of visible)table.push([s.date,s.site,s.state,s.kind,s.start,s.end<s.start?plus(s.date,1):s.date,s.end,s.breakMin,(s.rate/100).toFixed(2),s.after,s.factor,s.minutes,s.ot,s.state==='worked'?(s.gross/100).toFixed(2):'',s.state==='planned'?(s.gross/100).toFixed(2):'',(s.miles10/10).toFixed(1),(s.fuel/100).toFixed(2)]);
+  downloadTable('Shifts-'+period(anchor,$('span').value).first+'.csv',table);
+};
+function downloadTable(name,table){
+  download(name,'\uFEFF'+table.map(row=>row.map(csvCell).join(',')).join('\r\n')+'\r\n','text/csv;charset=utf-8');
+};
+const descriptions={
+  176:'See the difference for each worked shift without changing the saved rate.',
+  177:'Compare two shift lengths for each start, including plans. Both use the recorded break, rate and overtime rules.',
+  178:'Compare worked and planned time by site label. Different spellings are separate sites.',
+  179:'Split worked and planned figures by the day or night label you chose.',
+  180:'Compare gross pay with flat pay to see the extra amount earned at the overtime rate.',
+  188:'Worked journeys and running mileage, in date order.',
+  189:'Recorded fuel purchases for worked shifts, with running spend.',
+  197:'See planned shifts and gaps in minutes since the previous shift in this report.'
+};
+function explain(){
+  const code=Number($('reportCode').value);
+  $('comparisonLabel').hidden=code!==176;put('reportError','');
+  put('description',descriptions[code]||'One row per period containing shifts, with worked earnings and planned pay in separate columns. Periods use the shift start date.');
+}
+$('reports').onclick=()=>{explain();$('reportsDialog').showModal()};
+$('closeReports').onclick=()=>$('reportsDialog').close();
+$('reportCode').onchange=explain;$('scope').onchange=explain;
+$('runReport').onclick=()=>{
+  try{
+    const code=Number($('reportCode').value),rows=$('scope').value==='all'?validate(current()):visible;
+    const table=report(code,rows,code===176?scaled('comparison',100):null);
+    requireValue(table.length>1,'No matching shifts. Try another report or date range.');
+    downloadTable('OP-'+code+'-'+$('scope').value+'-'+now()+'.csv',table);
+    $('reportsDialog').close();
+  }catch(e){put('reportError',e.message)}
+};
+$('print').onclick=()=>window.print();
+$('data').onclick=()=>{
+  $('restorePane').hidden=!!demoBook;put('dataError','');$('file').value='';
+  put('info',current().shifts.length+(current().shifts.length===1?' shift · ':' shifts · ')+(demoBook?'Example only':mode));
+  $('dataDialog').showModal();
+};
+$('closeData').onclick=()=>$('dataDialog').close();
+$('backup').onclick=()=>download('Shiftbook-'+now()+'.json',JSON.stringify(current()),'application/json');
+$('restore').onclick=async()=>{
+  if(busy||demoBook)return;
+  $('restore').disabled=true;
+  try{
+    const file=$('file').files[0];requireValue(file&&file.size<=2000000,'Choose a JSON file of up to 2 MB.');
+    const next=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(await file.arrayBuffer()));
+    const rows=validate(next);
+    if(!confirm('Replace all '+book.shifts.length+' current shifts with '+rows.length+' imported shifts?'))return;
+    await persist(next);anchor=rows.at(-1)?.date||now();$('dataDialog').close();render();
+  }catch(e){put('dataError',e instanceof SyntaxError?'Invalid JSON. Your current book is unchanged.':e.message)}
+  finally{$('restore').disabled=false}
+};
+for(const id of ['add','first','data','demo','reports'])$(id).disabled=true;
+load();
+</script>
+</body>
+</html>

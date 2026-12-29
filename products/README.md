@@ -2,6 +2,10 @@
 
 This is the stable home for public build artifacts corresponding to permanent opportunity IDs. The generated `master/` tree contains catalogue records, not the canonical artifact store.
 
+## Shiftbook · contractor hours and earnings
+
+[Open the guide and report index](../docs/shiftbook.md). [OP-190](OP-190/README.md) includes the offline app, an optional local SQLite service and 13 reports. OP-176–185, OP-188, OP-189 and OP-197 each have a tested command-line package with a worked example. These 14 catalogue entries share one implementation and one proposed service.
+
 ## Batch 001 — small-business starter products
 
 | ID | Artifact | Stage |

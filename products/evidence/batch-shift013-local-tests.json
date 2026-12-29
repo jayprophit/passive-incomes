@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-29",
+  "scope": "Local synthetic data and actual in-process SQLite/HTTP service. The browser engine comparison runs pure functions in Node. Native UI verification is separate.",
+  "platform": "Linux x86_64",
+  "python": "3.12.16",
+  "node": "v24.24.0",
+  "command": "python3 -m unittest discover -s tests -p test_shiftbook.py -v",
+  "result": "PASS",
+  "checks": [
+    "test_all_13_reports_with_known_answers",
+    "test_browser_engine_matches_python_reports",
+    "test_csv_labels_and_empty_reports",
+    "test_invalid_entries_and_documents",
+    "test_new_year_night_break_and_planned_exclusion",
+    "test_overlapping_midnight_and_back_to_back",
+    "test_period_boundaries_and_leap_day",
+    "test_round_gross_once_including_half_pence",
+    "test_zip_identity_and_extracted_commands",
+    "test_invalid_write_and_stale_revision_preserve_data",
+    "test_local_service_and_disk_persistence",
+    "test_require_origin_host_and_session",
+    "test_two_writers_only_one_can_commit"
+  ],
+  "sha256": {
+    "products/evidence/batch-shift013-manifest.json": "23d5277594be2a7d3199635ac06e42173c30e277dd00b8e2f02f4d77ba837bab",
+    "tests/test_shiftbook.py": "1ef4d3fe1663a525f31c345ba7e58e018353dbfae23e9005415e1c202ec0afb1",
+    "scripts/build_shiftbook.py": "a9d72a18ce8240ceae039a9d32aac99935fa155f68b0a0535c06357ab52cece3"
+  },
+  "commercial_release": false,
+  "independent_verification": false
+}

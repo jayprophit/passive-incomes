@@ -1,0 +1,191 @@
+{
+  "batch": "shift013",
+  "version": "0.1.0",
+  "date": "2026-12-29",
+  "stage": "prototype",
+  "scope": "One local app and 13 related report components. No customer or release acceptance.",
+  "files": {
+    "products/OP-176/OP-176_Shiftbook_Report_v0.1.0.zip": {
+      "bytes": 14102,
+      "sha256": "87f2052e470d899d96df10e21f2d994f383304fd356618c233fa5c40216917ab",
+      "members_sha256": {
+        "LICENSE.txt": "f1d0dff840b936545ae5ef65b8b53f8ce2f9db1c1a523eb966c3412df3e2aba5",
+        "README.md": "716fd334c11a14d3da2902ce48bcb706a8178f0946060923ee0f20f4bc4a344b",
+        "example.json": "3d597852c28397775aa03d5d438a03ea7fde370b816303c51dde3ea31d1f192f",
+        "expected.csv": "acec433adba82a85966c351d147224b871323910beeca7ea5b24f535aa90e817",
+        "ledger.py": "c6549379e544181f4e6723a7433630de4b891d6daf019a84e9defa03aef57cec",
+        "report.py": "2c2482b234c67490e5f765b3394d6efef1815793294c64c6ea9baeabb83c33cb",
+        "reports.py": "8d36d54b85004cafa2ff19e86008a7fb94d6564c8f804749f7868bd5b18bda3a"
+      }
+    },
+    "products/OP-177/OP-177_Shiftbook_Report_v0.1.0.zip": {
+      "bytes": 14334,
+      "sha256": "d67057f5b55f7ef8805605768c42c85483596fda9b49d80d41ea63e605ea843c",
+      "members_sha256": {
+        "LICENSE.txt": "f1d0dff840b936545ae5ef65b8b53f8ce2f9db1c1a523eb966c3412df3e2aba5",
+        "README.md": "ef9621898bc86ab6a5ed7b8aac8201b03c4ae6143aee3c8135d6aa3203f28950",
+        "example.json": "3d597852c28397775aa03d5d438a03ea7fde370b816303c51dde3ea31d1f192f",
+        "expected.csv": "7644e3fe30673fbb7da4944154462b1bb778ed6a420d8730fe478bfb5bd7151a",
+        "ledger.py": "c6549379e544181f4e6723a7433630de4b891d6daf019a84e9defa03aef57cec",
+        "report.py": "e4d59eea8f762625bbb5946a121f464f42836e16826d98f75991b1734abdd682",
+        "reports.py": "8d36d54b85004cafa2ff19e86008a7fb94d6564c8f804749f7868bd5b18bda3a"
+      }
+    },
+    "products/OP-178/OP-178_Shiftbook_Report_v0.1.0.zip": {
+      "bytes": 14028,
+      "sha256": "8e732c7b5bf052c2d908963dbe935454010b5018281c57807ffe810c78a019bb",
+      "members_sha256": {
+        "LICENSE.txt": "f1d0dff840b936545ae5ef65b8b53f8ce2f9db1c1a523eb966c3412df3e2aba5",
+        "README.md": "b9ba4b900991ade297a6a1472e36450b1fa1b20c2e2e8dd4fbe2950e8e97452c",
+        "example.json": "3d597852c28397775aa03d5d438a03ea7fde370b816303c51dde3ea31d1f192f",
+        "expected.csv": "4fd9dc171895c222bb29f8bd9b29615170d58e4cfd2e37ec341c27a2029c4d93",
+        "ledger.py": "c6549379e544181f4e6723a7433630de4b891d6daf019a84e9defa03aef57cec",
+        "report.py": "b5dd8f7143d33611da6189d1696820c297fd3a8a279a612b430d5d96669f5518",
+        "reports.py": "8d36d54b85004cafa2ff19e86008a7fb94d6564c8f804749f7868bd5b18bda3a"
+      }
+    },
+    "products/OP-179/OP-179_Shiftbook_Report_v0.1.0.zip": {
+      "bytes": 14023,
+      "sha256": "97755a23710a8e2bbc5955624f199bfc780c8fcac60aecf5edf2173858f9e8ed",
+      "members_sha256": {
+        "LICENSE.txt": "f1d0dff840b936545ae5ef65b8b53f8ce2f9db1c1a523eb966c3412df3e2aba5",
+        "README.md": "a4526f020113df050de8e69f63257cf757971b2e428b3b5594507c1d9d3be31a",
+        "example.json": "3d597852c28397775aa03d5d438a03ea7fde370b816303c51dde3ea31d1f192f",
+        "expected.csv": "71ce1104f9481dc2e60c2c0ca8caafb8bdfef8006100239644b427e77ad6384e",
+        "ledger.py": "c6549379e544181f4e6723a7433630de4b891d6daf019a84e9defa03aef57cec",
+        "report.py": "b2b93ef3c47a362ef3970d79816bb28fbe6cca7787c299cea3cfa124006ffb34",
+        "reports.py": "8d36d54b85004cafa2ff19e86008a7fb94d6564c8f804749f7868bd5b18bda3a"
+      }
+    },
+    "products/OP-180/OP-180_Shiftbook_Report_v0.1.0.zip": {
+      "bytes": 14096,
+      "sha256": "b90fe003944f8f1b2e5b2a2427d1b55b5fb8208648c9e638a2c1fd52e89411c0",
+      "members_sha256": {
+        "LICENSE.txt": "f1d0dff840b936545ae5ef65b8b53f8ce2f9db1c1a523eb966c3412df3e2aba5",
+        "README.md": "674b71abdefde650e34b95693aad357627cb03180e72ee7549646b0585a92d5c",
+        "example.json": "3d597852c28397775aa03d5d438a03ea7fde370b816303c51dde3ea31d1f192f",
+        "expected.csv": "e814993a404359a58e17a5e89e6d4eb224bddef6ae365db38f0b1a26c5c66d20",
+        "ledger.py": "c6549379e544181f4e6723a7433630de4b891d6daf019a84e9defa03aef57cec",
+        "report.py": "d6d138253156c33728a0536937c9ee7b1b23d5cdce3e545bd3383b17f0903873",
+        "reports.py": "8d36d54b85004cafa2ff19e86008a7fb94d6564c8f804749f7868bd5b18bda3a"
+      }
+    },
+    "products/OP-181/OP-181_Shiftbook_Report_v0.1.0.zip": {
+      "bytes": 14042,
+      "sha256": "9a056278c25e462ad7d605b71ed8bd94163a765a7b4001d67e5758580f3f773f",
+      "members_sha256": {
+        "LICENSE.txt": "f1d0dff840b936545ae5ef65b8b53f8ce2f9db1c1a523eb966c3412df3e2aba5",
+        "README.md": "2ce46165025f36614538e61920fdd1a8f96360c7c7b3c9c392c7deff0dce8ed2",
+        "example.json": "3d597852c28397775aa03d5d438a03ea7fde370b816303c51dde3ea31d1f192f",
+        "expected.csv": "8518f3d60939b40e4cb1db428fc4e177c503daf0354f0d2b79463d79546a3dca",
+        "ledger.py": "c6549379e544181f4e6723a7433630de4b891d6daf019a84e9defa03aef57cec",
+        "report.py": "0b82883bd7d734f4b9f5ee94837161b3a21ddd9face5e4cac537ef7a6834ed09",
+        "reports.py": "8d36d54b85004cafa2ff19e86008a7fb94d6564c8f804749f7868bd5b18bda3a"
+      }
+    },
+    "products/OP-182/OP-182_Shiftbook_Report_v0.1.0.zip": {
+      "bytes": 14035,
+      "sha256": "366e4fc5ddf5b7ae82e1b56f4a373a684c3176eac793daf7aee6fc05efc8789b",
+      "members_sha256": {
+        "LICENSE.txt": "f1d0dff840b936545ae5ef65b8b53f8ce2f9db1c1a523eb966c3412df3e2aba5",
+        "README.md": "1d2ae04624f437c59905359b1f7e665874fcfc0842041f92705f7a9487381a9c",
+        "example.json": "3d597852c28397775aa03d5d438a03ea7fde370b816303c51dde3ea31d1f192f",
+        "expected.csv": "332dac1c1cb41c74a4d0f3e88e5501237e9cc50e28782e225c83c123bdb91c3b",
+        "ledger.py": "c6549379e544181f4e6723a7433630de4b891d6daf019a84e9defa03aef57cec",
+        "report.py": "70ab40d006badf91559d1bc0a51287518f9be127d2fc273cf7a37ffe5c2162c8",
+        "reports.py": "8d36d54b85004cafa2ff19e86008a7fb94d6564c8f804749f7868bd5b18bda3a"
+      }
+    },
+    "products/OP-183/OP-183_Shiftbook_Report_v0.1.0.zip": {
+      "bytes": 14061,
+      "sha256": "687d167f4e128579946012f35b10b19953a0199b82c9a7116b9bde0219e48a38",
+      "members_sha256": {
+        "LICENSE.txt": "f1d0dff840b936545ae5ef65b8b53f8ce2f9db1c1a523eb966c3412df3e2aba5",
+        "README.md": "4714ccc4166120e055fb6b393177581f665d741f205074e618be8d046acca561",
+        "example.json": "3d597852c28397775aa03d5d438a03ea7fde370b816303c51dde3ea31d1f192f",
+        "expected.csv": "e200e0313aae7e41fb803b806becb44fdae495b19b4457f54a2d7fd801291050",
+        "ledger.py": "c6549379e544181f4e6723a7433630de4b891d6daf019a84e9defa03aef57cec",
+        "report.py": "c3d3c94a8c7a135d3e37a8c4c4e98c42dfd8a7648c04353a1bf32317b1cfaeec",
+        "reports.py": "8d36d54b85004cafa2ff19e86008a7fb94d6564c8f804749f7868bd5b18bda3a"
+      }
+    },
+    "products/OP-184/OP-184_Shiftbook_Report_v0.1.0.zip": {
+      "bytes": 14133,
+      "sha256": "5dac15f1b14045bb2b5bc8db19ca496626fe62359c4e583466b4866d9bdc1d30",
+      "members_sha256": {
+        "LICENSE.txt": "f1d0dff840b936545ae5ef65b8b53f8ce2f9db1c1a523eb966c3412df3e2aba5",
+        "README.md": "8cf28adc0660c5522cb38ab1bb90ac596e1b47b53436d4404f7913df8f146854",
+        "example.json": "3d597852c28397775aa03d5d438a03ea7fde370b816303c51dde3ea31d1f192f",
+        "expected.csv": "038ffb28912c97b48478887c829a3c80ffc0e4d9f92875b72d9cfd6866bba002",
+        "ledger.py": "c6549379e544181f4e6723a7433630de4b891d6daf019a84e9defa03aef57cec",
+        "report.py": "885c5eaaf312007a1ba4e41190c12e11e055c329c40a2c5a7bf22981e32dec8d",
+        "reports.py": "8d36d54b85004cafa2ff19e86008a7fb94d6564c8f804749f7868bd5b18bda3a"
+      }
+    },
+    "products/OP-185/OP-185_Shiftbook_Report_v0.1.0.zip": {
+      "bytes": 14040,
+      "sha256": "013efc9552960ceb0f7b21434d97d7fbd19603f2d6e78ef091d7fd7848864710",
+      "members_sha256": {
+        "LICENSE.txt": "f1d0dff840b936545ae5ef65b8b53f8ce2f9db1c1a523eb966c3412df3e2aba5",
+        "README.md": "d4587768d34f86b6fe9ceb16c45e66b91b03afd5b9fa2bff9fc2dc9bd8ec22c3",
+        "example.json": "3d597852c28397775aa03d5d438a03ea7fde370b816303c51dde3ea31d1f192f",
+        "expected.csv": "2b591315058d0c4330328d6a783f4a3e0315cad2cc2c1d6ace4b5a58ba1c55db",
+        "ledger.py": "c6549379e544181f4e6723a7433630de4b891d6daf019a84e9defa03aef57cec",
+        "report.py": "15e4b9856ca0cdfe91ac8593b4e7ac49ec4dcfb7440cf796fa50ac5845229821",
+        "reports.py": "8d36d54b85004cafa2ff19e86008a7fb94d6564c8f804749f7868bd5b18bda3a"
+      }
+    },
+    "products/OP-188/OP-188_Shiftbook_Report_v0.1.0.zip": {
+      "bytes": 13972,
+      "sha256": "396dc828c9d2dd600812e6a86d509c568bca0d76d4b586791aa8801df51a5ee5",
+      "members_sha256": {
+        "LICENSE.txt": "f1d0dff840b936545ae5ef65b8b53f8ce2f9db1c1a523eb966c3412df3e2aba5",
+        "README.md": "c713b2a9f0b1fae362e8f005ba93b9d1a869254d2543dfae8456c1d48666febd",
+        "example.json": "3d597852c28397775aa03d5d438a03ea7fde370b816303c51dde3ea31d1f192f",
+        "expected.csv": "d3395b881a45eb5b36b1f58c534308f2108c97168d014bd623f9d877c1d9d404",
+        "ledger.py": "c6549379e544181f4e6723a7433630de4b891d6daf019a84e9defa03aef57cec",
+        "report.py": "53f982d752fcf46e4eccfa71d20e8d65235cab02d5a4e0f3faad6c96f30178e1",
+        "reports.py": "8d36d54b85004cafa2ff19e86008a7fb94d6564c8f804749f7868bd5b18bda3a"
+      }
+    },
+    "products/OP-189/OP-189_Shiftbook_Report_v0.1.0.zip": {
+      "bytes": 13935,
+      "sha256": "f90428a5e50b638ec091cdb40a2e68eb1eee87792f071b1be7e4691ffb55718d",
+      "members_sha256": {
+        "LICENSE.txt": "f1d0dff840b936545ae5ef65b8b53f8ce2f9db1c1a523eb966c3412df3e2aba5",
+        "README.md": "3bfc597b104c1cfca813696f12b84bd753952cc1c514faafc20e79e0a495d4d5",
+        "example.json": "3d597852c28397775aa03d5d438a03ea7fde370b816303c51dde3ea31d1f192f",
+        "expected.csv": "780c0d0b3c55f2d88c2139d4f2d0fe50bfe31417867e9d23e3e39cb82f8487c5",
+        "ledger.py": "c6549379e544181f4e6723a7433630de4b891d6daf019a84e9defa03aef57cec",
+        "report.py": "61a2f6b38d42c60805f70b9756aeaef2a1895d042679edf90cd234b03bffb224",
+        "reports.py": "8d36d54b85004cafa2ff19e86008a7fb94d6564c8f804749f7868bd5b18bda3a"
+      }
+    },
+    "products/OP-190/OP-190_Shiftbook_v0.1.0.zip": {
+      "bytes": 65920,
+      "sha256": "6fb7e1d6e93c464219253a8c5e51a963b8573631977873945e10265a9017f371",
+      "members_sha256": {
+        "LICENSE.txt": "f1d0dff840b936545ae5ef65b8b53f8ce2f9db1c1a523eb966c3412df3e2aba5",
+        "README.md": "fee74ef91e8846a87da728bca7decfd47b383312cf7f4966b342b0202b4ea0e3",
+        "Shiftbook.html": "2ed9170a53f5c88e7b83159d70b02a9ff48e6dea7afe678bd7d9a80704000416",
+        "example.json": "3d597852c28397775aa03d5d438a03ea7fde370b816303c51dde3ea31d1f192f",
+        "ledger.py": "c6549379e544181f4e6723a7433630de4b891d6daf019a84e9defa03aef57cec",
+        "reports.py": "8d36d54b85004cafa2ff19e86008a7fb94d6564c8f804749f7868bd5b18bda3a",
+        "server.py": "265f7fcda193929ee0ad62594d095ce292430aa9971f764169f6681cdec1b9f0"
+      }
+    },
+    "products/OP-197/OP-197_Shiftbook_Report_v0.1.0.zip": {
+      "bytes": 14004,
+      "sha256": "67c74ac435d32bf49cc15860f36c8f4bf21fd4ccd771635db8ca9867d04071cc",
+      "members_sha256": {
+        "LICENSE.txt": "f1d0dff840b936545ae5ef65b8b53f8ce2f9db1c1a523eb966c3412df3e2aba5",
+        "README.md": "7dd54c00f1d01772c444f48a5e8780f2d8f69df8ff326b0d07133cf2f439beac",
+        "example.json": "3d597852c28397775aa03d5d438a03ea7fde370b816303c51dde3ea31d1f192f",
+        "expected.csv": "7260919553223af733b6d5846b4dd1da7349abf4a322b2ad056a8c8e3144ca5c",
+        "ledger.py": "c6549379e544181f4e6723a7433630de4b891d6daf019a84e9defa03aef57cec",
+        "report.py": "86af245a303dc54a33183b13d841ee83848c8d972162579c67f8503058403be3",
+        "reports.py": "8d36d54b85004cafa2ff19e86008a7fb94d6564c8f804749f7868bd5b18bda3a"
+      }
+    }
+  }
+}
