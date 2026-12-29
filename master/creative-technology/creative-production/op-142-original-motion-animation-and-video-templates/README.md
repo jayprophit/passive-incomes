@@ -32,7 +32,7 @@ repository_built: "https://github.com/jayprophit/passive-incomes/tree/main/produ
 artifact_url: "https://github.com/jayprophit/passive-incomes/blob/main/products/OP-142/OP-142_Motion_Animation_and_Video_Templates.zip"
 built_by: "Pi (AI-assisted)"
 built_at: "2026-12-29"
-build_notes: "Cross-platform motion templates: 4 animated SVG loops, 3 HTML/CSS motion templates, storyboard; ZIP/SVG/JSON checks pass. No encoded MP4/WebM because this environment lacks a video encoder; browser-tested work outstanding."
+build_notes: "Cross-platform motion templates: 4 animated SVG loops, 3 HTML/CSS motion templates, storyboard; ZIP/SVG/JSON checks pass. No encoded MP4/WebM because this environment lacks a video encoder; browser-tested work outstanding. v3.2.0 native FFmpeg encode: added video/op142_original_geometric_loop.mp4 and .webm (640x360, 24 fps, 60 frames, no audio); ffprobe checks passed; human visual/browser playback qualification outstanding."
 ---
 
 # OP-142 — Original motion, animation and video templates
@@ -106,7 +106,7 @@ build_notes: "Cross-platform motion templates: 4 animated SVG loops, 3 HTML/CSS 
 | Artifact / app URL | <https://github.com/jayprophit/passive-incomes/blob/main/products/OP-142/OP-142_Motion_Animation_and_Video_Templates.zip> |
 | Built by | Pi (AI-assisted) |
 | Built at | 2026-12-29 |
-| Notes | Cross-platform motion templates: 4 animated SVG loops, 3 HTML/CSS motion templates, storyboard; ZIP/SVG/JSON checks pass. No encoded MP4/WebM because this environment lacks a video encoder; browser-tested work outstanding. |
+| Notes | Cross-platform motion templates: 4 animated SVG loops, 3 HTML/CSS motion templates, storyboard; ZIP/SVG/JSON checks pass. No encoded MP4/WebM because this environment lacks a video encoder; browser-tested work outstanding. v3.2.0 native FFmpeg encode: added video/op142_original_geometric_loop.mp4 and .webm (640x360, 24 fps, 60 frames, no audio); ffprobe checks passed; human visual/browser playback qualification outstanding. |
 
 **Is this built?** Add the repository URL (and optional app URL) to
 [`registry/built-products.csv`](../../../../registry/built-products.csv) and open a pull request,

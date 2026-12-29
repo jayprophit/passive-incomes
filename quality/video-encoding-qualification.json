@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-29",
+  "scope": "Native FFmpeg/ffprobe encode of original geometric loop; no audio; NOT human visual, accessibility, browser-playback or commercial acceptance",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers",
+  "artifact": "products/OP-142/OP-142_Motion_Animation_and_Video_Templates.zip",
+  "artifact_sha256": "5b6402a03986291356f5cf791b25dfd81faa637c7aebf523ae8ec61b4e6942a3",
+  "artifact_bytes": 39555,
+  "files": {
+    "mp4": {
+      "sha256": "0bf642799965a1acfff43215e489c65afd81f061e7fa7f6b174657986175cddd",
+      "codec": "h264",
+      "width": 640,
+      "height": 360,
+      "frames": 60,
+      "pix_fmt": "yuv420p",
+      "duration": 2.5,
+      "size": 20387,
+      "format": "mov,mp4,m4a,3gp,3g2,mj2"
+    },
+    "webm": {
+      "sha256": "0e010c67c9ca74d72b044c45780a23abcba9960d3cf44cb6642c3bf07bf67363",
+      "codec": "vp9",
+      "width": 640,
+      "height": 360,
+      "frames": 60,
+      "pix_fmt": "yuv420p",
+      "duration": 2.5,
+      "size": 15766,
+      "format": "matroska,webm"
+    }
+  },
+  "result": "PASS"
+}

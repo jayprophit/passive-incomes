@@ -23,3 +23,8 @@ Original SHA-256: `a40f554eb0d86a323282b58120d3a8cee8b0bb82be505f2414c49493188a1
 ## Review flags
 
 HTML semantic review: op-142-motion-templates/html/loading_spinner.html; HTML semantic review: op-142-motion-templates/html/lower_third.html; HTML semantic review: op-142-motion-templates/html/title_card.html
+
+
+## v3.2.0 native MP4/WebM
+
+Added `video/op142_original_geometric_loop.mp4` (H.264) and `.webm` (VP9), 640x360, 24 fps, 60 frames, no audio, encoded with FFmpeg. ffprobe checks passed; human visual and browser playback review remain open.

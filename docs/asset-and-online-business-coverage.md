@@ -1,6 +1,6 @@
 # Commercial field and business-model coverage
 
-The current catalogue contains **835 permanent opportunities**. The immutable source has 742 opportunities; append-only intake adds 25 investment/property/business, 28 online/creator, 20 contract/full-stack/creative and 20 validation/blockchain opportunities (OP-796–OP-835). The coverage index has **240 references**; these are taxonomy links, not extra products. Current yield: 138 prototypes, 2 specs, 695 ideas, 0 released.
+The current catalogue contains **835 permanent opportunities**. The immutable source has 742 opportunities; append-only intake adds 25 investment/property/business and 28 online/creator opportunities. The coverage index has **242 references**; these are taxonomy links, not extra products.
 
 [Full machine-readable coverage index](../registry/commercial-coverage.csv) · [Live catalogue](../master/README.md) · [Build status](../registry/BUILD_STATUS.md) · [Product library](../products/README.md)
 
@@ -15,7 +15,7 @@ The current catalogue contains **835 permanent opportunities**. The immutable so
 | Source taxonomy: Process stage | 24 |
 | Source taxonomy: Division | 14 |
 | Source taxonomy: Repository / business | 33 |
-| Market segment | 17 |
+| Market segment | 19 |
 | Investment and owned asset classes | 21 |
 | Online and creator business models | 23 |
 
@@ -49,7 +49,7 @@ The current catalogue contains **835 permanent opportunities**. The immutable so
 
 | Field / business model | Related opportunities |
 |---|---|
-| Editorial planning, production, scheduling and repurposing | OP-768, OP-815 |
+| Editorial planning, production, scheduling and repurposing | OP-768, OP-795 |
 | Video, shorts, livestream and creator analytics | OP-770, OP-142, OP-446 |
 | Podcasts, original audio and music production | OP-771, OP-052, OP-442 |
 | Blogs, newsletters, publishing and evergreen search | OP-772, OP-777, OP-014 |
