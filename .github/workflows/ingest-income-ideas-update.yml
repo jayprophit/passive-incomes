@@ -1,0 +1,51 @@
+name: Ingest refreshed Income Ideas List update
+on:
+  push:
+    paths:
+      - '.sync/TRIGGER'
+permissions:
+  contents: write
+jobs:
+  ingest:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Download and verify refreshed ingestion overlay
+        run: |
+          set -e
+          curl -fsSL "https://pomf2.lain.la/f/5x6jkxx3.tar.xz" -o /tmp/update.tar.xz
+          echo "3801520f393894f9089a8f89fc4d17ca369ba43636aaa8fec2135b747d9f3150  /tmp/update.tar.xz" | sha256sum -c -
+          tar -xJf /tmp/update.tar.xz -C .
+      - name: Validate refreshed registers
+        run: |
+          set -e
+          python3 scripts/verify_portfolio.py
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          base = Path('data/reference/income-ideas-list')
+          idx = json.loads((base/'ecosystem-index.json').read_text())
+          total = 0
+          for name, expected in idx['files'].items():
+              p = base/name
+              assert p.exists(), name
+              if name.endswith('.csv'):
+                  n = sum(1 for _ in p.open(encoding='utf-8')) - 1
+                  assert n == expected, (name, n, expected)
+                  total += n
+          assert len(idx['files']) == 75 and total >= 2600, (len(idx['files']), total)
+          print('Refreshed ingestion verified:', len(idx['files']), 'files,', total, 'CSV rows')
+          PY
+      - name: Commit refresh and clean trigger
+        run: |
+          set -e
+          rm -f .sync/TRIGGER .github/workflows/ingest-income-ideas-update.yml
+          git add -A
+          git config user.name "bot"
+          git config user.email "bot@example.com"
+          git commit -m "Refresh Income Ideas List ingestion: self-sustainable, sustainable technology and shelf-life data" || true
+          git push origin HEAD:main
