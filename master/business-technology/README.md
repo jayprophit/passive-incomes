@@ -12,7 +12,7 @@
 | Subjects | 5 |
 | Launch phases | W1 (76), W2 (6), W3 (61), W4 (49), W5 (1) |
 | Price span (listed prices) | £4.99–£2,500 |
-| Build status | `idea` (152), `prototype` (41) |
+| Build status | `idea` (150), `prototype` (43) |
 
 ## Subjects in this category
 
@@ -133,7 +133,7 @@
 | [OP-203](construction-and-infrastructure/op-203-equipment-maintenance-register/README.md) | Equipment maintenance register | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
 | [OP-204](construction-and-infrastructure/op-204-excel-compatible-workbook/README.md) | Excel-compatible workbook | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
 | [OP-205](construction-and-infrastructure/op-205-google-sheets-compatible-workbook/README.md) | Google Sheets-compatible workbook | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
-| [OP-045](construction-and-infrastructure/op-045-contractor-management-application/README.md) | Contractor management application | Construction and infrastructure | W3 | £10–£50 per month | `idea` |
+| [OP-045](construction-and-infrastructure/op-045-contractor-management-application/README.md) | Contractor management application | Construction and infrastructure | W3 | £10–£50 per month | `prototype` |
 | [OP-107](construction-and-infrastructure/op-107-roadworks-planning-and-reports/README.md) | Roadworks planning and reports | Construction and infrastructure | W3 | £10–£50 per month | `idea` |
 | [OP-108](construction-and-infrastructure/op-108-staff-and-subcontractor-allocation/README.md) | Staff and subcontractor allocation | Construction and infrastructure | W3 | £10–£50 per month | `idea` |
 | [OP-110](construction-and-infrastructure/op-110-tender-quotations-and-equipment-hire-management/README.md) | Tender, quotations and equipment hire management | Construction and infrastructure | W3 | £10–£50 per month | `idea` |
@@ -169,7 +169,7 @@
 | [OP-003](financial-administration-and-research/op-003-invoice-generator-and-tracker/README.md) | Invoice generator and tracker | Financial administration and research | W1 | £5–£20 per licence | `prototype` |
 | [OP-004](financial-administration-and-research/op-004-cash-flow-and-profit-calculator/README.md) | Cash flow and profit calculator | Financial administration and research | W1 | £8–£30 per licence | `prototype` |
 | [OP-010](financial-administration-and-research/op-010-business-finance-spreadsheet-bundle/README.md) | Business finance spreadsheet bundle | Financial administration and research | W1 | £20–£50 per bundle | `prototype` |
-| [OP-043](financial-administration-and-research/op-043-online-invoice-management/README.md) | Online invoice management | Financial administration and research | W3 | £5–£20 per month | `idea` |
+| [OP-043](financial-administration-and-research/op-043-online-invoice-management/README.md) | Online invoice management | Financial administration and research | W3 | £5–£20 per month | `prototype` |
 | [OP-044](financial-administration-and-research/op-044-business-financial-dashboard/README.md) | Business financial dashboard | Financial administration and research | W3 | £5–£30 per month | `idea` |
 | [OP-165](financial-administration-and-research/op-165-subscription-tracker-and-personal-budget-dashboard/README.md) | Subscription tracker and personal budget dashboard | Financial administration and research | W3 | £5–£20 per licence or month | `idea` |
 | [OP-166](financial-administration-and-research/op-166-portfolio-tracker-and-paper-trading-simulator/README.md) | Portfolio tracker and paper-trading simulator | Financial administration and research | W3 | £5–£30 per month | `idea` |

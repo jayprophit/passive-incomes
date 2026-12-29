@@ -29,7 +29,7 @@ OP-096,Laser cutting and CNC design files,idea,,planned; no artifact to review,,
 OP-097,Digital engineering notebooks,prototype,c38fca06f80db8fdd72091594a3c972c3eff8ba8568b2928b7a57bacac6f65c2,artifact structure/content scan; concise first-use guide,products/OP-097/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-098,Automation scripts and boilerplates,prototype,f100c72361c117cd70e83b8818aa7e6f7cf5caecf45a8a4c651ac69355a331b9,artifact structure/content scan; concise first-use guide,products/OP-098/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-099,Technical calculation tools,prototype,96117cd408b2d4c1e0d252de4b1feb74dbdfbc4b000cf68a7570ab53e56bfcbf,artifact structure/content scan; concise first-use guide,products/OP-099/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
-OP-100,Original game asset packs,idea,,planned; no artifact to review,,,,not established
+OP-100,Original game asset packs,prototype,e57e8c1f78ddfc9e38bffb01d2606df3ca8c38c769d1e649a8272faebae03ddf,artifact structure/content scan; concise first-use guide,products/OP-100/README.md,review required,wording review (not proof of unsupported claim): op-100-game-asset-pack/README.md; HTML semantic review: op-100-game-asset-pack/preview.html,not established
 OP-101,"Mileage, fuel and vehicle expense calculator",prototype,c10d0d3dc558f2f0487ef8441a3499b549526ce49e4d840bbf171e07f6cc0ab9,artifact structure/content scan; concise first-use guide,products/OP-101/README.md,original relies on repository licence; v0.2 delivery edition includes full MIT text,No flags in bounded wording/structure scan; human review still required; self-contained licence and example edition created,not established
 OP-102,Property and accommodation payment tracker,idea,,planned; no artifact to review,,,,not established
 OP-103,Training and certification register,prototype,f8044180a43f6ffa37a48d958cef4cee07bdd350c286b0a269a2c9071fd6f999,artifact structure/content scan; concise first-use guide,products/OP-103/README.md,original relies on repository licence; v0.2 delivery edition includes full MIT text,No flags in bounded wording/structure scan; human review still required; self-contained licence and example edition created,not established
@@ -111,7 +111,7 @@ OP-247,Educational model designs,idea,,planned; no artifact to review,,,,not est
 OP-248,Robotics component designs,idea,,planned; no artifact to review,,,,not established
 OP-249,Sustainable technology designs,idea,,planned; no artifact to review,,,,not established
 OP-250,Commercial manufacturing design licences,idea,,planned; no artifact to review,,,,not established
-OP-251,Design bundles,idea,,planned; no artifact to review,,,,not established
+OP-251,Design bundles,prototype,77c7dab128118489727c10c7c909b73c7c37ae7d114255ca1946148c79aa2709,artifact structure/content scan; concise first-use guide,products/OP-251/README.md,review required,wording review (not proof of unsupported claim): op-251-design-bundles/README.md,not established
 OP-252,Notion templates,idea,,planned; no artifact to review,,,,not established
 OP-253,Obsidian vault templates,idea,,planned; no artifact to review,,,,not established
 OP-254,Business templates,idea,,planned; no artifact to review,,,,not established
@@ -130,7 +130,7 @@ OP-266,Engineering presentation templates,idea,,planned; no artifact to review,,
 OP-267,Web UI component library,idea,,planned; no artifact to review,,,,not established
 OP-268,Mobile UI component library,idea,,planned; no artifact to review,,,,not established
 OP-269,Desktop UI component library,idea,,planned; no artifact to review,,,,not established
-OP-270,Original SVG packs,idea,,planned; no artifact to review,,,,not established
+OP-270,Original SVG packs,prototype,ad4e861ee33112a4df39fef99c69188f044efd44d75e0a2ed7ff9fffc6693da6,artifact structure/content scan; concise first-use guide,products/OP-270/README.md,review required,HTML semantic review: op-270-original-svg-packs/preview.html,not established
 OP-271,Original icon packs,idea,,planned; no artifact to review,,,,not established
 OP-272,Science stock illustrations,idea,,planned; no artifact to review,,,,not established
 OP-273,Industry stock illustrations,idea,,planned; no artifact to review,,,,not established
@@ -206,16 +206,16 @@ OP-039,Software repository audit tool,idea,,planned; no artifact to review,,,,no
 OP-040,Software testing and verification toolkit,idea,,planned; no artifact to review,,,,not established
 OP-041,Business document Q&A assistant,idea,,planned; no artifact to review,,,,not established
 OP-042,Automated website generator,idea,,planned; no artifact to review,,,,not established
-OP-043,Online invoice management,idea,,planned; no artifact to review,,,,not established
+OP-043,Online invoice management,prototype,6eba2b23368af651a7259f49059a2f5f388e511e199f16a7b63ce9486bce22ad,artifact structure/content scan; concise first-use guide,products/OP-043/README.md,review required,No flags in bounded wording/structure scan; human review still required,not established
 OP-044,Business financial dashboard,idea,,planned; no artifact to review,,,,not established
-OP-045,Contractor management application,idea,,planned; no artifact to review,,,,not established
+OP-045,Contractor management application,prototype,2fa2d444ac88def82e2ee83afa857fca9cb1ed5a09f305ee443fb677687f8e15,artifact structure/content scan; concise first-use guide,products/OP-045/README.md,review required,No flags in bounded wording/structure scan; human review still required,not established
 OP-046,Digital product generation tool,idea,,planned; no artifact to review,,,,not established
 OP-047,Local AI team installer,idea,,planned; no artifact to review,,,,not established
 OP-048,Agent communication toolkit,idea,,planned; no artifact to review,,,,not established
 OP-049,AI provider integration SDK,idea,,planned; no artifact to review,,,,not established
 OP-050,Browser productivity extensions,idea,,planned; no artifact to review,,,,not established
 OP-051,Standalone audio editor,idea,,planned; no artifact to review,,,,not established
-OP-052,Original virtual instruments and plugins,idea,,planned; no artifact to review,,,,not established
+OP-052,Original virtual instruments and plugins,prototype,b66089d12dae9f1ef04b6982b756bc0323c6c70410d072290373738d91af9843,artifact structure/content scan; concise first-use guide,products/OP-052/README.md,review required,No flags in bounded wording/structure scan; human review still required,not established
 OP-053,DAW project exchange utility,idea,,planned; no artifact to review,,,,not established
 OP-054,Resource-efficiency diagnostics software,idea,,planned; no artifact to review,,,,not established
 OP-055,Scientific reference API,idea,,planned; no artifact to review,,,,not established
@@ -241,7 +241,7 @@ OP-131,"Original workshop jigs, fixtures and storage designs",idea,,planned; no 
 OP-132,Modular robotics and household accessories,idea,,planned; no artifact to review,,,,not established
 OP-136,IoT sensor monitoring dashboards,idea,,planned; no artifact to review,,,,not established
 OP-141,Photography editing tools and original presets,idea,,planned; no artifact to review,,,,not established
-OP-142,"Original motion, animation and video templates",idea,,planned; no artifact to review,,,,not established
+OP-142,"Original motion, animation and video templates",prototype,a40f554eb0d86a323282b58120d3a8cee8b0bb82be505f2414c49493188a1ffe,artifact structure/content scan; concise first-use guide,products/OP-142/README.md,review required,HTML semantic review: op-142-motion-templates/html/loading_spinner.html; HTML semantic review: op-142-motion-templates/html/lower_third.html; HTML semantic review: op-142-motion-templates/html/title_card.html,not established
 OP-143,"Original 3D models, textures and storyboards",idea,,planned; no artifact to review,,,,not established
 OP-146,Personal data vault and privacy-focused local AI tool,idea,,planned; no artifact to review,,,,not established
 OP-147,Software dependency and security auditing dashboard,idea,,planned; no artifact to review,,,,not established
@@ -379,7 +379,7 @@ OP-415,Production aids,idea,,planned; no artifact to review,,,,not established
 OP-416,Audio hardware interfaces,idea,,planned; no artifact to review,,,,not established
 OP-417,Audio hardware controllers,idea,,planned; no artifact to review,,,,not established
 OP-418,STEM experiment kits,idea,,planned; no artifact to review,,,,not established
-OP-438,Original sample libraries,idea,,planned; no artifact to review,,,,not established
+OP-438,Original sample libraries,prototype,be80a218eae8878ac42ddf1d2479cc66406cc4e8d7b078a2bce626886f4f0183,artifact structure/content scan; concise first-use guide,products/OP-438/README.md,review required,wording review (not proof of unsupported claim): op-438-original-sample-libraries/README.md,not established
 OP-439,Original sound design recipes,idea,,planned; no artifact to review,,,,not established
 OP-440,Original music instruments,idea,,planned; no artifact to review,,,,not established
 OP-441,Original presets,idea,,planned; no artifact to review,,,,not established

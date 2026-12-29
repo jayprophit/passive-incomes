@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<rect width="1200" height="720" fill="#f5f7fb"/>
+<text x="40" y="54" font-family="Arial" font-size="28" font-weight="bold" fill="#1f3864">Full-stack cross-platform PWA architecture</text>
+<text x="40" y="82" font-family="Arial" font-size="15" fill="#4a5568">Frontend in any modern browser (Windows, macOS, Linux, ChromeOS, iOS/iPadOS, Android) · backend Python 3 stdlib · SQLite single file</text>
+<g font-family="Arial" font-size="15" fill="#172033">
+<rect x="50" y="130" width="270" height="190" rx="16" fill="#dce9ff" stroke="#2f6fed" stroke-width="3"/>
+<text x="70" y="162" font-weight="bold" font-size="18" fill="#1f3864">Device / Browser (PWA)</text>
+<text x="70" y="192">Responsive HTML/CSS/JS</text><text x="70" y="216">Tabs · forms · tables</text><text x="70" y="240">Dashboard · light/dark</text><text x="70" y="264">Manifest + service worker</text><text x="70" y="288">No CDN, no build step</text>
+<rect x="430" y="130" width="300" height="190" rx="16" fill="#e2f6ed" stroke="#1e8e5a" stroke-width="3"/>
+<text x="450" y="162" font-weight="bold" font-size="18" fill="#145c3a">Backend API</text>
+<text x="450" y="192">Python 3.9+ standard library</text><text x="450" y="216">ThreadingHTTPServer</text><text x="450" y="240">JSON REST + validation</text><text x="450" y="264">API: health / summary / CRUD / export</text><text x="450" y="288">Allow-listed tables, parameterised SQL</text>
+<rect x="840" y="130" width="300" height="190" rx="16" fill="#fff1cc" stroke="#b7791f" stroke-width="3"/>
+<text x="860" y="162" font-weight="bold" font-size="18" fill="#7c520c">SQLite database</text>
+<text x="860" y="192">Portable single .db file</text><text x="860" y="216">Auto-created schema</text><text x="860" y="240">Tables · validation · derived totals</text><text x="860" y="264">JSON export backup</text><text x="860" y="288">APP_DB path override</text>
+<line x1="320" y1="210" x2="430" y2="210" stroke="#1f3864" stroke-width="4" marker-end="url(#a)"/>
+<line x1="730" y1="210" x2="840" y2="210" stroke="#1f3864" stroke-width="4" marker-end="url(#a)"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10Z" fill="#1f3864"/></marker></defs>
+</g>
+<g font-family="Arial" font-size="14" fill="#172033">
+<rect x="50" y="380" width="330" height="150" rx="14" fill="#fff" stroke="#9aa8bc" stroke-width="2"/>
+<text x="70" y="410" font-weight="bold" font-size="17" fill="#1f3864">Deployment choice A — Local</text>
+<text x="70" y="438">Run start.sh / start.bat / python3 server.py</text><text x="70" y="462">Binds 127.0.0.1:8080 (or 8081)</text><text x="70" y="486">No install, private by default</text><text x="70" y="510">Best for: single user, testing</text>
+<rect x="430" y="380" width="330" height="150" rx="14" fill="#fff" stroke="#9aa8bc" stroke-width="2"/>
+<text x="450" y="410" font-weight="bold" font-size="17" fill="#1f3864">Deployment choice B — LAN / Docker</text>
+<text x="450" y="438">--host 0.0.0.0 on trusted LAN</text><text x="450" y="462">or build optional Dockerfile</text><text x="450" y="486">Add TLS + auth before public exposure</text><text x="450" y="510">Best for: small team / NAS / VM</text>
+<rect x="810" y="380" width="330" height="150" rx="14" fill="#fff" stroke="#9aa8bc" stroke-width="2"/>
+<text x="830" y="410" font-weight="bold" font-size="17" fill="#1f3864">Deployment choice C — Future SaaS</text>
+<text x="830" y="438">Reverse proxy + auth + managed DB</text><text x="830" y="462">Backups, monitoring, billing, support</text><text x="830" y="486">Not built yet; requires qualification</text><text x="830" y="510">Best for: paid subscription product</text>
+</g>
+<text x="50" y="590" font-family="Arial" font-size="14" fill="#4a5568">Multiple choices: local · trusted LAN · Docker blueprint · future hosted SaaS · PWA install · JSON export backup. Prototype only — no auth/TLS yet.</text>
+<text x="50" y="620" font-family="Arial" font-size="13" fill="#4a5568">Reference implementations: products/OP-045 (Contractor Manager) and products/OP-043 (Invoice Manager). Details: docs/fullstack-architecture.md</text>
+</svg>

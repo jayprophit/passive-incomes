@@ -129,6 +129,21 @@ Four new workbooks and one bundle that reuses OP-001 and those four workbooks. [
 
 All 82 current product READMEs now give product-specific first-use guidance; every registered opportunity has a [quality record](../registry/product-quality-register.csv). [Bounded audit evidence](evidence/batch-006-quality-audit.json) · [Quality standard](../docs/product-quality-standard.md). Ten [versioned delivery editions](evidence/batch-006-delivery-editions.json) include complete MIT licence and cell-by-cell examples alongside unchanged workbook bytes. No new product IDs or commercial releases are claimed.
 
+## Batch 007 — full-stack apps, plugins, creative/CAD asset packs and stock/audio assets
+
+| ID | Artifact | Format / contents | Stage |
+|---|---|---|---|
+| [OP-043](OP-043/README.md) | [Online invoice management app](OP-043/OP-043_Online_Invoice_Management_App.zip) | Full-stack PWA + Python stdlib JSON API + SQLite; clients, invoices, payments, derived statuses, summary/export; 2 DB tests | Prototype |
+| [OP-045](OP-045/README.md) | [Contractor management application](OP-045/OP-045_Contractor_Management_App.zip) | Full-stack PWA + Python stdlib JSON API + SQLite; workers, training, assets, mileage, site diary, summary/export; 2 DB tests | Prototype |
+| [OP-052](OP-052/README.md) | [WebAudio instrument & effect plugin pack](OP-052/OP-052_WebAudio_Instrument_and_Effect_Plugin_Pack.zip) | Browser Web Audio synth pad + delay FX modules, demo page, presets | Prototype |
+| [OP-100](OP-100/README.md) | [Original game asset pack](OP-100/OP-100_Original_Game_Asset_Pack.zip) | SVG sprites, tiles, static + animated backgrounds, UI elements | Prototype |
+| [OP-142](OP-142/README.md) | [Motion, animation and video templates](OP-142/OP-142_Motion_Animation_and_Video_Templates.zip) | Animated SVG loops, CSS/HTML motion templates, storyboard | Prototype |
+| [OP-251](OP-251/README.md) | [CAD, STL and DXF design bundle](OP-251/OP-251_CAD_STL_and_DXF_Design_Bundle.zip) | 9 ASCII STL meshes, 8 R12 DXF profiles, 4 SVG design sheets | Prototype |
+| [OP-270](OP-270/README.md) | [Original SVG icons, backgrounds and stock images](OP-270/OP-270_Original_SVG_Icons_and_Stock_Images.zip) | 12 SVG icons, 6 SVG backgrounds, 4 procedural PNG backgrounds (960×540) | Prototype |
+| [OP-438](OP-438/README.md) | [Original synthesized starter sample library](OP-438/OP-438_Original_Starter_Sound_Bank.zip) | 14 WAV SFX + 6 WAV loops, 44.1 kHz 16-bit mono | Prototype |
+
+Batch 007 adds 8 prototype artifacts (90 prototypes total). Structural, ZIP/JSON/XML/WAV/PNG and database-layer checks pass in [the Batch 007 manifest](evidence/batch-007-manifest.json). Apps include Windows/macOS/Linux launchers and optional Docker blueprint. **Not** browser-tested or native-platform tested here; **not** commercially released. Batch 006 quality register covers the 82 earlier artifacts; the 8 Batch 007 artifacts still need quality review records. See [platform compatibility](../docs/platform-compatibility.md), [full-stack architecture](../docs/fullstack-architecture.md) and [gap analysis](../docs/gap-analysis.md).
+
 ### Storage and build rules
 
 - Store standalone public artifacts and their evidence at `products/OP-NNN/`; use one permanent ID and link any shared components.

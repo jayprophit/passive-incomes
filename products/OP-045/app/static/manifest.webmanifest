@@ -1,0 +1,9 @@
+{
+  "name": "Contractor Manager — OP-045 prototype",
+  "short_name": "Contractor",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#1f3864",
+  "description": "Local-first contractor management prototype: workers, training, assets, mileage and site diary."
+}

@@ -1,0 +1,860 @@
+{
+  "batch": "007",
+  "date": "2026-12-29",
+  "stage": "prototype",
+  "scope": "Batch 007: full-stack cross-platform PWA apps (OP-043, OP-045) and original asset packs (OP-052, OP-100, OP-142, OP-251, OP-270, OP-438). Structural/ZIP/JSON/XML/DB-layer checks only; native platform, browser, CAD/audio and commercial gates outstanding.",
+  "files": {
+    "products/OP-045/OP-045_Contractor_Management_App.zip": {
+      "sha256": "2fa2d444ac88def82e2ee83afa857fca9cb1ed5a09f305ee443fb677687f8e15",
+      "bytes": 15462,
+      "member_count": 12,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-043/OP-043_Online_Invoice_Management_App.zip": {
+      "sha256": "6eba2b23368af651a7259f49059a2f5f388e511e199f16a7b63ce9486bce22ad",
+      "bytes": 14671,
+      "member_count": 12,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-052/OP-052_WebAudio_Instrument_and_Effect_Plugin_Pack.zip": {
+      "sha256": "b66089d12dae9f1ef04b6982b756bc0323c6c70410d072290373738d91af9843",
+      "bytes": 4169,
+      "member_count": 6,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-100/OP-100_Original_Game_Asset_Pack.zip": {
+      "sha256": "e57e8c1f78ddfc9e38bffb01d2606df3ca8c38c769d1e649a8272faebae03ddf",
+      "bytes": 11136,
+      "member_count": 25,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-142/OP-142_Motion_Animation_and_Video_Templates.zip": {
+      "sha256": "a40f554eb0d86a323282b58120d3a8cee8b0bb82be505f2414c49493188a1ffe",
+      "bytes": 5361,
+      "member_count": 10,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-251/OP-251_CAD_STL_and_DXF_Design_Bundle.zip": {
+      "sha256": "77c7dab128118489727c10c7c909b73c7c37ae7d114255ca1946148c79aa2709",
+      "bytes": 20231,
+      "member_count": 22,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-270/OP-270_Original_SVG_Icons_and_Stock_Images.zip": {
+      "sha256": "ad4e861ee33112a4df39fef99c69188f044efd44d75e0a2ed7ff9fffc6693da6",
+      "bytes": 47027,
+      "member_count": 25,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-438/OP-438_Original_Starter_Sound_Bank.zip": {
+      "sha256": "be80a218eae8878ac42ddf1d2479cc66406cc4e8d7b078a2bce626886f4f0183",
+      "bytes": 1373576,
+      "member_count": 22,
+      "zip_integrity": "PASS"
+    }
+  },
+  "apps": {
+    "OP-045": {
+      "path": "products/OP-045/app",
+      "files": {
+        "products/OP-045/app/Dockerfile": {
+          "bytes": 254,
+          "sha256": "3a74cd11c354dd6d7ece4c9f9e7d4650abff29a20929d96a9e037eb292c1faee"
+        },
+        "products/OP-045/app/db.py": {
+          "bytes": 8144,
+          "sha256": "20874c4b53235616c4e95af61a4fb1a2af93f6d0e1d4d58bc87ac317da4f4b9f"
+        },
+        "products/OP-045/app/server.py": {
+          "bytes": 8208,
+          "sha256": "0456d42cdf6fcf14c94e3bc9e0580a5de88d848a120310e46b0c8ec4765cecad"
+        },
+        "products/OP-045/app/start.bat": {
+          "bytes": 156,
+          "sha256": "9e272767a2bf60e3e9e72d88925b123a9e1707f677e32aa9e46c129bd59b336d"
+        },
+        "products/OP-045/app/start.sh": {
+          "bytes": 159,
+          "sha256": "be3f6c973758edfbade94cbca216fd8e51542caceaa83c0c433558d6b372e230"
+        },
+        "products/OP-045/app/static/app.js": {
+          "bytes": 8670,
+          "sha256": "3590cd9f6881eea1ac3b0f774ac49b272b018d0d143c77434640be90e924851f"
+        },
+        "products/OP-045/app/static/index.html": {
+          "bytes": 1192,
+          "sha256": "9057d60bc02f445674f85f80105001fc9ace9879a356de2670438d00d90d8c42"
+        },
+        "products/OP-045/app/static/manifest.webmanifest": {
+          "bytes": 310,
+          "sha256": "7a6bb22aec2b1a60a4291292931d781da669a0f0dc0ccefd02b02cc9d0f34166"
+        },
+        "products/OP-045/app/static/styles.css": {
+          "bytes": 3622,
+          "sha256": "b8d5febf88fabb77d04b27ffac0a3879e0875fed767178933f4325e34584df97"
+        },
+        "products/OP-045/app/static/sw.js": {
+          "bytes": 914,
+          "sha256": "e09eda7a507165d817c81a12f9eacc976369e5ab5de6d8295f333ba1a24e5a0d"
+        },
+        "products/OP-045/app/tests/test_db.py": {
+          "bytes": 2643,
+          "sha256": "ca5c7ae185d7d320ab9d2a87a4e80fae9ed4b73a322a69f882ce1a90bd94db66"
+        }
+      },
+      "checks": {
+        "python_compile": "PASS",
+        "db_tests": "2 passed (unittest)",
+        "http_browser_test": "NOT RUN on iOS sandbox",
+        "native_platform_test": "OUTSTANDING",
+        "security_production": "OUTSTANDING"
+      }
+    },
+    "OP-043": {
+      "path": "products/OP-043/app",
+      "files": {
+        "products/OP-043/app/Dockerfile": {
+          "bytes": 252,
+          "sha256": "fb96b2ccf38b65a182038456f5742685f03b645d833f4f17fb78511c6f07faeb"
+        },
+        "products/OP-043/app/db.py": {
+          "bytes": 7217,
+          "sha256": "2820d401718d21e7d9463dc7eabb975d1322d91367f40be890e50404e80ae411"
+        },
+        "products/OP-043/app/server.py": {
+          "bytes": 8394,
+          "sha256": "654ab2f0845b0bf16d77761c24cb34427de70a5fc737600f14ba84050787d574"
+        },
+        "products/OP-043/app/start.bat": {
+          "bytes": 156,
+          "sha256": "679b1d1c507582a2bd1168300c1e979acfbb5028cb55aa28240c3c5a4285d598"
+        },
+        "products/OP-043/app/start.sh": {
+          "bytes": 159,
+          "sha256": "be3f6c973758edfbade94cbca216fd8e51542caceaa83c0c433558d6b372e230"
+        },
+        "products/OP-043/app/static/app.js": {
+          "bytes": 7125,
+          "sha256": "88999d0866a73dc9357ea97128113613b3f9c419debd44d900b37070d970deb1"
+        },
+        "products/OP-043/app/static/index.html": {
+          "bytes": 1200,
+          "sha256": "b5b5802f5b0589924d401b51f51bc08b918b72242fb4e9d363682dd987c2e79f"
+        },
+        "products/OP-043/app/static/manifest.webmanifest": {
+          "bytes": 312,
+          "sha256": "07fbd38f91117eb0de3728f5382ca00d834429b13442d46681b420ff78658554"
+        },
+        "products/OP-043/app/static/styles.css": {
+          "bytes": 3622,
+          "sha256": "b8d5febf88fabb77d04b27ffac0a3879e0875fed767178933f4325e34584df97"
+        },
+        "products/OP-043/app/static/sw.js": {
+          "bytes": 914,
+          "sha256": "cf9d1e2834120ec530ef36e8f6767b057cf207824a5c2d1f192e85cabb86a8a7"
+        },
+        "products/OP-043/app/tests/test_db.py": {
+          "bytes": 2755,
+          "sha256": "fa10ec06c9fe2c7bbdfb5444685a19aeb9bdb687b06b985e2cd3b8581227e6f9"
+        }
+      },
+      "checks": {
+        "python_compile": "PASS",
+        "db_tests": "2 passed (unittest)",
+        "http_browser_test": "NOT RUN on iOS sandbox",
+        "native_platform_test": "OUTSTANDING",
+        "security_production": "OUTSTANDING"
+      }
+    }
+  },
+  "packs": {
+    "products/OP-251/OP-251_CAD_STL_and_DXF_Design_Bundle.zip": {
+      "sha256": "77c7dab128118489727c10c7c909b73c7c37ae7d114255ca1946148c79aa2709",
+      "bytes": 20231,
+      "zip_integrity": "PASS",
+      "files": {
+        "op-251-design-bundles/README.md": {
+          "bytes": 1311,
+          "sha256": "b7a359690b9bb4662ad42e0af2196ea7a246c92a47b4a4e5f62973b34d035409"
+        },
+        "op-251-design-bundles/design-sheets/coaster_hex_blueprint.svg": {
+          "bytes": 879,
+          "sha256": "48e1ee37a2b6cb2bb043c3dc3f3607928eb60c39e7e14c51f33bc053797d0c87",
+          "xml": "PASS"
+        },
+        "op-251-design-bundles/design-sheets/enclosure_panel_blueprint.svg": {
+          "bytes": 860,
+          "sha256": "50d7261350ba7fdac1974c437aa95faad95274056a33c42d356fe1aa3704bea1",
+          "xml": "PASS"
+        },
+        "op-251-design-bundles/design-sheets/game_token_blueprint.svg": {
+          "bytes": 704,
+          "sha256": "59810e6fc7af24f5c50931f78572440089d29699723f3404420b10157442221d",
+          "xml": "PASS"
+        },
+        "op-251-design-bundles/design-sheets/shelf_bracket_blueprint.svg": {
+          "bytes": 826,
+          "sha256": "93d6228b85d05fdbf51b066291355e4a1cc51856ccbd736133cc49a37bd29101",
+          "xml": "PASS"
+        },
+        "op-251-design-bundles/dxf/box_net.dxf": {
+          "bytes": 1741,
+          "sha256": "140e553caeb1d33d8bd427e2acbee8067773863eeaaabf1c2e1b2dbc975e4447",
+          "dxf": "PASS",
+          "entities": 24
+        },
+        "op-251-design-bundles/dxf/bracket_profile.dxf": {
+          "bytes": 601,
+          "sha256": "81bb03512a0edfcc93107667512399029140387ca1ed511e78a3bdd116dce42b",
+          "dxf": "PASS",
+          "entities": 8
+        },
+        "op-251-design-bundles/dxf/chassis_plate.dxf": {
+          "bytes": 648,
+          "sha256": "46b888dacbdca47eae53652afb76d993daf7479c11eab2bf0e5e3cb925384c49",
+          "dxf": "PASS",
+          "entities": 9
+        },
+        "op-251-design-bundles/dxf/enclosure_panel.dxf": {
+          "bytes": 881,
+          "sha256": "db5f0ee41b0d8719bea297493e4494ea21392ecf8fcaae12839fc1cfe345e09d",
+          "dxf": "PASS",
+          "entities": 12
+        },
+        "op-251-design-bundles/dxf/game_token_hex.dxf": {
+          "bytes": 571,
+          "sha256": "f19db479c907f1fa68cb976fb744b453d46be957e7c04220cda486b922fd44f6",
+          "dxf": "PASS",
+          "entities": 7
+        },
+        "op-251-design-bundles/dxf/laser_coaster_hex.dxf": {
+          "bytes": 572,
+          "sha256": "adc13bf78066ecf93fbd43dc2fb680fd1b9acf4e5b6aaf85777ffa485affbff8",
+          "dxf": "PASS",
+          "entities": 7
+        },
+        "op-251-design-bundles/dxf/sign_plaque.dxf": {
+          "bytes": 772,
+          "sha256": "7bdfa26dd9e87b16ee646c2c588832d5b540bf0c677fe2fb0b05369cbf036b34",
+          "dxf": "PASS",
+          "entities": 10
+        },
+        "op-251-design-bundles/dxf/storage_divider.dxf": {
+          "bytes": 649,
+          "sha256": "26f026a1eea96f7025891cd0f44682815fcdb0510e1d2233cd3a3dcfc6e7f09b",
+          "dxf": "PASS",
+          "entities": 8
+        },
+        "op-251-design-bundles/stl/cable_grommet.stl": {
+          "bytes": 72578,
+          "sha256": "f8f9c106dadb4ed2c123e21040b315d178eaf8b6adccf91b4736382b3aefb27e",
+          "facets": 384,
+          "stl": "PASS"
+        },
+        "op-251-design-bundles/stl/coaster_hex.stl": {
+          "bytes": 3841,
+          "sha256": "f6f916a15b2b2441fb7d391dcd078e887f28f1ac43a3d3c42faa999a27ab3fde",
+          "facets": 20,
+          "stl": "PASS"
+        },
+        "op-251-design-bundles/stl/enclosure_lid_plate.stl": {
+          "bytes": 2280,
+          "sha256": "b2c0697db0575592431eb1a3988ea28d3192449214bf59e85dc477ff27dc6e4c",
+          "facets": 12,
+          "stl": "PASS"
+        },
+        "op-251-design-bundles/stl/game_token_hex.stl": {
+          "bytes": 3847,
+          "sha256": "70ce99343b61797636afc6f6440cc6adf96c7ff41687ed44b5192b2a68e63575",
+          "facets": 20,
+          "stl": "PASS"
+        },
+        "op-251-design-bundles/stl/modular_divider.stl": {
+          "bytes": 2290,
+          "sha256": "33066eb4daa846a231f5dab2947c174263d6e4ed80262d50dae3a9131021a51b",
+          "facets": 12,
+          "stl": "PASS"
+        },
+        "op-251-design-bundles/stl/phone_stand_wedge.stl": {
+          "bytes": 1539,
+          "sha256": "80b96f49179414ca26890c6289d7001bb85193f9938e9d93cafa2f672c5128f9",
+          "facets": 8,
+          "stl": "PASS"
+        },
+        "op-251-design-bundles/stl/robot_wheel_hub.stl": {
+          "bytes": 72246,
+          "sha256": "1a9f83cc6eb1a01afe77120aa9098e5ba3caacec2d5dca891050d38a0b15bdac",
+          "facets": 384,
+          "stl": "PASS"
+        },
+        "op-251-design-bundles/stl/shelf_bracket.stl": {
+          "bytes": 1519,
+          "sha256": "df61d4460ea926bae0c3a30ca27f718372561587e4a157f944e68f56bde8c0d8",
+          "facets": 8,
+          "stl": "PASS"
+        },
+        "op-251-design-bundles/stl/spacer_ring.stl": {
+          "bytes": 72814,
+          "sha256": "3587f0fe3f811259cdfa1f89d46be5a41f3b78e15b6e8a46d2c67bb93fba32b6",
+          "facets": 384,
+          "stl": "PASS"
+        }
+      },
+      "missing_expected": []
+    },
+    "products/OP-270/OP-270_Original_SVG_Icons_and_Stock_Images.zip": {
+      "sha256": "ad4e861ee33112a4df39fef99c69188f044efd44d75e0a2ed7ff9fffc6693da6",
+      "bytes": 47027,
+      "zip_integrity": "PASS",
+      "files": {
+        "op-270-original-svg-packs/README.md": {
+          "bytes": 1013,
+          "sha256": "091931116036a595835657935db6a72090525d2115e383ce71ddeb23f153b59e"
+        },
+        "op-270-original-svg-packs/backgrounds/aurora_bands.svg": {
+          "bytes": 629,
+          "sha256": "50fa86f5a4b6e4c1ff561fad2049316a1d1658de06006b6d586f1e32a861c761",
+          "xml": "PASS"
+        },
+        "op-270-original-svg-packs/backgrounds/blueprint_grid.svg": {
+          "bytes": 595,
+          "sha256": "59eeca6e417e038d035f77a687e728dce70aaf38fadccdfe2db3c1da516263a1",
+          "xml": "PASS"
+        },
+        "op-270-original-svg-packs/backgrounds/dots_pattern.svg": {
+          "bytes": 562,
+          "sha256": "b705356e060e63aa00c1dd5f1c8c51a084ef837d97e7c9539e8c376565c87ebb",
+          "xml": "PASS"
+        },
+        "op-270-original-svg-packs/backgrounds/geometric_panels.svg": {
+          "bytes": 792,
+          "sha256": "cede3badfbd8991953ef73d4ba7988d06c51c0ff289661f30a9705860771f526",
+          "xml": "PASS"
+        },
+        "op-270-original-svg-packs/backgrounds/gradient_mesh_01.svg": {
+          "bytes": 570,
+          "sha256": "87adb4584207ccd9f9781ca3ab1a0e66c2e3959166789e6cbb43fb43f364ff93",
+          "xml": "PASS"
+        },
+        "op-270-original-svg-packs/backgrounds/wave_lines.svg": {
+          "bytes": 1430,
+          "sha256": "513e84ad22190d777b41842a996bed764c1d2c6787a09eca783580b947acd8dc",
+          "xml": "PASS"
+        },
+        "op-270-original-svg-packs/icons/calendar.svg": {
+          "bytes": 473,
+          "sha256": "5821dd32eaa7e3bd59cfa11e17ce85ee09099c3584b2e614db6c93cc6649e62d",
+          "xml": "PASS"
+        },
+        "op-270-original-svg-packs/icons/check.svg": {
+          "bytes": 247,
+          "sha256": "e0b472bd783b9cb09fef96b0e92ed8c8dd6fa4abe5d25d6405c32eda351e2ee1",
+          "xml": "PASS"
+        },
+        "op-270-original-svg-packs/icons/clock.svg": {
+          "bytes": 244,
+          "sha256": "a0c2e2744602561181fd84db6c26355c5593c42e373c1f590756c6a514dc54f0",
+          "xml": "PASS"
+        },
+        "op-270-original-svg-packs/icons/download.svg": {
+          "bytes": 267,
+          "sha256": "0b443b6a58dba27dc41e994418ca3fab53f5343caba1ddba633b0a9c0634ebee",
+          "xml": "PASS"
+        },
+        "op-270-original-svg-packs/icons/file.svg": {
+          "bytes": 246,
+          "sha256": "55f6c17ce908d0f552e8a5f56432f0d359f4d5f37039f9fa6e54e40305c43360",
+          "xml": "PASS"
+        },
+        "op-270-original-svg-packs/icons/folder.svg": {
+          "bytes": 224,
+          "sha256": "2593fc321d3b0316d4aa056dba0b72efd6effc46de3643e3a75b81a0c85bb777",
+          "xml": "PASS"
+        },
+        "op-270-original-svg-packs/icons/home.svg": {
+          "bytes": 290,
+          "sha256": "01b3ea07fc24603f01128b3ac7e0ad8d6fa27976d0f1dffafd9a176386ff9322",
+          "xml": "PASS"
+        },
+        "op-270-original-svg-packs/icons/search.svg": {
+          "bytes": 254,
+          "sha256": "f8563d10323e459b715d12b7594a0fc16e9b288059a2207d1f6f8dd30afa1104",
+          "xml": "PASS"
+        },
+        "op-270-original-svg-packs/icons/settings.svg": {
+          "bytes": 323,
+          "sha256": "b4ef165013ca21bd0ea4497fffba212275359c80090358087c573ba1fff2a0dd",
+          "xml": "PASS"
+        },
+        "op-270-original-svg-packs/icons/star.svg": {
+          "bytes": 260,
+          "sha256": "9c10ce3719a2d8e1da7e3c465140e997050785581fe3892e3c63257f4b4ded6f",
+          "xml": "PASS"
+        },
+        "op-270-original-svg-packs/icons/user.svg": {
+          "bytes": 271,
+          "sha256": "665931af9a251be8e6d6c74202a5a1bf0ab5e8bd61db510e444b95ee12368a0e",
+          "xml": "PASS"
+        },
+        "op-270-original-svg-packs/icons/warning.svg": {
+          "bytes": 284,
+          "sha256": "3897a9123d5c230c20784e0b77651228b8d927abfc8ce5205a6acfd9cabf5e6a",
+          "xml": "PASS"
+        },
+        "op-270-original-svg-packs/manifest.json": {
+          "bytes": 1408,
+          "sha256": "db5158d0faa69d24030f6d2f67aa5235dd96565f937c4549f0c88d8bb69ba104",
+          "json": "PASS"
+        },
+        "op-270-original-svg-packs/preview.html": {
+          "bytes": 2814,
+          "sha256": "912fb3261033309dfd42ebc1766a3ddffc6da7c46619fdf188faa98aea3a1038"
+        },
+        "op-270-original-svg-packs/stock-png/blueprint_grid_960x540.png": {
+          "bytes": 5877,
+          "sha256": "3453aa864fabfdc3938dd9d1cc40ddfa996d207ccc2f5493833760e28e03927c",
+          "png": "PASS",
+          "width": 960,
+          "height": 540
+        },
+        "op-270-original-svg-packs/stock-png/forest_hills_960x540.png": {
+          "bytes": 3345,
+          "sha256": "baebafb503c9dbb22c7987558d5463e46aaa83c69546156e14447aba9f31ac1e",
+          "png": "PASS",
+          "width": 960,
+          "height": 540
+        },
+        "op-270-original-svg-packs/stock-png/starfield_nebula_960x540.png": {
+          "bytes": 5162,
+          "sha256": "6d53986c2363c39e6ae65b804d138abdb01b65569a324cd319602598a777cee2",
+          "png": "PASS",
+          "width": 960,
+          "height": 540
+        },
+        "op-270-original-svg-packs/stock-png/sunset_gradient_960x540.png": {
+          "bytes": 34249,
+          "sha256": "e2551e5c0b43155ed3a1217d5027e1e632e3ac8f27235bf52468e49c364ea1b5",
+          "png": "PASS",
+          "width": 960,
+          "height": 540
+        }
+      },
+      "missing_expected": []
+    },
+    "products/OP-100/OP-100_Original_Game_Asset_Pack.zip": {
+      "sha256": "e57e8c1f78ddfc9e38bffb01d2606df3ca8c38c769d1e649a8272faebae03ddf",
+      "bytes": 11136,
+      "zip_integrity": "PASS",
+      "files": {
+        "op-100-game-asset-pack/README.md": {
+          "bytes": 996,
+          "sha256": "b2db4a9de4cd671a4795429fb9755c78b27fcc28bc6f450600d36e311f987068"
+        },
+        "op-100-game-asset-pack/backgrounds/cave_layers.svg": {
+          "bytes": 377,
+          "sha256": "65b957576c5158701298ede1f20f5877f1d665a977e797ed05e7de2e8447a640",
+          "xml": "PASS"
+        },
+        "op-100-game-asset-pack/backgrounds/parallax_stars_animated.svg": {
+          "bytes": 11747,
+          "sha256": "f1d95535d15bb6c47501da29aac2db8b8efecf16c4000168a9c2353406e63420",
+          "xml": "PASS"
+        },
+        "op-100-game-asset-pack/backgrounds/sky_gradient.svg": {
+          "bytes": 409,
+          "sha256": "a25213673a197157e38ec9fc7108ba84efc9a8d7583f49f8c2617cb187c58e88",
+          "xml": "PASS"
+        },
+        "op-100-game-asset-pack/backgrounds/space_far.svg": {
+          "bytes": 8057,
+          "sha256": "fb3c1d0237fadf9c1d0f7e7b636bbb83b72e7f0356fbceb81eddcb1ce9165e9e",
+          "xml": "PASS"
+        },
+        "op-100-game-asset-pack/backgrounds/space_near.svg": {
+          "bytes": 2395,
+          "sha256": "720eeb119b7d28f17498580615c93485c383a6ddd8df03bc583eaac8fd43d4b8",
+          "xml": "PASS"
+        },
+        "op-100-game-asset-pack/manifest.json": {
+          "bytes": 1282,
+          "sha256": "cc00f348013337dbb53ed67327619eb2ec05997c9078f0bb87d343029983bc72",
+          "json": "PASS"
+        },
+        "op-100-game-asset-pack/preview.html": {
+          "bytes": 2718,
+          "sha256": "f4057001aed065fd11e4a9880a91f9eada82ee214527d2fc8beb32d3661aed10"
+        },
+        "op-100-game-asset-pack/sprites/coin.svg": {
+          "bytes": 289,
+          "sha256": "f739168287c9586743fadb257dbb2affc3949f9066add4dc19c10fcb3ff1ad60",
+          "xml": "PASS"
+        },
+        "op-100-game-asset-pack/sprites/crate.svg": {
+          "bytes": 250,
+          "sha256": "b2e3844422e90eb615ab5f5968375fba8eb9e02fea3cb96b6f4e6bb9126b3bed",
+          "xml": "PASS"
+        },
+        "op-100-game-asset-pack/sprites/gem.svg": {
+          "bytes": 344,
+          "sha256": "16d0cdb3a180f35d870fb497a73a05660564d58c6af856b7ac63e2b8a3f2ac2b",
+          "xml": "PASS"
+        },
+        "op-100-game-asset-pack/sprites/heart.svg": {
+          "bytes": 203,
+          "sha256": "7349efb8b9664de92d014f02e494c7cc32e9cf5d9d9cbca72a9aa64962c2efac",
+          "xml": "PASS"
+        },
+        "op-100-game-asset-pack/sprites/orb_green.svg": {
+          "bytes": 196,
+          "sha256": "a03ddf9a3489ca998828e9fb9ad1d479ceb83232c07636a5e23c2fb6e4bcb1bf",
+          "xml": "PASS"
+        },
+        "op-100-game-asset-pack/sprites/orb_red.svg": {
+          "bytes": 196,
+          "sha256": "e402fab45384e1e28fdd04f72824eb0d6859cfc4a2caf20b5ae8650d0839432f",
+          "xml": "PASS"
+        },
+        "op-100-game-asset-pack/sprites/robot.svg": {
+          "bytes": 379,
+          "sha256": "6da4321618d8f7a66b385cd500b19b6312077b116f6c1489dbeb0d6df34cb010",
+          "xml": "PASS"
+        },
+        "op-100-game-asset-pack/sprites/ship.svg": {
+          "bytes": 238,
+          "sha256": "f16fab3d92cdc52a21783eff4a41d73c1e603ab823e11627fe418071907a44a1",
+          "xml": "PASS"
+        },
+        "op-100-game-asset-pack/tiles/grass_tile.svg": {
+          "bytes": 679,
+          "sha256": "b39a8c806992ff46dc640c42b9669e21bd107e982991d89a2002ced6cc548198",
+          "xml": "PASS"
+        },
+        "op-100-game-asset-pack/tiles/metal_tile.svg": {
+          "bytes": 413,
+          "sha256": "c70ae1c446c27f5a2e9418787434f96038d3cd754797cf9137d56b9f765a2a5d",
+          "xml": "PASS"
+        },
+        "op-100-game-asset-pack/tiles/stone_tile.svg": {
+          "bytes": 631,
+          "sha256": "f575e92c80461117e780495fae2428ad07d5c7e439eb925dc6f27c40418f9af7",
+          "xml": "PASS"
+        },
+        "op-100-game-asset-pack/tiles/water_tile.svg": {
+          "bytes": 474,
+          "sha256": "c00ff36f58f571246ff0bbd47fd448f1b7afb94758f7f824559983a60800090e",
+          "xml": "PASS"
+        },
+        "op-100-game-asset-pack/ui/button_primary.svg": {
+          "bytes": 273,
+          "sha256": "6fa02dd5be92971be7c873dd4daf5ad48392659a203da28faddbad1ebdc94f54",
+          "xml": "PASS"
+        },
+        "op-100-game-asset-pack/ui/dialog_box.svg": {
+          "bytes": 280,
+          "sha256": "9a90facc864748430feaf993f32d2c75acf0d0040965a3568129c7d28c913787",
+          "xml": "PASS"
+        },
+        "op-100-game-asset-pack/ui/health_bar.svg": {
+          "bytes": 261,
+          "sha256": "324e4da7f9ef9ad212045169fb40c406f5b47339641cce572f23a2c58dc65834",
+          "xml": "PASS"
+        },
+        "op-100-game-asset-pack/ui/joystick_base.svg": {
+          "bytes": 281,
+          "sha256": "160145910531d003474ff23f69425450f1e2547fd92f12b6008e3e4a95384ce2",
+          "xml": "PASS"
+        },
+        "op-100-game-asset-pack/ui/panel_frame.svg": {
+          "bytes": 295,
+          "sha256": "48ac294d4ef175e866f16c6eda132b9be89e64767943c6a5838f20d4c09963fb",
+          "xml": "PASS"
+        }
+      },
+      "missing_expected": []
+    },
+    "products/OP-438/OP-438_Original_Starter_Sound_Bank.zip": {
+      "sha256": "be80a218eae8878ac42ddf1d2479cc66406cc4e8d7b078a2bce626886f4f0183",
+      "bytes": 1373576,
+      "zip_integrity": "PASS",
+      "files": {
+        "op-438-original-sample-libraries/README.md": {
+          "bytes": 1034,
+          "sha256": "a32adea2c0092b2acb045e5e1358fc7d729799fb582c1cc3daaf6099f8e540d8"
+        },
+        "op-438-original-sample-libraries/loops/ambient_pad_loop.wav": {
+          "bytes": 264644,
+          "sha256": "a264658c8a05b49c1bc5e9718ef09cfcf6e51a672ff5bd43204dcd939754e14b",
+          "wav": "PASS",
+          "channels": 1,
+          "rate": 44100,
+          "frames": 132300,
+          "duration_s": 3.0
+        },
+        "op-438-original-sample-libraries/loops/bass_loop.wav": {
+          "bytes": 176444,
+          "sha256": "1d5f8bc04fc375a337852ab99028c5e1ed5c9e9909f7b9d9ea6ebfa6a2974648",
+          "wav": "PASS",
+          "channels": 1,
+          "rate": 44100,
+          "frames": 88200,
+          "duration_s": 2.0
+        },
+        "op-438-original-sample-libraries/loops/drum_beat_loop.wav": {
+          "bytes": 176444,
+          "sha256": "97fd4caf80dfd7dec298cf1e0c94cf5bb2c50e217568ebb22ceca8025ee6acf4",
+          "wav": "PASS",
+          "channels": 1,
+          "rate": 44100,
+          "frames": 88200,
+          "duration_s": 2.0
+        },
+        "op-438-original-sample-libraries/loops/rain_noise_loop.wav": {
+          "bytes": 264644,
+          "sha256": "617897f8f6c99f58cd7be24eb89727b8b020591a4911428adb4141a0888945c3",
+          "wav": "PASS",
+          "channels": 1,
+          "rate": 44100,
+          "frames": 132300,
+          "duration_s": 3.0
+        },
+        "op-438-original-sample-libraries/loops/space_drone_loop.wav": {
+          "bytes": 264644,
+          "sha256": "947c78d2abeafab927c02605db542bd7064c5d5a30ac1d0e28150b18cbd2c508",
+          "wav": "PASS",
+          "channels": 1,
+          "rate": 44100,
+          "frames": 132300,
+          "duration_s": 3.0
+        },
+        "op-438-original-sample-libraries/loops/synth_arp_loop.wav": {
+          "bytes": 176444,
+          "sha256": "e5eb08f228da15164bbdedf9d00cecc85f3234abcc81c250922429a8a55062f9",
+          "wav": "PASS",
+          "channels": 1,
+          "rate": 44100,
+          "frames": 88200,
+          "duration_s": 2.0
+        },
+        "op-438-original-sample-libraries/manifest.json": {
+          "bytes": 1338,
+          "sha256": "c268f7c25017d78d89f8054fa1a3e51eb62a8143163bad1c9270f5f6832bcb3c",
+          "json": "PASS"
+        },
+        "op-438-original-sample-libraries/sfx/explosion.wav": {
+          "bytes": 70604,
+          "sha256": "f4db369d6932e7d914e7a9cf910840b87f0df3690a7c99fe56f3fd955f57b70a",
+          "wav": "PASS",
+          "channels": 1,
+          "rate": 44100,
+          "frames": 35280,
+          "duration_s": 0.8
+        },
+        "op-438-original-sample-libraries/sfx/hit.wav": {
+          "bytes": 17684,
+          "sha256": "9455176e901abd73ce557f0457821b8d8055f0b538e21dcf9612689a6ad2eba6",
+          "wav": "PASS",
+          "channels": 1,
+          "rate": 44100,
+          "frames": 8820,
+          "duration_s": 0.2
+        },
+        "op-438-original-sample-libraries/sfx/jump.wav": {
+          "bytes": 26504,
+          "sha256": "568dac3141c708126a0e026acb0c93b8e4790b55a5476eb90c1e0259e6b80dde",
+          "wav": "PASS",
+          "channels": 1,
+          "rate": 44100,
+          "frames": 13230,
+          "duration_s": 0.3
+        },
+        "op-438-original-sample-libraries/sfx/laser_shoot.wav": {
+          "bytes": 35324,
+          "sha256": "9f2e228f602a49407be516bc35f6caac26cd599945e2a326bc589e28dee99d20",
+          "wav": "PASS",
+          "channels": 1,
+          "rate": 44100,
+          "frames": 17640,
+          "duration_s": 0.4
+        },
+        "op-438-original-sample-libraries/sfx/notify.wav": {
+          "bytes": 35324,
+          "sha256": "7953e38c083952515aaed9fab0979996c8c7ce269040d82048c38aa7b15c6e73",
+          "wav": "PASS",
+          "channels": 1,
+          "rate": 44100,
+          "frames": 17640,
+          "duration_s": 0.4
+        },
+        "op-438-original-sample-libraries/sfx/pickup_coin.wav": {
+          "bytes": 27386,
+          "sha256": "0f71f410cb9181bedaa9cfc07aedc72d24ede8d5372500077519db85f527513e",
+          "wav": "PASS",
+          "channels": 1,
+          "rate": 44100,
+          "frames": 13671,
+          "duration_s": 0.31
+        },
+        "op-438-original-sample-libraries/sfx/powerup.wav": {
+          "bytes": 44144,
+          "sha256": "1b810584d3482d94653985a57a8bb6156db7c9bc955168055ad1c2f1f7565edc",
+          "wav": "PASS",
+          "channels": 1,
+          "rate": 44100,
+          "frames": 22050,
+          "duration_s": 0.5
+        },
+        "op-438-original-sample-libraries/sfx/shield.wav": {
+          "bytes": 44144,
+          "sha256": "6fe17bd5beb1291cff16ff9a20e9cf4e2aa99122cf0d95c0bc41078e05712f98",
+          "wav": "PASS",
+          "channels": 1,
+          "rate": 44100,
+          "frames": 22050,
+          "duration_s": 0.5
+        },
+        "op-438-original-sample-libraries/sfx/ui_cancel.wav": {
+          "bytes": 19448,
+          "sha256": "a16b29b768fe2ff2450fe033e2829c10748a03a7167599e358a626c02420703a",
+          "wav": "PASS",
+          "channels": 1,
+          "rate": 44100,
+          "frames": 9702,
+          "duration_s": 0.22
+        },
+        "op-438-original-sample-libraries/sfx/ui_click.wav": {
+          "bytes": 5336,
+          "sha256": "6b758efcc2a9a43bf8c5c05046c2f4a9f31598e1f2247a57cb35eb37894657ff",
+          "wav": "PASS",
+          "channels": 1,
+          "rate": 44100,
+          "frames": 2646,
+          "duration_s": 0.06
+        },
+        "op-438-original-sample-libraries/sfx/ui_confirm.wav": {
+          "bytes": 15920,
+          "sha256": "1f20e10d3b29488127c50692eecc3339214b6885fe5af294ae431931b2dc764b",
+          "wav": "PASS",
+          "channels": 1,
+          "rate": 44100,
+          "frames": 7938,
+          "duration_s": 0.18
+        },
+        "op-438-original-sample-libraries/sfx/ui_error.wav": {
+          "bytes": 28268,
+          "sha256": "3203eabdba871456ece2980f7ec6dfcf931fcfdfebbb7b28a693292218d31174",
+          "wav": "PASS",
+          "channels": 1,
+          "rate": 44100,
+          "frames": 14112,
+          "duration_s": 0.32
+        },
+        "op-438-original-sample-libraries/sfx/ui_select.wav": {
+          "bytes": 7100,
+          "sha256": "bbdbf6f600979854a13be487cd5d190e5ae16d03d74aec1ab564b4221804bb7a",
+          "wav": "PASS",
+          "channels": 1,
+          "rate": 44100,
+          "frames": 3528,
+          "duration_s": 0.08
+        },
+        "op-438-original-sample-libraries/sfx/whoosh.wav": {
+          "bytes": 35324,
+          "sha256": "73bc20a832c1bfa7f2196d88329d88e941aac3ad9bcf20da59d21ce32bb1523b",
+          "wav": "PASS",
+          "channels": 1,
+          "rate": 44100,
+          "frames": 17640,
+          "duration_s": 0.4
+        }
+      },
+      "missing_expected": []
+    },
+    "products/OP-052/OP-052_WebAudio_Instrument_and_Effect_Plugin_Pack.zip": {
+      "sha256": "b66089d12dae9f1ef04b6982b756bc0323c6c70410d072290373738d91af9843",
+      "bytes": 4169,
+      "zip_integrity": "PASS",
+      "files": {
+        "op-052-webaudio-plugin-pack/README.md": {
+          "bytes": 1127,
+          "sha256": "3c4f49bed5bc862c81d09375be42ac16b9d9bdf3ac7f9e620b1a72b2e195da34"
+        },
+        "op-052-webaudio-plugin-pack/delay-fx.js": {
+          "bytes": 799,
+          "sha256": "4ac7d8ce2b3bcf4fef572860ad95437943e92e163c12fcbfc0cdccea7101391e"
+        },
+        "op-052-webaudio-plugin-pack/demo.html": {
+          "bytes": 2304,
+          "sha256": "53e2861f8b9001e33694d9f78f2afa54f9b420e9f8095110abc5b367ec3c8429"
+        },
+        "op-052-webaudio-plugin-pack/manifest.json": {
+          "bytes": 294,
+          "sha256": "2d7786058daaeef96661f92a10d8e14cd0ed78a8c74eb406108b994a3ecc6121",
+          "json": "PASS"
+        },
+        "op-052-webaudio-plugin-pack/presets.json": {
+          "bytes": 615,
+          "sha256": "5abc0d5532a39f80106e2e3b635542729701ddf6968920cb0c3873c045509bbb",
+          "json": "PASS"
+        },
+        "op-052-webaudio-plugin-pack/synth-pad.js": {
+          "bytes": 1716,
+          "sha256": "add89551807cbb1bae66174a1d6621b366d70e81222837dd2075c28e1e93603c"
+        }
+      },
+      "missing_expected": []
+    },
+    "products/OP-142/OP-142_Motion_Animation_and_Video_Templates.zip": {
+      "sha256": "a40f554eb0d86a323282b58120d3a8cee8b0bb82be505f2414c49493188a1ffe",
+      "bytes": 5361,
+      "zip_integrity": "PASS",
+      "files": {
+        "op-142-motion-templates/README.md": {
+          "bytes": 1181,
+          "sha256": "164ed936870663c5c972ded6d5bcfe120b75fc612d38688f8ca9f26667c0a202"
+        },
+        "op-142-motion-templates/html/loading_spinner.html": {
+          "bytes": 392,
+          "sha256": "3b820d55a91d5497797a4a2906c1a584b6d807b072319cefeece7a402c29984f"
+        },
+        "op-142-motion-templates/html/lower_third.html": {
+          "bytes": 756,
+          "sha256": "282e8659b63b83dc232fbe8538c1c5a1767c845b82431ade7e06fce1340d7886"
+        },
+        "op-142-motion-templates/html/title_card.html": {
+          "bytes": 582,
+          "sha256": "b520889b0127354d4a364ebedff53a13630a8cdf64643e2a27c541d1dc2e9f0c"
+        },
+        "op-142-motion-templates/manifest.json": {
+          "bytes": 536,
+          "sha256": "f4123a78d1d549a0f2cc4e5a294a929713912c48eddf76e58a12231ca230738d",
+          "json": "PASS"
+        },
+        "op-142-motion-templates/storyboard.md": {
+          "bytes": 500,
+          "sha256": "a4b8dc26af6bb4e5699d4b8153a108bff1beac6746b408f0174cb05adab8b010"
+        },
+        "op-142-motion-templates/svg_loops/loop_grid_scan.svg": {
+          "bytes": 507,
+          "sha256": "6ec6c726667b26a0f239974854c906b84e9c6f96057e79870a256a4e89a55402",
+          "xml": "PASS"
+        },
+        "op-142-motion-templates/svg_loops/loop_orbit.svg": {
+          "bytes": 655,
+          "sha256": "0dde989ca2dfbcdfed63469601298d4ac2cbab5f155858bc0312cac7c2622b4b",
+          "xml": "PASS"
+        },
+        "op-142-motion-templates/svg_loops/loop_pulse.svg": {
+          "bytes": 1165,
+          "sha256": "5c244dde63000d50f924994612008e54cd216fcd787a42bd289036ae902f618f",
+          "xml": "PASS"
+        },
+        "op-142-motion-templates/svg_loops/loop_wave.svg": {
+          "bytes": 2143,
+          "sha256": "34d918a80ccffb6634ccebcc4c45d43b4a76cea04563b20938b45ed2a5d9d05b",
+          "xml": "PASS"
+        }
+      },
+      "missing_expected": []
+    }
+  }
+}

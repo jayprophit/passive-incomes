@@ -4,7 +4,7 @@
 
 **Category:** [Engineering](../README.md) · **Subject:** Engineering and physical products  
 **Items:** 67 · **Waves:** W1: 18, W2: 1, W3: 24, W4: 24 · **Price span:** £3–£500  
-**Build status:** `idea`: 64, `prototype`: 3
+**Build status:** `idea`: 63, `prototype`: 4
 
 > CAD, CNC, electronics, robotics, digital twins, manufacturing, IoT, STEM kits
 
@@ -29,7 +29,7 @@
 | [OP-248](op-248-robotics-component-designs/README.md) | Robotics component designs | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `idea` | — |
 | [OP-249](op-249-sustainable-technology-designs/README.md) | Sustainable technology designs | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `idea` | — |
 | [OP-250](op-250-commercial-manufacturing-design-licences/README.md) | Commercial manufacturing design licences | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `idea` | — |
-| [OP-251](op-251-design-bundles/README.md) | Design bundles | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `idea` | — |
+| [OP-251](op-251-design-bundles/README.md) | Design bundles | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-251) |
 | [OP-029](op-029-custom-cad-design/README.md) | Custom CAD design | W2 | £50–£500 per project | 2–10 days | 1–7 days to offer | `idea` | — |
 | [OP-130](op-130-original-pcb-and-electronics-project-designs/README.md) | Original PCB and electronics project designs | W3 | £5–£100 per design | 2–8 weeks | 2–8 weeks | `idea` | — |
 | [OP-131](op-131-original-workshop-jigs-fixtures-and-storage-designs/README.md) | Original workshop jigs, fixtures and storage designs | W3 | £5–£100 per design | 1–6 weeks | 1–6 weeks | `idea` | — |

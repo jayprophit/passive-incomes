@@ -4,7 +4,7 @@
 
 **Category:** [Business technology](../README.md) · **Subject:** Construction and infrastructure  
 **Items:** 67 · **Waves:** W1: 35, W3: 32 · **Price span:** £4.99–£100  
-**Build status:** `idea`: 62, `prototype`: 5
+**Build status:** `idea`: 61, `prototype`: 6
 
 > Ergynth, construction, transport, rail, finance, property, retail, logistics, health administration
 
@@ -47,7 +47,7 @@
 | [OP-203](op-203-equipment-maintenance-register/README.md) | Equipment maintenance register | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
 | [OP-204](op-204-excel-compatible-workbook/README.md) | Excel-compatible workbook | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
 | [OP-205](op-205-google-sheets-compatible-workbook/README.md) | Google Sheets-compatible workbook | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
-| [OP-045](op-045-contractor-management-application/README.md) | Contractor management application | W3 | £10–£50 per month | 2–6 weeks | 2–6 weeks | `idea` | — |
+| [OP-045](op-045-contractor-management-application/README.md) | Contractor management application | W3 | £10–£50 per month | 2–6 weeks | 2–6 weeks | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-045) |
 | [OP-107](op-107-roadworks-planning-and-reports/README.md) | Roadworks planning and reports | W3 | £10–£50 per month | 2–6 weeks | 2–6 weeks | `idea` | — |
 | [OP-108](op-108-staff-and-subcontractor-allocation/README.md) | Staff and subcontractor allocation | W3 | £10–£50 per month | 2–6 weeks | 2–6 weeks | `idea` | — |
 | [OP-110](op-110-tender-quotations-and-equipment-hire-management/README.md) | Tender, quotations and equipment hire management | W3 | £10–£50 per month | 2–8 weeks | 2–8 weeks | `idea` | — |

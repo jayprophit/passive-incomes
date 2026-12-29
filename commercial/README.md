@@ -6,6 +6,10 @@
 
 The original snapshot and recommendations below remain intact. The live portfolio now contains **82 prototypes**, **2 specifications**, **711 ideas** and **0 released** entries. All 53 appended opportunities OP-743–OP-795 have prototype artifacts. The original 72 proposal rows were preserved and 31 additional individually linked proposals appended, for **103 candidate offers**. [Local offer preview](offer-previews/README.md) supports the first-sale shortlist with synthetic delivery checks. None of these changes validates a sale, customer demand, actual checkout, or a new licence.
 
+## Batch 007 update (29 December 2026)
+
+The live register now includes **90 prototypes**, **2 specifications**, **703 ideas** and **0 released** entries after Batch 007 added full-stack cross-platform apps (OP-043, OP-045), WebAudio plugin/instruments (OP-052), game assets (OP-100), motion templates (OP-142), a CAD/STL/DXF design bundle (OP-251), SVG/stock images (OP-270) and an original synthesized sample library (OP-438). See the [gap analysis](../docs/gap-analysis.md) and [monetisation & adoption playbook](../docs/monetisation-and-adoption.md). This update adds no sales evidence and changes no commercial status beyond prototype records.
+
 ## Batch 006 quality update
 
 [Product quality and editorial standard](../docs/product-quality-standard.md) · [795-ID quality register](../registry/product-quality-register.csv) · [Ten versioned spreadsheet delivery editions](../products/evidence/batch-006-delivery-editions.json). All 82 current prototype artifacts received a bounded structure/content scan and a concrete first-use guide. No commercial status or original artefact bytes changed. The delivery editions package the full repository licence and independently calculated worked-example expectations; native Excel and real buyer acceptance still require evidence.

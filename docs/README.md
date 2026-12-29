@@ -12,6 +12,11 @@
 | Existing, absorbed and retired repositories | [Repository lineage](repository-lineage.md) |
 | Portfolio-wide content and code refinement | [Quality standard](../quality/README.md) |
 | Cross-platform, full-stack delivery and creative assets | [Platform standard](../quality/platform-support/README.md) · [Creative range](../quality/platform-support/creative-asset-range.md) |
+| Build yield, coverage gaps and alternatives | [Gap analysis](gap-analysis.md) |
+| Monetisation, selling, launch and mass adoption | [Monetisation & adoption playbook](monetisation-and-adoption.md) |
+| OS/device/browser compatibility | [Platform compatibility](platform-compatibility.md) |
+| Full-stack cross-platform reference architecture | [Full-stack architecture](fullstack-architecture.md) |
+| Templates, blueprints, schematics, designs, choices | [Design library](../design-library/README.md) |
 | Work coordination | [Agent instructions](../AGENTS.md) |
 
 For operational work, use the [build queue](../registry/BUILD_QUEUE.md), [live status](../registry/BUILD_STATUS.md) and the [product library](../products/README.md).

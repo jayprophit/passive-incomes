@@ -27,12 +27,12 @@ source_entry_id: "SRC-0052"
 provenance: "Original 88-opportunity catalogue"
 trace_resolution: "Preserved original row"
 product_folder: "master/creative-technology/creative-audio/op-052-original-virtual-instruments-and-plugins/"
-build_status: "idea"
-repository_built: null
-artifact_url: null
-built_by: null
-built_at: null
-build_notes: null
+build_status: "prototype"
+repository_built: "https://github.com/jayprophit/passive-incomes/tree/main/products/OP-052"
+artifact_url: "https://github.com/jayprophit/passive-incomes/blob/main/products/OP-052/OP-052_WebAudio_Instrument_and_Effect_Plugin_Pack.zip"
+built_by: "Pi (AI-assisted)"
+built_at: "2026-12-29"
+build_notes: "WebAudio plugin/instrument prototype pack: synth pad module, feedback delay module, demo page, presets; ZIP/HTML/JSON checks pass. Not listened to/browser-tested here; not a native VST/AU/AAX plugin."
 ---
 
 # OP-052 — Original virtual instruments and plugins
@@ -101,12 +101,12 @@ build_notes: null
 
 | Field | Value |
 |---|---|
-| Build status | `idea` |
-| Repository built | _not yet built_ |
-| Artifact / app URL | _none_ |
-| Built by | — |
-| Built at | — |
-| Notes | — |
+| Build status | `prototype` |
+| Repository built | <https://github.com/jayprophit/passive-incomes/tree/main/products/OP-052> |
+| Artifact / app URL | <https://github.com/jayprophit/passive-incomes/blob/main/products/OP-052/OP-052_WebAudio_Instrument_and_Effect_Plugin_Pack.zip> |
+| Built by | Pi (AI-assisted) |
+| Built at | 2026-12-29 |
+| Notes | WebAudio plugin/instrument prototype pack: synth pad module, feedback delay module, demo page, presets; ZIP/HTML/JSON checks pass. Not listened to/browser-tested here; not a native VST/AU/AAX plugin. |
 
 **Is this built?** Add the repository URL (and optional app URL) to
 [`registry/built-products.csv`](../../../../registry/built-products.csv) and open a pull request,

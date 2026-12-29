@@ -5,6 +5,8 @@
 [![Public report](https://img.shields.io/badge/public_report-REPORT.md-blue)](REPORT.md)
 [![Catalogue](https://img.shields.io/badge/catalogue-795_opportunities-green)](master/README.md)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
+[![Build yield](https://img.shields.io/badge/build_yield-90%2F795_prototypes-orange)](docs/gap-analysis.md)
+[![Cross-platform](https://img.shields.io/badge/platforms-Windows_%7C_macOS_%7C_Linux_%7C_iOS_%7C_Android-blue)](docs/platform-compatibility.md)
 
 ## Start here
 
@@ -35,15 +37,16 @@ The original catalogue paths and opportunity IDs are preserved. `master/` is the
 - **A public report** ([`REPORT.md`](REPORT.md)) summarising the portfolio, its structure, the delivery waves, the evidence and the caveats.
 - **A browsable master library** under [`master/`](master/README.md) — a **master** folder containing one folder per **category** (commercial division), one folder per **subject** (market segment) inside that, and one folder per **product** inside that. Each product folder holds its own `README.md` record.
 - **Machine-readable data** under [`data/`](data/README.md) — the original 921-row register, the live 795-row catalogue (742 original opportunities + 53 appended) and category/subject indexes.
-- **A product library** under [`products/`](products/README.md) — published build artifacts keyed by permanent opportunity ID. Batches 001–005 contain eight tested standalone workbooks, two bundles and 72 original ZIP packages with evidence (82 prototypes total); two existing canonical assets are specified and linked, not duplicated. All 53 expanded investment, property, entrepreneurship and online-business opportunities now have prototypes.
+- **A product library** under [`products/`](products/README.md) — published build artifacts keyed by permanent opportunity ID. Batches 001–006 contain the original workbooks, bundles, template/design/online-business packages and quality refinements; **Batch 007** adds 8 further prototypes (OP-043 and OP-045 full-stack cross-platform PWA apps; OP-052 WebAudio plugin/instrument pack; OP-100 game asset pack; OP-142 motion templates; OP-251 CAD/STL/DXF design bundle; OP-270 SVG icons/stock images; OP-438 synthesized sample library), for **90 prototypes total**; two existing canonical assets are specified and linked, not duplicated. All 53 expanded investment, property, entrepreneurship and online-business opportunities have prototypes.
+- **Cross-platform and full-stack:** see [`docs/platform-compatibility.md`](docs/platform-compatibility.md) (OS/device/browser matrix), [`docs/fullstack-architecture.md`](docs/fullstack-architecture.md) (PWA + Python stdlib API + SQLite pattern) and [`design-library/`](design-library/README.md) (templates, blueprints, schematics, designs and multiple-choice matrices).
 - **A build register** ([`registry/built-products.csv`](registry/built-products.csv)) — the place to record the repository or app that implements each item, so every entry can cite the repo that was built for it — with a [live build dashboard](registry/BUILD_STATUS.md) and an [existing-asset audit queue](registry/asset-audit-queue.csv).
 - **Reference registers** under [`docs/`](docs/) — market evidence, revenue models, repository lineage, methodology and a build guide.
 
-Every opportunity has a permanent ID, `OP-001` through `OP-795`, so it can be referenced, discussed, built and cited without ambiguity.
+Every opportunity has a permanent ID, `OP-001` through `OP-795`, so it can be referenced, discussed, built and cited without ambiguity. Current live yield: **90 prototypes, 2 specifications, 703 ideas, 0 commercial releases**.
 
 ### What this repository is not
 
-It is **not** a claim that 795 products are launched, ready or validated. Nothing here is marked as commercially launched. The [live build dashboard](registry/BUILD_STATUS.md) tracks actual prototypes separately. The original portfolio snapshot's commercial status column says `Not started` for 718 items and `Audit required` for 24. Prices, timelines, adoption horizons and market theses are **planning estimates and hypotheses** drawn from the source portfolio. See [Scope, caveats and responsible use](#scope-caveats-and-responsible-use).
+It is **not** a claim that 795 products are launched, ready or validated. Nothing here is marked as commercially launched. The [live build dashboard](registry/BUILD_STATUS.md) tracks actual prototypes separately: **90 prototypes, 2 specs, 703 ideas, 0 beta/built/released**. The original portfolio snapshot's commercial status column says `Not started` for 718 items and `Audit required` for 24. Prices, timelines, adoption horizons and market theses are **planning estimates and hypotheses** drawn from the source portfolio. See [Scope, caveats and responsible use](#scope-caveats-and-responsible-use).
 
 ---
 
@@ -65,6 +68,10 @@ The original 921-row Excel/CSV snapshot is unchanged. The append-only intake add
 | Track all build progress | [`registry/BUILD_STATUS.md`](registry/BUILD_STATUS.md) |
 | Register a repository you built | [`registry/README.md`](registry/README.md) |
 | Understand a field or status value | [`docs/data-dictionary.md`](docs/data-dictionary.md) |
+| Review build yield, coverage and gaps | [`docs/gap-analysis.md`](docs/gap-analysis.md) |
+| Plan monetisation, sales and mass adoption | [`docs/monetisation-and-adoption.md`](docs/monetisation-and-adoption.md) |
+| Check OS/device/browser compatibility | [`docs/platform-compatibility.md`](docs/platform-compatibility.md) |
+| Reuse templates, blueprints, schematics, designs, choices | [`design-library/README.md`](design-library/README.md) |
 
 ---
 
@@ -278,11 +285,12 @@ This reads the immutable `data/source/Commercial_Portfolio_All_Entries.csv`, opt
 
 See [`CITATION.cff`](CITATION.cff). Plain-text form:
 
-> Powell, Jonathan. *Passive Incomes: public report and buildable catalogue of 742 income-generating opportunities* (v1.3.0, 2026). https://github.com/jayprophit/passive-incomes
+> Powell, Jonathan. *Passive Incomes: public report and buildable catalogue of 795 income-generating opportunities* (v1.8.0, 2026). https://github.com/jayprophit/passive-incomes
 
 ## Acknowledgements and provenance
 
 Derived from the source portfolio conversation “Monetising Existing Ideas” and the attached `Commercial_Portfolio_Master.xlsx` / `Commercial_Portfolio_All_Entries.csv`. The public-sector indicators in [`docs/market-evidence.md`](docs/market-evidence.md) are sourced to DBT, ONS, DSIT, DCMS, DfE and Ukie as recorded in the workbook.
+
 
 ## Cross-platform and complete product builds
 

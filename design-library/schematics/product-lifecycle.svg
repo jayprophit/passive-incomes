@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+<rect width="1200" height="520" fill="#f5f7fb"/>
+<text x="40" y="50" font-family="Arial" font-size="26" font-weight="bold" fill="#1f3864">Product lifecycle — catalogue idea to qualified release</text>
+<g font-family="Arial" font-size="14" fill="#172033">
+<g fill="#dce9ff" stroke="#2f6fed" stroke-width="2"><rect x="30" y="100" width="150" height="80" rx="12"/><rect x="230" y="100" width="150" height="80" rx="12"/><rect x="430" y="100" width="150" height="80" rx="12"/><rect x="630" y="100" width="150" height="80" rx="12"/><rect x="830" y="100" width="150" height="80" rx="12"/><rect x="1030" y="100" width="140" height="80" rx="12"/></g>
+<text x="46" y="132">1. Select ID(s)</text><text x="46" y="156">read record &amp; gate</text>
+<text x="246" y="132">2. Blueprint</text><text x="246" y="156">buyer, scope, price</text>
+<text x="446" y="132">3. Build</text><text x="446" y="156">workbook/pack/app</text>
+<text x="646" y="132">4. Validate</text><text x="646" y="156">structural + manual</text>
+<text x="846" y="132">5. Package</text><text x="846" y="156">README, licence, evidence</text>
+<text x="1046" y="132">6. Register</text><text x="1046" y="156">status prototype</text>
+<g stroke="#1f3864" stroke-width="3" marker-end="url(#b)"><line x1="180" y1="140" x2="226" y2="140"/><line x1="380" y1="140" x2="426" y2="140"/><line x1="580" y1="140" x2="626" y2="140"/><line x1="780" y1="140" x2="826" y2="140"/><line x1="980" y1="140" x2="1026" y2="140"/></g>
+<defs><marker id="b" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10Z" fill="#1f3864"/></marker></defs>
+<g fill="#fff1cc" stroke="#b7791f" stroke-width="2"><rect x="130" y="270" width="210" height="76" rx="12"/><rect x="380" y="270" width="210" height="76" rx="12"/><rect x="630" y="270" width="210" height="76" rx="12"/><rect x="880" y="270" width="210" height="76" rx="12"/></g>
+<text x="146" y="300">7. Validate demand</text><text x="146" y="324">5–10 interviews / pilot</text>
+<text x="396" y="300">8. Release gate</text><text x="396" y="324">terms, refund, checkout</text>
+<text x="646" y="300">9. Release</text><text x="646" y="324">released + support</text>
+<text x="896" y="300">10. Measure &amp; iterate</text><text x="896" y="324">sales, feedback, updates</text>
+<g stroke="#b7791f" stroke-width="3" marker-end="url(#c)"><line x1="340" y1="308" x2="376" y2="308"/><line x1="590" y1="308" x2="626" y2="308"/><line x1="840" y1="308" x2="876" y2="308"/></g>
+<defs><marker id="c" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10Z" fill="#b7791f"/></marker></defs>
+<text x="40" y="430" fill="#4a5568">Prototype ≠ commercial release. Statuses: idea → spec → building → prototype → beta → built → released (or blocked/archived).</text>
+<text x="40" y="460" fill="#4a5568">Every new product should preserve its permanent ID, source catalogue link, licence, compatibility notes, tests/evidence and registry row.</text>
+</g></svg>

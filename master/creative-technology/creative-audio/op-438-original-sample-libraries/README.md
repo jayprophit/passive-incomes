@@ -27,12 +27,12 @@ source_entry_id: "SRC-0451"
 provenance: "Creative industries; Detailed feed ingestion"
 trace_resolution: "New granular opportunity"
 product_folder: "master/creative-technology/creative-audio/op-438-original-sample-libraries/"
-build_status: "idea"
-repository_built: null
-artifact_url: null
-built_by: null
-built_at: null
-build_notes: null
+build_status: "prototype"
+repository_built: "https://github.com/jayprophit/passive-incomes/tree/main/products/OP-438"
+artifact_url: "https://github.com/jayprophit/passive-incomes/blob/main/products/OP-438/OP-438_Original_Starter_Sound_Bank.zip"
+built_by: "Pi (AI-assisted)"
+built_at: "2026-12-29"
+build_notes: "Original synthesized starter sample library: 14 WAV SFX + 6 WAV loops (44.1 kHz 16-bit mono); ZIP/WAV format checks pass. Not auditioned/mastered/loop-seam tested; no Poietek or third-party samples; canonical OP-009 audit remains separate."
 ---
 
 # OP-438 — Original sample libraries
@@ -101,12 +101,12 @@ build_notes: null
 
 | Field | Value |
 |---|---|
-| Build status | `idea` |
-| Repository built | _not yet built_ |
-| Artifact / app URL | _none_ |
-| Built by | — |
-| Built at | — |
-| Notes | — |
+| Build status | `prototype` |
+| Repository built | <https://github.com/jayprophit/passive-incomes/tree/main/products/OP-438> |
+| Artifact / app URL | <https://github.com/jayprophit/passive-incomes/blob/main/products/OP-438/OP-438_Original_Starter_Sound_Bank.zip> |
+| Built by | Pi (AI-assisted) |
+| Built at | 2026-12-29 |
+| Notes | Original synthesized starter sample library: 14 WAV SFX + 6 WAV loops (44.1 kHz 16-bit mono); ZIP/WAV format checks pass. Not auditioned/mastered/loop-seam tested; no Poietek or third-party samples; canonical OP-009 audit remains separate. |
 
 **Is this built?** Add the repository URL (and optional app URL) to
 [`registry/built-products.csv`](../../../../registry/built-products.csv) and open a pull request,

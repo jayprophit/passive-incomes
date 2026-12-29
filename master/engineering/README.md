@@ -12,7 +12,7 @@
 | Subjects | 4 |
 | Launch phases | W1 (19), W2 (1), W3 (28), W4 (26) |
 | Price span (listed prices) | £3–£500 |
-| Build status | `idea` (71), `prototype` (3) |
+| Build status | `idea` (70), `prototype` (4) |
 
 ## Subjects in this category
 
@@ -44,7 +44,7 @@
 | [OP-248](engineering-and-physical-products/op-248-robotics-component-designs/README.md) | Robotics component designs | Engineering and physical products | W1 | £3–£50 per individual design | `idea` |
 | [OP-249](engineering-and-physical-products/op-249-sustainable-technology-designs/README.md) | Sustainable technology designs | Engineering and physical products | W1 | £3–£50 per individual design | `idea` |
 | [OP-250](engineering-and-physical-products/op-250-commercial-manufacturing-design-licences/README.md) | Commercial manufacturing design licences | Engineering and physical products | W1 | £3–£50 per individual design | `idea` |
-| [OP-251](engineering-and-physical-products/op-251-design-bundles/README.md) | Design bundles | Engineering and physical products | W1 | £3–£50 per individual design | `idea` |
+| [OP-251](engineering-and-physical-products/op-251-design-bundles/README.md) | Design bundles | Engineering and physical products | W1 | £3–£50 per individual design | `prototype` |
 | [OP-029](engineering-and-physical-products/op-029-custom-cad-design/README.md) | Custom CAD design | Engineering and physical products | W2 | £50–£500 per project | `idea` |
 | [OP-130](engineering-and-physical-products/op-130-original-pcb-and-electronics-project-designs/README.md) | Original PCB and electronics project designs | Engineering and physical products | W3 | £5–£100 per design | `idea` |
 | [OP-131](engineering-and-physical-products/op-131-original-workshop-jigs-fixtures-and-storage-designs/README.md) | Original workshop jigs, fixtures and storage designs | Engineering and physical products | W3 | £5–£100 per design | `idea` |

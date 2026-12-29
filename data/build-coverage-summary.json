@@ -1,0 +1,36 @@
+{
+  "as_of": "2026-12-29",
+  "products": 795,
+  "build_status_counts": {
+    "prototype": 90,
+    "spec": 2,
+    "idea": 703
+  },
+  "prototype_count": 90,
+  "spec_count": 2,
+  "any_implementation": 90,
+  "released": 0,
+  "implementation_coverage_pct": 11.32,
+  "release_coverage_pct": 0.0,
+  "unbuilt_ideas": 703,
+  "unimplemented_total": 705,
+  "categories_total": 14,
+  "categories_with_any_implementation": 10,
+  "categories_with_zero_implementation": [
+    "Infrastructure",
+    "Research and development",
+    "Scientific intelligence",
+    "Sustainability"
+  ],
+  "subjects_total": 17,
+  "subjects_with_any_implementation": 13,
+  "subjects_with_zero_implementation": [
+    "Cybersecurity and digital infrastructure",
+    "Experimental research and strategic computing",
+    "Scientific intelligence",
+    "Sustainability and industrial efficiency"
+  ],
+  "audit_required_source_status": 24,
+  "no_price_items": 155,
+  "market_sizing_missing": 795
+}

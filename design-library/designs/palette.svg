@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280">
+<rect width="900" height="280" fill="#f5f7fb"/>
+<text x="30" y="42" font-family="Arial" font-size="22" font-weight="bold" fill="#1f3864">Passive Incomes palette</text>
+<g font-family="Arial" font-size="13" fill="#172033">
+<g transform="translate(30 70)"><rect width="140" height="90" rx="12" fill="#1f3864"/><text y="115">Navy #1f3864</text></g>
+<g transform="translate(190 70)"><rect width="140" height="90" rx="12" fill="#2f6fed"/><text y="115">Accent #2f6fed</text></g>
+<g transform="translate(350 70)"><rect width="140" height="90" rx="12" fill="#ddebf7"/><text y="115">Output #ddebf7</text></g>
+<g transform="translate(510 70)"><rect width="140" height="90" rx="12" fill="#fff2cc"/><text y="115">Input #fff2cc</text></g>
+<g transform="translate(670 70)"><rect width="140" height="90" rx="12" fill="#1e8e5a"/><text y="115">Success #1e8e5a</text></g>
+<g transform="translate(30 150)"><rect width="140" height="90" rx="12" fill="#172033"/><text y="115">Ink #172033</text></g>
+<g transform="translate(190 150)"><rect width="140" height="90" rx="12" fill="#f4f6fa" stroke="#d8dee9"/><text y="115">BG #f4f6fa</text></g>
+<g transform="translate(350 150)"><rect width="140" height="90" rx="12" fill="#b42318"/><text y="115">Danger #b42318</text></g>
+<g transform="translate(510 150)"><rect width="140" height="90" rx="12" fill="#b7791f"/><text y="115">Warning #b7791f</text></g>
+<g transform="translate(670 150)"><rect width="140" height="90" rx="12" fill="#10141c"/><text y="115" fill="#fff">Dark BG #10141c</text></g>
+</g></svg>

@@ -12,7 +12,7 @@
 | Subjects | 8 |
 | Launch phases | W1 (77) |
 | Price span (listed prices) | £3–£60 |
-| Build status | `idea` (55), `prototype` (22) |
+| Build status | `idea` (54), `prototype` (23) |
 
 ## Subjects in this category
 
@@ -64,7 +64,7 @@
 | [OP-267](small-business-productivity/op-267-web-ui-component-library/README.md) | Web UI component library | Small business productivity | W1 | £3–£50 per download or pack | `idea` |
 | [OP-268](small-business-productivity/op-268-mobile-ui-component-library/README.md) | Mobile UI component library | Small business productivity | W1 | £3–£50 per download or pack | `idea` |
 | [OP-269](small-business-productivity/op-269-desktop-ui-component-library/README.md) | Desktop UI component library | Small business productivity | W1 | £3–£50 per download or pack | `idea` |
-| [OP-270](small-business-productivity/op-270-original-svg-packs/README.md) | Original SVG packs | Small business productivity | W1 | £3–£50 per download or pack | `idea` |
+| [OP-270](small-business-productivity/op-270-original-svg-packs/README.md) | Original SVG packs | Small business productivity | W1 | £3–£50 per download or pack | `prototype` |
 | [OP-271](small-business-productivity/op-271-original-icon-packs/README.md) | Original icon packs | Small business productivity | W1 | £3–£50 per download or pack | `idea` |
 | [OP-272](small-business-productivity/op-272-science-stock-illustrations/README.md) | Science stock illustrations | Small business productivity | W1 | £3–£50 per download or pack | `idea` |
 | [OP-273](small-business-productivity/op-273-industry-stock-illustrations/README.md) | Industry stock illustrations | Small business productivity | W1 | £3–£50 per download or pack | `idea` |

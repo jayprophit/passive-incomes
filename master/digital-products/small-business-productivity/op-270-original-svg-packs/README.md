@@ -27,12 +27,12 @@ source_entry_id: "SRC-0280"
 provenance: "Digital product categories and formats; Detailed feed ingestion"
 trace_resolution: "New granular opportunity"
 product_folder: "master/digital-products/small-business-productivity/op-270-original-svg-packs/"
-build_status: "idea"
-repository_built: null
-artifact_url: null
-built_by: null
-built_at: null
-build_notes: null
+build_status: "prototype"
+repository_built: "https://github.com/jayprophit/passive-incomes/tree/main/products/OP-270"
+artifact_url: "https://github.com/jayprophit/passive-incomes/blob/main/products/OP-270/OP-270_Original_SVG_Icons_and_Stock_Images.zip"
+built_by: "Pi (AI-assisted)"
+built_at: "2026-12-29"
+build_notes: "Original SVG/stock pack: 12 SVG icons, 6 SVG backgrounds, 4 procedural PNG stock backgrounds; ZIP/SVG/PNG/JSON structural checks pass. Review aesthetics, contrast and accessibility before sale."
 ---
 
 # OP-270 — Original SVG packs
@@ -101,12 +101,12 @@ build_notes: null
 
 | Field | Value |
 |---|---|
-| Build status | `idea` |
-| Repository built | _not yet built_ |
-| Artifact / app URL | _none_ |
-| Built by | — |
-| Built at | — |
-| Notes | — |
+| Build status | `prototype` |
+| Repository built | <https://github.com/jayprophit/passive-incomes/tree/main/products/OP-270> |
+| Artifact / app URL | <https://github.com/jayprophit/passive-incomes/blob/main/products/OP-270/OP-270_Original_SVG_Icons_and_Stock_Images.zip> |
+| Built by | Pi (AI-assisted) |
+| Built at | 2026-12-29 |
+| Notes | Original SVG/stock pack: 12 SVG icons, 6 SVG backgrounds, 4 procedural PNG stock backgrounds; ZIP/SVG/PNG/JSON structural checks pass. Review aesthetics, contrast and accessibility before sale. |
 
 **Is this built?** Add the repository URL (and optional app URL) to
 [`registry/built-products.csv`](../../../../registry/built-products.csv) and open a pull request,

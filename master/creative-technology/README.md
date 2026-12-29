@@ -12,7 +12,7 @@
 | Subjects | 3 |
 | Launch phases | W1 (2), W3 (69), W4 (4), W5 (1) |
 | Price span (listed prices) | £3–£300 |
-| Build status | `idea` (74), `prototype` (1), `spec` (1) |
+| Build status | `idea` (71), `prototype` (4), `spec` (1) |
 
 ## Subjects in this category
 
@@ -31,9 +31,9 @@
 | [OP-037](creative-audio/op-037-audio-sample-management-utility/README.md) | Audio sample management utility | Creative audio | W3 | £10–£40 per licence | `idea` |
 | [OP-038](creative-audio/op-038-music-project-archive-utility/README.md) | Music project archive utility | Creative audio | W3 | £15–£50 per licence | `idea` |
 | [OP-051](creative-audio/op-051-standalone-audio-editor/README.md) | Standalone audio editor | Creative audio | W3 | £15–£60 per licence | `idea` |
-| [OP-052](creative-audio/op-052-original-virtual-instruments-and-plugins/README.md) | Original virtual instruments and plugins | Creative audio | W3 | £10–£100 per licence | `idea` |
+| [OP-052](creative-audio/op-052-original-virtual-instruments-and-plugins/README.md) | Original virtual instruments and plugins | Creative audio | W3 | £10–£100 per licence | `prototype` |
 | [OP-053](creative-audio/op-053-daw-project-exchange-utility/README.md) | DAW project exchange utility | Creative audio | W3 | £30–£150 per licence | `idea` |
-| [OP-438](creative-audio/op-438-original-sample-libraries/README.md) | Original sample libraries | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
+| [OP-438](creative-audio/op-438-original-sample-libraries/README.md) | Original sample libraries | Creative audio | W3 | £5–£100 per asset or licence | `prototype` |
 | [OP-439](creative-audio/op-439-original-sound-design-recipes/README.md) | Original sound design recipes | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
 | [OP-440](creative-audio/op-440-original-music-instruments/README.md) | Original music instruments | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
 | [OP-441](creative-audio/op-441-original-presets/README.md) | Original presets | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
@@ -96,7 +96,7 @@
 | [OP-084](creative-audio/op-084-graphics-audio-video-and-game-engines/README.md) | Graphics, audio, video and game engines | Creative audio | W5 | — | `idea` |
 | [OP-095](creative-production/op-095-original-icons-svg-and-illustrations/README.md) | Original icons, SVG and illustrations | Creative production | W1 | £3–£50 per pack | `prototype` |
 | [OP-141](creative-production/op-141-photography-editing-tools-and-original-presets/README.md) | Photography editing tools and original presets | Creative production | W3 | £5–£50 per licence | `idea` |
-| [OP-142](creative-production/op-142-original-motion-animation-and-video-templates/README.md) | Original motion, animation and video templates | Creative production | W3 | £5–£100 per pack | `idea` |
+| [OP-142](creative-production/op-142-original-motion-animation-and-video-templates/README.md) | Original motion, animation and video templates | Creative production | W3 | £5–£100 per pack | `prototype` |
 | [OP-143](creative-production/op-143-original-3d-models-textures-and-storyboards/README.md) | Original 3D models, textures and storyboards | Creative production | W3 | £5–£100 per pack | `idea` |
 | [OP-144](creative-production/op-144-video-animation-and-graphic-editing-applications/README.md) | Video, animation and graphic editing applications | Creative production | W4 | £10–£100 per month | `idea` |
 | [OP-145](creative-production/op-145-original-ar-and-vr-experiences/README.md) | Original AR and VR experiences | Creative production | W4 | £5–£50 per copy | `idea` |

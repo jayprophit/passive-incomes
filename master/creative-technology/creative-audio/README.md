@@ -4,7 +4,7 @@
 
 **Category:** [Creative technology](../README.md) · **Subject:** Creative audio  
 **Items:** 68 · **Waves:** W1: 1, W3: 64, W4: 2, W5: 1 · **Price span:** £5–£300  
-**Build status:** `idea`: 67, `spec`: 1
+**Build status:** `idea`: 65, `prototype`: 2, `spec`: 1
 
 > Poietek, Universal-Bridge, music, audio, graphics, photography, video, animation, AR/VR
 
@@ -17,9 +17,9 @@
 | [OP-037](op-037-audio-sample-management-utility/README.md) | Audio sample management utility | W3 | £10–£40 per licence | 1–3 weeks | 1–3 weeks | `idea` | — |
 | [OP-038](op-038-music-project-archive-utility/README.md) | Music project archive utility | W3 | £15–£50 per licence | 1–3 weeks | 1–3 weeks | `idea` | — |
 | [OP-051](op-051-standalone-audio-editor/README.md) | Standalone audio editor | W3 | £15–£60 per licence | 3–8 weeks | 3–8 weeks | `idea` | — |
-| [OP-052](op-052-original-virtual-instruments-and-plugins/README.md) | Original virtual instruments and plugins | W3 | £10–£100 per licence | 3–12 weeks | 3–12 weeks | `idea` | — |
+| [OP-052](op-052-original-virtual-instruments-and-plugins/README.md) | Original virtual instruments and plugins | W3 | £10–£100 per licence | 3–12 weeks | 3–12 weeks | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-052) |
 | [OP-053](op-053-daw-project-exchange-utility/README.md) | DAW project exchange utility | W3 | £30–£150 per licence | 3–12 weeks | 3–12 weeks | `idea` | — |
-| [OP-438](op-438-original-sample-libraries/README.md) | Original sample libraries | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
+| [OP-438](op-438-original-sample-libraries/README.md) | Original sample libraries | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-438) |
 | [OP-439](op-439-original-sound-design-recipes/README.md) | Original sound design recipes | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
 | [OP-440](op-440-original-music-instruments/README.md) | Original music instruments | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
 | [OP-441](op-441-original-presets/README.md) | Original presets | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |

@@ -27,12 +27,12 @@ source_entry_id: "SRC-0100"
 provenance: "Expanded commercial catalogue"
 trace_resolution: "Preserved original row"
 product_folder: "master/gaming/original-games/op-100-original-game-asset-packs/"
-build_status: "idea"
-repository_built: null
-artifact_url: null
-built_by: null
-built_at: null
-build_notes: null
+build_status: "prototype"
+repository_built: "https://github.com/jayprophit/passive-incomes/tree/main/products/OP-100"
+artifact_url: "https://github.com/jayprophit/passive-incomes/blob/main/products/OP-100/OP-100_Original_Game_Asset_Pack.zip"
+built_by: "Pi (AI-assisted)"
+built_at: "2026-12-29"
+build_notes: "Original game asset pack: 8 SVG sprites, 4 SVG tiles, 4 static + 1 animated SVG background, 5 SVG UI elements; ZIP/SVG/JSON checks pass. Not tested in a game engine."
 ---
 
 # OP-100 — Original game asset packs
@@ -101,12 +101,12 @@ build_notes: null
 
 | Field | Value |
 |---|---|
-| Build status | `idea` |
-| Repository built | _not yet built_ |
-| Artifact / app URL | _none_ |
-| Built by | — |
-| Built at | — |
-| Notes | — |
+| Build status | `prototype` |
+| Repository built | <https://github.com/jayprophit/passive-incomes/tree/main/products/OP-100> |
+| Artifact / app URL | <https://github.com/jayprophit/passive-incomes/blob/main/products/OP-100/OP-100_Original_Game_Asset_Pack.zip> |
+| Built by | Pi (AI-assisted) |
+| Built at | 2026-12-29 |
+| Notes | Original game asset pack: 8 SVG sprites, 4 SVG tiles, 4 static + 1 animated SVG background, 5 SVG UI elements; ZIP/SVG/JSON checks pass. Not tested in a game engine. |
 
 **Is this built?** Add the repository URL (and optional app URL) to
 [`registry/built-products.csv`](../../../../registry/built-products.csv) and open a pull request,

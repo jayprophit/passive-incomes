@@ -5,18 +5,38 @@
 | | |
 |---|---|
 | **Author** | Jonathan Powell ([@jayprophit](https://github.com/jayprophit)) |
-| **Version** | 1.7.0 |
+| **Version** | 1.8.0 |
 | **Date** | 29 December 2026 |
 | **Repository** | <https://github.com/jayprophit/passive-incomes> |
 | **Licence** | [MIT](LICENSE) |
 | **Catalogue** | [`master/`](master/README.md) · 795 items · 14 categories · 17 subjects |
-| **Data** | [`data/passive-incomes-catalog.csv`](data/passive-incomes-catalog.csv) |
+| **Data** | [`data/passive-incomes-catalog.csv`](data/passive-incomes-catalog.csv) · [`data/build-coverage-by-category.csv`](data/build-coverage-by-category.csv) |
+| **Build yield** | **90 / 795 prototypes (11.32%) · 2 specs · 703 ideas · 0 commercially released** |
+| **Cross-platform** | [`docs/platform-compatibility.md`](docs/platform-compatibility.md) · [`docs/fullstack-architecture.md`](docs/fullstack-architecture.md) · [`design-library/`](design-library/README.md) |
 
 ---
 
 ## Operational system
 
-Current work is tracked in the [live build status](registry/BUILD_STATUS.md), [development queue](registry/BUILD_QUEUE.md) and [public product library](products/README.md). The [system architecture](docs/architecture.md) defines ownership, source integrity, artifact evidence, repository citations and release stages. The current register includes 795 opportunities (742 original plus 53 append-only additions) and 82 prototypes, with two existing canonical assets linked at specification stage. Batch 003 contains 19 locally checked packages; Batch 004 adds 22; Batch 005 adds the remaining 31 asset-administration and online-business packages, completing prototype coverage of all 53 append-only opportunities. Eight candidate offers have a local preview and simulated delivery test. See the [commercial coverage index](docs/asset-and-online-business-coverage.md). Batch 006 adds a bounded quality audit of all 82 current artifacts, product-specific first-use guides, 795 quality records and ten versioned licensed spreadsheet delivery editions. Original artifact bytes and commercial build stages are unchanged. The source analysis below remains the original portfolio baseline, not actual sales evidence.
+Current work is tracked in the [live build status](registry/BUILD_STATUS.md), [development queue](registry/BUILD_QUEUE.md) and [public product library](products/README.md). The [system architecture](docs/architecture.md) defines ownership, source integrity, artifact evidence, repository citations and release stages. The current register includes 795 opportunities (742 original plus 53 append-only additions) and **90 prototypes** (82 from Batches 001–006 plus 8 in Batch 007), with two existing canonical assets linked at specification stage. Batch 003 contains 19 locally checked packages; Batch 004 adds 22; Batch 005 adds the remaining 31 asset-administration and online-business packages, completing prototype coverage of all 53 append-only opportunities. Eight candidate offers have a local preview and simulated delivery test. See the [commercial coverage index](docs/asset-and-online-business-coverage.md). Batch 006 adds a bounded quality audit of all 82 current artifacts, product-specific first-use guides, 795 quality records and ten versioned licensed spreadsheet delivery editions. Original artifact bytes and commercial build stages are unchanged. The source analysis below remains the original portfolio baseline, not actual sales evidence.
+
+## Batch 007 — full-stack apps, creative assets, coverage and monetisation
+
+**Batch 007 adds 8 prototypes (29 December 2026):**
+
+- **OP-043 Online invoice management** and **OP-045 Contractor management application** — full-stack cross-platform PWA prototypes with responsive HTML/CSS/JS frontends, dependency-free Python 3 JSON APIs, portable SQLite databases, JSON export, Windows/macOS/Linux launchers, optional Docker blueprints and passing database-layer tests (2 each). Not browser-tested here because servers cannot be started in this iOS sandbox; not hardened for public hosting (no auth/TLS yet).
+- **OP-052 WebAudio instrument & effect plugin pack** — browser-native synth pad, delay effect, demo and presets. Not a native VST/AU/AAX plugin; not auditioned here.
+- **OP-100 Original game asset pack** — 8 SVG sprites, 4 tiles, static + animated backgrounds and 5 UI elements.
+- **OP-142 Motion animation & video templates** — 4 animated SVG loops, 3 HTML/CSS motion templates and a storyboard. No encoded MP4/WebM because this environment has no video encoder.
+- **OP-251 CAD/STL/DXF design bundle** — 9 STL meshes, 8 DXF profiles and 4 SVG design sheets.
+- **OP-270 SVG icons, backgrounds and stock images** — 12 icons, 6 SVG backgrounds and 4 procedural PNG stock backgrounds.
+- **OP-438 Original synthesized starter sample library** — 14 WAV SFX and 6 WAV loops; canonical OP-009 Poietek audit remains separate.
+
+**Build yield and gaps:** 90 of 795 products have prototypes (**11.32%**); 37 of the original 742 baseline are prototypes (**4.99%**); all 53 appended opportunities have prototypes; 2 specs and 703 ideas remain unbuilt; **0 commercially released**. 10 of 14 categories and 13 of 17 subjects have at least one prototype. Full breakdown, alternatives analysis and what is missing: [`docs/gap-analysis.md`](docs/gap-analysis.md) and [`data/build-coverage-by-category.csv`](data/build-coverage-by-category.csv), [`data/build-coverage-by-subject.csv`](data/build-coverage-by-subject.csv), [`data/build-coverage-by-wave.csv`](data/build-coverage-by-wave.csv).
+
+**Monetisation / adoption:** services first → productised bundles → narrow micro-SaaS → licensing; sell through own landing pages plus Etsy/Gumroad/GitHub/Product Hunt/LinkedIn/trade groups; compare with mass-adopted patterns (Excel/Google Sheets, Notion/Etsy templates, QuickBooks/Xero, YNAB, Toggl/Clockify, Zapier, Copilot/Cursor, Shopify, AppSumo, Product Hunt). Full playbook: [`docs/monetisation-and-adoption.md`](docs/monetisation-and-adoption.md); existing commercial roadmap: [`commercial/README.md`](commercial/README.md).
+
+**Cross-platform/full-stack/design library:** [`docs/platform-compatibility.md`](docs/platform-compatibility.md), [`docs/fullstack-architecture.md`](docs/fullstack-architecture.md) and [`design-library/`](design-library/README.md) (templates, blueprints, schematics, designs and multiple-choice matrices). No product can run literally everywhere; Internet Explorer, legacy OS/browsers and native app-store builds are unsupported.
 
 ## 1. Executive summary
 
@@ -24,7 +44,7 @@ Current work is tracked in the [live build status](registry/BUILD_STATUS.md), [d
 
 The headline position is deliberately honest:
 
-- There are **742 opportunities/components**, but **none is commercially released**. The original source snapshot has 718 `Not started` and 24 `Audit required` (existing assets or repository capabilities that still need auditing). Across the expanded live register, there are **82 prototypes**, **2 specifications**, **711 ideas**, **0 beta/built/released**. The 742 counts in baseline tables describe the unmodified source.
+- There are **742 opportunities/components**, but **none is commercially released**. The original source snapshot has 718 `Not started` and 24 `Audit required` (existing assets or repository capabilities that still need auditing). Across the expanded live register, there are **90 prototypes**, **2 specifications**, **703 ideas**, **0 beta/built/released**. The 742 counts in baseline tables describe the unmodified source.
 - **Batch 001 is published as prototypes.** Four locally tested workbooks and a bundle (`OP-001` timesheet and gross pay tracker, `OP-002` income and expenditure tracker, `OP-003` invoice draft and payment tracker, `OP-004` cash flow and profit calculator, and `OP-010` the finance starter bundle) live in [`products/`](products/README.md) with validation evidence and are linked from the [live build dashboard](registry/BUILD_STATUS.md). They have not yet passed native Excel compatibility testing, customer validation, rights review or checkout/delivery qualification.
 - **Batch 002 is published as prototypes.** Four contractor administration workbooks (OP-008, OP-101, OP-103, OP-104) and one contractor starter bundle (OP-011) were locally tested and packaged. Blank-input workbooks also opened and re-saved in LibreOffice; native Excel compatibility, customer validation, applicable rights and delivery gates remain outstanding.
 - The value is not in the number. The value is in **narrowing**: every item now has a stable ID, a category and subject, a proposed price range, a first revenue route, a market thesis, pros and cons, competitors, a validation action, a next action and a release gate.
@@ -356,7 +376,13 @@ The register originally started with all items at `idea`. See the [live build da
 | [`docs/methodology.md`](docs/methodology.md) | Ingestion, reconciliation, maintenance and provenance |
 | [`docs/build-guide.md`](docs/build-guide.md) | How to turn an item into a product and register it |
 | [`docs/data-dictionary.md`](docs/data-dictionary.md) | Every column, status and field explained |
-| [`products/`](products/README.md) | Product library keyed by permanent ID — Batches 001–005: eight workbooks, two bundles, 72 original source/design packages and test evidence |
+| [`products/`](products/README.md) | Product library keyed by permanent ID — 90 prototypes across Batches 001–007: workbooks, bundles, ZIP packages, full-stack apps, CAD/design/audio/motion assets and test evidence |
+| [`products/evidence/batch-007-manifest.json`](products/evidence/batch-007-manifest.json) | Artifact hashes and checks for Batch 007 full-stack apps and asset packs |
+| [`docs/gap-analysis.md`](docs/gap-analysis.md) | Coverage/gap analysis by category, subject, wave and alternatives |
+| [`docs/monetisation-and-adoption.md`](docs/monetisation-and-adoption.md) | Pricing, channels, launch plan, mass-adoption playbook and comparables |
+| [`docs/platform-compatibility.md`](docs/platform-compatibility.md) / [`docs/fullstack-architecture.md`](docs/fullstack-architecture.md) | OS/device/browser matrix and full-stack PWA+API+SQLite blueprint |
+| [`design-library/`](design-library/README.md) | Templates, blueprints, schematics, design tokens/wireframes and multiple-choice matrices |
+| [`scripts/build_coverage.py`](scripts/build_coverage.py) / [`scripts/build_creative_assets.py`](scripts/build_creative_assets.py) | Coverage table generator and Batch 007 asset generator |
 | [`registry/built-products.csv`](registry/built-products.csv) | Build register — implementation repository, artifact and status per item |
 | [`registry/BUILD_STATUS.md`](registry/BUILD_STATUS.md) | Live build dashboard — status counts and artifact links |
 | [`registry/asset-audit-queue.csv`](registry/asset-audit-queue.csv) | Existing-asset audit candidates and candidate canonical repositories |
@@ -406,6 +432,8 @@ products/                    published build artifacts keyed by permanent ID
 - [ ] Complete native Excel compatibility, customer validation, rights review and delivery qualification for Batch 002.
 - [ ] Set `Audit required` items to `spec` or `building` only after their audit is done; record candidate repositories in `registry/asset-audit-queue.csv`.
 - [ ] Replace `Missing assumptions` with documented TAM/SAM/SOM workings for the top-priority items.
+- [x] Publish Batch 007 full-stack prototypes (`OP-043`, `OP-045`) and creative asset packs (`OP-052`, `OP-100`, `OP-142`, `OP-251`, `OP-270`, `OP-438`); publish gap analysis, monetisation playbook, platform compatibility, full-stack architecture and design library.
+- [ ] Complete browser/HTTP testing for OP-043/OP-045; CAD/slicer, audio/DAW and game-engine manual review for Batch 007 asset packs; quality review record for the 8 new prototypes.
 - [ ] Add repository URLs to the lineage register only where a real, public repository exists.
 
 ---
@@ -414,7 +442,7 @@ products/                    published build artifacts keyed by permanent ID
 
 **Cite this report / catalogue:**
 
-> Powell, Jonathan. *Passive Incomes: public report and buildable catalogue of 742 income-generating opportunities* (v1.3.0, 29 December 2026). https://github.com/jayprophit/passive-incomes
+> Powell, Jonathan. *Passive Incomes: public report and buildable catalogue of 795 income-generating opportunities* (v1.8.0, 29 December 2026). https://github.com/jayprophit/passive-incomes
 
 Machine-readable metadata: [`CITATION.cff`](CITATION.cff).
 

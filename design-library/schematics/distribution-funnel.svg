@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect width="1200" height="620" fill="#f5f7fb"/>
+<text x="40" y="50" font-family="Arial" font-size="26" font-weight="bold" fill="#1f3864">Distribution &amp; mass-adoption funnel</text>
+<g font-family="Arial" font-size="15" fill="#172033">
+<polygon points="80,90 520,90 440,180 160,180" fill="#dce9ff" stroke="#2f6fed" stroke-width="2"/>
+<text x="230" y="128" font-weight="bold">Reach</text><text x="170" y="154">Free lead magnet + SEO + short demos + communities</text>
+<polygon points="160,190 440,190 380,280 220,280" fill="#e2f6ed" stroke="#1e8e5a" stroke-width="2"/>
+<text x="252" y="228" font-weight="bold">Interest</text><text x="230" y="254">Landing page + email capture</text>
+<polygon points="220,290 380,290 340,380 260,380" fill="#fff1cc" stroke="#b7791f" stroke-width="2"/>
+<text x="278" y="328" font-weight="bold">Offer</text><text x="268" y="354">Free sample → bundle</text>
+<polygon points="260,390 340,390 320,480 280,480" fill="#ffe0e0" stroke="#c53030" stroke-width="2"/>
+<text x="292" y="428" font-weight="bold">Sale</text><text x="288" y="454">Instant delivery</text>
+<text x="284" y="525" font-weight="bold" fill="#1f3864">Retain / expand</text><text x="200" y="550">Support · updates · upsell · team licence · subscription</text>
+<g stroke="#1f3864" stroke-width="3" marker-end="url(#d)"><line x1="300" y1="180" x2="300" y2="188"/><line x1="300" y1="280" x2="300" y2="288"/><line x1="300" y1="380" x2="300" y2="388"/><line x1="300" y1="480" x2="300" y2="512"/></g>
+<defs><marker id="d" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10Z" fill="#1f3864"/></marker></defs>
+<g>
+<rect x="620" y="90" width="510" height="400" rx="16" fill="#fff" stroke="#9aa8bc" stroke-width="2"/>
+<text x="646" y="126" font-weight="bold" font-size="18" fill="#1f3864">Channel choices (pick 1–2 at first)</text>
+<text x="646" y="162">• Own landing page + Gumroad / Lemon Squeezy / Stripe</text>
+<text x="646" y="194">• Etsy — planners, spreadsheets, printable resources</text>
+<text x="646" y="226">• GitHub + Product Hunt — dev/AI packs and apps</text>
+<text x="646" y="258">• LinkedIn + local/trade groups + direct outreach — services</text>
+<text x="646" y="290">• Pinterest / TikTok / YouTube — visual demos and templates</text>
+<text x="646" y="322">• SEO pages — one page per specific problem/job</text>
+<text x="646" y="354">• Partnerships / affiliates — creators, accountants, agencies</text>
+<text x="646" y="386">• AppSumo — only later for a qualified SaaS</text>
+<text x="646" y="422" fill="#4a5568">Compare mass-adopted patterns: Excel/Google Sheets (familiar),</text>
+<text x="646" y="446" fill="#4a5568">Notion/Etsy/Gumroad (visual templates), Toggl/Zapier/Copilot</text>
+<text x="646" y="470" fill="#4a5568">(free entry → paid capability), Shopify/QuickBooks (trust/channel).</text>
+</g>
+</g></svg>

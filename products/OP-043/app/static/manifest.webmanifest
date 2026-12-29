@@ -1,0 +1,9 @@
+{
+  "name": "Invoice Manager — OP-043 prototype",
+  "short_name": "Invoices",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#1f3864",
+  "description": "Local-first online invoice management prototype: clients, invoices, payments and outstanding balances."
+}
