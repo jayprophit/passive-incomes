@@ -36,5 +36,16 @@ jobs:
           d = json.load(open('native-3d-evidence.json'))
           ok = all(r.get('pass') for r in d.get('results', [])) and len(d.get('results', [])) == 3
           print(json.dumps(d, indent=2))
-          sys.exit(0 if ok ise 1)
-          PY"
+          sys.exit(0 if ok else 1)
+          PY
+      - name: Commit evidence (pass or fail)
+        if: always()
+        run: |
+          set -e
+          if [ ! -f native-3d-evidence.json ]; then echo "No evidence produced"; exit 1; fi
+          git add native-3d-evidence.json
+          git config user.name "bot"
+          git config user.email "bot@example.com"
+          git commit -m "Record native Blender 3D import qualification evidence" || true
+          git pull --rebase origin main || true
+          git push origin HEAD:main
