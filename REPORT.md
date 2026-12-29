@@ -1,22 +1,22 @@
 # Passive Incomes — Public Report
 
-**Public report on a portfolio of 742 income-generating opportunities, organised by category and subject so each one can be built, stored digitally, or cited to the repository built for it.**
+**Public report on a portfolio of 795 income-generating opportunities, organised by category and subject so each one can be built, stored digitally, or cited to the repository built for it.**
 
 | | |
 |---|---|
 | **Author** | Jonathan Powell ([@jayprophit](https://github.com/jayprophit)) |
-| **Version** | 1.3.0 |
+| **Version** | 1.4.0 |
 | **Date** | 29 December 2026 |
 | **Repository** | <https://github.com/jayprophit/passive-incomes> |
 | **Licence** | [MIT](LICENSE) |
-| **Catalogue** | [`master/`](master/README.md) · 742 items · 14 categories · 17 subjects |
+| **Catalogue** | [`master/`](master/README.md) · 795 items · 14 categories · 17 subjects |
 | **Data** | [`data/passive-incomes-catalog.csv`](data/passive-incomes-catalog.csv) |
 
 ---
 
 ## Operational system
 
-Current work is tracked in the [live build status](registry/BUILD_STATUS.md), [development queue](registry/BUILD_QUEUE.md) and [public product library](products/README.md). The [system architecture](docs/architecture.md) defines ownership, source integrity, artifact evidence, repository citations and release stages. The source analysis below remains the original portfolio baseline, not actual sales evidence.
+Current work is tracked in the [live build status](registry/BUILD_STATUS.md), [development queue](registry/BUILD_QUEUE.md) and [public product library](products/README.md). The [system architecture](docs/architecture.md) defines ownership, source integrity, artifact evidence, repository citations and release stages. The current register includes 795 opportunities (742 original plus 53 append-only additions) and 29 prototypes. Batch 003 contains 19 locally checked prompt, document, design, software, financial scenario and creator-operations packages. See the [commercial coverage index](docs/asset-and-online-business-coverage.md). The source analysis below remains the original portfolio baseline, not actual sales evidence.
 
 ## 1. Executive summary
 
@@ -24,7 +24,7 @@ Current work is tracked in the [live build status](registry/BUILD_STATUS.md), [d
 
 The headline position is deliberately honest:
 
-- There are **742 opportunities/components**, but **none is commercially released**. The original source snapshot has 718 `Not started` and 24 `Audit required` (existing assets or repository capabilities that still need auditing). The live build register now records **10 prototypes**, **732 ideas**, **0 beta/built/released**.
+- There are **742 opportunities/components**, but **none is commercially released**. The original source snapshot has 718 `Not started` and 24 `Audit required` (existing assets or repository capabilities that still need auditing). Across the expanded live register, there are **29 prototypes**, **766 ideas**, **0 beta/built/released**. The 742 counts in baseline tables describe the unmodified source.
 - **Batch 001 is published as prototypes.** Four locally tested workbooks and a bundle (`OP-001` timesheet and gross pay tracker, `OP-002` income and expenditure tracker, `OP-003` invoice draft and payment tracker, `OP-004` cash flow and profit calculator, and `OP-010` the finance starter bundle) live in [`products/`](products/README.md) with validation evidence and are linked from the [live build dashboard](registry/BUILD_STATUS.md). They have not yet passed native Excel compatibility testing, customer validation, rights review or checkout/delivery qualification.
 - **Batch 002 is published as prototypes.** Four contractor administration workbooks (OP-008, OP-101, OP-103, OP-104) and one contractor starter bundle (OP-011) were locally tested and packaged. Blank-input workbooks also opened and re-saved in LibreOffice; native Excel compatibility, customer validation, applicable rights and delivery gates remain outstanding.
 - The value is not in the number. The value is in **narrowing**: every item now has a stable ID, a category and subject, a proposed price range, a first revenue route, a market thesis, pros and cons, competitors, a validation action, a next action and a release gate.

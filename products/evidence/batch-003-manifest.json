@@ -1,0 +1,123 @@
+{
+  "batch": "003",
+  "date": "2026-12-29",
+  "stage": "prototype",
+  "check_count": 198,
+  "validation": "Local package, structural, geometry and applicable code/kernel tests; not commercial qualification.",
+  "files": {
+    "products/OP-006/OP-006_AI_Engineering_Prompt_Pack.zip": {
+      "sha256": "67e5aae64fa041245f0cde074ad5ff54a3ae3cf4035c20227b790457444ff1e5",
+      "bytes": 7746,
+      "member_count": 15,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-007/OP-007_Autonomous_Development_Workflow_Templates.zip": {
+      "sha256": "d3170612f733bb70380c9d8d742846b8c09423f90a95d3df3bfc25f5d00d835e",
+      "bytes": 2824,
+      "member_count": 7,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-012/OP-012_AI_Agent_Team_Configuration_Pack.zip": {
+      "sha256": "6a37a08d4b39ecf0b84eae5b66a863ce846050093623236d913dbbba1a955420",
+      "bytes": 3212,
+      "member_count": 7,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-015/OP-015_Business_Document_Template_Bundle.zip": {
+      "sha256": "5076cf9cd5abb1a276be4d716159e17cad63e192b35b6434cfe0c09637e12dc5",
+      "bytes": 2977,
+      "member_count": 10,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-017/OP-017_Original_CAD_Cable_Organiser.zip": {
+      "sha256": "213d188fe3c3d40763c52fb29423bb4ca6ebcfed4117294ff0519552f054d34e",
+      "bytes": 210328,
+      "member_count": 6,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-018/OP-018_Developer_Starter_Kit.zip": {
+      "sha256": "da2b8538f6b4608e018f1d9b8eb1e398e8ac55558b1bf3c0f9ddc186e68fb2d8",
+      "bytes": 2776,
+      "member_count": 9,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-090/OP-090_Research_Vault_Markdown_Templates.zip": {
+      "sha256": "540c813bdf07892cb7dc8a57952460e0753adf23dacda2f2f4c7fb054a57d3b0",
+      "bytes": 3026,
+      "member_count": 12,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-095/OP-095_Original_Utility_SVG_Icon_Pack.zip": {
+      "sha256": "095bced6d6bc2555ab0b7b4087c9b26756ac6a1ecba56ddc91609020796504e9",
+      "bytes": 5620,
+      "member_count": 15,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-097/OP-097_Digital_Engineering_Notebook.zip": {
+      "sha256": "c38fca06f80db8fdd72091594a3c972c3eff8ba8568b2928b7a57bacac6f65c2",
+      "bytes": 2081,
+      "member_count": 7,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-098/OP-098_Local_Automation_Checksum_Toolkit.zip": {
+      "sha256": "f100c72361c117cd70e83b8818aa7e6f7cf5caecf45a8a4c651ac69355a331b9",
+      "bytes": 2128,
+      "member_count": 4,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-743/OP-743_Bond_and_Gilt_Cashflow_Calculator.zip": {
+      "sha256": "16f549c0ef8580bdc4118d94df6f1377eaf1436ffc85a9caa2cb106717917b54",
+      "bytes": 3933,
+      "member_count": 5,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-744/OP-744_Shares_and_Equities_Transaction_Ledger.zip": {
+      "sha256": "5b9679d65873e7304c6844094a6fe853ddcb3b36e21a1de1170ce90a919f51ed",
+      "bytes": 2897,
+      "member_count": 6,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-753/OP-753_Property_Rental_Cashflow_Scenario.zip": {
+      "sha256": "353d6f5784a093f82f45575632aa9f2c55d9b6a41a1121a63a6b7b6b40c61278",
+      "bytes": 4111,
+      "member_count": 5,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-758/OP-758_Startup_Unit_Economics_and_Breakeven.zip": {
+      "sha256": "3d482657841a391092560aa7ac000d020c0c1f75a091ffbce6127463f7e3498f",
+      "bytes": 3897,
+      "member_count": 5,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-768/OP-768_Creator_Editorial_and_Production_Kit.zip": {
+      "sha256": "bee39facb5b43eb56a6c8c1814838f4de887f28111d5377059c0155fa0cfd3c2",
+      "bytes": 2286,
+      "member_count": 7,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-785/OP-785_Browser_Extension_Local_Focus_Starter.zip": {
+      "sha256": "e58861087a8f535d25da6fc6254ccfa7ba294056f4fad56b1ba82b7c2bfd478f",
+      "bytes": 3772,
+      "member_count": 8,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-773/OP-773_Affiliate_Link_and_Disclosure_Kit.zip": {
+      "sha256": "7978e65affa40cb8cbf511c50c61d2d98926ab55d6ffa4c108f96d0099b8fda1",
+      "bytes": 1977,
+      "member_count": 6,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-780/OP-780_Subscription_and_MicroSaaS_Economics.zip": {
+      "sha256": "3c20bc00cf068d13e80b02d5f36d60a375da04c8ae938bd2f58c0b49724cd44e",
+      "bytes": 3991,
+      "member_count": 5,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-786/OP-786_Plugin_Release_and_Compatibility_Kit.zip": {
+      "sha256": "e1c1fc04a89369e5c0a496b86c4b532d83832d8f7b423cb6cbf7e3c2119cafc8",
+      "bytes": 2332,
+      "member_count": 7,
+      "zip_integrity": "PASS"
+    }
+  }
+}

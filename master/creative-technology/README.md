@@ -12,7 +12,7 @@
 | Subjects | 3 |
 | Launch phases | W1 (2), W3 (69), W4 (4), W5 (1) |
 | Price span (listed prices) | £3–£300 |
-| Build status | `idea` (76) |
+| Build status | `idea` (75), `prototype` (1) |
 
 ## Subjects in this category
 
@@ -94,7 +94,7 @@
 | [OP-070](creative-audio/op-070-professional-daw/README.md) | Professional DAW | Creative audio | W4 | £50–£300 per licence | `idea` |
 | [OP-071](creative-audio/op-071-universal-music-hardware-integration/README.md) | Universal music hardware integration | Creative audio | W4 | £30–£200 per licence | `idea` |
 | [OP-084](creative-audio/op-084-graphics-audio-video-and-game-engines/README.md) | Graphics, audio, video and game engines | Creative audio | W5 | — | `idea` |
-| [OP-095](creative-production/op-095-original-icons-svg-and-illustrations/README.md) | Original icons, SVG and illustrations | Creative production | W1 | £3–£50 per pack | `idea` |
+| [OP-095](creative-production/op-095-original-icons-svg-and-illustrations/README.md) | Original icons, SVG and illustrations | Creative production | W1 | £3–£50 per pack | `prototype` |
 | [OP-141](creative-production/op-141-photography-editing-tools-and-original-presets/README.md) | Photography editing tools and original presets | Creative production | W3 | £5–£50 per licence | `idea` |
 | [OP-142](creative-production/op-142-original-motion-animation-and-video-templates/README.md) | Original motion, animation and video templates | Creative production | W3 | £5–£100 per pack | `idea` |
 | [OP-143](creative-production/op-143-original-3d-models-textures-and-storyboards/README.md) | Original 3D models, textures and storyboards | Creative production | W3 | £5–£100 per pack | `idea` |

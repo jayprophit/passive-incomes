@@ -3,8 +3,8 @@
 [← Master index](../../README.md) · [← Business technology](../README.md)
 
 **Category:** [Business technology](../README.md) · **Subject:** Financial administration and research  
-**Items:** 22 · **Waves:** W1: 4, W3: 15, W4: 3 · **Price span:** £5–£200  
-**Build status:** `idea`: 18, `prototype`: 4
+**Items:** 38 · **Waves:** W1: 20, W3: 15, W4: 3 · **Price span:** £5–£200  
+**Build status:** `idea`: 31, `prototype`: 7
 
 > Ergynth, construction, transport, rail, finance, property, retail, logistics, health administration
 
@@ -34,6 +34,22 @@
 | [OP-563](op-563-financial-recordkeeping/README.md) | Financial recordkeeping | W4 | £10–£200 per month (illustrative) | 1–9 months | 2–9 months | `idea` | — |
 | [OP-564](op-564-financial-analytics/README.md) | Financial analytics | W4 | £10–£200 per month (illustrative) | 1–9 months | 2–9 months | `idea` | — |
 | [OP-565](op-565-business-bookkeeping/README.md) | Business bookkeeping | W4 | £10–£200 per month (illustrative) | 1–9 months | 2–9 months | `idea` | — |
+| [OP-743](op-743-bond-and-gilt-cash-flow-scenario-calculator/README.md) | Bond and gilt cash-flow scenario calculator | W1 | £5–£25 per toolkit / licence | 1–5 days | 3–10 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-743) |
+| [OP-744](op-744-shares-and-equities-transaction-ledger/README.md) | Shares and equities transaction ledger | W1 | £5–£30 per toolkit / licence | 1–5 days | 3–10 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-744) |
+| [OP-745](op-745-etf-index-and-investment-fund-comparison-worksheet/README.md) | ETF, index and investment fund comparison worksheet | W1 | £5–£25 per toolkit / licence | 1–5 days | 3–10 days after validation | `idea` | — |
+| [OP-746](op-746-bond-maturity-ladder-and-reinvestment-planner/README.md) | Bond maturity ladder and reinvestment planner | W1 | £8–£30 per toolkit / licence | 1–5 days | 3–10 days after validation | `idea` | — |
+| [OP-747](op-747-fixed-income-duration-and-interest-rate-sensitivity-sandbox/README.md) | Fixed-income duration and interest-rate sensitivity sandbox | W1 | £10–£40 per toolkit / licence | 1–5 days | 3–10 days after validation | `idea` | — |
+| [OP-748](op-748-cash-savings-and-deposit-interest-scenario-calculator/README.md) | Cash savings and deposit interest scenario calculator | W1 | £5–£15 per toolkit / licence | 1–5 days | 3–10 days after validation | `idea` | — |
+| [OP-749](op-749-investment-income-and-distribution-calendar/README.md) | Investment income and distribution calendar | W1 | £5–£25 per toolkit / licence | 1–5 days | 3–10 days after validation | `idea` | — |
+| [OP-750](op-750-investment-transaction-evidence-and-cost-basis-export/README.md) | Investment transaction evidence and cost-basis export | W1 | £10–£50 per toolkit / licence | 1–5 days | 3–10 days after validation | `idea` | — |
+| [OP-751](op-751-pension-contribution-and-retirement-scenario-explorer/README.md) | Pension contribution and retirement scenario explorer | W1 | £5–£30 per toolkit / licence | 1–5 days | 3–10 days after validation | `idea` | — |
+| [OP-752](op-752-investment-wrapper-and-account-contribution-register/README.md) | Investment wrapper and account contribution register | W1 | £5–£25 per toolkit / licence | 1–5 days | 3–10 days after validation | `idea` | — |
+| [OP-764](op-764-precious-metals-and-collectible-asset-inventory/README.md) | Precious metals and collectible asset inventory | W1 | £5–£30 per toolkit / licence | 1–5 days | 3–10 days after validation | `idea` | — |
+| [OP-765](op-765-commodity-and-alternative-asset-exposure-research-register/README.md) | Commodity and alternative asset exposure research register | W1 | £10–£40 per toolkit / licence | 1–5 days | 3–10 days after validation | `idea` | — |
+| [OP-766](op-766-private-equity-and-venture-capital-deal-research-register/README.md) | Private equity and venture capital deal research register | W1 | £15–£60 per toolkit / licence | 1–5 days | 3–10 days after validation | `idea` | — |
+| [OP-776](op-776-advertising-and-creator-revenue-reconciliation-dashboard/README.md) | Advertising and creator revenue reconciliation dashboard | W1 | £10–£40 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `idea` | — |
+| [OP-780](op-780-subscription-and-micro-saas-unit-economics-model/README.md) | Subscription and micro-SaaS unit economics model | W1 | £10–£50 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-780) |
+| [OP-789](op-789-digital-royalty-and-licensing-income-statement-tracker/README.md) | Digital royalty and licensing income statement tracker | W1 | £10–£50 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `idea` | — |
 
 ## Files in this folder
 

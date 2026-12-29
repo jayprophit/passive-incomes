@@ -4,7 +4,7 @@
 
 **Category:** [Engineering](../README.md) · **Subject:** Engineering and physical products  
 **Items:** 67 · **Waves:** W1: 18, W2: 1, W3: 24, W4: 24 · **Price span:** £3–£500  
-**Build status:** `idea`: 67
+**Build status:** `idea`: 65, `prototype`: 2
 
 > CAD, CNC, electronics, robotics, digital twins, manufacturing, IoT, STEM kits
 
@@ -12,9 +12,9 @@
 
 | ID | Opportunity | Wave | Proposed price | Development | Launch | Build status | Built repo |
 |---|---|---|---|---|---|---|---|
-| [OP-017](op-017-original-cad-stl-and-3mf-designs/README.md) | Original CAD, STL and 3MF designs | W1 | £3–£50 per design | 2–5 days | 3–7 days | `idea` | — |
+| [OP-017](op-017-original-cad-stl-and-3mf-designs/README.md) | Original CAD, STL and 3MF designs | W1 | £3–£50 per design | 2–5 days | 3–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-017) |
 | [OP-096](op-096-laser-cutting-and-cnc-design-files/README.md) | Laser cutting and CNC design files | W1 | £5–£50 per file | 2–7 days | 3–14 days | `idea` | — |
-| [OP-097](op-097-digital-engineering-notebooks/README.md) | Digital engineering notebooks | W1 | £5–£30 per pack | 1–3 days | 2–7 days | `idea` | — |
+| [OP-097](op-097-digital-engineering-notebooks/README.md) | Digital engineering notebooks | W1 | £5–£30 per pack | 1–3 days | 2–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-097) |
 | [OP-099](op-099-technical-calculation-tools/README.md) | Technical calculation tools | W1 | £5–£50 per licence | 1–5 days | 2–7 days | `idea` | — |
 | [OP-237](op-237-stl-design-files/README.md) | STL design files | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `idea` | — |
 | [OP-238](op-238-step-design-files/README.md) | STEP design files | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `idea` | — |

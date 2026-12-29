@@ -1,9 +1,9 @@
 # Passive Incomes — Product portfolio and build system
 
-**A public report and open, buildable catalogue of 742 income-generating opportunities — grouped into 14 categories (divisions) and 17 subjects (market segments), with pricing, market theses, risks, release gates, next actions and a register for linking the repositories you build from them.**
+**A public report and open, buildable catalogue of 795 income-generating opportunities — grouped into 14 categories (divisions) and 17 subjects (market segments), with pricing, market theses, risks, release gates, next actions and a register for linking the repositories you build from them.**
 
 [![Public report](https://img.shields.io/badge/public_report-REPORT.md-blue)](REPORT.md)
-[![Catalogue](https://img.shields.io/badge/catalogue-742_opportunities-green)](master/README.md)
+[![Catalogue](https://img.shields.io/badge/catalogue-795_opportunities-green)](master/README.md)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 
 ## Start here
@@ -12,8 +12,9 @@
 |---|---|
 | Build or qualify the next item | [Prioritised build queue](registry/BUILD_QUEUE.md) |
 | Track actual implementation progress | [Live status dashboard](registry/BUILD_STATUS.md) |
-| Open generated workbooks and bundles | [Product library](products/README.md) |
+| Open generated workbooks, design packs and software | [Product library](products/README.md) |
 | Recover and cite existing project capabilities | [Existing-asset audit queue](registry/asset-audit-queue.csv) |
+| Browse financial, property, online business and creator models | [Commercial coverage index](docs/asset-and-online-business-coverage.md) |
 | Understand the system and data flow | [System architecture](docs/architecture.md) |
 | Browse all opportunities | [Commercial catalogue](master/README.md) |
 | Read the commercial analysis | [Public report](REPORT.md) |
@@ -28,18 +29,22 @@ The original catalogue paths and opportunity IDs are preserved. `master/` is the
 
 - **A public report** ([`REPORT.md`](REPORT.md)) summarising the portfolio, its structure, the delivery waves, the evidence and the caveats.
 - **A browsable master library** under [`master/`](master/README.md) — a **master** folder containing one folder per **category** (commercial division), one folder per **subject** (market segment) inside that, and one folder per **product** inside that. Each product folder holds its own `README.md` record.
-- **Machine-readable data** under [`data/`](data/README.md) — the original 921-row register, a 742-row cleaned catalogue and category/subject indexes.
-- **A product library** under [`products/`](products/README.md) — published build artifacts keyed by permanent opportunity ID. Batches 001–002 contain eight tested standalone workbooks and two bundles, with evidence.
+- **Machine-readable data** under [`data/`](data/README.md) — the original 921-row register, the live 795-row catalogue (742 original opportunities + 53 appended) and category/subject indexes.
+- **A product library** under [`products/`](products/README.md) — published build artifacts keyed by permanent opportunity ID. Batches 001–003 contain eight tested standalone workbooks, two bundles and 19 original ZIP packages with evidence (29 prototypes total).
 - **A build register** ([`registry/built-products.csv`](registry/built-products.csv)) — the place to record the repository or app that implements each item, so every entry can cite the repo that was built for it — with a [live build dashboard](registry/BUILD_STATUS.md) and an [existing-asset audit queue](registry/asset-audit-queue.csv).
 - **Reference registers** under [`docs/`](docs/) — market evidence, revenue models, repository lineage, methodology and a build guide.
 
-Every opportunity has a permanent ID, `OP-001` through `OP-742`, so it can be referenced, discussed, built and cited without ambiguity.
+Every opportunity has a permanent ID, `OP-001` through `OP-795`, so it can be referenced, discussed, built and cited without ambiguity.
 
 ### What this repository is not
 
-It is **not** a claim that 742 products are launched, ready or validated. Nothing here is marked as commercially launched. The [live build dashboard](registry/BUILD_STATUS.md) tracks actual prototypes separately. The original portfolio snapshot's commercial status column says `Not started` for 718 items and `Audit required` for 24. Prices, timelines, adoption horizons and market theses are **planning estimates and hypotheses** drawn from the source portfolio. See [Scope, caveats and responsible use](#scope-caveats-and-responsible-use).
+It is **not** a claim that 795 products are launched, ready or validated. Nothing here is marked as commercially launched. The [live build dashboard](registry/BUILD_STATUS.md) tracks actual prototypes separately. The original portfolio snapshot's commercial status column says `Not started` for 718 items and `Audit required` for 24. Prices, timelines, adoption horizons and market theses are **planning estimates and hypotheses** drawn from the source portfolio. See [Scope, caveats and responsible use](#scope-caveats-and-responsible-use).
 
 ---
+
+## Scope expansion — 29 December 2026
+
+The original 921-row Excel/CSV snapshot is unchanged. The append-only intake adds 25 investment, property and entrepreneurship opportunities (OP-743–767), plus 28 content creation, plugins, online business and operations opportunities (OP-768–795). The [240-reference coverage index](registry/commercial-coverage.csv) separates asset classes and business-model families from concrete product builds; [coverage overview](docs/asset-and-online-business-coverage.md). All remaining descriptive statistics about 742 entries refer to the original portfolio baseline.
 
 ## Quick start
 

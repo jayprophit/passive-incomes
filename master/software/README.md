@@ -8,27 +8,27 @@
 
 | Measure | Value |
 |---|---|
-| Opportunities | 65 |
+| Opportunities | 69 |
 | Subjects | 2 |
-| Launch phases | W1 (16), W2 (2), W3 (4), W4 (42), W5 (1) |
+| Launch phases | W1 (16), W2 (2), W3 (8), W4 (42), W5 (1) |
 | Price span (listed prices) | £3–£500 |
-| Build status | `idea` (65) |
+| Build status | `idea` (65), `prototype` (4) |
 
 ## Subjects in this category
 
 | Subject | Items | Waves | Price span |
 |---|---|---|---|
-| [Developer tools](developer-tools/README.md) | 64 | W1 (16), W2 (2), W3 (4), W4 (41), W5 (1) | £3–£500 |
+| [Developer tools](developer-tools/README.md) | 68 | W1 (16), W2 (2), W3 (8), W4 (41), W5 (1) | £3–£500 |
 | [Financial administration and research](financial-administration-and-research/README.md) | 1 | W4 (1) | £5–£100 |
 
 ## All opportunities in this category
 
 | ID | Opportunity | Subject | Wave | Proposed price | Build status |
 |---|---|---|---|---|---|
-| [OP-018](developer-tools/op-018-developer-starter-kits/README.md) | Developer starter kits | Developer tools | W1 | £20–£100 per pack | `idea` |
+| [OP-018](developer-tools/op-018-developer-starter-kits/README.md) | Developer starter kits | Developer tools | W1 | £20–£100 per pack | `prototype` |
 | [OP-092](developer-tools/op-092-website-templates-and-landing-page-kits/README.md) | Website templates and landing-page kits | Developer tools | W1 | £10–£100 per pack | `idea` |
 | [OP-094](developer-tools/op-094-ui-component-libraries/README.md) | UI component libraries | Developer tools | W1 | £10–£100 per pack | `idea` |
-| [OP-098](developer-tools/op-098-automation-scripts-and-boilerplates/README.md) | Automation scripts and boilerplates | Developer tools | W1 | £5–£150 per pack | `idea` |
+| [OP-098](developer-tools/op-098-automation-scripts-and-boilerplates/README.md) | Automation scripts and boilerplates | Developer tools | W1 | £5–£150 per pack | `prototype` |
 | [OP-225](developer-tools/op-225-ai-project-management-templates/README.md) | AI project management templates | Developer tools | W1 | £9.99–£149.99 per toolkit or team licence | `idea` |
 | [OP-226](developer-tools/op-226-complete-developer-engineering-toolkit/README.md) | Complete developer engineering toolkit | Developer tools | W1 | £9.99–£149.99 per toolkit or team licence | `idea` |
 | [OP-227](developer-tools/op-227-commercial-engineering-team-edition/README.md) | Commercial engineering team edition | Developer tools | W1 | £9.99–£149.99 per toolkit or team licence | `idea` |
@@ -89,4 +89,8 @@
 | [OP-698](developer-tools/op-698-virtual-cloud-dashboard/README.md) | Virtual cloud dashboard | Developer tools | W4 | £5–£100 per licence or month; scope-dependent | `idea` |
 | [OP-699](developer-tools/op-699-local-remote-execution-utility/README.md) | Local/remote execution utility | Developer tools | W4 | £5–£100 per licence or month; scope-dependent | `idea` |
 | [OP-086](developer-tools/op-086-cross-device-operating-system/README.md) | Cross-device operating system | Developer tools | W5 | — | `idea` |
+| [OP-784](developer-tools/op-784-plugin-starter-kit-for-content-management-systems/README.md) | Plugin starter kit for content management systems | Developer tools | W3 | £10–£60 per toolkit / licence | `idea` |
+| [OP-785](developer-tools/op-785-browser-extension-starter-and-permission-review-kit/README.md) | Browser extension starter and permission review kit | Developer tools | W3 | £10–£50 per toolkit / licence | `prototype` |
+| [OP-786](developer-tools/op-786-plugin-release-compatibility-and-licence-management-toolkit/README.md) | Plugin release, compatibility and licence management toolkit | Developer tools | W3 | £10–£50 per toolkit / licence | `prototype` |
+| [OP-794](developer-tools/op-794-searchable-product-documentation-and-support-knowledge-base-kit/README.md) | Searchable product documentation and support knowledge-base kit | Developer tools | W3 | £10–£50 per toolkit / licence | `idea` |
 | [OP-684](financial-administration-and-research/op-684-accounting-application/README.md) | Accounting application | Financial administration and research | W4 | £5–£100 per licence or month; scope-dependent | `idea` |

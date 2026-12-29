@@ -1,0 +1,803 @@
+{
+  "batch": "003",
+  "check_count": 198,
+  "checks": [
+    {
+      "name": "OP-006 deterministic ZIP bytes",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-006 archive integrity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-006 exact member set",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-006 safe archive paths",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-006 instructions and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-007 deterministic ZIP bytes",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-007 archive integrity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-007 exact member set",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-007 safe archive paths",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-007 instructions and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-012 deterministic ZIP bytes",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-012 archive integrity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-012 exact member set",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-012 safe archive paths",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-012 instructions and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-015 deterministic ZIP bytes",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-015 archive integrity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-015 exact member set",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-015 safe archive paths",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-015 instructions and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-017 deterministic ZIP bytes",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-017 archive integrity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-017 exact member set",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-017 safe archive paths",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-017 instructions and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-018 deterministic ZIP bytes",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-018 archive integrity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-018 exact member set",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-018 safe archive paths",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-018 instructions and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-090 deterministic ZIP bytes",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-090 archive integrity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-090 exact member set",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-090 safe archive paths",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-090 instructions and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-095 deterministic ZIP bytes",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-095 archive integrity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-095 exact member set",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-095 safe archive paths",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-095 instructions and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-097 deterministic ZIP bytes",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-097 archive integrity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-097 exact member set",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-097 safe archive paths",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-097 instructions and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-098 deterministic ZIP bytes",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-098 archive integrity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-098 exact member set",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-098 safe archive paths",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-098 instructions and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-743 deterministic ZIP bytes",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-743 archive integrity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-743 exact member set",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-743 safe archive paths",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-743 instructions and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-744 deterministic ZIP bytes",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-744 archive integrity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-744 exact member set",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-744 safe archive paths",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-744 instructions and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-753 deterministic ZIP bytes",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-753 archive integrity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-753 exact member set",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-753 safe archive paths",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-753 instructions and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-758 deterministic ZIP bytes",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-758 archive integrity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-758 exact member set",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-758 safe archive paths",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-758 instructions and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-768 deterministic ZIP bytes",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-768 archive integrity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-768 exact member set",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-768 safe archive paths",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-768 instructions and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-785 deterministic ZIP bytes",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-785 archive integrity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-785 exact member set",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-785 safe archive paths",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-785 instructions and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-773 deterministic ZIP bytes",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-773 archive integrity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-773 exact member set",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-773 safe archive paths",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-773 instructions and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-780 deterministic ZIP bytes",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-780 archive integrity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-780 exact member set",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-780 safe archive paths",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-780 instructions and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-786 deterministic ZIP bytes",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-786 archive integrity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-786 exact member set",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-786 safe archive paths",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-786 instructions and licence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-006 twelve scoped prompts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-007 valid transition exit",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-007 valid transition output",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-007 missing evidence rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-007 stage skipping rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-012 profile validation exit",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-012 all three profiles verified",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-015 seven editable documents",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-015 empty action tracker",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-017 STL byte length",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-017 nondegenerate outward-wound triangles",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-017 closed manifold edge incidence",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-017 opposite shared-edge orientation",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-017 bounding dimensions",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-017 signed solid volume",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-017 3MF ZIP integrity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-017 3MF unit and mesh counts",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-017 STL/3MF triangle parity",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-018 developer starter 5 tests exit",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-018 developer starter 5 tests output",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-018 developer CLI exit",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-018 developer CLI output",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-090 vault link targets",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-095 12 icon sources",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-095 SVG time-block",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-095 SVG signal-check",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-095 SVG research-flask",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-095 SVG project-map",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-095 SVG module-link",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-095 SVG ledger",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-095 SVG evidence-pin",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-095 SVG document-stack",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-095 SVG creative-frame",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-095 SVG cash-flow",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-095 SVG build-steps",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-095 SVG asset-box",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-097 engineering records",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-098 inventory 2 tests exit",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-098 inventory 2 tests output",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-743 calculation kernel exit",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-743 calculation kernel output",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-743 numeric/boundary test 1",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-743 numeric/boundary test 2",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-743 numeric/boundary test 3",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-743 numeric/boundary test 4",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-743 numeric/boundary test 5",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-743 numeric/boundary test 6",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-743 numeric/boundary test 7",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-743 numeric/boundary test 8",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-743 numeric/boundary test 9",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-743 numeric/boundary test 10",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-753 calculation kernel exit",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-753 calculation kernel output",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-753 numeric/boundary test 1",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-753 numeric/boundary test 2",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-753 numeric/boundary test 3",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-753 numeric/boundary test 4",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-753 numeric/boundary test 5",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-753 numeric/boundary test 6",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-753 numeric/boundary test 7",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-753 numeric/boundary test 8",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-753 numeric/boundary test 9",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-758 calculation kernel exit",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-758 calculation kernel output",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-758 numeric/boundary test 1",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-758 numeric/boundary test 2",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-758 numeric/boundary test 3",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-758 numeric/boundary test 4",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-758 numeric/boundary test 5",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-758 numeric/boundary test 6",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-758 numeric/boundary test 7",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-758 numeric/boundary test 8",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-758 numeric/boundary test 9",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-758 numeric/boundary test 10",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-758 numeric/boundary test 11",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-758 numeric/boundary test 12",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-780 calculation kernel exit",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-780 calculation kernel output",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-780 numeric/boundary test 1",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-780 numeric/boundary test 2",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-780 numeric/boundary test 3",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-780 numeric/boundary test 4",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-780 numeric/boundary test 5",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-780 numeric/boundary test 6",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-780 numeric/boundary test 7",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-780 numeric/boundary test 8",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-780 numeric/boundary test 9",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-780 numeric/boundary test 10",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-780 numeric/boundary test 11",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-780 numeric/boundary test 12",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-744 ledger 6 tests exit",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-744 ledger 6 tests output",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-744 blank ledger exit",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-744 blank ledger output",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-768 blank cross-linked content records",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-785 minimal extension permissions",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-785 original checklist model exit",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-785 original checklist model output",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-785 JS parse model.js exit",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-785 JS parse popup.js exit",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-773 offer linkage and blank records",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-786 unverified blank manifest",
+      "result": "PASS"
+    },
+    {
+      "name": "OP-786 compatibility and rights records",
+      "result": "PASS"
+    }
+  ],
+  "qualification_limitations": [
+    "Native browser UI/install qualification not performed: local Chromium executable unavailable.",
+    "CAD manifold and dimensions tested in generated mesh; physical fabrication not tested.",
+    "No customer demand, checkout, real investments or commercial release validated."
+  ]
+}

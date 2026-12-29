@@ -3,8 +3,8 @@
 [← Master index](../../README.md) · [← Business technology](../README.md)
 
 **Category:** [Business technology](../README.md) · **Subject:** Small business productivity  
-**Items:** 59 · **Waves:** W1: 2, W2: 6, W3: 14, W4: 36, W5: 1 · **Price span:** £5–£2,500  
-**Build status:** `idea`: 59
+**Items:** 70 · **Waves:** W1: 13, W2: 6, W3: 14, W4: 36, W5: 1 · **Price span:** £5–£2,500  
+**Build status:** `idea`: 69, `prototype`: 1
 
 > Ergynth, construction, transport, rail, finance, property, retail, logistics, health administration
 
@@ -71,6 +71,17 @@
 | [OP-586](op-586-local-business-crm/README.md) | Local business CRM | W4 | £10–£200 per month (illustrative) | 1–9 months | 2–9 months | `idea` | — |
 | [OP-587](op-587-local-business-automation/README.md) | Local business automation | W4 | £10–£200 per month (illustrative) | 1–9 months | 2–9 months | `idea` | — |
 | [OP-077](op-077-autonomous-business-creation-platform/README.md) | Autonomous business creation platform | W5 | £20–£200 per month or usage | 6–18 months | 6–18 months | `idea` | — |
+| [OP-758](op-758-startup-unit-economics-and-break-even-scenario-calculator/README.md) | Startup unit economics and break-even scenario calculator | W1 | £10–£50 per toolkit / licence | 1–5 days | 3–10 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-758) |
+| [OP-759](op-759-startup-launch-budget-and-runway-scenario-worksheet/README.md) | Startup launch budget and runway scenario worksheet | W1 | £10–£40 per toolkit / licence | 1–5 days | 3–10 days after validation | `idea` | — |
+| [OP-760](op-760-business-acquisition-and-due-diligence-evidence-register/README.md) | Business acquisition and due-diligence evidence register | W1 | £15–£75 per toolkit / licence | 1–5 days | 3–10 days after validation | `idea` | — |
+| [OP-761](op-761-founder-equity-and-cap-table-dilution-scenario-sandbox/README.md) | Founder equity and cap-table dilution scenario sandbox | W1 | £10–£50 per toolkit / licence | 1–5 days | 3–10 days after validation | `idea` | — |
+| [OP-762](op-762-business-valuation-assumptions-and-sensitivity-worksheet/README.md) | Business valuation assumptions and sensitivity worksheet | W1 | £15–£75 per toolkit / licence | 1–5 days | 3–10 days after validation | `idea` | — |
+| [OP-763](op-763-franchise-and-licensing-business-scenario-planner/README.md) | Franchise and licensing business scenario planner | W1 | £10–£50 per toolkit / licence | 1–5 days | 3–10 days after validation | `idea` | — |
+| [OP-767](op-767-business-model-and-monetisation-experiment-tracker/README.md) | Business model and monetisation experiment tracker | W1 | £10–£40 per toolkit / licence | 1–5 days | 3–10 days after validation | `idea` | — |
+| [OP-774](op-774-creator-sponsorship-and-campaign-deliverables-manager/README.md) | Creator sponsorship and campaign deliverables manager | W1 | £10–£50 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `idea` | — |
+| [OP-775](op-775-digital-product-sku-and-fulfilment-workflow-register/README.md) | Digital product SKU and fulfilment workflow register | W1 | £10–£50 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `idea` | — |
+| [OP-779](op-779-online-community-and-membership-operations-manager/README.md) | Online community and membership operations manager | W1 | £10–£50 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `idea` | — |
+| [OP-788](op-788-domain-name-and-website-asset-register/README.md) | Domain name and website asset register | W1 | £5–£30 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `idea` | — |
 
 ## Files in this folder
 

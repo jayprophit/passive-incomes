@@ -4,7 +4,7 @@
 
 **Category:** [Artificial intelligence](../README.md) · **Subject:** AI and automation  
 **Items:** 11 · **Waves:** W1: 1, W2: 3, W3: 3, W4: 2, W5: 2 · **Price span:** £5–£1,000  
-**Build status:** `idea`: 11
+**Build status:** `idea`: 10, `prototype`: 1
 
 > Agents, models, knowledge assistants, AI teams, orchestration, chatbots
 
@@ -12,7 +12,7 @@
 
 | ID | Opportunity | Wave | Proposed price | Development | Launch | Build status | Built repo |
 |---|---|---|---|---|---|---|---|
-| [OP-012](op-012-ai-agent-team-configuration-packs/README.md) | AI agent team configuration packs | W1 | £15–£50 per pack | 2–4 days | 3–7 days | `idea` | — |
+| [OP-012](op-012-ai-agent-team-configuration-packs/README.md) | AI agent team configuration packs | W1 | £15–£50 per pack | 2–4 days | 3–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-012) |
 | [OP-025](op-025-ai-chatbot-and-faq-assistant/README.md) | AI chatbot and FAQ assistant | W2 | £150–£500 per project | 2–7 days | 1–7 days to offer | `idea` | — |
 | [OP-028](op-028-ai-engineering-agent-setup/README.md) | AI engineering agent setup | W2 | £200–£1000 per project | 3–10 days | 1–7 days to offer | `idea` | — |
 | [OP-033](op-033-managed-ai-automation/README.md) | Managed AI automation | W2 | £49–£499 per month | Ongoing | 1–7 days to offer | `idea` | — |

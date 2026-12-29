@@ -75,3 +75,7 @@ The generator does not erase existing product folders. The verifier checks sourc
 2. Separate commercially sensitive sales and customer systems, linked only by authorised aggregate evidence.
 3. A read-only web dashboard consuming the generated queue and registry; do not introduce a second status database.
 4. Product-level CI for independently runnable code and approved integrations with the canonical engineering repositories.
+
+## Expanded scope and crosswalk
+
+The immutable 921-row source (742 opportunities) remains the foundation. Append-only extensions add 53 opportunities up to OP-795 as of 2026-12-29. [Coverage index](../registry/commercial-coverage.csv) maps original context, commercial subjects, asset classes and online business models onto existing opportunity IDs. [Build it deterministically](../scripts/build_coverage_register.py). This index is a reference taxonomy, not an independent build registry. Related financial tools are research/administration prototypes only. Batch 003 generation and evidence are under [products](../products/README.md).

@@ -3,8 +3,8 @@
 [← Master index](../../README.md) · [← Commerce](../README.md)
 
 **Category:** [Commerce](../README.md) · **Subject:** Commerce and marketplaces  
-**Items:** 60 · **Waves:** W2: 1, W4: 33, W5: 26 · **Price span:** £5–£1,000  
-**Build status:** `idea`: 60
+**Items:** 62 · **Waves:** W1: 2, W2: 1, W4: 33, W5: 26 · **Price span:** £5–£1,000  
+**Build status:** `idea`: 62
 
 > E-commerce, stores, directories, job listings, industrial surplus, creative and knowledge marketplaces
 
@@ -72,6 +72,8 @@
 | [OP-721](op-721-multi-provider-ai-services/README.md) | Multi-provider AI services | W5 | — | 6–36+ months | Qualification dependent | `idea` | — |
 | [OP-722](op-722-business-creation-and-operation/README.md) | Business creation and operation | W5 | — | 6–36+ months | Qualification dependent | `idea` | — |
 | [OP-724](op-724-hybrid-ecosystem-integration/README.md) | Hybrid ecosystem integration | W5 | — | 6–36+ months | Qualification dependent | `idea` | — |
+| [OP-782](op-782-print-on-demand-supplier-and-design-sku-manager/README.md) | Print-on-demand supplier and design SKU manager | W1 | £10–£50 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `idea` | — |
+| [OP-783](op-783-supplier-fulfilled-ecommerce-operations-toolkit/README.md) | Supplier-fulfilled ecommerce operations toolkit | W1 | £10–£50 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `idea` | — |
 
 ## Files in this folder
 

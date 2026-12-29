@@ -23,6 +23,7 @@ class CatalogSafetyTests(unittest.TestCase):
             dest = self.root / rel
             dest.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(ROOT / rel, dest)
+        shutil.copytree(ROOT / "data/extensions", self.root / "data/extensions")
 
     def run_generator(self, ok=True):
         result = subprocess.run([sys.executable, str(self.root / SCRIPT)],
@@ -62,15 +63,17 @@ class CatalogSafetyTests(unittest.TestCase):
 
     def test_new_id_regeneration_preserves_registry_metadata(self):
         fields, rows = self.read_csv(SOURCE)
-        primary = [r for r in rows if r["Record type"] == "Opportunity / component"]
+        all_rows = rows + [r for p in sorted((self.root / "data/extensions").glob("*.csv"))
+                           for r in self.read_csv(str(p.relative_to(self.root)))[1]]
+        primary = [r for r in all_rows if r["Record type"] == "Opportunity / component"]
         existing = {r["Opportunity ID or reference"] for r in primary}
         new_id = f"OP-{max(int(v.split('-')[1]) for v in existing) + 1:03}"
         new = dict(primary[0], **{"Opportunity ID or reference": new_id,
                    "Entry / product / service": "Temporary regression test opportunity",
-                   "Order": str(max(int(r["Order"]) for r in rows) + 1),
+                   "Order": str(max(int(r["Order"]) for r in all_rows) + 1),
                    "Source entry ID": "SRC-TEST"})
         source_before = (self.root / SOURCE).read_bytes()
-        (self.root / "data/extensions").mkdir()
+        (self.root / "data/extensions").mkdir(exist_ok=True)
         self.write_csv("data/extensions/test-new.csv", fields, [new])
         registry_fields, old = self.read_csv(REGISTRY)
         old[0]["Notes"] = "preserve existing approved notes"
@@ -88,7 +91,7 @@ class CatalogSafetyTests(unittest.TestCase):
     def test_extensions_reject_existing_order_and_bad_schema(self):
         fields, rows = self.read_csv(SOURCE)
         first = next(r for r in rows if r["Record type"] == "Opportunity / component")
-        (self.root / "data/extensions").mkdir()
+        (self.root / "data/extensions").mkdir(exist_ok=True)
         extension = "data/extensions/test.csv"
         new = dict(first, **{"Opportunity ID or reference": "OP-9999", "Source entry ID": "SRC-TEST"})
         before = (self.root / REGISTRY).read_bytes()

@@ -12,7 +12,7 @@
 | Subjects | 1 |
 | Launch phases | W1 (1), W2 (3), W3 (3), W4 (2), W5 (2) |
 | Price span (listed prices) | £5–£1,000 |
-| Build status | `idea` (11) |
+| Build status | `idea` (10), `prototype` (1) |
 
 ## Subjects in this category
 
@@ -24,7 +24,7 @@
 
 | ID | Opportunity | Subject | Wave | Proposed price | Build status |
 |---|---|---|---|---|---|
-| [OP-012](ai-and-automation/op-012-ai-agent-team-configuration-packs/README.md) | AI agent team configuration packs | AI and automation | W1 | £15–£50 per pack | `idea` |
+| [OP-012](ai-and-automation/op-012-ai-agent-team-configuration-packs/README.md) | AI agent team configuration packs | AI and automation | W1 | £15–£50 per pack | `prototype` |
 | [OP-025](ai-and-automation/op-025-ai-chatbot-and-faq-assistant/README.md) | AI chatbot and FAQ assistant | AI and automation | W2 | £150–£500 per project | `idea` |
 | [OP-028](ai-and-automation/op-028-ai-engineering-agent-setup/README.md) | AI engineering agent setup | AI and automation | W2 | £200–£1000 per project | `idea` |
 | [OP-033](ai-and-automation/op-033-managed-ai-automation/README.md) | Managed AI automation | AI and automation | W2 | £49–£499 per month | `idea` |

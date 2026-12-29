@@ -3,8 +3,8 @@
 [← Master index](../../README.md) · [← Digital products](../README.md)
 
 **Category:** [Digital products](../README.md) · **Subject:** Small business productivity  
-**Items:** 54 · **Waves:** W1: 54 · **Price span:** £3–£50  
-**Build status:** `idea`: 54
+**Items:** 60 · **Waves:** W1: 60 · **Price span:** £3–£60  
+**Build status:** `idea`: 56, `prototype`: 4
 
 > Templates, trackers, printable resources, reference packs, original digital assets
 
@@ -12,10 +12,10 @@
 
 | ID | Opportunity | Wave | Proposed price | Development | Launch | Build status | Built repo |
 |---|---|---|---|---|---|---|---|
-| [OP-007](op-007-autonomous-development-workflow-templates/README.md) | Autonomous development workflow templates | W1 | £15–£50 per pack | 1–3 days | 2–4 days | `idea` | — |
-| [OP-015](op-015-business-document-template-bundles/README.md) | Business document template bundles | W1 | £10–£50 per bundle | 2–4 days | 3–7 days | `idea` | — |
+| [OP-007](op-007-autonomous-development-workflow-templates/README.md) | Autonomous development workflow templates | W1 | £15–£50 per pack | 1–3 days | 2–4 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-007) |
+| [OP-015](op-015-business-document-template-bundles/README.md) | Business document template bundles | W1 | £10–£50 per bundle | 2–4 days | 3–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-015) |
 | [OP-089](op-089-notion-business-and-project-templates/README.md) | Notion business and project templates | W1 | £5–£50 per pack | 1–3 days | 2–7 days | `idea` | — |
-| [OP-090](op-090-obsidian-research-vault-templates/README.md) | Obsidian research vault templates | W1 | £5–£50 per pack | 1–3 days | 2–7 days | `idea` | — |
+| [OP-090](op-090-obsidian-research-vault-templates/README.md) | Obsidian research vault templates | W1 | £5–£50 per pack | 1–3 days | 2–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-090) |
 | [OP-093](op-093-presentation-templates/README.md) | Presentation templates | W1 | £5–£50 per pack | 1–3 days | 2–7 days | `idea` | — |
 | [OP-206](op-206-excel-functions-az-reference/README.md) | Excel functions A–Z reference | W1 | £5–£30 per pack | 1–4 days | 2–7 days | `idea` | — |
 | [OP-207](op-207-excel-keyboard-shortcuts-guide/README.md) | Excel keyboard shortcuts guide | W1 | £5–£30 per pack | 1–4 days | 2–7 days | `idea` | — |
@@ -66,6 +66,12 @@
 | [OP-288](op-288-math-calculation-tools/README.md) | Math calculation tools | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `idea` | — |
 | [OP-289](op-289-physics-calculation-tools/README.md) | Physics calculation tools | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `idea` | — |
 | [OP-290](op-290-engineering-calculation-tools/README.md) | Engineering calculation tools | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `idea` | — |
+| [OP-772](op-772-newsletter-editorial-and-subscriber-operations-toolkit/README.md) | Newsletter editorial and subscriber operations toolkit | W1 | £10–£40 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `idea` | — |
+| [OP-773](op-773-affiliate-link-and-disclosure-management-toolkit/README.md) | Affiliate link and disclosure management toolkit | W1 | £5–£30 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-773) |
+| [OP-778](op-778-permission-based-email-campaign-operations-toolkit/README.md) | Permission-based email campaign operations toolkit | W1 | £10–£50 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `idea` | — |
+| [OP-787](op-787-website-monetisation-and-conversion-experiment-tracker/README.md) | Website monetisation and conversion experiment tracker | W1 | £10–£40 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `idea` | — |
+| [OP-791](op-791-online-business-operating-procedures-and-delegation-library/README.md) | Online business operating procedures and delegation library | W1 | £15–£60 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `idea` | — |
+| [OP-792](op-792-online-product-validation-and-launch-experiment-manager/README.md) | Online product validation and launch experiment manager | W1 | £10–£40 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `idea` | — |
 
 ## Files in this folder
 

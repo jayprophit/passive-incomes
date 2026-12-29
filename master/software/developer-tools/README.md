@@ -3,8 +3,8 @@
 [← Master index](../../README.md) · [← Software](../README.md)
 
 **Category:** [Software](../README.md) · **Subject:** Developer tools  
-**Items:** 64 · **Waves:** W1: 16, W2: 2, W3: 4, W4: 41, W5: 1 · **Price span:** £3–£500  
-**Build status:** `idea`: 64
+**Items:** 68 · **Waves:** W1: 16, W2: 2, W3: 8, W4: 41, W5: 1 · **Price span:** £3–£500  
+**Build status:** `idea`: 64, `prototype`: 4
 
 > Scripts, utilities, IDE, QA, browser extensions, office suite, developer SDKs
 
@@ -12,10 +12,10 @@
 
 | ID | Opportunity | Wave | Proposed price | Development | Launch | Build status | Built repo |
 |---|---|---|---|---|---|---|---|
-| [OP-018](op-018-developer-starter-kits/README.md) | Developer starter kits | W1 | £20–£100 per pack | 3–5 days | 4–7 days | `idea` | — |
+| [OP-018](op-018-developer-starter-kits/README.md) | Developer starter kits | W1 | £20–£100 per pack | 3–5 days | 4–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-018) |
 | [OP-092](op-092-website-templates-and-landing-page-kits/README.md) | Website templates and landing-page kits | W1 | £10–£100 per pack | 2–5 days | 3–7 days | `idea` | — |
 | [OP-094](op-094-ui-component-libraries/README.md) | UI component libraries | W1 | £10–£100 per pack | 2–7 days | 3–14 days | `idea` | — |
-| [OP-098](op-098-automation-scripts-and-boilerplates/README.md) | Automation scripts and boilerplates | W1 | £5–£150 per pack | 2–7 days | 3–14 days | `idea` | — |
+| [OP-098](op-098-automation-scripts-and-boilerplates/README.md) | Automation scripts and boilerplates | W1 | £5–£150 per pack | 2–7 days | 3–14 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-098) |
 | [OP-225](op-225-ai-project-management-templates/README.md) | AI project management templates | W1 | £9.99–£149.99 per toolkit or team licence | 1–7 days | 2–14 days | `idea` | — |
 | [OP-226](op-226-complete-developer-engineering-toolkit/README.md) | Complete developer engineering toolkit | W1 | £9.99–£149.99 per toolkit or team licence | 1–7 days | 2–14 days | `idea` | — |
 | [OP-227](op-227-commercial-engineering-team-edition/README.md) | Commercial engineering team edition | W1 | £9.99–£149.99 per toolkit or team licence | 1–7 days | 2–14 days | `idea` | — |
@@ -76,6 +76,10 @@
 | [OP-698](op-698-virtual-cloud-dashboard/README.md) | Virtual cloud dashboard | W4 | £5–£100 per licence or month; scope-dependent | 1–12 months | 1–12 months | `idea` | — |
 | [OP-699](op-699-local-remote-execution-utility/README.md) | Local/remote execution utility | W4 | £5–£100 per licence or month; scope-dependent | 1–12 months | 1–12 months | `idea` | — |
 | [OP-086](op-086-cross-device-operating-system/README.md) | Cross-device operating system | W5 | — | 12–36+ months | 12–36+ months | `idea` | — |
+| [OP-784](op-784-plugin-starter-kit-for-content-management-systems/README.md) | Plugin starter kit for content management systems | W3 | £10–£60 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `idea` | — |
+| [OP-785](op-785-browser-extension-starter-and-permission-review-kit/README.md) | Browser extension starter and permission review kit | W3 | £10–£50 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-785) |
+| [OP-786](op-786-plugin-release-compatibility-and-licence-management-toolkit/README.md) | Plugin release, compatibility and licence management toolkit | W3 | £10–£50 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-786) |
+| [OP-794](op-794-searchable-product-documentation-and-support-knowledge-base-kit/README.md) | Searchable product documentation and support knowledge-base kit | W3 | £10–£50 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `idea` | — |
 
 ## Files in this folder
 

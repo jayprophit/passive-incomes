@@ -4,7 +4,7 @@
 
 **Category:** [Creative technology](../README.md) · **Subject:** Creative production  
 **Items:** 6 · **Waves:** W1: 1, W3: 3, W4: 2 · **Price span:** £3–£100  
-**Build status:** `idea`: 6
+**Build status:** `idea`: 5, `prototype`: 1
 
 > Poietek, Universal-Bridge, music, audio, graphics, photography, video, animation, AR/VR
 
@@ -12,7 +12,7 @@
 
 | ID | Opportunity | Wave | Proposed price | Development | Launch | Build status | Built repo |
 |---|---|---|---|---|---|---|---|
-| [OP-095](op-095-original-icons-svg-and-illustrations/README.md) | Original icons, SVG and illustrations | W1 | £3–£50 per pack | 1–5 days | 2–7 days | `idea` | — |
+| [OP-095](op-095-original-icons-svg-and-illustrations/README.md) | Original icons, SVG and illustrations | W1 | £3–£50 per pack | 1–5 days | 2–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-095) |
 | [OP-141](op-141-photography-editing-tools-and-original-presets/README.md) | Photography editing tools and original presets | W3 | £5–£50 per licence | 2–8 weeks | 2–8 weeks | `idea` | — |
 | [OP-142](op-142-original-motion-animation-and-video-templates/README.md) | Original motion, animation and video templates | W3 | £5–£100 per pack | 2–8 weeks | 2–8 weeks | `idea` | — |
 | [OP-143](op-143-original-3d-models-textures-and-storyboards/README.md) | Original 3D models, textures and storyboards | W3 | £5–£100 per pack | 1–6 weeks | 1–6 weeks | `idea` | — |

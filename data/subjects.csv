@@ -1,18 +1,18 @@
 subject,slug,opportunities,division_breakdown
-Small business productivity,small-business-productivity,113,Business technology: 59; Digital products: 54
+Small business productivity,small-business-productivity,130,Business technology: 70; Digital products: 60
 Construction and infrastructure,construction-and-infrastructure,74,Business technology: 67; Engineering: 3; Education: 2; Digital products: 1; Scientific intelligence: 1
-Creative audio,creative-audio,73,Creative technology: 68; Engineering: 3; Commerce: 2
+Creative audio,creative-audio,74,Creative technology: 68; Engineering: 3; Commerce: 2; Digital products: 1
+Developer tools,developer-tools,69,Software: 68; Digital products: 1
 Scientific intelligence,scientific-intelligence,68,Scientific intelligence: 68
 Engineering and physical products,engineering-and-physical-products,67,Engineering: 67
-Developer tools,developer-tools,65,Software: 64; Digital products: 1
-Commerce and marketplaces,commerce-and-marketplaces,60,Commerce: 60
+Commerce and marketplaces,commerce-and-marketplaces,62,Commerce: 62
 Experimental research and strategic computing,experimental-research-and-strategic-computing,45,Research and development: 45
-Education,education,38,Education: 38
+Financial administration and research,financial-administration-and-research,40,Business technology: 38; Software: 1; Commerce: 1
+Education,education,39,Education: 38; Digital products: 1
 Cybersecurity and digital infrastructure,cybersecurity-and-digital-infrastructure,37,Infrastructure: 37
 Sustainability and industrial efficiency,sustainability-and-industrial-efficiency,32,Sustainability: 29; Engineering: 1; Business technology: 1; Commerce: 1
-Financial administration and research,financial-administration-and-research,24,Business technology: 22; Software: 1; Commerce: 1
-Professional administration,professional-administration,14,Business technology: 12; Digital products: 2
+Professional administration,professional-administration,21,Business technology: 17; Digital products: 4
 Publications and intellectual property,publications-and-intellectual-property,12,Digital products: 4; Creative technology: 2; Commerce: 2; Intellectual property: 2; Scientific intelligence: 1; Education: 1
+Creative production,creative-production,11,Creative technology: 6; Digital products: 5
 AI and automation,ai-and-automation,11,Artificial intelligence: 11
-Creative production,creative-production,6,Creative technology: 6
 Original games,original-games,3,Gaming: 3

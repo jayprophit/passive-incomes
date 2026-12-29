@@ -1,0 +1,241 @@
+Coverage ID,Domain,Field / model,Related opportunity IDs,Treatment,Scope and limitations,Source entry ID
+COV-0001,Source taxonomy: Additional mention / alias,Invoice tracking,OP-003,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0190
+COV-0002,Source taxonomy: Additional mention / alias,Accommodation household money tracker,OP-102,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0213
+COV-0003,Source taxonomy: Additional mention / alias,Senior AI engineering prompt collection,OP-006,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0227
+COV-0004,Source taxonomy: Additional mention / alias,Autonomous development workflow pack,OP-007,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0228
+COV-0005,Source taxonomy: Additional mention / alias,Software testing and verification toolkit,OP-040,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0230
+COV-0006,Source taxonomy: Additional mention / alias,AI agent team configuration templates,OP-012,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0231
+COV-0007,Source taxonomy: Additional mention / alias,Multi-agent workflow configurations,OP-012,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0243
+COV-0008,Source taxonomy: Additional mention / alias,Custom design services,OP-029,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0259
+COV-0009,Source taxonomy: Additional mention / alias,PDF e-books,OP-014,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0260
+COV-0010,Source taxonomy: Additional mention / alias,PDF guides,OP-014,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0261
+COV-0011,Source taxonomy: Additional mention / alias,Rail accident pattern tracker,OP-114,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0324
+COV-0012,Source taxonomy: Additional mention / alias,Materials comparison data,OP-034,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0346
+COV-0013,Source taxonomy: Additional mention / alias,Downloadable structured scientific datasets,OP-035,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0356
+COV-0014,Source taxonomy: Additional mention / alias,Audio editors,OP-051,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0455
+COV-0015,Source taxonomy: Additional mention / alias,Sample management,OP-037,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0494
+COV-0016,Source taxonomy: Additional mention / alias,Music project health checker,OP-036,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0495
+COV-0017,Source taxonomy: Additional mention / alias,Music project archive utility,OP-038,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0499
+COV-0018,Source taxonomy: Additional mention / alias,Hardware interoperability,OP-071,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0515
+COV-0019,Source taxonomy: Additional mention / alias,DAW project conversion software,OP-053,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0516
+COV-0020,Source taxonomy: Additional mention / alias,Paper-trading simulation,OP-166,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0614
+COV-0021,Source taxonomy: Asset class,Software,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0763
+COV-0022,Source taxonomy: Asset class,Original intellectual property,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0764
+COV-0023,Source taxonomy: Asset class,Reusable software,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0765
+COV-0024,Source taxonomy: Asset class,Original datasets,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0766
+COV-0025,Source taxonomy: Asset class,Digital product catalogue,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0767
+COV-0026,Source taxonomy: Asset class,Websites and domains,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0768
+COV-0027,Source taxonomy: Asset class,Brands,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0769
+COV-0028,Source taxonomy: Asset class,Customer relationships,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0770
+COV-0029,Source taxonomy: Asset class,Permission-based mailing list,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0771
+COV-0030,Source taxonomy: Asset class,Recurring contracts,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0772
+COV-0031,Source taxonomy: Asset class,Cash reserves,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0773
+COV-0032,Source taxonomy: Asset class,Physical inventory,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0774
+COV-0033,Source taxonomy: Asset class,Manufacturing designs,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0775
+COV-0034,Source taxonomy: Asset class,Publications,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0776
+COV-0035,Source taxonomy: Asset class,Research libraries,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0777
+COV-0036,Source taxonomy: Asset class,Trade secrets,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0778
+COV-0037,Source taxonomy: Asset class,Original media,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0779
+COV-0038,Source taxonomy: Field / format,Desktop,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0780
+COV-0039,Source taxonomy: Field / format,Mobile,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0781
+COV-0040,Source taxonomy: Field / format,Tablet/iPad,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0782
+COV-0041,Source taxonomy: Field / format,Web,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0783
+COV-0042,Source taxonomy: Field / format,Smart devices,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0784
+COV-0043,Source taxonomy: Field / format,Native application,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0785
+COV-0044,Source taxonomy: Field / format,VM,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0786
+COV-0045,Source taxonomy: Field / format,Cloud,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0787
+COV-0046,Source taxonomy: Field / format,Edge,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0788
+COV-0047,Source taxonomy: Field / format,Offline,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0789
+COV-0048,Source taxonomy: Field / format,Local-first,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0790
+COV-0049,Source taxonomy: Field / format,Hybrid,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0791
+COV-0050,Source taxonomy: Field / format,Digital download,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0792
+COV-0051,Source taxonomy: Field / format,Printable,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0793
+COV-0052,Source taxonomy: Field / format,PDF,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0794
+COV-0053,Source taxonomy: Field / format,EPUB,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0795
+COV-0054,Source taxonomy: Field / format,Excel,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0796
+COV-0055,Source taxonomy: Field / format,Google Sheets,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0797
+COV-0056,Source taxonomy: Field / format,CSV,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0798
+COV-0057,Source taxonomy: Field / format,YAML,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0799
+COV-0058,Source taxonomy: Field / format,JSON,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0800
+COV-0059,Source taxonomy: Field / format,API,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0801
+COV-0060,Source taxonomy: Field / format,SDK,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0802
+COV-0061,Source taxonomy: Field / format,Browser extension,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0803
+COV-0062,Source taxonomy: Field / format,PWA,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0804
+COV-0063,Source taxonomy: Field / format,CAD,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0805
+COV-0064,Source taxonomy: Field / format,STL,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0806
+COV-0065,Source taxonomy: Field / format,STEP,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0807
+COV-0066,Source taxonomy: Field / format,3MF,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0808
+COV-0067,Source taxonomy: Field / format,SVG,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0809
+COV-0068,Source taxonomy: Field / format,DXF,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0810
+COV-0069,Source taxonomy: Field / format,CNC,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0811
+COV-0070,Source taxonomy: Field / format,PCB,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0812
+COV-0071,Source taxonomy: Field / format,Video,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0813
+COV-0072,Source taxonomy: Field / format,Audio,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0814
+COV-0073,Source taxonomy: Field / format,Original images,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0815
+COV-0074,Source taxonomy: Field / format,Game assets,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0816
+COV-0075,Source taxonomy: Field / format,Physical product,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0817
+COV-0076,Source taxonomy: Field / format,Educational course,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0818
+COV-0077,Source taxonomy: Field / format,Membership,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0819
+COV-0078,Source taxonomy: Field / format,Scientific dataset,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0820
+COV-0079,Source taxonomy: Revenue method,Direct sales,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0821
+COV-0080,Source taxonomy: Revenue method,Subscriptions,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0822
+COV-0081,Source taxonomy: Revenue method,Commercial licensing,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0823
+COV-0082,Source taxonomy: Revenue method,Enterprise licensing,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0824
+COV-0083,Source taxonomy: Revenue method,White-label services,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0825
+COV-0084,Source taxonomy: Revenue method,API usage,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0826
+COV-0085,Source taxonomy: Revenue method,Hosting,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0827
+COV-0086,Source taxonomy: Revenue method,Marketplace commission,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0828
+COV-0087,Source taxonomy: Revenue method,Professional services,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0829
+COV-0088,Source taxonomy: Revenue method,Consulting,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0830
+COV-0089,Source taxonomy: Revenue method,Maintenance contracts,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0831
+COV-0090,Source taxonomy: Revenue method,Training,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0832
+COV-0091,Source taxonomy: Revenue method,Advertising,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0833
+COV-0092,Source taxonomy: Revenue method,Affiliate marketing,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0834
+COV-0093,Source taxonomy: Revenue method,Publishing royalties,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0835
+COV-0094,Source taxonomy: Revenue method,OEM integration,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0836
+COV-0095,Source taxonomy: Revenue method,Manufacturing royalties,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0837
+COV-0096,Source taxonomy: Revenue method,Data access,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0838
+COV-0097,Source taxonomy: Revenue method,Sponsorship,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0839
+COV-0098,Source taxonomy: Revenue method,Franchising,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0840
+COV-0099,Source taxonomy: Revenue method,Research grants,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0841
+COV-0100,Source taxonomy: Revenue method,Technology partnerships,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0842
+COV-0101,Source taxonomy: Revenue method,Individual sales,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0843
+COV-0102,Source taxonomy: Revenue method,Bundles,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0844
+COV-0103,Source taxonomy: Revenue method,Royalties,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0845
+COV-0104,Source taxonomy: Revenue method,Managed infrastructure,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0846
+COV-0105,Source taxonomy: Revenue method,Usage fees,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0847
+COV-0106,Source taxonomy: Revenue method,Organisational licences,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0848
+COV-0107,Source taxonomy: Revenue method,Commercial support,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0849
+COV-0108,Source taxonomy: Revenue method,Recurring customer contracts,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0850
+COV-0109,Source taxonomy: Process stage,Development,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0851
+COV-0110,Source taxonomy: Process stage,Qualification,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0852
+COV-0111,Source taxonomy: Process stage,Commercial launch,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0853
+COV-0112,Source taxonomy: Process stage,First customers,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0854
+COV-0113,Source taxonomy: Process stage,Product-market fit,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0855
+COV-0114,Source taxonomy: Process stage,Recurring income,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0856
+COV-0115,Source taxonomy: Process stage,Scale,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0857
+COV-0116,Source taxonomy: Process stage,Mass adoption,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0858
+COV-0117,Source taxonomy: Process stage,Research,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0859
+COV-0118,Source taxonomy: Process stage,Design,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0860
+COV-0119,Source taxonomy: Process stage,Testing,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0861
+COV-0120,Source taxonomy: Process stage,Security scanning,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0862
+COV-0121,Source taxonomy: Process stage,Retest,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0863
+COV-0122,Source taxonomy: Process stage,Independent verification,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0864
+COV-0123,Source taxonomy: Process stage,Customer demand,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0865
+COV-0124,Source taxonomy: Process stage,Customer acquisition,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0866
+COV-0125,Source taxonomy: Process stage,Marketing,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0867
+COV-0126,Source taxonomy: Process stage,Distribution,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0868
+COV-0127,Source taxonomy: Process stage,Customer support,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0869
+COV-0128,Source taxonomy: Process stage,Licensing,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0870
+COV-0129,Source taxonomy: Process stage,Commercial rights,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0871
+COV-0130,Source taxonomy: Process stage,Cash flow,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0872
+COV-0131,Source taxonomy: Process stage,Asset growth,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0873
+COV-0132,Source taxonomy: Process stage,Recurring income,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0874
+COV-0133,Source taxonomy: Division,Digital products,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0875
+COV-0134,Source taxonomy: Division,Software,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0876
+COV-0135,Source taxonomy: Division,Artificial intelligence,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0877
+COV-0136,Source taxonomy: Division,Scientific intelligence,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0878
+COV-0137,Source taxonomy: Division,Engineering,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0879
+COV-0138,Source taxonomy: Division,Sustainability,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0880
+COV-0139,Source taxonomy: Division,Creative technology,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0881
+COV-0140,Source taxonomy: Division,Education,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0882
+COV-0141,Source taxonomy: Division,Business technology,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0883
+COV-0142,Source taxonomy: Division,Infrastructure,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0884
+COV-0143,Source taxonomy: Division,Gaming,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0885
+COV-0144,Source taxonomy: Division,Commerce,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0886
+COV-0145,Source taxonomy: Division,Research and development,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0887
+COV-0146,Source taxonomy: Division,Intellectual property,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0888
+COV-0147,Source taxonomy: Repository / business,Agent-Bridge,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0889
+COV-0148,Source taxonomy: Repository / business,Agent-Bridge-Comm,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0890
+COV-0149,Source taxonomy: Repository / business,Hive Mind,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0891
+COV-0150,Source taxonomy: Repository / business,Aetherius ONE,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0892
+COV-0151,Source taxonomy: Repository / business,Ergynth,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0893
+COV-0152,Source taxonomy: Repository / business,Genesis,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0894
+COV-0153,Source taxonomy: Repository / business,Aetherius OS,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0895
+COV-0154,Source taxonomy: Repository / business,MAT,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0896
+COV-0155,Source taxonomy: Repository / business,Pi-Agent,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0897
+COV-0156,Source taxonomy: Repository / business,Genesis-Model,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0898
+COV-0157,Source taxonomy: Repository / business,IDE-Workspace,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0899
+COV-0158,Source taxonomy: Repository / business,Poietek,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0900
+COV-0159,Source taxonomy: Repository / business,Universal-Bridge,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0901
+COV-0160,Source taxonomy: Repository / business,Veyra,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0902
+COV-0161,Source taxonomy: Repository / business,Niche Platform,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0903
+COV-0162,Source taxonomy: Repository / business,Aetherial Platform,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0904
+COV-0163,Source taxonomy: Repository / business,Aetherial,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0905
+COV-0164,Source taxonomy: Repository / business,Aetherium,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0906
+COV-0165,Source taxonomy: Repository / business,Web Platform,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0907
+COV-0166,Source taxonomy: Repository / business,Self-Building AI,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0908
+COV-0167,Source taxonomy: Repository / business,Aetherion Engine,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0909
+COV-0168,Source taxonomy: Repository / business,QVA-Merged,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0910
+COV-0169,Source taxonomy: Repository / business,Quantum OS,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0911
+COV-0170,Source taxonomy: Repository / business,VirtualAssistant,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0912
+COV-0171,Source taxonomy: Repository / business,Crossplatform Multiplatform,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0913
+COV-0172,Source taxonomy: Repository / business,CryptoMonopoly,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0914
+COV-0173,Source taxonomy: Repository / business,LedgerLands,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0915
+COV-0174,Source taxonomy: Repository / business,Football Card Game,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0916
+COV-0175,Source taxonomy: Repository / business,The Architecture of Shadows,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0917
+COV-0176,Source taxonomy: Repository / business,GitHub Markdown Syntax,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0918
+COV-0177,Source taxonomy: Repository / business,Athena,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0919
+COV-0178,Source taxonomy: Repository / business,SURPLUSFORGE,,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0920
+COV-0179,Source taxonomy: Repository / business,Sifdat (business retired),,Preserved source reference,"Taxonomy, lineage or alias; not an additional product.",SRC-0921
+COV-0180,Market segment,AI and automation,,Catalogue grouping,See the generated subject index and opportunity records.,
+COV-0181,Market segment,Commerce and marketplaces,,Catalogue grouping,See the generated subject index and opportunity records.,
+COV-0182,Market segment,Construction and infrastructure,,Catalogue grouping,See the generated subject index and opportunity records.,
+COV-0183,Market segment,Creative audio,,Catalogue grouping,See the generated subject index and opportunity records.,
+COV-0184,Market segment,Creative production,,Catalogue grouping,See the generated subject index and opportunity records.,
+COV-0185,Market segment,Cybersecurity and digital infrastructure,,Catalogue grouping,See the generated subject index and opportunity records.,
+COV-0186,Market segment,Developer tools,,Catalogue grouping,See the generated subject index and opportunity records.,
+COV-0187,Market segment,Education,,Catalogue grouping,See the generated subject index and opportunity records.,
+COV-0188,Market segment,Engineering and physical products,,Catalogue grouping,See the generated subject index and opportunity records.,
+COV-0189,Market segment,Experimental research and strategic computing,,Catalogue grouping,See the generated subject index and opportunity records.,
+COV-0190,Market segment,Financial administration and research,,Catalogue grouping,See the generated subject index and opportunity records.,
+COV-0191,Market segment,Original games,,Catalogue grouping,See the generated subject index and opportunity records.,
+COV-0192,Market segment,Professional administration,,Catalogue grouping,See the generated subject index and opportunity records.,
+COV-0193,Market segment,Publications and intellectual property,,Catalogue grouping,See the generated subject index and opportunity records.,
+COV-0194,Market segment,Scientific intelligence,,Catalogue grouping,See the generated subject index and opportunity records.,
+COV-0195,Market segment,Small business productivity,,Catalogue grouping,See the generated subject index and opportunity records.,
+COV-0196,Market segment,Sustainability and industrial efficiency,,Catalogue grouping,See the generated subject index and opportunity records.,
+COV-0197,Investment and owned asset classes,"Cash, savings, deposits and cash equivalents",OP-748; OP-752,Asset research / scenario support,"Research classification only, not personalised advice, acquisition, an offer, or a live investment. Verify jurisdiction, liquidity, fees, valuation, rights and risks independently.",
+COV-0198,Investment and owned asset classes,"Government bonds, gilts, treasury bills and sovereign debt",OP-743; OP-746; OP-747,Asset research / scenario support,"Research classification only, not personalised advice, acquisition, an offer, or a live investment. Verify jurisdiction, liquidity, fees, valuation, rights and risks independently.",
+COV-0199,Investment and owned asset classes,"Corporate, municipal and inflation-linked bonds",OP-743; OP-746; OP-747,Asset research / scenario support,"Research classification only, not personalised advice, acquisition, an offer, or a live investment. Verify jurisdiction, liquidity, fees, valuation, rights and risks independently.",
+COV-0200,Investment and owned asset classes,"Bond funds, money-market funds and fixed-income ETFs",OP-745; OP-747; OP-749,Asset research / scenario support,"Research classification only, not personalised advice, acquisition, an offer, or a live investment. Verify jurisdiction, liquidity, fees, valuation, rights and risks independently.",
+COV-0201,Investment and owned asset classes,"Listed equities, ordinary and preferred shares",OP-744; OP-749; OP-750,Asset research / scenario support,"Research classification only, not personalised advice, acquisition, an offer, or a live investment. Verify jurisdiction, liquidity, fees, valuation, rights and risks independently.",
+COV-0202,Investment and owned asset classes,Dividends and distribution income,OP-744; OP-749,Asset research / scenario support,"Research classification only, not personalised advice, acquisition, an offer, or a live investment. Verify jurisdiction, liquidity, fees, valuation, rights and risks independently.",
+COV-0203,Investment and owned asset classes,"ETFs, index funds, mutual funds and investment trusts",OP-745; OP-749,Asset research / scenario support,"Research classification only, not personalised advice, acquisition, an offer, or a live investment. Verify jurisdiction, liquidity, fees, valuation, rights and risks independently.",
+COV-0204,Investment and owned asset classes,REITs and listed infrastructure funds,OP-745; OP-753,Asset research / scenario support,"Research classification only, not personalised advice, acquisition, an offer, or a live investment. Verify jurisdiction, liquidity, fees, valuation, rights and risks independently.",
+COV-0205,Investment and owned asset classes,"Pensions, retirement savings and investment wrappers",OP-751; OP-752,Asset research / scenario support,"Research classification only, not personalised advice, acquisition, an offer, or a live investment. Verify jurisdiction, liquidity, fees, valuation, rights and risks independently.",
+COV-0206,Investment and owned asset classes,"Residential, commercial, industrial property and land",OP-753; OP-754; OP-755; OP-756; OP-757,Asset research / scenario support,"Research classification only, not personalised advice, acquisition, an offer, or a live investment. Verify jurisdiction, liquidity, fees, valuation, rights and risks independently.",
+COV-0207,Investment and owned asset classes,"Mortgages, rental income, occupancy and renovation",OP-753; OP-754; OP-755; OP-756,Asset research / scenario support,"Research classification only, not personalised advice, acquisition, an offer, or a live investment. Verify jurisdiction, liquidity, fees, valuation, rights and risks independently.",
+COV-0208,Investment and owned asset classes,"Business equity, entrepreneurship, acquisition and franchise",OP-758; OP-759; OP-760; OP-761; OP-762; OP-763; OP-767,Asset research / scenario support,"Research classification only, not personalised advice, acquisition, an offer, or a live investment. Verify jurisdiction, liquidity, fees, valuation, rights and risks independently.",
+COV-0209,Investment and owned asset classes,"Private equity, venture capital and startup interests",OP-761; OP-762; OP-766,Asset research / scenario support,"Research classification only, not personalised advice, acquisition, an offer, or a live investment. Verify jurisdiction, liquidity, fees, valuation, rights and risks independently.",
+COV-0210,Investment and owned asset classes,"Alternative credit, peer-to-peer lending and crowdfunding",OP-597; OP-765,Asset research / scenario support,"Research classification only, not personalised advice, acquisition, an offer, or a live investment. Verify jurisdiction, liquidity, fees, valuation, rights and risks independently.",
+COV-0211,Investment and owned asset classes,"Precious metals, commodities and collectibles",OP-764; OP-765,Asset research / scenario support,"Research classification only, not personalised advice, acquisition, an offer, or a live investment. Verify jurisdiction, liquidity, fees, valuation, rights and risks independently.",
+COV-0212,Investment and owned asset classes,"Equipment ownership, leasing and physical inventory",OP-104; OP-765,Asset research / scenario support,"Research classification only, not personalised advice, acquisition, an offer, or a live investment. Verify jurisdiction, liquidity, fees, valuation, rights and risks independently.",
+COV-0213,Investment and owned asset classes,Renewable energy and infrastructure asset exposure,OP-745; OP-765,Asset research / scenario support,"Research classification only, not personalised advice, acquisition, an offer, or a live investment. Verify jurisdiction, liquidity, fees, valuation, rights and risks independently.",
+COV-0214,Investment and owned asset classes,"Intellectual property, publishing and licensing royalties",OP-789; OP-793,Asset research / scenario support,"Research classification only, not personalised advice, acquisition, an offer, or a live investment. Verify jurisdiction, liquidity, fees, valuation, rights and risks independently.",
+COV-0215,Investment and owned asset classes,"Digital assets, crypto and tokenised assets",OP-166; OP-765,Asset research / scenario support,"Research classification only, not personalised advice, acquisition, an offer, or a live investment. Verify jurisdiction, liquidity, fees, valuation, rights and risks independently.",
+COV-0216,Investment and owned asset classes,"FX, derivatives and trading strategies (paper research only)",OP-166; OP-610; OP-617,Asset research / scenario support,"Research classification only, not personalised advice, acquisition, an offer, or a live investment. Verify jurisdiction, liquidity, fees, valuation, rights and risks independently.",
+COV-0217,Investment and owned asset classes,Annuities and insurance-based income research,OP-751; OP-765,Asset research / scenario support,"Research classification only, not personalised advice, acquisition, an offer, or a live investment. Verify jurisdiction, liquidity, fees, valuation, rights and risks independently.",
+COV-0218,Online and creator business models,"Editorial planning, production, scheduling and repurposing",OP-768; OP-795,Build / validate,"Related opportunities are starting points, not proof of a complete implementation or income stream. Check rights, platform terms and demand.",
+COV-0219,Online and creator business models,"Video, shorts, livestream and creator analytics",OP-770; OP-142; OP-446,Build / validate,"Related opportunities are starting points, not proof of a complete implementation or income stream. Check rights, platform terms and demand.",
+COV-0220,Online and creator business models,"Podcasts, original audio and music production",OP-771; OP-052; OP-442,Build / validate,"Related opportunities are starting points, not proof of a complete implementation or income stream. Check rights, platform terms and demand.",
+COV-0221,Online and creator business models,"Blogs, newsletters, publishing and evergreen search",OP-772; OP-777; OP-014,Build / validate,"Related opportunities are starting points, not proof of a complete implementation or income stream. Check rights, platform terms and demand.",
+COV-0222,Online and creator business models,"Digital advertising, sponsorship and affiliate commissions",OP-773; OP-774; OP-776,Build / validate,"Related opportunities are starting points, not proof of a complete implementation or income stream. Check rights, platform terms and demand.",
+COV-0223,Online and creator business models,Email marketing and permission-based audience development,OP-778; OP-779,Build / validate,"Related opportunities are starting points, not proof of a complete implementation or income stream. Check rights, platform terms and demand.",
+COV-0224,Online and creator business models,"Paid memberships, communities and patronage",OP-779; OP-780,Build / validate,"Related opportunities are starting points, not proof of a complete implementation or income stream. Check rights, platform terms and demand.",
+COV-0225,Online and creator business models,"Digital downloads, templates, printables, design and stock assets",OP-015; OP-017; OP-091; OP-095; OP-100; OP-775; OP-793,Build / validate,"Related opportunities are starting points, not proof of a complete implementation or income stream. Check rights, platform terms and demand.",
+COV-0226,Online and creator business models,"E-books, research libraries, paid data and original media licences",OP-014; OP-090; OP-097; OP-646; OP-789,Build / validate,"Related opportunities are starting points, not proof of a complete implementation or income stream. Check rights, platform terms and demand.",
+COV-0227,Online and creator business models,"Online courses, tuition, coaching and educational licensing",OP-151; OP-153; OP-781,Build / validate,"Related opportunities are starting points, not proof of a complete implementation or income stream. Check rights, platform terms and demand.",
+COV-0228,Online and creator business models,"Micro-SaaS, recurring software, AI agents, API and usage revenue",OP-012; OP-169; OP-632; OP-638; OP-780,Build / validate,"Related opportunities are starting points, not proof of a complete implementation or income stream. Check rights, platform terms and demand.",
+COV-0229,Online and creator business models,"Website themes, CMS plugins and browser extensions",OP-092; OP-784; OP-785; OP-786,Build / validate,"Related opportunities are starting points, not proof of a complete implementation or income stream. Check rights, platform terms and demand.",
+COV-0230,Online and creator business models,"Audio, graphics, game engine plugins and extension marketplaces",OP-052; OP-443; OP-453; OP-636; OP-637; OP-786,Build / validate,"Related opportunities are starting points, not proof of a complete implementation or income stream. Check rights, platform terms and demand.",
+COV-0231,Online and creator business models,"Online retail, digital storefronts and ecommerce fulfilment",OP-023; OP-063; OP-775; OP-783,Build / validate,"Related opportunities are starting points, not proof of a complete implementation or income stream. Check rights, platform terms and demand.",
+COV-0232,Online and creator business models,"Print-on-demand, supplier fulfilment and dropshipping models",OP-782; OP-783,Build / validate,"Related opportunities are starting points, not proof of a complete implementation or income stream. Check rights, platform terms and demand.",
+COV-0233,Online and creator business models,"Marketplaces, classified listings, directories, job boards",OP-064; OP-169; OP-170; OP-171; OP-172; OP-661,Build / validate,"Related opportunities are starting points, not proof of a complete implementation or income stream. Check rights, platform terms and demand.",
+COV-0234,Online and creator business models,"Game publishing, game assets and original interactive entertainment",OP-066; OP-067; OP-100; OP-454; OP-652,Build / validate,"Related opportunities are starting points, not proof of a complete implementation or income stream. Check rights, platform terms and demand.",
+COV-0235,Online and creator business models,"Website hosting, domains and online asset acquisition",OP-173; OP-653; OP-715; OP-718; OP-788,Build / validate,"Related opportunities are starting points, not proof of a complete implementation or income stream. Check rights, platform terms and demand.",
+COV-0236,Online and creator business models,"Website monetisation, conversion optimisation, lead generation",OP-777; OP-778; OP-787,Build / validate,"Related opportunities are starting points, not proof of a complete implementation or income stream. Check rights, platform terms and demand.",
+COV-0237,Online and creator business models,"Online agencies, consulting and white-label services",OP-023; OP-790; OP-791,Build / validate,"Related opportunities are starting points, not proof of a complete implementation or income stream. Check rights, platform terms and demand.",
+COV-0238,Online and creator business models,"Commercial licences, royalties, distribution and rights management",OP-769; OP-789; OP-793,Build / validate,"Related opportunities are starting points, not proof of a complete implementation or income stream. Check rights, platform terms and demand.",
+COV-0239,Online and creator business models,"Product and order management, support, documentation and delegation",OP-775; OP-786; OP-791; OP-794,Build / validate,"Related opportunities are starting points, not proof of a complete implementation or income stream. Check rights, platform terms and demand.",
+COV-0240,Online and creator business models,"Business validation, acquisition, growth, franchising and operating systems",OP-763; OP-767; OP-792,Build / validate,"Related opportunities are starting points, not proof of a complete implementation or income stream. Check rights, platform terms and demand.",

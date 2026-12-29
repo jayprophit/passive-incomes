@@ -27,12 +27,12 @@ source_entry_id: "SRC-0006"
 provenance: "Original 88-opportunity catalogue"
 trace_resolution: "Preserved original row"
 product_folder: "master/digital-products/developer-tools/op-006-ai-engineering-prompt-packs/"
-build_status: "idea"
-repository_built: null
-artifact_url: null
-built_by: null
-built_at: null
-build_notes: null
+build_status: "prototype"
+repository_built: "https://github.com/jayprophit/passive-incomes/tree/main/products/OP-006"
+artifact_url: "https://github.com/jayprophit/passive-incomes/blob/main/products/OP-006/OP-006_AI_Engineering_Prompt_Pack.zip"
+built_by: "Kai (AI-assisted)"
+built_at: "2026-12-29"
+build_notes: "Local deterministic package and relevant automated checks passed; customer, rights, compatibility and delivery qualification outstanding."
 ---
 
 # OP-006 — AI engineering prompt packs
@@ -101,12 +101,12 @@ build_notes: null
 
 | Field | Value |
 |---|---|
-| Build status | `idea` |
-| Repository built | _not yet built_ |
-| Artifact / app URL | _none_ |
-| Built by | — |
-| Built at | — |
-| Notes | — |
+| Build status | `prototype` |
+| Repository built | <https://github.com/jayprophit/passive-incomes/tree/main/products/OP-006> |
+| Artifact / app URL | <https://github.com/jayprophit/passive-incomes/blob/main/products/OP-006/OP-006_AI_Engineering_Prompt_Pack.zip> |
+| Built by | Kai (AI-assisted) |
+| Built at | 2026-12-29 |
+| Notes | Local deterministic package and relevant automated checks passed; customer, rights, compatibility and delivery qualification outstanding. |
 
 **Is this built?** Add the repository URL (and optional app URL) to
 [`registry/built-products.csv`](../../../../registry/built-products.csv) and open a pull request,
