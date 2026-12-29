@@ -1,0 +1,50 @@
+{
+  "opportunity_id": "OP-089",
+  "artifact_sha256": "bc9f726a80ec25941ab214afdceab8f9c1cdaad37cfbe9af2463bfb5a2fb658e",
+  "scope": "Local direct execution of shipped Python validator using synthetic inputs only; no native workspace import or independent acceptance",
+  "python": "3.12.16",
+  "results": [
+    {
+      "case": "valid_todo_enum",
+      "result": "PASS",
+      "exit_code": 0,
+      "output": "{\"projects.csv\": 1, \"tasks.csv\": 1}"
+    },
+    {
+      "case": "unknown_status",
+      "result": "PASS",
+      "exit_code": 1,
+      "output": "tasks.csv:2: invalid State"
+    },
+    {
+      "case": "unresolved_project",
+      "result": "PASS",
+      "exit_code": 1,
+      "output": "tasks.csv: unresolved Project_ID: P999"
+    },
+    {
+      "case": "invalid_due_date",
+      "result": "PASS",
+      "exit_code": 1,
+      "output": "month must be in 1..12"
+    },
+    {
+      "case": "missing_task",
+      "result": "PASS",
+      "exit_code": 1,
+      "output": "tasks.csv:2: missing Task"
+    },
+    {
+      "case": "malformed_row",
+      "result": "PASS",
+      "exit_code": 1,
+      "output": "tasks.csv:2: invalid row width"
+    },
+    {
+      "case": "duplicate_task_id",
+      "result": "PASS",
+      "exit_code": 1,
+      "output": "tasks.csv:3: duplicate ID"
+    }
+  ]
+}
