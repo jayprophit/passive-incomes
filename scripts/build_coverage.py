@@ -6,6 +6,7 @@ Outputs:
   data/build-coverage-by-subject.csv
   data/build-coverage-by-wave.csv
   data/build-coverage-summary.json
+  README.md (live summary only)
 """
 from __future__ import annotations
 
@@ -71,6 +72,35 @@ def write_group(name, key_fn, rows):
     return out
 
 
+
+START = "<!-- live-portfolio:start -->"
+END = "<!-- live-portfolio:end -->"
+
+
+def live_summary(summary):
+    total = summary["products"]
+    prototypes = summary["prototype_count"]
+    return "\n".join([
+        START,
+        f'[![Catalogue](https://img.shields.io/badge/catalogue-{total}_opportunities-green)](master/README.md)',
+        f'[![Prototypes](https://img.shields.io/badge/prototypes-{prototypes}%2F{total}-orange)](registry/BUILD_STATUS.md)',
+        "",
+        f'**{prototypes} prototype entries out of {total} opportunities** '
+        f'({pct(prototypes, total):.2f}%). The catalogue also tracks {summary["spec_count"]} specifications, '
+        f'{summary["unbuilt_ideas"]} ideas and {summary["released"]} commercial releases.',
+        "",
+        f'[Browse {summary["categories_total"]} categories and {summary["subjects_total"]} subjects](master/README.md) '
+        'or [check each build](registry/BUILD_STATUS.md). Several entries share an implementation.',
+        END,
+    ])
+
+
+def refresh_readme(text, summary):
+    if text.count(START) != 1 or text.count(END) != 1 or text.index(START) > text.index(END):
+        raise ValueError("Expected one live-portfolio section in README.md")
+    return text.split(START)[0] + live_summary(summary) + text.split(END)[1]
+
+
 def main():
     with CATALOG.open(encoding="utf-8", newline="") as f:
         rows = list(csv.DictReader(f))
@@ -104,6 +134,8 @@ def main():
     }
     summary["build_status_counts"] = dict(summary["build_status_counts"])
     (DATA / "build-coverage-summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
+    readme = ROOT / "README.md"
+    readme.write_text(refresh_readme(readme.read_text(encoding="utf-8"), summary), encoding="utf-8")
     print(json.dumps(summary, indent=2))
     print("\nCategories:")
     for c in cats:

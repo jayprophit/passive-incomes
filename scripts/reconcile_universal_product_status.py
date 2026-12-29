@@ -9,7 +9,11 @@ EK=ROOT/"engineering-knowledge/universal"
 COMPLETED_FIELDS=["prototype_disposition","artifact_or_app_url","evidence_note"]
 def read(path):
     with path.open(newline="",encoding="utf-8") as f:
-        r=csv.DictReader(f);return list(r.fieldnames),list(r)
+        reader=csv.DictReader(f)
+        rows=list(reader)
+        if any(None in row or None in row.values() for row in rows):
+            raise ValueError(f"{path.name}: row width does not match header")
+        return list(reader.fieldnames),rows
 def write(path,fields,rows):
     with path.open("w",newline="",encoding="utf-8") as f:
         w=csv.DictWriter(f,fieldnames=fields);w.writeheader();w.writerows(rows)
@@ -26,6 +30,14 @@ def reconcile(root=ROOT):
     assert set(registry)=={r["opportunity_id"] for r in opportunities}, "Run full ingestion for changed scope"
     by_id={r["opportunity_id"]:r for r in work}
     archive_by_id={r["opportunity_id"]:r for r in archived}
+    identifiers = {rec["opportunity_id"]: rec["work_package_id"] for rec in opportunities}
+    for row in work + archived:
+        oid = row["opportunity_id"]
+        if (identifiers.get(oid) != row["work_package_id"] or
+                row["target_repository"] != "jayprophit/passive-incomes" or
+                row["target_files"] != f"products/{oid}" or
+                any(not row[k].strip() for k in wpfields)):
+            raise ValueError(f"Missing or misaligned work package for {oid}")
     for rec in opportunities:
         oid=rec["opportunity_id"];r=registry[oid];old=rec["existing_build_status"];stage=r["Build status"]
         if old==stage:continue
@@ -54,7 +66,7 @@ def reconcile(root=ROOT):
     readme=ek/"README.md";s=readme.read_text()
     s=re.sub(r"(\| `work-packages.csv` \| )\d+",rf"\g<1>{len(by_id)}",s)
     s=re.sub(r"Existing prototypes: \*\*\d+/\d+\*\*",f"Existing prototypes: **{prototypes}/{len(build)}**",s)
-    s=re.sub(r"Existing specs: \*\*\d+\*\*; unbuilt ideas/work packages: \*\*\d+\*\*",f"Existing specs: **{specs}**; unbuilt ideas/work packages: **{ideas}**",s)
+    s=re.sub(r"Existing specs: \*\*\d+\*\*; (?:unbuilt ideas/work packages: \*\*\d+\*\*|unbuilt ideas: \*\*\d+\*\*; open work packages \(including specs\): \*\*\d+\*\*)",f"Existing specs: **{specs}**; unbuilt ideas: **{ideas}**; open work packages (including specs): **{len(by_id)}**",s)
     s=re.sub(r"Independent verification: \*\*0/\d+\*\*",f"Independent verification: **0/{prototypes}**",s)
     line="\nCompleted prototype work packages (not independent acceptance) retain their original IDs in [completed-work-packages.csv](completed-work-packages.csv).\n"
     if line not in s:s+=line

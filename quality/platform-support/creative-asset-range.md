@@ -80,3 +80,13 @@ Start with one original game/3D asset theme, one CAD/accessory series, one backg
 ## Creative Batch 012 native prototypes and additional editions
 
 The [product library](../../products/README.md#creative-batch-012--native-tested-original-asset-collections) now includes four new original prototypes (OP-244 modular CAD trays, OP-272 science stock illustrations, OP-448 silent motion templates, OP-453 Godot plugin) and two additional native-tested editions under existing OP-100 and OP-438. [Pinned native checks](../../products/evidence/batch-creative012-native-tests.json). The remaining candidate choices above are not automatically built. Specific OP-467 canonical one-shot engine work remains separate. Aetherius OS current and historically pinned trees were checked during authoring; the older Poietek provenance identifies AGPL-3.0 original recipes and no commercial recordings. No AGPL code, sample or existing engine was copied into the MIT packages.
+
+## Batch 014 — implemented original prototypes
+
+- OP-245: compact and wide two-part enclosure choices; STEP/STL and dimensioned SVG.
+- OP-398: native KiCad passive divider layout, conceptual SVG schematic, BOM and Gerber/drill exports.
+- OP-286: original Rain Court environment; six reusable GLB modules, assembled GLB, editable Blender scene and preview.
+- OP-459: three original tile-periodic PBR surfaces, four PNG map types each.
+- OP-471: full-stack local WAV analyser; browser interface, HTTP API, SQLite reports and CSV.
+
+[Exact artifacts](../../products/evidence/batch-design014-manifest.json) · [native evidence](../../products/evidence/batch-design014-native-tests.json). These are prototypes; actual platform and commercial coverage is separate.

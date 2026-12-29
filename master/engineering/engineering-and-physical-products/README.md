@@ -4,7 +4,7 @@
 
 **Category:** [Engineering](../README.md) · **Subject:** Engineering and physical products  
 **Items:** 68 · **Waves:** W1: 18, W2: 1, W3: 25, W4: 24 · **Price span:** £3–£500  
-**Build status:** `idea`: 63, `prototype`: 5
+**Build status:** `idea`: 61, `prototype`: 7
 
 > CAD, CNC, electronics, robotics, digital twins, manufacturing, IoT, STEM kits
 
@@ -24,7 +24,7 @@
 | [OP-242](op-242-household-organisation-designs/README.md) | Household organisation designs | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `idea` | — |
 | [OP-243](op-243-workshop-equipment-designs/README.md) | Workshop equipment designs | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `idea` | — |
 | [OP-244](op-244-modular-storage-designs/README.md) | Modular storage designs | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-244) |
-| [OP-245](op-245-electronics-enclosure-designs/README.md) | Electronics enclosure designs | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `idea` | — |
+| [OP-245](op-245-electronics-enclosure-designs/README.md) | Electronics enclosure designs | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-245) |
 | [OP-247](op-247-educational-model-designs/README.md) | Educational model designs | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `idea` | — |
 | [OP-248](op-248-robotics-component-designs/README.md) | Robotics component designs | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `idea` | — |
 | [OP-249](op-249-sustainable-technology-designs/README.md) | Sustainable technology designs | W1 | £3–£50 per individual design | 2–7 days | 3–14 days | `idea` | — |
@@ -37,7 +37,7 @@
 | [OP-395](op-395-3d-printing-original-parts/README.md) | 3D printing original parts | W3 | — | 2–12 weeks | Prototype dependent | `idea` | — |
 | [OP-396](op-396-3d-printed-accessories/README.md) | 3D printed accessories | W3 | — | 2–12 weeks | Prototype dependent | `idea` | — |
 | [OP-397](op-397-3d-printed-modular-designs/README.md) | 3D printed modular designs | W3 | — | 2–12 weeks | Prototype dependent | `idea` | — |
-| [OP-398](op-398-pcb-designs/README.md) | PCB designs | W3 | — | 2–12 weeks | Prototype dependent | `idea` | — |
+| [OP-398](op-398-pcb-designs/README.md) | PCB designs | W3 | — | 2–12 weeks | Prototype dependent | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-398) |
 | [OP-399](op-399-electronics-development-kits/README.md) | Electronics development kits | W3 | — | 2–12 weeks | Prototype dependent | `idea` | — |
 | [OP-400](op-400-modular-robotic-components/README.md) | Modular robotic components | W3 | — | 2–12 weeks | Prototype dependent | `idea` | — |
 | [OP-401](op-401-original-tools/README.md) | Original tools | W3 | — | 2–12 weeks | Prototype dependent | `idea` | — |

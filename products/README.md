@@ -249,3 +249,15 @@ The workbook generator is [scripts/build_starter_workbooks.mjs](../scripts/build
 | [OP-453](OP-453/README.md) | [Field Scene Inventory Godot](OP-453/OP-453_Field_Scene_Inventory_Godot.zip) | Read-only Godot editor scene-inventory plugin with a runnable synthetic scene. New prototype. |
 
 Six actual downloadable packages, four newly prototyped opportunity IDs and two additional editions. [Exact hashes](evidence/batch-creative012-manifest.json) · [Native tests](evidence/batch-creative012-native-tests.json) · [Build sources](../scripts/creative_batch012/README.md). No physical manufacture, universal compatibility, independent acceptance or paid sale is asserted.
+
+## Batch 014 — original engineering and creative assets
+
+| ID | Artifact | Scope |
+|---|---|---|
+| [OP-245](OP-245/README.md) | [FieldCase Enclosure Choices](OP-245/OP-245_FieldCase_Enclosure_Choices.zip) | Two original removable-lid electronics enclosure concepts, compact and wide. |
+| [OP-398](OP-398/README.md) | [FieldLab Passive Divider PCB](OP-398/OP-398_FieldLab_Passive_Divider_PCB.zip) | Original passive low-voltage educational divider board with editable KiCad layout and interchange files. |
+| [OP-286](OP-286/README.md) | [Rain Court Modular Environment](OP-286/OP-286_Rain_Court_Modular_Environment.zip) | Six original low-poly environmental modules and a complete research-garden scene. |
+| [OP-459](OP-459/README.md) | [Field Surface PBR Choices](OP-459/OP-459_Field_Surface_PBR_Choices.zip) | Three original procedurally tileable surface choices: kiln ochre, river slate and brushed copper. |
+| [OP-471](OP-471/README.md) | [Waveform Workbench](OP-471/OP-471_Waveform_Workbench.zip) | Responsive local-first WAV analysis app with real HTTP API, PCM16 analysis, SQLite reports and CSV export. |
+
+Five new prototype IDs; [exact artifact manifest](evidence/batch-design014-manifest.json) · [native evidence](evidence/batch-design014-native-tests.json) · [build sources](../scripts/design014/README.md). No independent or commercial acceptance.

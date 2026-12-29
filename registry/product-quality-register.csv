@@ -105,7 +105,7 @@ OP-241,DXF design files,idea,,planned; no artifact to review,,,,not established
 OP-242,Household organisation designs,idea,,planned; no artifact to review,,,,not established
 OP-243,Workshop equipment designs,idea,,planned; no artifact to review,,,,not established
 OP-244,Modular storage designs,prototype,58d4c3050875c8b45b2c56df9e65e34d9cd38cd7ef766fef38debe15c6c4ffc8,artifact structure/content scan; concise first-use guide,products/OP-244/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
-OP-245,Electronics enclosure designs,idea,,planned; no artifact to review,,,,not established
+OP-245,Electronics enclosure designs,prototype,191562fdca13562d9abb953d9212000a05037e8b10fff3c9782aa0741f3c3737,artifact structure/content scan; concise first-use guide,products/OP-245/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-246,Construction accessory designs,idea,,planned; no artifact to review,,,,not established
 OP-247,Educational model designs,idea,,planned; no artifact to review,,,,not established
 OP-248,Robotics component designs,idea,,planned; no artifact to review,,,,not established
@@ -146,7 +146,7 @@ OP-282,Shell automation scripts,idea,,planned; no artifact to review,,,,not esta
 OP-283,Software boilerplates,idea,,planned; no artifact to review,,,,not established
 OP-284,Web app starter kits,idea,,planned; no artifact to review,,,,not established
 OP-285,Original game characters,idea,,planned; no artifact to review,,,,not established
-OP-286,Original game environments,idea,,planned; no artifact to review,,,,not established
+OP-286,Original game environments,prototype,4ea1e78e9af68280b46e38c3573dd549290cdc86edeaf0356005b2bb08e1b187,artifact structure/content scan; concise first-use guide,products/OP-286/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-287,Original game UI assets,idea,,planned; no artifact to review,,,,not established
 OP-288,Math calculation tools,idea,,planned; no artifact to review,,,,not established
 OP-289,Physics calculation tools,idea,,planned; no artifact to review,,,,not established
@@ -358,7 +358,7 @@ OP-394,Waste audit service,idea,,planned; no artifact to review,,,,not establish
 OP-395,3D printing original parts,idea,,planned; no artifact to review,,,,not established
 OP-396,3D printed accessories,idea,,planned; no artifact to review,,,,not established
 OP-397,3D printed modular designs,idea,,planned; no artifact to review,,,,not established
-OP-398,PCB designs,idea,,planned; no artifact to review,,,,not established
+OP-398,PCB designs,prototype,1d38a59b9cd546fdb5f648a944f6b42b60696637ae9f282db096e96ad2de2b2d,artifact structure/content scan; concise first-use guide,products/OP-398/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-399,Electronics development kits,idea,,planned; no artifact to review,,,,not established
 OP-400,Modular robotic components,idea,,planned; no artifact to review,,,,not established
 OP-401,Original tools,idea,,planned; no artifact to review,,,,not established
@@ -400,7 +400,7 @@ OP-455,Film storyboards,idea,,planned; no artifact to review,,,,not established
 OP-456,Film production tools,idea,,planned; no artifact to review,,,,not established
 OP-457,Film editing tools,idea,,planned; no artifact to review,,,,not established
 OP-458,3D models,idea,,planned; no artifact to review,,,,not established
-OP-459,Original textures,idea,,planned; no artifact to review,,,,not established
+OP-459,Original textures,prototype,2a7e517163cd8317aa05add42aa1222b68b837f9eda1fd5fe02642316f3ae79c,artifact structure/content scan; concise first-use guide,products/OP-459/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-460,3D rendering tools,idea,,planned; no artifact to review,,,,not established
 OP-461,Original books,idea,,planned; no artifact to review,,,,not established
 OP-462,Original magazines,idea,,planned; no artifact to review,,,,not established
@@ -412,7 +412,7 @@ OP-467,Original procedural one-shot kit,idea,,planned; no artifact to review,,,,
 OP-468,Preset library,idea,,planned; no artifact to review,,,,not established
 OP-469,Audio project creation tool,idea,,planned; no artifact to review,,,,not established
 OP-470,Local audio media persistence,idea,,planned; no artifact to review,,,,not established
-OP-471,Waveform display utility,idea,,planned; no artifact to review,,,,not established
+OP-471,Waveform display utility,prototype,2d0e904546b48a8aa17aeac846498188eb76b583c9be067d9ab5440bc5474190,artifact structure/content scan; concise first-use guide,products/OP-471/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-472,Clip editing utility,idea,,planned; no artifact to review,,,,not established
 OP-473,Playback and seek utility,idea,,planned; no artifact to review,,,,not established
 OP-474,Track-linked console,idea,,planned; no artifact to review,,,,not established

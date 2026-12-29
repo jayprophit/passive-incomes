@@ -80,5 +80,22 @@
         "sha256": "27286cabcdc01e0d357a4b072bf8408c4cf6ffbc2262e45dc3027ff3f68e99ee"
       }
     ]
+  },
+  "native_design_batch014": {
+    "ids": [
+      "OP-245",
+      "OP-398",
+      "OP-286",
+      "OP-459",
+      "OP-471"
+    ],
+    "observed": "Linux-hosted native STEP re-import, STL closure, KiCad native DRC under configured rules, Blender and Godot scene imports, PNG decode and procedural periodicity, eight local real HTTP tests of the loopback waveform service.",
+    "limitations": "No physical enclosure fit, PCB fabrication or electrical testing; no independent acceptance. Browser, additional OS/device and engine qualification remain open.",
+    "evidence": [
+      {
+        "path": "products/evidence/batch-design014-native-tests.json",
+        "sha256": "0aacffc4f5fe379f8bf8b4c79d5d62c839239140eae7cb240af395b61233d63b"
+      }
+    ]
   }
 }

@@ -12,7 +12,7 @@
 | Subjects | 8 |
 | Launch phases | W1 (85) |
 | Price span (listed prices) | £3–£60 |
-| Build status | `idea` (53), `prototype` (32) |
+| Build status | `idea` (52), `prototype` (33) |
 
 ## Subjects in this category
 
@@ -80,7 +80,7 @@
 | [OP-283](small-business-productivity/op-283-software-boilerplates/README.md) | Software boilerplates | Small business productivity | W1 | £3–£50 per download or pack | `idea` |
 | [OP-284](small-business-productivity/op-284-web-app-starter-kits/README.md) | Web app starter kits | Small business productivity | W1 | £3–£50 per download or pack | `idea` |
 | [OP-285](small-business-productivity/op-285-original-game-characters/README.md) | Original game characters | Small business productivity | W1 | £3–£50 per download or pack | `idea` |
-| [OP-286](small-business-productivity/op-286-original-game-environments/README.md) | Original game environments | Small business productivity | W1 | £3–£50 per download or pack | `idea` |
+| [OP-286](small-business-productivity/op-286-original-game-environments/README.md) | Original game environments | Small business productivity | W1 | £3–£50 per download or pack | `prototype` |
 | [OP-287](small-business-productivity/op-287-original-game-ui-assets/README.md) | Original game UI assets | Small business productivity | W1 | £3–£50 per download or pack | `idea` |
 | [OP-288](small-business-productivity/op-288-math-calculation-tools/README.md) | Math calculation tools | Small business productivity | W1 | £3–£50 per download or pack | `idea` |
 | [OP-289](small-business-productivity/op-289-physics-calculation-tools/README.md) | Physics calculation tools | Small business productivity | W1 | £3–£50 per download or pack | `idea` |

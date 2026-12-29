@@ -12,7 +12,7 @@
 | Subjects | 4 |
 | Launch phases | W1 (19), W2 (1), W3 (29), W4 (26) |
 | Price span (listed prices) | £3–£500 |
-| Build status | `idea` (70), `prototype` (5) |
+| Build status | `idea` (68), `prototype` (7) |
 
 ## Subjects in this category
 
@@ -39,7 +39,7 @@
 | [OP-242](engineering-and-physical-products/op-242-household-organisation-designs/README.md) | Household organisation designs | Engineering and physical products | W1 | £3–£50 per individual design | `idea` |
 | [OP-243](engineering-and-physical-products/op-243-workshop-equipment-designs/README.md) | Workshop equipment designs | Engineering and physical products | W1 | £3–£50 per individual design | `idea` |
 | [OP-244](engineering-and-physical-products/op-244-modular-storage-designs/README.md) | Modular storage designs | Engineering and physical products | W1 | £3–£50 per individual design | `prototype` |
-| [OP-245](engineering-and-physical-products/op-245-electronics-enclosure-designs/README.md) | Electronics enclosure designs | Engineering and physical products | W1 | £3–£50 per individual design | `idea` |
+| [OP-245](engineering-and-physical-products/op-245-electronics-enclosure-designs/README.md) | Electronics enclosure designs | Engineering and physical products | W1 | £3–£50 per individual design | `prototype` |
 | [OP-247](engineering-and-physical-products/op-247-educational-model-designs/README.md) | Educational model designs | Engineering and physical products | W1 | £3–£50 per individual design | `idea` |
 | [OP-248](engineering-and-physical-products/op-248-robotics-component-designs/README.md) | Robotics component designs | Engineering and physical products | W1 | £3–£50 per individual design | `idea` |
 | [OP-249](engineering-and-physical-products/op-249-sustainable-technology-designs/README.md) | Sustainable technology designs | Engineering and physical products | W1 | £3–£50 per individual design | `idea` |
@@ -52,7 +52,7 @@
 | [OP-395](engineering-and-physical-products/op-395-3d-printing-original-parts/README.md) | 3D printing original parts | Engineering and physical products | W3 | — | `idea` |
 | [OP-396](engineering-and-physical-products/op-396-3d-printed-accessories/README.md) | 3D printed accessories | Engineering and physical products | W3 | — | `idea` |
 | [OP-397](engineering-and-physical-products/op-397-3d-printed-modular-designs/README.md) | 3D printed modular designs | Engineering and physical products | W3 | — | `idea` |
-| [OP-398](engineering-and-physical-products/op-398-pcb-designs/README.md) | PCB designs | Engineering and physical products | W3 | — | `idea` |
+| [OP-398](engineering-and-physical-products/op-398-pcb-designs/README.md) | PCB designs | Engineering and physical products | W3 | — | `prototype` |
 | [OP-399](engineering-and-physical-products/op-399-electronics-development-kits/README.md) | Electronics development kits | Engineering and physical products | W3 | — | `idea` |
 | [OP-400](engineering-and-physical-products/op-400-modular-robotic-components/README.md) | Modular robotic components | Engineering and physical products | W3 | — | `idea` |
 | [OP-401](engineering-and-physical-products/op-401-original-tools/README.md) | Original tools | Engineering and physical products | W3 | — | `idea` |

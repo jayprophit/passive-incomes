@@ -243,7 +243,7 @@ OP-241,idea,cad_manufacturing,title_plan,unqualified,unqualified,unqualified
 OP-242,idea,physical_product,division_plan,unqualified,unqualified,unqualified
 OP-243,idea,physical_product,division_plan,unqualified,unqualified,unqualified
 OP-244,prototype,cad_manufacturing,curated,unqualified,unqualified,unqualified
-OP-245,idea,cad_manufacturing,title_plan,unqualified,unqualified,unqualified
+OP-245,prototype,cad_manufacturing,curated,unqualified,unqualified,unqualified
 OP-246,idea,physical_product,division_plan,unqualified,unqualified,unqualified
 OP-247,idea,physical_product,division_plan,unqualified,unqualified,unqualified
 OP-248,idea,physical_product,title_plan,unqualified,unqualified,unqualified
@@ -284,7 +284,7 @@ OP-282,idea,document_template,division_plan,unqualified,unqualified,unqualified
 OP-283,idea,local_software,title_plan,unqualified,unqualified,unqualified
 OP-284,idea,web_app,title_plan,unqualified,unqualified,unqualified
 OP-285,idea,game_asset,title_plan,unqualified,unqualified,unqualified
-OP-286,idea,game_asset,title_plan,unqualified,unqualified,unqualified
+OP-286,prototype,game_asset,curated,unqualified,unqualified,unqualified
 OP-287,idea,game_asset,title_plan,unqualified,unqualified,unqualified
 OP-288,idea,document_template,division_plan,unqualified,unqualified,unqualified
 OP-289,idea,document_template,division_plan,unqualified,unqualified,unqualified
@@ -396,7 +396,7 @@ OP-394,idea,scientific_reference,division_plan,unqualified,unqualified,unqualifi
 OP-395,idea,cad_manufacturing,title_plan,unqualified,unqualified,unqualified
 OP-396,idea,cad_manufacturing,title_plan,unqualified,unqualified,unqualified
 OP-397,idea,cad_manufacturing,title_plan,unqualified,unqualified,unqualified
-OP-398,idea,electronics_schematic,title_plan,unqualified,unqualified,unqualified
+OP-398,prototype,electronics_schematic,curated,unqualified,unqualified,unqualified
 OP-399,idea,electronics_schematic,title_plan,unqualified,unqualified,unqualified
 OP-400,idea,physical_product,division_plan,unqualified,unqualified,unqualified
 OP-401,idea,physical_product,division_plan,unqualified,unqualified,unqualified
@@ -457,7 +457,7 @@ OP-455,idea,video_motion,title_plan,unqualified,unqualified,unqualified
 OP-456,idea,video_motion,title_plan,unqualified,unqualified,unqualified
 OP-457,idea,video_motion,title_plan,unqualified,unqualified,unqualified
 OP-458,idea,game_asset,title_plan,unqualified,unqualified,unqualified
-OP-459,idea,game_asset,title_plan,unqualified,unqualified,unqualified
+OP-459,prototype,game_asset,curated,unqualified,unqualified,unqualified
 OP-460,idea,visual_stock,division_plan,unqualified,unqualified,unqualified
 OP-461,idea,visual_stock,division_plan,unqualified,unqualified,unqualified
 OP-462,idea,visual_stock,division_plan,unqualified,unqualified,unqualified
@@ -469,7 +469,7 @@ OP-467,idea,audio_sound,title_plan,unqualified,unqualified,unqualified
 OP-468,idea,audio_sound,title_plan,unqualified,unqualified,unqualified
 OP-469,idea,audio_sound,title_plan,unqualified,unqualified,unqualified
 OP-470,idea,audio_sound,title_plan,unqualified,unqualified,unqualified
-OP-471,idea,audio_sound,title_plan,unqualified,unqualified,unqualified
+OP-471,prototype,web_app,curated,unqualified,unqualified,unqualified
 OP-472,idea,local_software,title_plan,unqualified,unqualified,unqualified
 OP-473,idea,local_software,title_plan,unqualified,unqualified,unqualified
 OP-474,idea,visual_stock,division_plan,unqualified,unqualified,unqualified
