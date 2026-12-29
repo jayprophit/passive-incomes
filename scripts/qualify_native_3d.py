@@ -1,4 +1,6 @@
 """Native Blender import qualification; no manufacturing or slicer claim."""
+import sys
+sys.path.insert(0, "/opt/blender-numpy")
 import bpy
 import json
 import tempfile
@@ -43,5 +45,6 @@ with tempfile.TemporaryDirectory() as tmp:
 report = {"engine": bpy.app.version_string, "scope": "Blender native import only", "results": results}
 out = root / "native-3d-evidence.json"
 out.write_text(json.dumps(report, indent=2) + "\n")
+print(json.dumps(report, indent=2))
 if not all(r["pass"] for r in results):
     raise RuntimeError("Native import qualification failed")
