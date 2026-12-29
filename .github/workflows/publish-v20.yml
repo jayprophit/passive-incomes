@@ -1,0 +1,45 @@
+name: Publish Passive Incomes v2.0.0
+on:
+  push:
+    paths:
+      - '.sync/TRIGGER'
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Download and verify v2.0.0 archive
+        run: |
+          set -e
+          curl -fsSL "https://pomf2.lain.la/f/e8uxoixb.tar.xz" -o /tmp/pi.tar.xz
+          echo "b2404eb205ccf4b65682a7b78dc8fe784ac2d60d95c71367137f904444efd4e6  /tmp/pi.tar.xz" | sha256sum -c -
+          tar -xJf /tmp/pi.tar.xz -C .
+      - name: Regenerate and validate
+        run: |
+          set -e
+          python3 scripts/build_catalog.py
+          python3 scripts/build_coverage.py
+          python3 scripts/build_product_quality.py
+          python3 scripts/build_platform_stack_register.py
+          python3 scripts/build_engineering_knowledge.py
+          python3 scripts/verify_portfolio.py
+          python3 scripts/audit_product_quality.py
+          python3 scripts/compile_build.py --all --mode all --out /tmp/protocol-builds
+          python3 -m unittest discover -s products/OP-816/app/tests -q
+          python3 -m unittest discover -s products/OP-828/app/tests -q
+      - name: Remove temporary trigger/workflow and push
+        run: |
+          set -e
+          rm -f .sync/TRIGGER
+          rm -f .github/workflows/publish-v20.yml
+          git add -A
+          git config user.name "bot"
+          git config user.email "bot@example.com"
+          git commit -m "Publish Passive Incomes v2.0.0: Batch 009-010 prototypes, creator/blockchain registers, validation system and nostr/blockchain/both/other protocol builds" || true
+          git push origin HEAD:main
