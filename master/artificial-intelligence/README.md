@@ -8,17 +8,17 @@
 
 | Measure | Value |
 |---|---|
-| Opportunities | 11 |
+| Opportunities | 12 |
 | Subjects | 1 |
-| Launch phases | W1 (1), W2 (3), W3 (3), W4 (2), W5 (2) |
+| Launch phases | W1 (2), W2 (3), W3 (3), W4 (2), W5 (2) |
 | Price span (listed prices) | £5–£1,000 |
-| Build status | `idea` (10), `prototype` (1) |
+| Build status | `idea` (11), `prototype` (1) |
 
 ## Subjects in this category
 
 | Subject | Items | Waves | Price span |
 |---|---|---|---|
-| [AI and automation](ai-and-automation/README.md) | 11 | W1 (1), W2 (3), W3 (3), W4 (2), W5 (2) | £5–£1,000 |
+| [AI and automation](ai-and-automation/README.md) | 12 | W1 (2), W2 (3), W3 (3), W4 (2), W5 (2) | £5–£1,000 |
 
 ## All opportunities in this category
 
@@ -35,3 +35,4 @@
 | [OP-073](ai-and-automation/op-073-ai-knowledge-management-platform/README.md) | AI knowledge management platform | AI and automation | W4 | £5–£50 per month | `idea` |
 | [OP-078](ai-and-automation/op-078-unified-ai-platform/README.md) | Unified AI platform | AI and automation | W5 | £10–£100 per month | `idea` |
 | [OP-079](ai-and-automation/op-079-ai-model-ecosystem/README.md) | AI model ecosystem | AI and automation | W5 | £5–£100 per month or usage | `idea` |
+| [OP-877](ai-and-automation/op-877-1-bit-and-byte-latent-ai-deployment-readiness-checklist/README.md) | 1-bit and byte-latent AI deployment readiness checklist | AI and automation | W1 | £5–£30 per research pack | `idea` |

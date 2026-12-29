@@ -8,17 +8,17 @@
 
 | Measure | Value |
 |---|---|
-| Opportunities | 77 |
+| Opportunities | 82 |
 | Subjects | 2 |
-| Launch phases | W1 (17), W2 (2), W3 (15), W4 (42), W5 (1) |
+| Launch phases | W1 (19), W2 (2), W3 (18), W4 (42), W5 (1) |
 | Price span (listed prices) | £3–£500 |
-| Build status | `idea` (67), `prototype` (10) |
+| Build status | `idea` (72), `prototype` (10) |
 
 ## Subjects in this category
 
 | Subject | Items | Waves | Price span |
 |---|---|---|---|
-| [Developer tools](developer-tools/README.md) | 72 | W1 (17), W2 (2), W3 (11), W4 (41), W5 (1) | £3–£500 |
+| [Developer tools](developer-tools/README.md) | 77 | W1 (19), W2 (2), W3 (14), W4 (41), W5 (1) | £3–£500 |
 | [Financial administration and research](financial-administration-and-research/README.md) | 5 | W3 (4), W4 (1) | £5–£100 |
 
 ## All opportunities in this category
@@ -97,6 +97,11 @@
 | [OP-819](developer-tools/op-819-pay-per-query-dataset-api-starter-full-stack/README.md) | Pay-per-query dataset API starter (full-stack) | Developer tools | W3 | £9–£29 per month | `prototype` |
 | [OP-841](developer-tools/op-841-community-proposal-governance-simulator/README.md) | Community proposal governance simulator | Developer tools | W3 | £19–£79 per licence | `idea` |
 | [OP-853](developer-tools/op-853-proof-of-personhood-and-unique-human-credential-design-kit/README.md) | Proof-of-personhood and unique-human credential design kit | Developer tools | W3 | £9–£39 per toolkit / licence | `idea` |
+| [OP-865](developer-tools/op-865-useful-proof-of-work-task-marketplace-blueprint/README.md) | Useful proof-of-work task marketplace blueprint | Developer tools | W3 | £19–£79 per licence | `idea` |
+| [OP-872](developer-tools/op-872-meritocracy-and-anti-whale-governance-audit-tool/README.md) | Meritocracy and anti-whale governance audit tool | Developer tools | W3 | £9–£49 per toolkit / licence | `idea` |
+| [OP-876](developer-tools/op-876-compute-unit-ai-metering-policy-template/README.md) | Compute-unit AI metering policy template | Developer tools | W1 | £5–£30 per toolkit / licence | `idea` |
+| [OP-878](developer-tools/op-878-privacy-and-security-claims-readiness-register/README.md) | Privacy and security claims readiness register | Developer tools | W1 | £5–£30 per toolkit / licence | `idea` |
+| [OP-880](developer-tools/op-880-plugin-and-ide-royalty-governance-ledger/README.md) | Plugin and IDE royalty governance ledger | Developer tools | W3 | £9–£49 per seat / licence | `idea` |
 | [OP-684](financial-administration-and-research/op-684-accounting-application/README.md) | Accounting application | Financial administration and research | W4 | £5–£100 per licence or month; scope-dependent | `idea` |
 | [OP-839](financial-administration-and-research/op-839-stablecoin-and-fiat-treasury-partition-planner/README.md) | Stablecoin and fiat treasury partition planner | Financial administration and research | W3 | £19–£99 per licence / toolkit | `idea` |
 | [OP-851](financial-administration-and-research/op-851-dynamic-supply-and-price-scaled-distribution-simulator/README.md) | Dynamic supply and price-scaled distribution simulator | Financial administration and research | W3 | £19–£79 per licence | `idea` |

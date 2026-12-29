@@ -1,0 +1,19 @@
+group,claimed_mechanism,repo_classification,what_it_is,key_limits,allowed_use
+Probability,Proof of Work (PoW),Consensus mechanism (Nakamoto),Energy/compute cost secures chain,"Energy, centralisation, 51% risk",Research only; no mining
+Probability,Proof of Stake (PoS),Consensus mechanism,Validators stake assets; slashable,"Wealth concentration, long-range, implementation risk",Taxonomy only
+Probability,Delegated Proof of Stake (DPoS),Consensus/governance variant,Delegated validators,Cartel/validator capture,Taxonomy only
+Probability,Practical Byzantine Fault Tolerance (PBFT),Consensus mechanism,Permissioned quorum tolerates Byzantine faults,Scalability/membership assumptions,Taxonomy only
+Probability,Delegated BFT / Federated Byzantine Agreement,Consensus family,Quorum/federated trust,Trust assumptions often hidden,Taxonomy only
+Probability,Proof of History (PoH),"Verifiable ordering/timestamp component, not standalone consensus",Hash chain ordering,Not sufficient alone; network/hardware assumptions,Taxonomy only
+Attestation/identity,Proof of Identity / Physical Address / Bank Account,"Attestation or KYC signal, not consensus",Links real-world credential,"Privacy, exclusion, spoofing, central issuer",Concept only; no KYC/biometrics
+Attestation/identity,Proof of User Consent,Consent record / audit signal,Records permissions,Not consensus; withdrawal/UX needed,Privacy checklist only
+Contribution/reputation,Proof of Activity / Importance / Contribution / Impact / Reputation / Engagement,Reward/reputation scoring or hybrid signal,Measures contributions or engagement,"Subjective, gameable, collusion, bias",Policy simulation only
+Contribution/reputation,Proof of Liquidity / Affinity / Brain / Customization / Interoperability / Trust,Loose business signals; not consensus standards,Could describe staking/metric,Mostly undefined; no security guarantee,Flag as marketing/undefined
+Resource/time,Proof of Capacity / Space / Space and Time / Elapsed Time,Storage/time-based consensus proposals,Uses storage or time resource,Hardware/storage centralisation; attacks; maturity,Taxonomy only
+Resource/time,Proof of Time Stake / Proof of Weight,Vague or specialised; needs source,Unclear,Not standard; likely confusion,Flag as undefined
+Authority/permission,Proof of Authority,Permissioned validator identity,Known validators,Centralisation; key compromise,Taxonomy only
+Authority/permission,Proof of Burn,Costly sacrifice / commitment,Sunk cost commitment,Waste; not general security guarantee,Taxonomy only
+Data/audit,Proof of Data Integrity,Integrity/attestation mechanism,Verifies data unchanged,Oracle/input-trust problem,Checklist only
+Novel/likely non-consensus,Proof of Discovery / Chaos / Legacy / Environmental Impact,Not recognised general consensus protocols,Potential metrics or narratives,Unclear definitions; claims need scrutiny,Flag as vague/research question
+Novel/likely non-consensus,Proof of Concept,"Product validation term, not blockchain consensus",No consensus meaning,Category error,Do not use as consensus
+Novel/likely non-consensus,Proof of Network Activity / Transaction History,Analytics/attestation signals,Activity metric,Manipulable; privacy,Not consensus

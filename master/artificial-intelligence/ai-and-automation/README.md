@@ -3,8 +3,8 @@
 [← Master index](../../README.md) · [← Artificial intelligence](../README.md)
 
 **Category:** [Artificial intelligence](../README.md) · **Subject:** AI and automation  
-**Items:** 11 · **Waves:** W1: 1, W2: 3, W3: 3, W4: 2, W5: 2 · **Price span:** £5–£1,000  
-**Build status:** `idea`: 10, `prototype`: 1
+**Items:** 12 · **Waves:** W1: 2, W2: 3, W3: 3, W4: 2, W5: 2 · **Price span:** £5–£1,000  
+**Build status:** `idea`: 11, `prototype`: 1
 
 > Agents, models, knowledge assistants, AI teams, orchestration, chatbots
 
@@ -23,6 +23,7 @@
 | [OP-073](op-073-ai-knowledge-management-platform/README.md) | AI knowledge management platform | W4 | £5–£50 per month | 2–6 months | 2–6 months | `idea` | — |
 | [OP-078](op-078-unified-ai-platform/README.md) | Unified AI platform | W5 | £10–£100 per month | 6–18 months | 6–18 months | `idea` | — |
 | [OP-079](op-079-ai-model-ecosystem/README.md) | AI model ecosystem | W5 | £5–£100 per month or usage | 6–24 months | 6–24 months | `idea` | — |
+| [OP-877](op-877-1-bit-and-byte-latent-ai-deployment-readiness-checklist/README.md) | 1-bit and byte-latent AI deployment readiness checklist | W1 | £5–£30 per research pack | 1–5 days | 3–14 days after validation | `idea` | — |
 
 ## Files in this folder
 

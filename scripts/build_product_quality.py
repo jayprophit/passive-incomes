@@ -96,6 +96,7 @@ MISC={
 "OP-833":("Extract the ZIP and use paper-trades.csv, risk-rules.json, backtest-checklist.md and journal.md for paper-only study.","Paper templates only; no signals, live data, backtest engine or execution; not financial advice; regulatory review outstanding."),
 "OP-834":("Extract the ZIP and use audit-checklist.md, evidence-template.json, threat-model.md and test-evidence.csv to prepare a professional review.","Checklist only; not an audit or safety guarantee; qualified auditor and security review outstanding."),
 "OP-835":("Extract the ZIP and read comparison.csv, risk-disclosure.md and decision-checklist.md; do not treat as financial/legal advice.","Decision aid only; not financial/legal/tax advice; crypto can lose all value; legal/tax review outstanding.")
+,"OP-863":("Open the workbook and edit yellow assumption cells on Inputs; review Treasury_Health, Reward_Rules, Scenario_Shock and Checks_Limits.","Illustrative arithmetic only; no token, reward, solvency or compliance validation. Native Excel/LibreOffice recalculation, sensitivity, legal/tax/compliance and customer review remain outstanding; not financial advice.")
 ,"OP-849":("Open the workbook and edit yellow assumption cells on Inputs and Lifetime_Cost; review Global_Allocation, Dynamic_Distribution and Checks_Limits.","Illustrative arithmetic only; source estimates conflicted and are not verified. Native Excel and LibreOffice recalculation, sensitivity, legal/tax/policy review and customer validation remain outstanding; not financial advice.")
 ,"OP-034":("Extract the ZIP and open html/compare.html; use materials.csv with verified datasheet values and read data-sources.md.","Educational template only; no verified materials data; engineering/safety review outstanding."),
 "OP-048":("Extract the ZIP and review schema/message-envelope.schema.json, protocol-checklist.md and examples/handshake.json before any agent integration.","Planning template only; no runtime agent auth/network; security and privacy review outstanding."),
@@ -186,6 +187,7 @@ def first_use(oid,a):
     raise ValueError("Missing first-use review for "+oid)
 def description(a,oid,registry):
     if oid == "OP-849": return "Illustrative lifetime cost and global allocation scenario workbook."
+    if oid == "OP-863": return "Illustrative reward treasury and emission-rate scenario workbook."
     if oid in NOTES:
         return {"OP-001":"Gross-pay and paid-hours workbook for recorded shifts.","OP-002":"Cash income and expenditure workbook.","OP-003":"Invoice draft and payment-tracking workbook.","OP-004":"12-month cash-flow and operating-result worksheet.","OP-008":"Separate job and action administration registers.","OP-101":"Mileage estimate and actual vehicle expenditure records.","OP-103":"Training record and expiry-reminder workbook.","OP-104":"Equipment inventory and service-reminder workbook.","OP-010":"Four independent starter finance workbooks.","OP-011":"Five independent contractor-administration workbooks."}[oid]
     # The package's own short title and purpose are evidence; avoid copying generic boilerplate.

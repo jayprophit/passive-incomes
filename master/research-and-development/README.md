@@ -8,17 +8,17 @@
 
 | Measure | Value |
 |---|---|
-| Opportunities | 47 |
+| Opportunities | 48 |
 | Subjects | 1 |
-| Launch phases | W1 (2), W5 (45) |
+| Launch phases | W1 (3), W5 (45) |
 | Price span (listed prices) | £5–£100 |
-| Build status | `idea` (45), `prototype` (2) |
+| Build status | `idea` (46), `prototype` (2) |
 
 ## Subjects in this category
 
 | Subject | Items | Waves | Price span |
 |---|---|---|---|
-| [Experimental research and strategic computing](experimental-research-and-strategic-computing/README.md) | 47 | W1 (2), W5 (45) | £5–£100 |
+| [Experimental research and strategic computing](experimental-research-and-strategic-computing/README.md) | 48 | W1 (3), W5 (45) | £5–£100 |
 
 ## All opportunities in this category
 
@@ -71,3 +71,4 @@
 | [OP-742](experimental-research-and-strategic-computing/op-742-multidisciplinary-invention-research/README.md) | Multidisciplinary invention research | Experimental research and strategic computing | W5 | — | `idea` |
 | [OP-857](experimental-research-and-strategic-computing/op-857-multidimensional-blockchain-research-register-xyz/README.md) | Multidimensional blockchain research register (XYZ+) | Experimental research and strategic computing | W1 | £5–£25 per research pack | `idea` |
 | [OP-858](experimental-research-and-strategic-computing/op-858-on-chain-website-storage-feasibility-checklist/README.md) | On-chain website storage feasibility checklist | Experimental research and strategic computing | W1 | £5–£25 per research pack | `idea` |
+| [OP-875](experimental-research-and-strategic-computing/op-875-consensus-and-proof-mechanism-taxonomy-review-register/README.md) | Consensus and proof-mechanism taxonomy review register | Experimental research and strategic computing | W1 | £5–£25 per research pack | `idea` |

@@ -1,8 +1,8 @@
 {
   "batch": "006",
   "date": "2026-12-29",
-  "registered_opportunities": 862,
-  "prototype_artifacts_reviewed": 157,
+  "registered_opportunities": 880,
+  "prototype_artifacts_reviewed": 158,
   "original_packages_with_embedded_license": 90,
   "delivery_editions": 10,
   "flagged_products": 11,
@@ -3570,6 +3570,34 @@
       "delivery_edition": null,
       "first_use": "Open the workbook and edit yellow assumption cells on Inputs and Lifetime_Cost; review Global_Allocation, Dynamic_Distribution and Checks_Limits.",
       "example_or_check": "Illustrative arithmetic only; source estimates conflicted and are not verified. Native Excel and LibreOffice recalculation, sensitivity, legal/tax/policy review and customer validation remain outstanding; not financial advice.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-863",
+      "artifact": "products/OP-863/OP-863_Balanced_Reward_Treasury_Simulator.xlsx",
+      "sha256": "269f07fe01398c8abf6c8b9b5883a6d39f0fdda8174f3858c64eb2ed741fc298",
+      "batch": "015",
+      "kind": "spreadsheet",
+      "member_count": 0,
+      "file_type_counts": {},
+      "workbooks": [
+        {
+          "sheets": [
+            "Inputs",
+            "Treasury_Health",
+            "Reward_Rules",
+            "Scenario_Shock",
+            "Checks_Limits"
+          ],
+          "formula_cells": 67,
+          "cached_error_cells": 0
+        }
+      ],
+      "embedded_exact_mit_license": false,
+      "delivery_edition": null,
+      "first_use": "Open the workbook and edit yellow assumption cells on Inputs; review Treasury_Health, Reward_Rules, Scenario_Shock and Checks_Limits.",
+      "example_or_check": "Illustrative arithmetic only; no token, reward, solvency or compliance validation. Native Excel/LibreOffice recalculation, sensitivity, legal/tax/compliance and customer review remain outstanding; not financial advice.",
       "flags": [],
       "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
     }

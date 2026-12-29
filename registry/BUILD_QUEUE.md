@@ -1,6 +1,6 @@
 # Build queue
 
-**862 open opportunities** in [the full queue](build-queue.csv).
+**880 open opportunities** in [the full queue](build-queue.csv).
 
 Ordered by original launch wave and source order. Price and time ranges are source estimates, not validated demand.
 
@@ -163,6 +163,7 @@ Ordered by original launch wave and source order. Price and time ranges are sour
 | [OP-833](../master/business-technology/software-developer-tools/op-833-ai-trading-and-scalping-paper-backtest-log/README.md) | AI trading and scalping paper-backtest log | prototype | Batch 010 original prototype template/calculator pack; ZIP/JSON/HTML structural checks pass; financial/legal/tax/rights/security and customer review outstanding. Educational/recordkeeping only, not financial advice. |
 | [OP-834](../master/business-technology/software-developer-tools/op-834-blockchain-and-smart-contract-audit-checklist-pack/README.md) | Blockchain and smart-contract audit checklist pack | prototype | Batch 010 original prototype template/calculator pack; ZIP/JSON/HTML structural checks pass; financial/legal/tax/rights/security and customer review outstanding. Educational/recordkeeping only, not financial advice. |
 | [OP-835](../master/business-technology/digital-products/op-835-centralised-vs-decentralised-finance-comparison-and-risk-disclosure-pack/README.md) | Centralised vs decentralised finance comparison and risk disclosure pack | prototype | Batch 010 original prototype template/calculator pack; ZIP/JSON/HTML structural checks pass; financial/legal/tax/rights/security and customer review outstanding. Educational/recordkeeping only, not financial advice. |
+| [OP-863](../master/business-technology/financial-administration-and-research/op-863-balanced-reward-treasury-and-emission-rate-simulator/README.md) | Balanced reward treasury and emission-rate simulator | prototype | Workbook formula/container structural checks passed locally; native Excel/LibreOffice recalculation, customer, rights, legal/compliance and delivery gates outstanding. Illustrative arithmetic only; not financial, investment, tax or legal advice; no token or reward guarantee. |
 | [OP-085](../master/research-and-development/experimental-research-and-strategic-computing/op-085-autonomous-financial-research-tools/README.md) | Autonomous financial research tools | prototype | Batch 011 gap-closure original prototype pack; ZIP/JSON/HTML structural checks pass; scientific/engineering/safety/legal/financial and customer validation outstanding. |
 | [OP-088](../master/research-and-development/experimental-research-and-strategic-computing/op-088-binary-ternary-and-quantum-architecture/README.md) | Binary, ternary and quantum architecture | prototype | Batch 011 gap-closure original prototype pack; ZIP/JSON/HTML structural checks pass; scientific/engineering/safety/legal/financial and customer validation outstanding. |
 

@@ -3,8 +3,8 @@
 [← Master index](../../README.md) · [← Business technology](../README.md)
 
 **Category:** [Business technology](../README.md) · **Subject:** Financial administration and research  
-**Items:** 48 · **Waves:** W1: 26, W3: 19, W4: 3 · **Price span:** £5–£200  
-**Build status:** `idea`: 25, `prototype`: 23
+**Items:** 55 · **Waves:** W1: 30, W3: 22, W4: 3 · **Price span:** £5–£200  
+**Build status:** `idea`: 31, `prototype`: 24
 
 > Ergynth, construction, transport, rail, finance, property, retail, logistics, health administration
 
@@ -60,6 +60,13 @@
 | [OP-860](op-860-basic-needs-basket-and-purchasing-power-index-kit/README.md) | Basic needs basket and purchasing-power index kit | W3 | £9–£39 per toolkit / licence | 3–10 days | 1–3 weeks after validation | `idea` | — |
 | [OP-861](op-861-child-and-dependent-lifetime-cost-supplement/README.md) | Child and dependent lifetime cost supplement | W1 | £5–£25 per toolkit / licence | 1–5 days | 3–14 days after validation | `idea` | — |
 | [OP-862](op-862-token-legal-tax-and-governance-risk-register/README.md) | Token legal, tax and governance risk register | W1 | £5–£30 per toolkit / licence | 1–5 days | 3–14 days after validation | `idea` | — |
+| [OP-863](op-863-balanced-reward-treasury-and-emission-rate-simulator/README.md) | Balanced reward treasury and emission-rate simulator | W3 | £19–£79 per licence / toolkit | 3–10 days | 1–4 weeks after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-863) |
+| [OP-864](op-864-work-token-and-governance-token-separation-design-kit/README.md) | Work-token and governance-token separation design kit | W3 | £9–£49 per toolkit / licence | 3–10 days | 1–4 weeks after validation | `idea` | — |
+| [OP-866](op-866-dynamic-reward-rate-and-treasury-health-dashboard-template/README.md) | Dynamic reward-rate and treasury health dashboard template | W3 | £9–£39 per toolkit / licence | 3–10 days | 1–3 weeks after validation | `idea` | — |
+| [OP-867](op-867-virtual-sink-and-burn-policy-register/README.md) | Virtual sink and burn-policy register | W1 | £5–£30 per toolkit / licence | 1–5 days | 3–14 days after validation | `idea` | — |
+| [OP-868](op-868-points-to-token-conversion-controls-checklist/README.md) | Points-to-token conversion controls checklist | W1 | £5–£30 per toolkit / licence | 1–5 days | 3–14 days after validation | `idea` | — |
+| [OP-873](op-873-subscription-tier-and-no-pay-to-win-policy-pack/README.md) | Subscription tier and no-pay-to-win policy pack | W1 | £5–£30 per toolkit / licence | 1–5 days | 3–14 days after validation | `idea` | — |
+| [OP-879](op-879-ai-trading-bot-reward-and-risk-boundary-checklist/README.md) | AI trading-bot reward and risk boundary checklist | W1 | £5–£30 per toolkit / licence | 1–5 days | 3–14 days after validation | `idea` | — |
 
 ## Files in this folder
 

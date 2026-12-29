@@ -1,6 +1,6 @@
 # Live build status
 
-**862 registered opportunities**
+**880 registered opportunities**
 
 A prototype is locally tested; it is not a qualified release or a sale.
 
@@ -8,10 +8,10 @@ A prototype is locally tested; it is not a qualified release or a sale.
 
 | Build status | Count |
 |---|---:|
-| idea | 703 |
+| idea | 720 |
 | spec | 2 |
 | building | 0 |
-| prototype | 157 |
+| prototype | 158 |
 | beta | 0 |
 | built | 0 |
 | released | 0 |
@@ -181,5 +181,6 @@ A prototype is locally tested; it is not a qualified release or a sale.
 | [OP-834](../master/business-technology/software-developer-tools/op-834-blockchain-and-smart-contract-audit-checklist-pack/README.md) Blockchain and smart-contract audit checklist pack | prototype | [Repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-834) | [Artifact](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-834/OP-834_Blockchain_and_Smart_Contract_Audit_Checklist_Pack.zip) | Batch 010 original prototype template/calculator pack; ZIP/JSON/HTML structural checks pass; financial/legal/tax/rights/security and customer review outstanding. Educational/recordkeeping only, not financial advice. |
 | [OP-835](../master/business-technology/digital-products/op-835-centralised-vs-decentralised-finance-comparison-and-risk-disclosure-pack/README.md) Centralised vs decentralised finance comparison and risk disclosure pack | prototype | [Repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-835) | [Artifact](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-835/OP-835_Centralised_vs_Decentralised_Finance_Comparison_Pack.zip) | Batch 010 original prototype template/calculator pack; ZIP/JSON/HTML structural checks pass; financial/legal/tax/rights/security and customer review outstanding. Educational/recordkeeping only, not financial advice. |
 | [OP-849](../master/business-technology/financial-administration-and-research/op-849-lifetime-cost-and-global-allocation-calculator/README.md) Lifetime cost and global allocation calculator | prototype | [Repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-849) | [Artifact](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-849/OP-849_Lifetime_Cost_and_Global_Allocation.xlsx) | Workbook formula/container structural checks passed locally; native Excel/LibreOffice recalculation, customer, rights, compatibility and delivery gates outstanding. Illustrative education only; not financial, investment, tax or legal advice; no guaranteed returns or purchasing power. |
+| [OP-863](../master/business-technology/financial-administration-and-research/op-863-balanced-reward-treasury-and-emission-rate-simulator/README.md) Balanced reward treasury and emission-rate simulator | prototype | [Repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-863) | [Artifact](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-863/OP-863_Balanced_Reward_Treasury_Simulator.xlsx) | Workbook formula/container structural checks passed locally; native Excel/LibreOffice recalculation, customer, rights, legal/compliance and delivery gates outstanding. Illustrative arithmetic only; not financial, investment, tax or legal advice; no token or reward guarantee. |
 
 The editable source is [built-products.csv](built-products.csv).

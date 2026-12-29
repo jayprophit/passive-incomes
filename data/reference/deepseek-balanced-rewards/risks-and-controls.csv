@@ -1,0 +1,19 @@
+risk_id,risk,severity,control
+RISK-01,"Reward/token may be security, e-money, deposit, loyalty or investment product",CRITICAL,No issuance/sale; counsel by jurisdiction
+RISK-02,Pyramid/MLM or recruitment-driven collapse,CRITICAL,Single-level action-triggered referral only; legal review; no recruitment rewards
+RISK-03,Treasury insolvency / bank run / over-issuance,CRITICAL,"Caps, reserve ratio, stress tests, conversion limits; no guaranteed redemption"
+RISK-04,Accounting illusion: burning internal points does not create external value,HIGH,Separate internal points from real treasury cash; audited accounting
+RISK-05,"PoW waste, energy use, cheating, bot farms and hardware inequality",HIGH,Useful verified tasks; anti-cheat; energy/equity review
+RISK-06,Exploitation / misclassification of learners and workers earning rewards,HIGH,"Written terms, minimum protections, labour/tax review"
+RISK-07,"Dark patterns, streak FOMO, gamification harm and gambling-like mechanics",HIGH,"Caps, opt-outs, accessibility, consumer review"
+RISK-08,"Pay-to-win through tiers, fee reductions, credits or promotions",HIGH,Same reward rates and governance rights across tiers; audit
+RISK-09,"Reputation/AI scoring bias, black-box exclusion and privacy invasion",HIGH,"Appeals, transparency, human review, data minimisation, DPIA"
+RISK-10,Referral/affiliate financial promotion and income claims,HIGH,No income promises; clear terms; jurisdiction review
+RISK-11,AI trading bot rewards incentivise risk-taking and unauthorized advice,CRITICAL,"Paper/education only; no live signals, custody or profit sharing"
+RISK-12,AI self-running business makes unauthorized commitments or errors,HIGH,"Human approval, spend limits, audit logs, clear liability"
+RISK-13,"Plugin/IDE ecosystem malware, IP violations and dependency risk",HIGH,Review/sandbox/scanning before deployment; licence checks
+RISK-14,"Compliance name-dropping (ISO, SOC2, PCI, HIPAA, GDPR etc.) is not certification",CRITICAL,Claims register with evidence; qualified audit; no certification claims
+RISK-15,Consensus buzzwords/misapplied proofs create false security,HIGH,Taxonomy review; security specialist and test evidence
+RISK-16,Byte-latent/BitNet efficiency claims overstated or unreplicated,MEDIUM,Cite sources; benchmark; readiness checklist; no build claim
+RISK-17,"ZKP identity/reputation still enables linkage, exclusion or coercion",HIGH,Privacy/DPIA; minimise credentials; no biometric collection in MVP
+RISK-18,"Taxation of rewards, creator income, conversions and airdrops",HIGH,Tax counsel; records; no tax advice in product
