@@ -12,7 +12,7 @@
 | Subjects | 7 |
 | Launch phases | W1 (100), W2 (6), W3 (84), W4 (49), W5 (1) |
 | Price span (listed prices) | £4–£2,500 |
-| Build status | `idea` (149), `prototype` (91) |
+| Build status | `idea` (148), `prototype` (92) |
 
 ## Subjects in this category
 
@@ -151,7 +151,7 @@
 | [OP-296](construction-and-infrastructure/op-296-training-tracking/README.md) | Training tracking | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
 | [OP-297](construction-and-infrastructure/op-297-certification-tracking/README.md) | Certification tracking | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
 | [OP-298](construction-and-infrastructure/op-298-construction-cost-estimator/README.md) | Construction cost estimator | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
-| [OP-299](construction-and-infrastructure/op-299-material-quantity-calculator/README.md) | Material quantity calculator | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
+| [OP-299](construction-and-infrastructure/op-299-material-quantity-calculator/README.md) | Material quantity calculator | Construction and infrastructure | W3 | £5–£50 per licence or month | `prototype` |
 | [OP-300](construction-and-infrastructure/op-300-tender-management/README.md) | Tender management | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
 | [OP-301](construction-and-infrastructure/op-301-quotation-management/README.md) | Quotation management | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
 | [OP-302](construction-and-infrastructure/op-302-asset-inspection-record/README.md) | Asset inspection record | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |

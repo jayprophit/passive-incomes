@@ -273,7 +273,7 @@ OP-271,idea,visual_stock,title_plan,unqualified,unqualified,unqualified
 OP-272,prototype,visual_stock,curated,unqualified,unqualified,unqualified
 OP-273,idea,visual_stock,title_plan,unqualified,unqualified,unqualified
 OP-274,idea,visual_stock,title_plan,unqualified,unqualified,unqualified
-OP-275,idea,cad_manufacturing,title_plan,unqualified,unqualified,unqualified
+OP-275,prototype,cad_manufacturing,curated,unqualified,unqualified,unqualified
 OP-276,idea,cad_manufacturing,title_plan,unqualified,unqualified,unqualified
 OP-277,idea,document_template,title_plan,unqualified,unqualified,unqualified
 OP-278,idea,document_template,title_plan,unqualified,unqualified,unqualified
@@ -285,7 +285,7 @@ OP-283,idea,local_software,title_plan,unqualified,unqualified,unqualified
 OP-284,idea,web_app,title_plan,unqualified,unqualified,unqualified
 OP-285,prototype,game_asset,curated,unqualified,unqualified,unqualified
 OP-286,prototype,game_asset,curated,unqualified,unqualified,unqualified
-OP-287,idea,game_asset,title_plan,unqualified,unqualified,unqualified
+OP-287,prototype,game_asset,curated,unqualified,unqualified,unqualified
 OP-288,idea,document_template,division_plan,unqualified,unqualified,unqualified
 OP-289,idea,document_template,division_plan,unqualified,unqualified,unqualified
 OP-290,idea,document_template,division_plan,unqualified,unqualified,unqualified
@@ -297,7 +297,7 @@ OP-295,idea,business_service,division_plan,unqualified,unqualified,unqualified
 OP-296,idea,business_service,division_plan,unqualified,unqualified,unqualified
 OP-297,idea,business_service,division_plan,unqualified,unqualified,unqualified
 OP-298,idea,business_service,division_plan,unqualified,unqualified,unqualified
-OP-299,idea,local_software,title_plan,unqualified,unqualified,unqualified
+OP-299,prototype,web_app,curated,unqualified,unqualified,unqualified
 OP-300,idea,business_service,division_plan,unqualified,unqualified,unqualified
 OP-301,idea,business_service,division_plan,unqualified,unqualified,unqualified
 OP-302,idea,business_service,division_plan,unqualified,unqualified,unqualified
@@ -441,7 +441,7 @@ OP-439,idea,audio_sound,title_plan,unqualified,unqualified,unqualified
 OP-440,idea,audio_sound,title_plan,unqualified,unqualified,unqualified
 OP-441,idea,audio_sound,title_plan,unqualified,unqualified,unqualified
 OP-442,idea,audio_sound,title_plan,unqualified,unqualified,unqualified
-OP-443,idea,plugin_extension,title_plan,unqualified,unqualified,unqualified
+OP-443,prototype,plugin_extension,curated,unqualified,unqualified,unqualified
 OP-444,idea,visual_stock,title_plan,unqualified,unqualified,unqualified
 OP-445,idea,audio_sound,title_plan,unqualified,unqualified,unqualified
 OP-446,prototype,web_app,curated,unqualified,unqualified,unqualified

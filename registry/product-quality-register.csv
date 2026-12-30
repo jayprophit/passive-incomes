@@ -135,7 +135,7 @@ OP-271,Original icon packs,idea,,planned; no artifact to review,,,,not establish
 OP-272,Science stock illustrations,prototype,be4025b6a60310827ce33ee3da4f2c1624bdd3eac908e828b23789d4b635628f,artifact structure/content scan; concise first-use guide,products/OP-272/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-273,Industry stock illustrations,idea,,planned; no artifact to review,,,,not established
 OP-274,Education stock illustrations,idea,,planned; no artifact to review,,,,not established
-OP-275,Laser cutting files,idea,,planned; no artifact to review,,,,not established
+OP-275,Laser cutting files,prototype,7ba1368b0238950fb668e45fa1108fdc27c230ffa4c56ba6afcac4fe5965b3eb,artifact structure/content scan; concise first-use guide,products/OP-275/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-276,CNC machining files,idea,,planned; no artifact to review,,,,not established
 OP-277,Engineering design notebook,idea,,planned; no artifact to review,,,,not established
 OP-278,Engineering test notebook,idea,,planned; no artifact to review,,,,not established
@@ -147,7 +147,7 @@ OP-283,Software boilerplates,idea,,planned; no artifact to review,,,,not establi
 OP-284,Web app starter kits,idea,,planned; no artifact to review,,,,not established
 OP-285,Original game characters,prototype,867ecb178bd5d9ec1f8371ef6098007818ce89a0be0844c47d96113c1e5f15e3,artifact structure/content scan; concise first-use guide,products/OP-285/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-286,Original game environments,prototype,4ea1e78e9af68280b46e38c3573dd549290cdc86edeaf0356005b2bb08e1b187,artifact structure/content scan; concise first-use guide,products/OP-286/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
-OP-287,Original game UI assets,idea,,planned; no artifact to review,,,,not established
+OP-287,Original game UI assets,prototype,72cf69486d0c0108b9ae4fd91bef11e4844fede2aaa1f5aaa21375b0a0e412f5,artifact structure/content scan; concise first-use guide,products/OP-287/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-288,Math calculation tools,idea,,planned; no artifact to review,,,,not established
 OP-289,Physics calculation tools,idea,,planned; no artifact to review,,,,not established
 OP-290,Engineering calculation tools,idea,,planned; no artifact to review,,,,not established
@@ -259,7 +259,7 @@ OP-295,Subcontractor allocation,idea,,planned; no artifact to review,,,,not esta
 OP-296,Training tracking,idea,,planned; no artifact to review,,,,not established
 OP-297,Certification tracking,idea,,planned; no artifact to review,,,,not established
 OP-298,Construction cost estimator,idea,,planned; no artifact to review,,,,not established
-OP-299,Material quantity calculator,idea,,planned; no artifact to review,,,,not established
+OP-299,Material quantity calculator,prototype,26e3f916b8e2354634ae087ae476dcf3a98263d49bf4b5f38d379590c31b8acd,artifact structure/content scan; concise first-use guide,products/OP-299/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-300,Tender management,idea,,planned; no artifact to review,,,,not established
 OP-301,Quotation management,idea,,planned; no artifact to review,,,,not established
 OP-302,Asset inspection record,idea,,planned; no artifact to review,,,,not established
@@ -384,7 +384,7 @@ OP-439,Original sound design recipes,idea,,planned; no artifact to review,,,,not
 OP-440,Original music instruments,idea,,planned; no artifact to review,,,,not established
 OP-441,Original presets,idea,,planned; no artifact to review,,,,not established
 OP-442,Audio recording tools,idea,,planned; no artifact to review,,,,not established
-OP-443,Audio production plugins,idea,,planned; no artifact to review,,,,not established
+OP-443,Audio production plugins,prototype,f938e7603529cf13b1c565e2d74326c7f95f258f48d5e0c4cf9ae61ef02c140d,artifact structure/content scan; concise first-use guide,products/OP-443/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-444,Photography editing tools,idea,,planned; no artifact to review,,,,not established
 OP-445,Photography original presets,idea,,planned; no artifact to review,,,,not established
 OP-446,Video editing applications,prototype,7ee56412246518da1ad62050ed12ac5794bd4227ad860da8e4ea587d051cd2d0,artifact structure/content scan; concise first-use guide,products/OP-446/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established

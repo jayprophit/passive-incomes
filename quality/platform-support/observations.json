@@ -159,6 +159,22 @@
       }
     ]
   },
+  "native_design_batch019": {
+    "ids": [
+      "OP-275",
+      "OP-287",
+      "OP-299",
+      "OP-443"
+    ],
+    "observed": "Linux native CadQuery DXF extrusion and ezdxf round-trip; Godot native imports and button signals for three themes; local SQLite/HTTP and Python/Node exact calculation parity; compiled LV2 binary processed through FFmpeg LV2 host.",
+    "limitations": "No physical fabrication, other OS/audio hosts, actual game device rendering, mobile browser or independent acceptance.",
+    "evidence": [
+      {
+        "path": "products/evidence/batch-design019-native-tests.json",
+        "sha256": "e25dfdb5ee4e6756642337e39e795e27989b1c43c299d4aa92a126bdcf646527"
+      }
+    ]
+  },
   "site_desk": {
     "ids": [
       "OP-196",

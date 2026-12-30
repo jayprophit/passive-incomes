@@ -4,7 +4,7 @@
 
 **Category:** [Business technology](../README.md) · **Subject:** Construction and infrastructure  
 **Items:** 69 · **Waves:** W1: 37, W3: 32 · **Price span:** £4.99–£100  
-**Build status:** `idea`: 40, `prototype`: 29
+**Build status:** `idea`: 39, `prototype`: 30
 
 > Ergynth, construction, transport, rail, finance, property, retail, logistics, health administration
 
@@ -60,7 +60,7 @@
 | [OP-296](op-296-training-tracking/README.md) | Training tracking | W3 | £5–£50 per licence or month | 1–6 weeks | 1–8 weeks | `idea` | — |
 | [OP-297](op-297-certification-tracking/README.md) | Certification tracking | W3 | £5–£50 per licence or month | 1–6 weeks | 1–8 weeks | `idea` | — |
 | [OP-298](op-298-construction-cost-estimator/README.md) | Construction cost estimator | W3 | £5–£50 per licence or month | 1–6 weeks | 1–8 weeks | `idea` | — |
-| [OP-299](op-299-material-quantity-calculator/README.md) | Material quantity calculator | W3 | £5–£50 per licence or month | 1–6 weeks | 1–8 weeks | `idea` | — |
+| [OP-299](op-299-material-quantity-calculator/README.md) | Material quantity calculator | W3 | £5–£50 per licence or month | 1–6 weeks | 1–8 weeks | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-299) |
 | [OP-300](op-300-tender-management/README.md) | Tender management | W3 | £5–£50 per licence or month | 1–6 weeks | 1–8 weeks | `idea` | — |
 | [OP-301](op-301-quotation-management/README.md) | Quotation management | W3 | £5–£50 per licence or month | 1–6 weeks | 1–8 weeks | `idea` | — |
 | [OP-302](op-302-asset-inspection-record/README.md) | Asset inspection record | W3 | £5–£50 per licence or month | 1–6 weeks | 1–8 weeks | `idea` | — |

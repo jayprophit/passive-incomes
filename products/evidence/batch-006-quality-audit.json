@@ -2,8 +2,8 @@
   "batch": "006",
   "date": "2026-12-29",
   "registered_opportunities": 882,
-  "prototype_artifacts_reviewed": 185,
-  "original_packages_with_embedded_license": 115,
+  "prototype_artifacts_reviewed": 189,
+  "original_packages_with_embedded_license": 119,
   "delivery_editions": 10,
   "flagged_products": 11,
   "scope": "Current artifacts checked without changing artifact bytes or registry statuses. Static syntax/structure and bounded wording scan; not an AI-authorship detector, full security audit, human fact-check or commercial release.",
@@ -1555,6 +1555,30 @@
       "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
     },
     {
+      "id": "OP-275",
+      "artifact": "products/OP-275/OP-275_FieldTile_Laser_Profile_Choices.zip",
+      "sha256": "7ba1368b0238950fb668e45fa1108fdc27c230ffa4c56ba6afcac4fe5965b3eb",
+      "batch": "design019",
+      "kind": "ZIP package",
+      "member_count": 14,
+      "file_type_counts": {
+        ".dxf": 3,
+        ".json": 2,
+        ".md": 1,
+        ".png": 3,
+        ".py": 1,
+        ".svg": 3,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Choose a profile, check dimensions.json, then open the matching DXF in millimetres or editable SVG. Cut-path files have no filled areas. Confirm physical material, kerf and machine settings separately.",
+      "example_or_check": "Compare the three nominal 100–140 mm profile widths and inspect every closed path before choosing a sample.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
       "id": "OP-285",
       "artifact": "products/OP-285/OP-285_FieldKin_Articulated_Robot_Characters.zip",
       "sha256": "867ecb178bd5d9ec1f8371ef6098007818ce89a0be0844c47d96113c1e5f15e3",
@@ -1600,6 +1624,32 @@
       "delivery_edition": null,
       "first_use": "Open rain-court.blend or import individual GLB modules. Use rain-court-preview.png as a visual reference and modules.json for module metadata.",
       "example_or_check": "Native Blender and Godot 4.8 GLB scene imports passed for seven files; other engines, collision, materials, navigation and device performance unverified.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-287",
+      "artifact": "products/OP-287/OP-287_FieldHUD_Original_Game_UI_Kit.zip",
+      "sha256": "72cf69486d0c0108b9ae4fd91bef11e4844fede2aaa1f5aaa21375b0a0e412f5",
+      "batch": "design019",
+      "kind": "ZIP package",
+      "member_count": 82,
+      "file_type_counts": {
+        ".gd": 2,
+        ".godot": 1,
+        ".json": 2,
+        ".md": 1,
+        ".png": 37,
+        ".py": 1,
+        ".svg": 36,
+        ".tscn": 1,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open contact-sheet.png; choose a theme. Import individual PNGs into your engine or edit the SVGs. Open demo/project.godot in Godot 4.8 for the sample scene.",
+      "example_or_check": "The demo has three buttons with distinct normal, hover and pressed textures; the test exercises one signal per theme.",
       "flags": [],
       "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
     },
@@ -1873,6 +1923,30 @@
       "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
     },
     {
+      "id": "OP-299",
+      "artifact": "products/OP-299/OP-299_FieldMeasure_Surface_Material_Estimator.zip",
+      "sha256": "26e3f916b8e2354634ae087ae476dcf3a98263d49bf4b5f38d379590c31b8acd",
+      "batch": "design019",
+      "kind": "ZIP package",
+      "member_count": 10,
+      "file_type_counts": {
+        ".css": 1,
+        ".html": 2,
+        ".js": 1,
+        ".json": 1,
+        ".md": 1,
+        ".py": 3,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open standalone.html in a modern browser, or run python server.py --port 8768 in the extracted folder using Python 3.10+ and open http://127.0.0.1:8768. Stop with Ctrl+C. Browser file storage may depend on browser settings.",
+      "example_or_check": "The synthetic 4 m × 3 m room with 10% waste and 2 m² per pack produces 13.2 m² required and 7 whole packs.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
       "id": "OP-307",
       "artifact": "products/OP-307/OP-307_Equipment_Hire_Board.zip",
       "sha256": "abb510725656059c94421815f50f6282b70de770f00b6c9113630f7dee532464",
@@ -1947,6 +2021,30 @@
           "line": 10
         }
       ],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-443",
+      "artifact": "products/OP-443/OP-443_FieldContour_LV2_Saturation_Effect.zip",
+      "sha256": "f938e7603529cf13b1c565e2d74326c7f95f258f48d5e0c4cf9ae61ef02c140d",
+      "batch": "design019",
+      "kind": "ZIP package",
+      "member_count": 12,
+      "file_type_counts": {
+        ".c": 1,
+        ".json": 2,
+        ".md": 1,
+        ".py": 2,
+        ".so": 1,
+        ".ttl": 4,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Extract the bundle and follow your Linux LV2 host's plugin-path instructions. Select FieldContour (urn:fieldlab:contour:1), keep monitoring level low and adjust Drive, Wet mix and Output level. Use build.py output-dir to rebuild on Linux.",
+      "example_or_check": "Start with the Gentle setting from settings.json; the dry mix at level 1 preserves finite input samples, and level 0 mutes output.",
+      "flags": [],
       "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
     },
     {
