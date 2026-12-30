@@ -278,3 +278,13 @@ Five new prototype IDs; [exact artifact manifest](evidence/batch-design014-manif
 | [OP-285](OP-285/README.md) | [FieldKin Articulated Robot Characters](OP-285/OP-285_FieldKin_Articulated_Robot_Characters.zip) | Two original stylised rigid robot characters, Moss Scout and Dune Courier, with one synchronized scan clip per GLB. |
 
 [Exact artifact manifest](evidence/batch-design017-manifest.json) · [native evidence](evidence/batch-design017-native-tests.json) · [build sources](../scripts/design017/README.md). No independent or commercial acceptance.
+
+## Batch design018 — energy scenarios, print artwork and video tools
+
+| ID | Artifact | Scope |
+|---|---|---|
+| [OP-126](OP-126/README.md) | [FieldEnergy Scenario Calculator](OP-126/OP-126_FieldEnergy_Scenario_Calculator.zip) | Local electrical-demand and solar scenario calculator with editable appliance groups, browser and SQLite modes and CSV export. |
+| [OP-259](OP-259/README.md) | [FieldPrint Geometric Poster Trio](OP-259/OP-259_FieldPrint_Geometric_Poster_Trio.zip) | Three original geometric poster designs: Solar Arc, Tidal Lines and Terrace Grid. Each includes an editable SVG, A4 and A3 PDF, A4 300 dpi PNG and preview. |
+| [OP-446](OP-446/README.md) | [FieldCut Local Video Trimmer](OP-446/OP-446_FieldCut_Local_Video_Trimmer.zip) | Local video application for user-supplied MP4 or WebM imports, start/end trim, native MP4/WebM exports, project archive and deletion. |
+
+[Exact artifact manifest](evidence/batch-design018-manifest.json) · [native evidence](evidence/batch-design018-native-tests.json) · [build sources](../scripts/design018/README.md). No independent or commercial acceptance.

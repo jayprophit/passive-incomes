@@ -2,8 +2,8 @@
   "batch": "006",
   "date": "2026-12-29",
   "registered_opportunities": 882,
-  "prototype_artifacts_reviewed": 170,
-  "original_packages_with_embedded_license": 100,
+  "prototype_artifacts_reviewed": 173,
+  "original_packages_with_embedded_license": 103,
   "delivery_editions": 10,
   "flagged_products": 11,
   "scope": "Current artifacts checked without changing artifact bytes or registry statuses. Static syntax/structure and bounded wording scan; not an AI-authorship detector, full security audit, human fact-check or commercial release.",
@@ -1226,6 +1226,30 @@
       "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
     },
     {
+      "id": "OP-259",
+      "artifact": "products/OP-259/OP-259_FieldPrint_Geometric_Poster_Trio.zip",
+      "sha256": "0cff82e003d1ce18b575051640d5c0a7ccb520e8e7bd7d2d08ef611f996dce48",
+      "batch": "design018",
+      "kind": "ZIP package",
+      "member_count": 20,
+      "file_type_counts": {
+        ".json": 2,
+        ".md": 1,
+        ".pdf": 6,
+        ".png": 6,
+        ".py": 1,
+        ".svg": 3,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Choose a design and paper size; print the matching PDF at actual size when the printer supports it. Edit the SVG or inspect the raster previews before printing. Generate via python generate.py output with Inkscape, Poppler and Pillow.",
+      "example_or_check": "Compare the three previews and the A4/A3 sizes. The A4 raster is 2480 × 3508 pixels; use the PDF for vector print output.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
       "id": "OP-270",
       "artifact": "products/OP-270/OP-270_Original_SVG_Icons_and_Stock_Images.zip",
       "sha256": "ad4e861ee33112a4df39fef99c69188f044efd44d75e0a2ed7ff9fffc6693da6",
@@ -1512,6 +1536,30 @@
       "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
     },
     {
+      "id": "OP-126",
+      "artifact": "products/OP-126/OP-126_FieldEnergy_Scenario_Calculator.zip",
+      "sha256": "6fbd84e9fdf91dd638e615b9ac37beeb431231ec4db546941ad132823a7580e2",
+      "batch": "design018",
+      "kind": "ZIP package",
+      "member_count": 11,
+      "file_type_counts": {
+        ".css": 1,
+        ".html": 2,
+        ".js": 1,
+        ".json": 2,
+        ".md": 1,
+        ".py": 3,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Open standalone.html in a modern browser; for the SQLite archive, use Python 3.10+ and run python server.py --port 8766, then visit http://127.0.0.1:8766. Stop with Ctrl+C. Example inputs are fictional.",
+      "example_or_check": "Try the included example: demand 180 kWh and generation 129.6 kWh over 30 days. Edit one load and recalculate; save, reload or export to CSV.",
+      "flags": [],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
       "id": "OP-136",
       "artifact": "products/OP-136/OP-136_IoT_Sensor_Monitoring_Dashboard_Template.zip",
       "sha256": "861b98bf30bf743b64b41158f994781d7540f454ebed71846208bf6cbab2b9bc",
@@ -1625,6 +1673,30 @@
           "line": 10
         }
       ],
+      "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
+    },
+    {
+      "id": "OP-446",
+      "artifact": "products/OP-446/OP-446_FieldCut_Local_Video_Trimmer.zip",
+      "sha256": "7ee56412246518da1ad62050ed12ac5794bd4227ad860da8e4ea587d051cd2d0",
+      "batch": "design018",
+      "kind": "ZIP package",
+      "member_count": 8,
+      "file_type_counts": {
+        ".css": 1,
+        ".html": 1,
+        ".js": 1,
+        ".json": 1,
+        ".md": 1,
+        ".py": 2,
+        ".txt": 1
+      },
+      "workbooks": [],
+      "embedded_exact_mit_license": true,
+      "delivery_edition": null,
+      "first_use": "Install Python 3.10+ plus FFmpeg/FFprobe on PATH (with H.264 and VP9 encoders), run python server.py --port 8767 and open http://127.0.0.1:8767 in a modern browser. Import a file you may edit; select seconds and export format. Stop with Ctrl+C.",
+      "example_or_check": "Try a permitted short clip and a 0.5 to 2.0 second trim. Export MP4 or WebM, download and replay the generated file. The app stores the latest export for each project.",
+      "flags": [],
       "review_limit": "bounded automated content/structure scan and product-specific onboarding review; no native app, independent rights, buyer or sale acceptance"
     },
     {

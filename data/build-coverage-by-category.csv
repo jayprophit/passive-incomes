@@ -2,8 +2,8 @@ name,products,prototype,beta,built,released,idea,spec,any_implementation,impleme
 Artificial intelligence,12,1,0,0,0,11,0,1,8.33,1
 Business technology,240,84,0,0,0,156,0,84,35.0,2
 Commerce,71,2,0,0,0,69,0,2,2.82,0
-Creative technology,82,14,0,0,0,67,1,14,17.07,8
-Digital products,85,34,0,0,0,51,0,34,40.0,1
+Creative technology,82,15,0,0,0,66,1,15,18.29,8
+Digital products,85,35,0,0,0,50,0,35,41.18,1
 Education,45,4,0,0,0,41,0,4,8.89,0
 Engineering,75,10,0,0,0,65,0,10,13.33,0
 Gaming,3,1,0,0,0,2,0,1,33.33,0
@@ -12,4 +12,4 @@ Intellectual property,3,2,0,0,0,1,0,2,66.67,1
 Research and development,48,2,0,0,0,46,0,2,4.17,0
 Scientific intelligence,70,2,0,0,0,67,1,2,2.86,4
 Software,82,10,0,0,0,72,0,10,12.2,6
-Sustainability,29,2,0,0,0,27,0,2,6.9,0
+Sustainability,29,3,0,0,0,26,0,3,10.34,0

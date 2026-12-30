@@ -119,7 +119,7 @@ OP-255,Personal productivity templates,idea,,planned; no artifact to review,,,,n
 OP-256,Research templates,idea,,planned; no artifact to review,,,,not established
 OP-257,Project management templates,idea,,planned; no artifact to review,,,,not established
 OP-258,Digital planners,idea,,planned; no artifact to review,,,,not established
-OP-259,Printable posters,idea,,planned; no artifact to review,,,,not established
+OP-259,Printable posters,prototype,0cff82e003d1ce18b575051640d5c0a7ccb520e8e7bd7d2d08ef611f996dce48,artifact structure/content scan; concise first-use guide,products/OP-259/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-260,Printable charts,idea,,planned; no artifact to review,,,,not established
 OP-261,Printable reference cards,idea,,planned; no artifact to review,,,,not established
 OP-262,Landing-page templates,idea,,planned; no artifact to review,,,,not established
@@ -234,7 +234,7 @@ OP-118,"Mineral, geology and astronomy reference tools",idea,,planned; no artifa
 OP-120,"Archaeology, history and source timelines",idea,,planned; no artifact to review,,,,not established
 OP-122,Environmental impact calculators,idea,,planned; no artifact to review,,,,not established
 OP-124,Waste and resource reduction dashboard,prototype,c36fab17ab300f0f8617bc6de774965e87e37d6c38e2fd9e58321104367e3b70,artifact structure/content scan; concise first-use guide,products/OP-124/README.md,review required,wording review (not proof of unsupported claim): op-124-waste-reduction-dashboard/html/dashboard.html,not established
-OP-126,Energy use and solar assessment calculators,idea,,planned; no artifact to review,,,,not established
+OP-126,Energy use and solar assessment calculators,prototype,6fbd84e9fdf91dd638e615b9ac37beeb431231ec4db546941ad132823a7580e2,artifact structure/content scan; concise first-use guide,products/OP-126/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-127,Battery storage and water monitoring dashboard,idea,,planned; no artifact to review,,,,not established
 OP-130,Original PCB and electronics project designs,idea,,planned; no artifact to review,,,,not established
 OP-131,"Original workshop jigs, fixtures and storage designs",idea,,planned; no artifact to review,,,,not established
@@ -387,7 +387,7 @@ OP-442,Audio recording tools,idea,,planned; no artifact to review,,,,not establi
 OP-443,Audio production plugins,idea,,planned; no artifact to review,,,,not established
 OP-444,Photography editing tools,idea,,planned; no artifact to review,,,,not established
 OP-445,Photography original presets,idea,,planned; no artifact to review,,,,not established
-OP-446,Video editing applications,idea,,planned; no artifact to review,,,,not established
+OP-446,Video editing applications,prototype,7ee56412246518da1ad62050ed12ac5794bd4227ad860da8e4ea587d051cd2d0,artifact structure/content scan; concise first-use guide,products/OP-446/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-447,Video effects,idea,,planned; no artifact to review,,,,not established
 OP-448,Motion templates,prototype,5e27df9aeffa075777a9819e275eba78791f8dec79d7a2b671d37ac210e1b652,artifact structure/content scan; concise first-use guide,products/OP-448/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-449,Graphics design assets,idea,,planned; no artifact to review,,,,not established

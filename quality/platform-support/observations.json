@@ -126,5 +126,20 @@
         "sha256": "1ad0f494480c474327d157157866effd763b8bd24f3236355810128015cf282c"
       }
     ]
+  },
+  "native_design_batch018": {
+    "ids": [
+      "OP-126",
+      "OP-259",
+      "OP-446"
+    ],
+    "observed": "Linux local HTTP and SQLite, Python/JS calculation parity, actual native FFmpeg synthetic video import and decoded trimmed MP4/WebM downloads, Inkscape PDF and raster poster checks.",
+    "limitations": "No physical print, measured energy, audio-path, device-browser or other OS qualification; no independent acceptance.",
+    "evidence": [
+      {
+        "path": "products/evidence/batch-design018-native-tests.json",
+        "sha256": "8844209458e4e9e9a52c3dfff8a7d60f50bbbc10fa90e3b8f0643130b183caa9"
+      }
+    ]
   }
 }

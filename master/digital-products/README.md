@@ -12,7 +12,7 @@
 | Subjects | 8 |
 | Launch phases | W1 (85) |
 | Price span (listed prices) | £3–£60 |
-| Build status | `idea` (51), `prototype` (34) |
+| Build status | `idea` (50), `prototype` (35) |
 
 ## Subjects in this category
 
@@ -109,7 +109,7 @@
 | [OP-790](professional-administration/op-790-digital-agency-service-catalogue-and-delivery-pack/README.md) | Digital agency service catalogue and delivery pack | Professional administration | W1 | £10–£50 per toolkit / licence | `prototype` |
 | [OP-793](professional-administration/op-793-digital-asset-licensing-and-commercial-rights-review-pack/README.md) | Digital asset licensing and commercial rights review pack | Professional administration | W1 | £10–£50 per toolkit / licence | `prototype` |
 | [OP-091](publications-and-intellectual-property/op-091-digital-planners-and-printable-reference-cards/README.md) | Digital planners and printable reference cards | Publications and intellectual property | W1 | £3–£30 per pack | `prototype` |
-| [OP-259](publications-and-intellectual-property/op-259-printable-posters/README.md) | Printable posters | Publications and intellectual property | W1 | £3–£50 per download or pack | `idea` |
+| [OP-259](publications-and-intellectual-property/op-259-printable-posters/README.md) | Printable posters | Publications and intellectual property | W1 | £3–£50 per download or pack | `prototype` |
 | [OP-260](publications-and-intellectual-property/op-260-printable-charts/README.md) | Printable charts | Publications and intellectual property | W1 | £3–£50 per download or pack | `idea` |
 | [OP-261](publications-and-intellectual-property/op-261-printable-reference-cards/README.md) | Printable reference cards | Publications and intellectual property | W1 | £3–£50 per download or pack | `idea` |
 | [OP-001](construction-and-infrastructure/op-001-timesheet-and-pay-tracker/README.md) | Timesheet and pay tracker | Construction and infrastructure | W1 | £5–£20 per licence | `prototype` |
