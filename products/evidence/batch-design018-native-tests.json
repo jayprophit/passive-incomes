@@ -1,0 +1,133 @@
+{
+  "batch": "design018",
+  "date": "2026-12-30",
+  "environment": {
+    "platform": "Linux workspace",
+    "Python": "3.12.16",
+    "Node": "v24.24.0",
+    "FFmpeg": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+    "Inkscape": "Inkscape 1.4 (e7c3feb100, 2024-10-09)"
+  },
+  "scope": "Local app behavior and native video export and print format checks; no physical print, device-wide or independent review.",
+  "checks": {
+    "OP-126": {
+      "test_results": "test_api_persistence (__main__.Tests.test_api_persistence) ... ok\ntest_browser_calculation_parity (__main__.Tests.test_browser_calculation_parity) ... ok\ntest_math (__main__.Tests.test_math) ... ok\ntest_zero_and_invalid (__main__.Tests.test_zero_and_invalid) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 1.433s\n\nOK",
+      "execution": "actual loopback HTTP with temporary SQLite database",
+      "scope": "Local Linux Python and JavaScript calculation parity, actual HTTP archive/restart/delete. The model uses entered assumptions, not measured energy, actual self-consumption or a generation forecast. Actual device-browser interactions and remote hosting remain unqualified."
+    },
+    "OP-446": {
+      "test_results": "test_real_clip_lifecycle (__main__.Tests.test_real_clip_lifecycle) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 2.986s\n\nOK",
+      "execution": "actual loopback HTTP with temporary SQLite database",
+      "scope": "Actual Linux HTTP import and trim; silent synthetic 3s video yielded two decoded 1.5s exports. Files limited to 32 MiB, 120 seconds and 1920x1080 equivalent pixel count. Audio handling, other operating systems and real device-browser interactions not qualified; local trusted media only, not an internet service."
+    },
+    "OP-259": {
+      "solar-arc": {
+        "A4": {
+          "mm": [
+            210,
+            297
+          ],
+          "pdf_points": [
+            595.276,
+            841.89
+          ]
+        },
+        "A3": {
+          "mm": [
+            297,
+            420
+          ],
+          "pdf_points": [
+            841.89,
+            1190.55
+          ]
+        },
+        "PNG": {
+          "pixels": [
+            2480,
+            3508
+          ],
+          "dpi_requested": 300
+        }
+      },
+      "tidal-lines": {
+        "A4": {
+          "mm": [
+            210,
+            297
+          ],
+          "pdf_points": [
+            595.276,
+            841.89
+          ]
+        },
+        "A3": {
+          "mm": [
+            297,
+            420
+          ],
+          "pdf_points": [
+            841.89,
+            1190.55
+          ]
+        },
+        "PNG": {
+          "pixels": [
+            2480,
+            3508
+          ],
+          "dpi_requested": 300
+        }
+      },
+      "terrace-grid": {
+        "A4": {
+          "mm": [
+            210,
+            297
+          ],
+          "pdf_points": [
+            595.276,
+            841.89
+          ]
+        },
+        "A3": {
+          "mm": [
+            297,
+            420
+          ],
+          "pdf_points": [
+            841.89,
+            1190.55
+          ]
+        },
+        "PNG": {
+          "pixels": [
+            2480,
+            3508
+          ],
+          "dpi_requested": 300
+        }
+      }
+    }
+  },
+  "artifacts": {
+    "products/OP-126/OP-126_FieldEnergy_Scenario_Calculator.zip": {
+      "sha256": "6fbd84e9fdf91dd638e615b9ac37beeb431231ec4db546941ad132823a7580e2",
+      "bytes": 15739,
+      "member_count": 11,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-259/OP-259_FieldPrint_Geometric_Poster_Trio.zip": {
+      "sha256": "0cff82e003d1ce18b575051640d5c0a7ccb520e8e7bd7d2d08ef611f996dce48",
+      "bytes": 1571016,
+      "member_count": 20,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-446/OP-446_FieldCut_Local_Video_Trimmer.zip": {
+      "sha256": "7ee56412246518da1ad62050ed12ac5794bd4227ad860da8e4ea587d051cd2d0",
+      "bytes": 10527,
+      "member_count": 8,
+      "zip_integrity": "PASS"
+    }
+  }
+}

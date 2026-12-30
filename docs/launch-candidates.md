@@ -8,7 +8,7 @@ These are proposed offers using existing prototype artifacts. The ranges and lau
 | [OP-011](../products/OP-011/README.md) | Contractor-administration starter bundle | £30–100 | 3–7 days | Confirm actual construction workflow fit, Excel compatibility and bundle delivery; not a safety/compliance product |
 | [OP-006](../products/OP-006/README.md) | AI engineering prompt pack and guided setup | £10–30 | 2–3 days | Use case demonstration, human review across target tools, feedback and delivery |
 | [OP-768](../products/OP-768/README.md) | Creator editorial calendar and management kit | £5–30 | 3–14 days after validation | Demonstrate linked content records, customer test, rights and checkout/delivery |
-| [OP-092](../products/OP-092/README.md) | Original landing page template plus customisation | £10–100 | 3–7 days | Actual target browser/viewport tests, accessible interactions, buyer feedback and edited demo |
+| [OP-092](../products/OP-092/README.md) | Original landing page template plus customisation | £10–100 | 3–7 days | Free v0.2 customization edition available; actual device, full accessibility, buyer feedback and approved fulfilment outstanding |
 | [OP-784](../products/OP-784/README.md) | Local CMS plugin starter for developers | £10–60 | 3–14 days after validation | Specific host compatibility and security review; no WordPress or proprietary CMS compatibility claim |
 | [OP-794](../products/OP-794/README.md) | Searchable offline documentation kit | £10–50 | 3–14 days after validation | Native browser and accessibility checks, real documentation use case and delivery |
 
@@ -40,3 +40,7 @@ The v0.2 licensed editions of the three spreadsheet pilot offers preserve the or
 ## Native and specific pilot qualification
 
 See the [Calc execution evidence](../quality/dispositions/spreadsheet-native/README.md), [native Chrome verification procedure](../quality/dispositions/pilot-browser/README.md), and [prompt, creator and local CMS workflow exercises](../quality/dispositions/pilot-workflows/README.md). Preserve the exact original and delivery edition hashes. These are bounded engineering checks, not customer demand, Microsoft Excel, a full accessibility review or live commercial acceptance.
+
+### OP-092 free customization edition
+
+The [versioned free customization ZIP](../products/OP-092/delivery/OP-092_Customization_Edition_v0.2.zip) retains the exact original MIT package. It adds a local no-code editor for plain copy, fixed palettes and internal navigation, draft JSON backup/reopen, sandboxed preview and export of standalone script-free HTML with the exact licence embedded. Existing original preview delivery is unchanged. This is a reusable prototype, not a paid product or actual deployment. Paid adaptation/support would have to add genuine scoped service beyond the free files, with buyer validation, pricing and actual approved delivery. See the [package and evidence](../products/OP-092/README.md).

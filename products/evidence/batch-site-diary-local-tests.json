@@ -1,0 +1,22 @@
+{
+  "batch": "site-diary",
+  "product": "OP-195",
+  "artifact": "products/OP-195/OP-195_Site_Diary.zip",
+  "sha256": "b7393f459f358549041b512953f341432df8354f31070890a013fcdd2083a9e6",
+  "checks": [
+    {
+      "test": "test_exact_zip_and_model",
+      "result": "PASS",
+      "runtime": "Node 24.24.0 JavaScript; packaged model extracted, ZIP members byte-matched",
+      "scope": "valid dates, required fields, invalid shifts/unknown fields, bounds, backup roundtrip, CSV formula escaping and quoting"
+    },
+    {
+      "test": "test_browser_packaged_backup_restore_download_print",
+      "result": "NOT_RUN_LOCALLY",
+      "reason": "Local ChromeDriver unavailable; hosted workflow must exercise actual package UI"
+    }
+  ],
+  "qualified_as": "prototype only",
+  "native_ipad_verified": false,
+  "commercial_release_ready": false
+}

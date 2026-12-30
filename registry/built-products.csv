@@ -55,7 +55,7 @@ OP-191,Cash flow forecasting,Business technology,Construction and infrastructure
 OP-192,Profit and loss dashboard,Business technology,Construction and infrastructure,idea,,,,,
 OP-193,Complete small business management suite,Business technology,Construction and infrastructure,idea,,,,,
 OP-194,Self-employed earnings calculator,Business technology,Construction and infrastructure,idea,,,,,
-OP-195,Site diary,Business technology,Construction and infrastructure,idea,,,,,
+OP-195,Site diary,Business technology,Construction and infrastructure,prototype,https://github.com/jayprophit/passive-incomes/tree/main/products/OP-195,https://github.com/jayprophit/passive-incomes/blob/main/products/OP-195/OP-195_Site_Diary.zip,Dot-assisted,2026-12-29,"Portable offline daily progress/handover diary. Actual packaged JavaScript model validates dates, input and backup; CSV formula-like text escaped, print draft. Local model tests passed; physical device, independent, buyer, accessibility and commercial gates open. Not incident, safety or compliance reporting."
 OP-196,Site reporting templates,Business technology,Construction and infrastructure,idea,,,,,
 OP-197,Shift planning dashboard,Business technology,Construction and infrastructure,prototype,https://github.com/jayprophit/passive-incomes/tree/main/products/OP-197,https://github.com/jayprophit/passive-incomes/blob/main/products/OP-197/OP-197_Shiftbook_Report_v0.1.0.zip,Kai (AI-assisted),2026-12-29,"Shiftbook component for shift planning dashboard. Tested the extracted command and browser calculation against synthetic shifts. Physical device, independent, rights, customer and delivery checks remain open."
 OP-198,Supervisor administration bundle,Business technology,Construction and infrastructure,idea,,,,,
@@ -119,7 +119,7 @@ OP-255,Personal productivity templates,Digital products,Small business productiv
 OP-256,Research templates,Digital products,Small business productivity,idea,,,,,
 OP-257,Project management templates,Digital products,Small business productivity,idea,,,,,
 OP-258,Digital planners,Digital products,Small business productivity,idea,,,,,
-OP-259,Printable posters,Digital products,Publications and intellectual property,idea,,,,,
+OP-259,Printable posters,Digital products,Publications and intellectual property,prototype,https://github.com/jayprophit/passive-incomes/tree/main/products/OP-259,https://github.com/jayprophit/passive-incomes/blob/main/products/OP-259/OP-259_FieldPrint_Geometric_Poster_Trio.zip,Kai (AI-assisted),2026-12-30,"Native PDF dimensions, raster rendering and PNG dimensions checked; previews visually inspected. No physical printer, color proof, photographic-content or buyer qualification. Product-specific rights, customer and commercial-delivery qualification outstanding."
 OP-260,Printable charts,Digital products,Publications and intellectual property,idea,,,,,
 OP-261,Printable reference cards,Digital products,Publications and intellectual property,idea,,,,,
 OP-262,Landing-page templates,Digital products,Small business productivity,idea,,,,,
@@ -234,7 +234,7 @@ OP-118,"Mineral, geology and astronomy reference tools",Scientific intelligence,
 OP-120,"Archaeology, history and source timelines",Scientific intelligence,Scientific intelligence,idea,,,,,
 OP-122,Environmental impact calculators,Scientific intelligence,Scientific intelligence,idea,,,,,
 OP-124,Waste and resource reduction dashboard,Sustainability,Sustainability and industrial efficiency,prototype,https://github.com/jayprophit/passive-incomes/tree/main/products/OP-124,https://github.com/jayprophit/passive-incomes/blob/main/products/OP-124/OP-124_Waste_and_Resource_Reduction_Dashboard.zip,Pi (AI-assisted),2026-12-29,Batch 011 gap-closure original prototype pack; ZIP/JSON/HTML structural checks pass; scientific/engineering/safety/legal/financial and customer validation outstanding.
-OP-126,Energy use and solar assessment calculators,Sustainability,Sustainability and industrial efficiency,idea,,,,,
+OP-126,Energy use and solar assessment calculators,Sustainability,Sustainability and industrial efficiency,prototype,https://github.com/jayprophit/passive-incomes/tree/main/products/OP-126,https://github.com/jayprophit/passive-incomes/blob/main/products/OP-126/OP-126_FieldEnergy_Scenario_Calculator.zip,Kai (AI-assisted),2026-12-30,"Local Linux Python and JavaScript calculation parity, actual HTTP archive/restart/delete. The model uses entered assumptions, not measured energy, actual self-consumption or a generation forecast. Actual device-browser interactions and remote hosting remain unqualified. Product-specific rights, customer and commercial-delivery qualification outstanding."
 OP-127,Battery storage and water monitoring dashboard,Sustainability,Sustainability and industrial efficiency,idea,,,,,
 OP-130,Original PCB and electronics project designs,Engineering,Engineering and physical products,idea,,,,,
 OP-131,"Original workshop jigs, fixtures and storage designs",Engineering,Engineering and physical products,idea,,,,,
@@ -267,7 +267,7 @@ OP-303,Fleet management,Business technology,Construction and infrastructure,idea
 OP-304,Vehicle maintenance tracker,Business technology,Construction and infrastructure,idea,,,,,
 OP-305,Delivery route planner,Business technology,Construction and infrastructure,idea,,,,,
 OP-306,Defect reporting,Business technology,Construction and infrastructure,idea,,,,,
-OP-307,Equipment hire management,Business technology,Construction and infrastructure,idea,,,,,
+OP-307,Equipment hire management,Business technology,Construction and infrastructure,prototype,https://github.com/jayprophit/passive-incomes/tree/main/products/OP-307,https://github.com/jayprophit/passive-incomes/blob/main/products/OP-307/OP-307_Equipment_Hire_Board.zip,Dot-assisted,2026-12-29,"Portable offline hire board: validated booking dates, status/issue/return records, case-insensitive unique hire references, review-date return reminders, JSON backup/reopen, CSV and print. Local model tests passed; device, PDF, accessibility, buyer and commercial gates open. No hire agreement, payment, actual availability or safety claim."
 OP-308,Weather monitoring,Business technology,Construction and infrastructure,idea,,,,,
 OP-309,Environmental monitoring,Business technology,Construction and infrastructure,idea,,,,,
 OP-310,Site induction record,Business technology,Construction and infrastructure,idea,,,,,
@@ -387,7 +387,7 @@ OP-442,Audio recording tools,Creative technology,Creative audio,idea,,,,,
 OP-443,Audio production plugins,Creative technology,Creative audio,idea,,,,,
 OP-444,Photography editing tools,Creative technology,Creative audio,idea,,,,,
 OP-445,Photography original presets,Creative technology,Creative audio,idea,,,,,
-OP-446,Video editing applications,Creative technology,Creative audio,idea,,,,,
+OP-446,Video editing applications,Creative technology,Creative audio,prototype,https://github.com/jayprophit/passive-incomes/tree/main/products/OP-446,https://github.com/jayprophit/passive-incomes/blob/main/products/OP-446/OP-446_FieldCut_Local_Video_Trimmer.zip,Kai (AI-assisted),2026-12-30,"Actual Linux HTTP import and trim; silent synthetic 3s video yielded two decoded 1.5s exports. Files limited to 32 MiB, 120 seconds and 1920x1080 equivalent pixel count. Audio handling, other operating systems and real device-browser interactions not qualified; local trusted media only, not an internet service. Product-specific rights, customer and commercial-delivery qualification outstanding."
 OP-447,Video effects,Creative technology,Creative audio,idea,,,,,
 OP-448,Motion templates,Creative technology,Creative audio,prototype,https://github.com/jayprophit/passive-incomes/tree/main/products/OP-448,https://github.com/jayprophit/passive-incomes/blob/main/products/OP-448/OP-448_FieldMotion_Silent_Backgrounds.zip,Kai (AI-assisted),2026-12-29,"Native FFmpeg full decode, dimensions, frame count, silence and frame-difference tests. Specific editor compatibility and continuous looping behaviour remain unverified. Product-specific rights, customer and commercial-delivery qualification outstanding."
 OP-449,Graphics design assets,Creative technology,Creative audio,idea,,,,,

@@ -1,0 +1,26 @@
+{
+  "batch": "design018",
+  "date": "2026-12-30",
+  "stage": "prototype",
+  "validation": "Actual local HTTP, JavaScript and native FFmpeg plus PDF and PNG checks; no independent or commercial acceptance.",
+  "files": {
+    "products/OP-126/OP-126_FieldEnergy_Scenario_Calculator.zip": {
+      "sha256": "6fbd84e9fdf91dd638e615b9ac37beeb431231ec4db546941ad132823a7580e2",
+      "bytes": 15739,
+      "member_count": 11,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-259/OP-259_FieldPrint_Geometric_Poster_Trio.zip": {
+      "sha256": "0cff82e003d1ce18b575051640d5c0a7ccb520e8e7bd7d2d08ef611f996dce48",
+      "bytes": 1571016,
+      "member_count": 20,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-446/OP-446_FieldCut_Local_Video_Trimmer.zip": {
+      "sha256": "7ee56412246518da1ad62050ed12ac5794bd4227ad860da8e4ea587d051cd2d0",
+      "bytes": 10527,
+      "member_count": 8,
+      "zip_integrity": "PASS"
+    }
+  }
+}

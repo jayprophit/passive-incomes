@@ -1,0 +1,91 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Equipment Hire Board</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef3f4;color:#18313d;font:1rem/1.5 system-ui,sans-serif}main{max-width:68rem;margin:auto;padding:1rem}h1,h2{line-height:1.2}h1{font-size:clamp(1.6rem,5vw,2.5rem)}header{border-bottom:3px solid #17646a}.note{background:#fff;border-left:4px solid #17646a;padding:.8rem;margin:1rem 0}fieldset{min-inline-size:0;border:1px solid #a8bdc0;background:white;border-radius:.5rem;padding:1rem;margin:0 0 1rem}legend,label{font-weight:700}label{display:block;margin:.4rem 0 .2rem}input,select,textarea{font:inherit;display:block;width:100%;max-width:100%;padding:.6rem;border:1px solid #769195;border-radius:.3rem;background:white;color:inherit}textarea{min-height:4rem}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.6rem}button{font:inherit;font-weight:650;background:#17646a;color:white;border:1px solid #17646a;border-radius:.35rem;padding:.6rem .9rem;cursor:pointer}button.secondary{background:white;color:#17646a}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #e9a622;outline-offset:2px}.actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem}#status{min-height:1.5em;font-weight:600}.error{color:#a32020}#board{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:.7rem}.card{background:white;border:1px solid #a8bdc0;border-radius:.5rem;padding:.8rem;overflow-wrap:anywhere}.card h3{margin:0 0 .4rem}.card p{margin:.4rem 0}.overdue{border-left:5px solid #a32020}.badge{font-weight:700}.hint{font-size:.9rem}@media print{body{background:white}main{max-width:none;padding:0}#editor,#toolbar,#status,.actions,#privacy{display:none}#board{display:block}.card{margin:.6rem 0;break-inside:avoid}}
+</style></head><body><main><header><h1>Equipment Hire Board</h1><p>Offline booking, issue and return record · prototype</p></header>
+<p class="note">Administrative tracking only, not a hire agreement, booking confirmation, inventory availability, payment, equipment inspection or permission to use equipment. Use required safety and business processes separately. No autosave: save JSON and keep your own backup.</p>
+<form id="editor" novalidate><fieldset><legend id="editorTitle">Add hire record</legend>
+<div class="grid">
+<div><label for="ref">Hire reference *</label><input id="ref" maxlength="40" placeholder="HIRE-001"></div>
+<div><label for="item">Equipment description *</label><input id="item" maxlength="120" placeholder="Equipment type / identifier"></div>
+<div><label for="site">Site / job reference *</label><input id="site" maxlength="80" placeholder="JOB-001"></div>
+<div><label for="quantity">Quantity *</label><input id="quantity" type="number" min="1" max="9999" step="1" value="1"></div>
+<div><label for="start">Planned start *</label><input id="start" type="date"></div>
+<div><label for="due">Planned return due *</label><input id="due" type="date"></div>
+<div><label for="state">Record status *</label><select id="state"><option value="planned">Planned</option><option value="out">Issued / out</option><option value="returned">Returned</option><option value="cancelled">Cancelled</option></select></div>
+<div><label for="issued">Actual issue date (if issued)</label><input id="issued" type="date"></div>
+<div><label for="returned">Actual return date (if returned)</label><input id="returned" type="date"></div>
+</div>
+<label for="notes">Reference or administrative notes</label><textarea id="notes" maxlength="1000"></textarea>
+<div class="actions"><button type="button" id="save">Save record</button><button type="button" class="secondary" id="clearEditor">Clear form</button></div>
+<p class="hint">Saving changes this page's in-memory record list only. Export JSON before closing. Avoid names, addresses, contact details and confidential site information.</p></fieldset></form>
+<section id="toolbar"><fieldset><legend>Report and backup</legend><div class="grid"><div><label for="asOf">Review date *</label><input id="asOf" type="date"></div><div><label for="filter">Show records</label><select id="filter"><option value="all">All statuses</option><option value="planned">Planned</option><option value="out">Issued / out</option><option value="overdue">Overdue return reminders</option><option value="returned">Returned</option><option value="cancelled">Cancelled</option></select></div></div><div class="actions"><button id="backup" type="button">Save JSON backup</button><button id="csv" type="button">Export all records CSV</button><button id="print" type="button">Print visible board</button></div><label for="importFile">Reopen your JSON backup (up to 512 KB)</label><input id="importFile" type="file" accept=".json,application/json"></fieldset></section>
+<div id="status" role="status" aria-live="polite"></div><h2>Hire records</h2><p id="summary"></p><div id="board"></div>
+<p id="privacy">No server, account or external requests. Backups contain your entered records and should stay in authorised private storage. Reminder calculations refer only to recorded dates and status, never actual equipment condition or location.</p>
+<script id="model">
+"use strict";
+const HireBoard=(()=>{
+const fields=["ref","item","site","quantity","start","due","state","issued","returned","notes"];
+const labels=["Hire reference","Equipment description","Job reference","Quantity","Planned start","Planned return due","Record status","Actual issue","Actual return","Notes"];
+const max=200,maxBytes=524288,schema="equipment-hire-board/v1";
+const fail=m=>{throw Error(m)};
+function date(s){if(typeof s!=="string"||!/^\d{4}-\d{2}-\d{2}$/.test(s)||s<"1900-01-01"||s>"2199-12-31")return false;let d=new Date(s+"T00:00:00Z");return Number.isFinite(d.getTime())&&d.toISOString().slice(0,10)===s}
+function reportDate(s){if(!date(s))fail("Enter a valid review date.");return s}
+function text(v,n,label,required=false){if(typeof v!=="string"||/[\x00-\x08\x0B\x0C\x0E-\x1F\x7F]/.test(v))fail("Invalid "+label);v=v.replace(/\r\n?/g,"\n").trim();if(v.length>n||required&&!v)fail(label+" is required or too long.");return v}
+function normalize(r){
+ if(!r||Object.getPrototypeOf(r)!==Object.prototype||Object.keys(r).length!==fields.length||fields.some(k=>!Object.hasOwn(r,k)))fail("Unexpected or missing record fields.");
+ let ref=text(r.ref,40,"hire reference",true);if(!/^[A-Za-z0-9][A-Za-z0-9_.-]*$/.test(ref))fail("Hire reference must use letters, digits, period, underscore or hyphen.");
+ let item=text(r.item,120,"equipment description",true),site=text(r.site,80,"job reference",true),notes=text(r.notes,1000,"notes");
+ if(typeof r.quantity!=="number"||!Number.isInteger(r.quantity)||r.quantity<1||r.quantity>9999)fail("Quantity must be a whole number from 1 to 9999.");
+ if(!date(r.start)||!date(r.due)||r.due<r.start)fail("Planned dates must be real and return due cannot precede the start.");
+ if(!["planned","out","returned","cancelled"].includes(r.state))fail("Unknown record status.");
+ if(typeof r.issued!=="string"||typeof r.returned!=="string")fail("Actual dates must be text.");
+ if(["planned","cancelled"].includes(r.state)&&(r.issued||r.returned))fail("Planned or cancelled record must have no actual dates.");
+ if(r.state==="out"&&(!date(r.issued)||r.returned))fail("Issued record needs actual issue date and no return date.");
+ if(r.state==="returned"&&(!date(r.issued)||!date(r.returned)||r.returned<r.issued))fail("Returned record needs real issue and return dates in order.");
+ return {ref,item,site,quantity:r.quantity,start:r.start,due:r.due,state:r.state,issued:r.issued,returned:r.returned,notes}
+}
+const key=r=>r.toUpperCase();
+function validate(list){if(!Array.isArray(list)||list.length>max)fail("A backup must contain no more than 200 records.");let seen=new Set;const out=list.map(r=>{let v=normalize(r),k=key(v.ref);if(seen.has(k))fail("Duplicate hire reference: "+v.ref);seen.add(k);return v});if(new TextEncoder().encode(JSON.stringify({schema,records:out},null,2)+"\n").length>maxBytes)fail("Board too large for a restorable backup (512 KB).");return out}
+function save(list,record,editing=null){const a=validate(list),v=normalize(record);if(editing===null)return validate([...a,v]);const i=a.findIndex(r=>key(r.ref)===key(editing));if(i<0)fail("The record being edited no longer exists.");a[i]=v;return validate(a)}
+function remove(list,ref){const a=validate(list),i=a.findIndex(r=>key(r.ref)===key(ref));if(i<0)fail("Record no longer exists.");return a.filter((_,n)=>n!==i)}
+function flag(r,asOf){r=normalize(r);reportDate(asOf);if(r.state==="out"){if(r.issued>asOf)return "Issue after review date";if(r.due<asOf)return "Overdue";if(r.due===asOf)return "Due today";return "Not yet due"}if(r.state==="returned")return r.returned>asOf?"Return after review date":r.returned>r.due?"Returned after due date":"Returned on/before due date";return "—"}
+function view(list,asOf,filter="all"){let a=validate(list);reportDate(asOf);if(!["all","planned","out","overdue","returned","cancelled"].includes(filter))fail("Unknown filter.");return a.filter(r=>filter==="all"||filter===r.state||filter==="overdue"&&flag(r,asOf)==="Overdue").sort((x,y)=>x.due.localeCompare(y.due)||key(x.ref).localeCompare(key(y.ref)))}
+function backup(list){return JSON.stringify({schema,records:validate(list)},null,2)+"\n"}
+function restore(s){if(typeof s!=="string"||new TextEncoder().encode(s).length>maxBytes)fail("Backup exceeds 512 KB.");let d;try{d=JSON.parse(s)}catch{fail("Invalid JSON.")}if(!d||Object.getPrototypeOf(d)!==Object.prototype||Object.keys(d).length!==2||d.schema!==schema||!Object.hasOwn(d,"records"))fail("Unsupported backup schema.");return validate(d.records)}
+function cell(x){let s=String(x);if(/^[\s\uFEFF]*[=+\-@]/.test(s)||/^[\t\r\n]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'}
+function csv(list,asOf){reportDate(asOf);return "\uFEFF"+[...labels,"Review date","Return reminder"].map(cell).join(",")+"\r\n"+view(list,asOf).map(r=>[...fields.map(k=>r[k]),asOf,flag(r,asOf)].map(cell).join(",")).join("\r\n")+"\r\n"}
+return {fields,labels,date,normalize,validate,save,remove,flag,view,backup,restore,csv};
+})();
+if(typeof module!=="undefined")module.exports=HireBoard;
+</script>
+<script>
+"use strict";
+const $=s=>document.getElementById(s),M=HireBoard;
+let rows=[],editing=null,dirty=false;
+function show(t,bad=false){$("status").textContent=t;$("status").className=bad?"error":"";}
+function today(){let d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-")}
+$("asOf").value=today();
+function reset(){editing=null;$("editorTitle").textContent="Add hire record";for(const k of M.fields)$(k).value="";$("quantity").value="1";$("state").value="planned";}
+function load(r){editing=r.ref;$("editorTitle").textContent="Edit "+r.ref;for(const k of M.fields)$(k).value=r[k];$("ref").focus();}
+function input(){const r=Object.fromEntries(M.fields.map(k=>[k,$(k).value]));r.quantity=/^[0-9]+$/.test(r.quantity)?Number(r.quantity):NaN;return r}
+function p(parent,text,cls=""){const e=document.createElement("p");e.textContent=text;if(cls)e.className=cls;parent.append(e)}
+function button(parent,text,action){const e=document.createElement("button");e.type="button";e.className="secondary";e.textContent=text;e.onclick=action;parent.append(e)}
+function render(){const asOf=$("asOf").value;let list;try{list=M.view(rows,asOf,$("filter").value)}catch(e){show(e.message,true);return}
+ const all=M.view(rows,asOf),over=all.filter(r=>M.flag(r,asOf)==="Overdue").length,due=all.filter(r=>M.flag(r,asOf)==="Due today").length;
+ $("summary").textContent="Review date "+asOf+" · "+list.length+" of "+all.length+" records · "+over+" overdue reminder(s) · "+due+" due today"+(dirty?" · changed this session: verify backup":"");
+ const board=$("board");board.replaceChildren();
+ for(const r of list){const f=M.flag(r,asOf),card=document.createElement("article"),h=document.createElement("h3");card.className="card"+(f==="Overdue"?" overdue":"");card.dataset.ref=r.ref;h.textContent=r.ref+" — "+r.item;card.append(h);
+ p(card,r.state+" | "+f,"badge");p(card,"Job: "+r.site+" | Qty: "+r.quantity);p(card,"Planned: "+r.start+" to "+r.due);p(card,"Actual issue: "+(r.issued||"—")+" | return: "+(r.returned||"—"));if(r.notes)p(card,r.notes);
+ const actions=document.createElement("div");actions.className="actions";button(actions,"Edit "+r.ref,()=>load(r));button(actions,"Remove "+r.ref,()=>{if(confirm("Remove "+r.ref+" from this draft board?")){rows=M.remove(rows,r.ref);if(editing&&editing.toUpperCase()===r.ref.toUpperCase())reset();dirty=true;render();show("Record removed. Export JSON to keep changes.");}});card.append(actions);board.append(card)}
+}
+$("save").onclick=()=>{try{rows=M.save(rows,input(),editing);dirty=true;reset();render();show("Record saved in this page; backup needed.");}catch(e){show(e.message,true)}};
+$("clearEditor").onclick=()=>{if(confirm("Clear the form without saving changes to this record?"))reset()};
+$("filter").onchange=render;$("asOf").onchange=render;
+function download(text,type,name){const url=URL.createObjectURL(new Blob([text],{type})),a=document.createElement("a");a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+$("backup").onclick=()=>{try{download(M.backup(rows),"application/json","equipment-hire-backup.json");render();show("Backup generated. Confirm the download before closing.");}catch(e){show(e.message,true)}};
+$("csv").onclick=()=>{try{download(M.csv(rows,$("asOf").value),"text/csv;charset=utf-8","equipment-hire-records.csv");show("CSV generated for all records.");}catch(e){show(e.message,true)}};
+$("print").onclick=()=>{try{M.view(rows,$("asOf").value,$("filter").value);window.print()}catch(e){show(e.message,true)}};
+$("importFile").onchange=async()=>{const input=$("importFile"),file=input.files[0];try{if(!file)return;if(file.size>524288)throw Error("Backup exceeds 512 KB.");const v=M.restore(await file.text());if((rows.length||editing!==null||$("ref").value)&&!confirm("Replace the current board with this valid backup?"))return;rows=v;reset();dirty=false;render();show("Backup reopened.");}catch(e){show(e.message+" Current board kept.",true)}finally{input.value="";}};
+window.addEventListener("beforeunload",e=>{if(dirty){e.preventDefault();e.returnValue=""}});
+render();
+</script></main></body></html>

@@ -12,7 +12,7 @@
 | Subjects | 3 |
 | Launch phases | W1 (8), W3 (69), W4 (4), W5 (1) |
 | Price span (listed prices) | £3–£300 |
-| Build status | `idea` (67), `prototype` (14), `spec` (1) |
+| Build status | `idea` (66), `prototype` (15), `spec` (1) |
 
 ## Subjects in this category
 
@@ -41,7 +41,7 @@
 | [OP-443](creative-audio/op-443-audio-production-plugins/README.md) | Audio production plugins | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
 | [OP-444](creative-audio/op-444-photography-editing-tools/README.md) | Photography editing tools | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
 | [OP-445](creative-audio/op-445-photography-original-presets/README.md) | Photography original presets | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
-| [OP-446](creative-audio/op-446-video-editing-applications/README.md) | Video editing applications | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
+| [OP-446](creative-audio/op-446-video-editing-applications/README.md) | Video editing applications | Creative audio | W3 | £5–£100 per asset or licence | `prototype` |
 | [OP-447](creative-audio/op-447-video-effects/README.md) | Video effects | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
 | [OP-448](creative-audio/op-448-motion-templates/README.md) | Motion templates | Creative audio | W3 | £5–£100 per asset or licence | `prototype` |
 | [OP-449](creative-audio/op-449-graphics-design-assets/README.md) | Graphics design assets | Creative audio | W3 | £5–£100 per asset or licence | `idea` |

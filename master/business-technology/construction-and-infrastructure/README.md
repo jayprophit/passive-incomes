@@ -4,7 +4,7 @@
 
 **Category:** [Business technology](../README.md) · **Subject:** Construction and infrastructure  
 **Items:** 69 · **Waves:** W1: 37, W3: 32 · **Price span:** £4.99–£100  
-**Build status:** `idea`: 47, `prototype`: 22
+**Build status:** `idea`: 45, `prototype`: 24
 
 > Ergynth, construction, transport, rail, finance, property, retail, logistics, health administration
 
@@ -36,7 +36,7 @@
 | [OP-192](op-192-profit-and-loss-dashboard/README.md) | Profit and loss dashboard | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
 | [OP-193](op-193-complete-small-business-management-suite/README.md) | Complete small business management suite | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
 | [OP-194](op-194-self-employed-earnings-calculator/README.md) | Self-employed earnings calculator | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
-| [OP-195](op-195-site-diary/README.md) | Site diary | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
+| [OP-195](op-195-site-diary/README.md) | Site diary | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-195) |
 | [OP-196](op-196-site-reporting-templates/README.md) | Site reporting templates | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
 | [OP-197](op-197-shift-planning-dashboard/README.md) | Shift planning dashboard | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-197) |
 | [OP-198](op-198-supervisor-administration-bundle/README.md) | Supervisor administration bundle | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
@@ -68,7 +68,7 @@
 | [OP-304](op-304-vehicle-maintenance-tracker/README.md) | Vehicle maintenance tracker | W3 | £5–£50 per licence or month | 1–6 weeks | 1–8 weeks | `idea` | — |
 | [OP-305](op-305-delivery-route-planner/README.md) | Delivery route planner | W3 | £5–£50 per licence or month | 1–6 weeks | 1–8 weeks | `idea` | — |
 | [OP-306](op-306-defect-reporting/README.md) | Defect reporting | W3 | £5–£50 per licence or month | 1–6 weeks | 1–8 weeks | `idea` | — |
-| [OP-307](op-307-equipment-hire-management/README.md) | Equipment hire management | W3 | £5–£50 per licence or month | 1–6 weeks | 1–8 weeks | `idea` | — |
+| [OP-307](op-307-equipment-hire-management/README.md) | Equipment hire management | W3 | £5–£50 per licence or month | 1–6 weeks | 1–8 weeks | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-307) |
 | [OP-308](op-308-weather-monitoring/README.md) | Weather monitoring | W3 | £5–£50 per licence or month | 1–6 weeks | 1–8 weeks | `idea` | — |
 | [OP-309](op-309-environmental-monitoring/README.md) | Environmental monitoring | W3 | £5–£50 per licence or month | 1–6 weeks | 1–8 weeks | `idea` | — |
 | [OP-310](op-310-site-induction-record/README.md) | Site induction record | W3 | £5–£50 per licence or month | 1–6 weeks | 1–8 weeks | `idea` | — |

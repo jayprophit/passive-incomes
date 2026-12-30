@@ -1,0 +1,14 @@
+{
+  "batch": "site-diary",
+  "date": "2026-12-29",
+  "stage": "prototype",
+  "scope": "Offline draft diary with validated JSON backup/reopen, CSV and printable view. No native iPad, buyer, safety, commercial or independent acceptance.",
+  "files": {
+    "products/OP-195/OP-195_Site_Diary.zip": {
+      "sha256": "b7393f459f358549041b512953f341432df8354f31070890a013fcdd2083a9e6",
+      "bytes": 11912,
+      "member_count": 3,
+      "zip_integrity": "PASS"
+    }
+  }
+}

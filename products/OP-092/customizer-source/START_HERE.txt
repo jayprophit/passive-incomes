@@ -1,0 +1,9 @@
+FIELDNOTE — landing-page customization edition v0.2
+
+Extract this ZIP to a private folder. The original public MIT starter package is included unchanged under original/; it is still freely available. Open Customizer.html in an actual browser, not an email/file preview. The fictional Fieldnote sample starts loaded.
+1. Enter accurate project copy and choose one of the three fixed palettes. Update Preview.
+2. Save Draft JSON before closing; reopen it later to continue editing. There is no automatic saving.
+3. Download Static HTML and open the exported file locally. Try keyboard navigation, internal Features/Details links and several window widths. Exported page has no script, form, analytics, hosting, checkout or external request.
+4. Keep the exact included MIT licence with distributed template copies. Your own copy, claims, trademark use and any external assets or content added later require your own review. Test real target devices; do not publish this fictional sample as an actual offer.
+
+The customizer is a free prototype, not a completed commercial listing. Any paid design adaptation/support would need an agreed scope, real buyer validation and explicit release/checkout approval. No generated sales claim or actual customer data. Physical-device/browser compatibility and full accessibility testing remain open.

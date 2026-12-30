@@ -1,0 +1,14 @@
+{
+  "batch": "equipment-hire",
+  "date": "2026-12-29",
+  "stage": "prototype",
+  "scope": "Offline stored-in-memory hire record board, JSON backup, CSV and print; no booking, actual asset availability, safety, buyer or commercial acceptance.",
+  "files": {
+    "products/OP-307/OP-307_Equipment_Hire_Board.zip": {
+      "sha256": "abb510725656059c94421815f50f6282b70de770f00b6c9113630f7dee532464",
+      "bytes": 17422,
+      "member_count": 3,
+      "zip_integrity": "PASS"
+    }
+  }
+}
