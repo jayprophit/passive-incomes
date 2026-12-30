@@ -39,3 +39,5 @@ textarea { min-height:4.5rem; }
 .chart-bar { fill:var(--accent); }
 .chart-label { fill:currentColor; font:11px system-ui, sans-serif; }
 .chart-value { fill:var(--muted); font:11px system-ui, sans-serif; }
+
+.import-result { background:var(--bg); border:1px solid var(--line); border-radius:.4rem; padding:.6rem; overflow:auto; max-height:14rem; font-size:.8rem; white-space:pre-wrap; }

@@ -66,14 +66,16 @@ def run_app(browser_name: str, browser, app_id: str, url: str, viewport_name: st
         page = context.new_page()
         page.on("pageerror", lambda exc: result["errors"].append(f"pageerror: {exc}"))
         page.goto(url + "/", wait_until="networkidle")
-        page.wait_for_function("document.getElementById('app-title').textContent.length > 5", timeout=10000)
-        title = page.locator("#app-title").inner_text()
         expected = "Impact Funding and Governance Platform" if app_id == "OP-881" else "Rewards, Allocation and Compliance Console"
+        page.locator("#app-title", has_text=expected).wait_for(timeout=10000)
+        title = page.locator("#app-title").inner_text()
         result["checks"].append({"check": "title loads", "passed": expected in title})
         tabs = page.locator(".tab").count()
         result["checks"].append({"check": "module tabs render", "passed": tabs >= 5})
         overflow = page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 2")
         result["checks"].append({"check": "no page-level horizontal overflow", "passed": bool(overflow)})
+        result["checks"].append({"check": "summary SVG charts render", "passed": page.locator("#charts svg").count() >= 1})
+        result["checks"].append({"check": "Evidence ZIP link present", "passed": page.locator('a[href="/api/evidence.zip"]').count() == 1})
 
         if app_id == "OP-881":
             page.locator(".tab", has_text="Funding pots").click()
@@ -81,10 +83,10 @@ def run_app(browser_name: str, browser, app_id: str, url: str, viewport_name: st
             page.fill("#f-pot_type", "R&D")
             page.fill("#f-target_amount", "1000")
             page.get_by_role("button", name="Add record").click()
-            page.wait_for_function("document.body.innerText.includes('Browser test pot')", timeout=10000)
+            page.locator(".record", has_text="Browser test pot").first.wait_for(timeout=10000)
             result["checks"].append({"check": "create funding pot via UI", "passed": True})
             page.locator(".tab", has_text="Audit log").click()
-            page.wait_for_function("document.body.innerText.includes('CREATE')", timeout=10000)
+            page.locator(".record", has_text="CREATE").first.wait_for(timeout=10000)
             result["checks"].append({"check": "audit log shows CREATE", "passed": True})
             result["checks"].append({"check": "audit log hides create form", "passed": page.locator("#workspace form").count() == 0})
         else:
@@ -95,12 +97,33 @@ def run_app(browser_name: str, browser, app_id: str, url: str, viewport_name: st
             page.fill("#f-annual_cost", "1000")
             page.fill("#f-one_time_cost", "500")
             page.get_by_role("button", name="Add record").click()
-            page.wait_for_function("document.body.innerText.includes('Browser test stage')", timeout=10000)
+            page.locator(".record", has_text="Browser test stage").first.wait_for(timeout=10000)
             result["checks"].append({"check": "create cost stage via UI", "passed": True})
             page.locator(".tab", has_text="Audit log").click()
-            page.wait_for_function("document.body.innerText.includes('CREATE')", timeout=10000)
+            page.locator(".record", has_text="CREATE").first.wait_for(timeout=10000)
             result["checks"].append({"check": "audit log shows CREATE", "passed": True})
             result["checks"].append({"check": "audit log hides create form", "passed": page.locator("#workspace form").count() == 0})
+        page.locator("#import-panel summary").click()
+        table_name = "pots" if app_id == "OP-881" else "cost_stages"
+        page.select_option("#import-table", table_name)
+        page.select_option("#import-format", "csv")
+        if app_id == "OP-881":
+            page.fill("#import-data", "title,pot_type\nUI imported pot,Community\n")
+            imported_text = "UI imported pot"
+            tab_text = "Funding pots"
+        else:
+            page.fill("#import-data", "stage,start_age,end_age,annual_cost,one_time_cost\nUI imported stage,20,30,1000,500\n")
+            imported_text = "UI imported stage"
+            tab_text = "Lifetime cost stages"
+        page.click("#import-preview-btn")
+        page.locator("#import-result", has_text='"can_commit": true').wait_for(timeout=10000)
+        result["checks"].append({"check": "import preview validates without writing", "passed": True})
+        page.click("#import-commit-btn")
+        page.locator("#import-result", has_text='"imported": 1').wait_for(timeout=10000)
+        result["checks"].append({"check": "import commit creates record", "passed": True})
+        page.locator(".tab", has_text=tab_text).click()
+        page.locator(".record", has_text=imported_text).first.wait_for(timeout=10000)
+        result["checks"].append({"check": "imported record visible in table", "passed": True})
         context.close()
     except Exception as exc:  # noqa: BLE001
         result["errors"].append(str(exc))

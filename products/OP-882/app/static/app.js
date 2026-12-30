@@ -7,7 +7,7 @@ function toast(msg, isError = false) {
 }
 async function api(path, options = {}) {
   const res = await fetch(path, { headers: { "Content-Type": "application/json" }, ...options });
-  if (!res.ok) { let msg = res.status + " " + res.statusText; try { msg = (await res.json()).error || msg; } catch (_) {} throw new Error(msg); }
+  if (!res.ok) { let msg = res.status + " " + res.statusText; let detail = null; try { detail = await res.json(); msg = detail.error || detail.errors || msg; } catch (_) {} const err = new Error(typeof msg === "string" ? msg : JSON.stringify(msg)); err.detail = detail; throw err; }
   return res.status === 204 ? null : res.json();
 }
 function el(tag, text, cls) { const n = document.createElement(tag); if (text !== undefined && text !== null) n.textContent = String(text); if (cls) n.className = cls; return n; }
@@ -125,9 +125,28 @@ async function boot() {
     document.title = state.meta.app_id + " " + state.meta.title;
     $("app-title").textContent = state.meta.title; $("app-desc").textContent = state.meta.description;
     const ul = $("boundaries"); state.meta.boundaries.forEach(b => ul.append(el("li", b)));
+    const sel = $("import-table"); sel.replaceChildren();
+    Object.entries(state.meta.tables).forEach(([name, info]) => { if (info.read_only) return; const o = el("option", info.label); o.value = name; sel.append(o); });
     await loadSummary(); await selectTable(Object.keys(state.meta.tables)[0]);
   } catch (e) { $("app-title").textContent = "Could not load app"; $("app-desc").textContent = e.message; }
 }
+async function runImport(commit) {
+  const table = $("import-table").value; const format = $("import-format").value; const raw = $("import-data").value.trim();
+  if (!table || !raw) { toast("Select a table and enter data", true); return; }
+  const payload = { table, format };
+  try {
+    if (format === "json") { payload.rows = JSON.parse(raw); if (!Array.isArray(payload.rows)) throw new Error("JSON must be an array of row objects"); }
+    else { payload.data = raw; }
+    const rep = await api(commit ? "/api/import/commit" : "/api/import/preview", { method: "POST", body: JSON.stringify(payload) });
+    const pre = $("import-result"); pre.hidden = false; pre.textContent = JSON.stringify(rep, null, 2);
+    toast(commit ? "Import committed: " + (rep.imported || 0) + " row(s)" : "Preview: " + rep.valid + " valid, " + rep.invalid + " invalid");
+    if (commit) { await loadSummary(); await selectTable(table); }
+  } catch (e) {
+    const pre = $("import-result"); pre.hidden = false; pre.textContent = JSON.stringify(e.detail || { error: e.message }, null, 2); toast(e.message, true);
+  }
+}
+$("import-preview-btn").addEventListener("click", () => runImport(false));
+$("import-commit-btn").addEventListener("click", () => runImport(true));
 $("refresh-btn").addEventListener("click", async () => { await loadSummary(); if (state.table) await selectTable(state.table); });
 boot();
 if ("serviceWorker" in navigator) { window.addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(() => {})); }

@@ -45,6 +45,7 @@ cd products/OP-881/app   # or products/OP-882/app
 - Loopback default binding, fail-closed startup for production, optional TLS cert/key flags
 - Body-size limit, parameterised SQL, path-traversal protection
 - `restore.py` validated JSON restore (replaces tables; backup first)
+- **UI import panel:** a collapsible Import JSON / CSV panel uses preview validation then all-or-nothing commit; read-only audit tables are excluded from the selector.
 - **Charts:** pure client-side SVG bar charts show selected summary metrics (recorded flows for OP-881; treasury events and lifetime cost scenarios for OP-882), with no charting library or external request.
 - **Evidence pack export:** `GET /api/evidence.zip` returns a ZIP with `manifest.json` (schema version, boundaries, SHA-256/bytes per file), `summary.json`, `data.json`, `audit.csv` and `README.txt`; it logs an `EXPORT` audit event. See `docs/data-import-and-audit.md`.
 - **Import and audit endpoints:** `POST /api/import/preview` validates JSON rows or CSV text without writing; `POST /api/import/commit` performs all-or-nothing validated insert (max 500 rows), logs an `IMPORT` audit event, and rejects read-only audit tables. See `docs/data-import-and-audit.md`.

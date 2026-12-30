@@ -11,6 +11,8 @@ For both **OP-881 Impact Funding and Governance Platform** and **OP-882 Rewards,
 - No page-level horizontal overflow
 - Create a record through the form (pot for OP-881; cost stage for OP-882)
 - Open the audit log, confirm `CREATE` appears and the create form is hidden for the read-only audit table
+- Confirm summary SVG charts render and the Evidence ZIP link is present
+- Open the Import JSON / CSV panel, preview valid CSV without writing, commit one record and confirm it appears in the module table
 
 ## Files and commands
 - `scripts/platform_browser_qualification.py` — Playwright flow definition
