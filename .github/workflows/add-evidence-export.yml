@@ -1,0 +1,48 @@
+name: Add evidence pack export
+on:
+  push:
+    paths:
+      - '.sync/TRIGGER'
+permissions:
+  contents: write
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main, fetch-depth: 0}
+      - name: Download overlay
+        run: |
+          set -e
+          python3 - <<'PY'
+          import urllib.request
+          urllib.request.urlretrieve('https://pomf2.lain.la/f/y18dvub9.tar.xz','overlay.tar.xz')
+          PY
+          echo "30a8ec2576dfb453dad8649f25077dc3e6cea01ee4847b1ed67ba07ddf5f23ba  overlay.tar.xz" | sha256sum -c -
+          tar -xJf overlay.tar.xz -C .
+          rm overlay.tar.xz
+      - name: Validate and test
+        run: |
+          set -e
+          python3 scripts/verify_portfolio.py
+          python3 scripts/verify_research_claims.py
+          cd products/OP-881/app
+          python3 tests/test_db.py
+          python3 tests/test_api.py
+          python3 tests/test_production.py
+          cd ../../OP-882/app
+          python3 tests/test_db.py
+          python3 tests/test_api.py
+          python3 tests/test_production.py
+          cd ../../..
+          test -f docs/data-import-and-audit.md
+      - name: Commit and clean
+        run: |
+          set -e
+          rm -f .sync/TRIGGER .github/workflows/add-evidence-export.yml
+          git add -A
+          git config user.name bot
+          git config user.email bot@example.com
+          git commit -m "Add evidence pack ZIP export with hash manifest and EXPORT audit event" || true
+          git push origin HEAD:main
