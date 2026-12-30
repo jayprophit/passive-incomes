@@ -210,11 +210,11 @@ OP-208,idea,spreadsheet,title_plan,unqualified,unqualified,unqualified
 OP-209,idea,spreadsheet,title_plan,unqualified,unqualified,unqualified
 OP-210,idea,document_template,division_plan,unqualified,unqualified,unqualified
 OP-211,idea,spreadsheet,title_plan,unqualified,unqualified,unqualified
-OP-212,idea,local_software,title_plan,unqualified,unqualified,unqualified
-OP-213,idea,document_template,title_plan,unqualified,unqualified,unqualified
-OP-214,idea,document_template,division_plan,unqualified,unqualified,unqualified
-OP-215,idea,document_template,division_plan,unqualified,unqualified,unqualified
-OP-216,idea,document_template,division_plan,unqualified,unqualified,unqualified
+OP-212,prototype,web_app,curated,unqualified,unqualified,unqualified
+OP-213,prototype,web_app,curated,unqualified,unqualified,unqualified
+OP-214,prototype,web_app,curated,unqualified,unqualified,unqualified
+OP-215,prototype,web_app,curated,unqualified,unqualified,unqualified
+OP-216,prototype,web_app,curated,unqualified,unqualified,unqualified
 OP-217,idea,document_template,title_plan,unqualified,unqualified,unqualified
 OP-218,idea,document_template,division_plan,unqualified,unqualified,unqualified
 OP-219,idea,document_template,division_plan,unqualified,unqualified,unqualified

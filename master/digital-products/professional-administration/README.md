@@ -4,7 +4,7 @@
 
 **Category:** [Digital products](../README.md) · **Subject:** Professional administration  
 **Items:** 4 · **Waves:** W1: 4 · **Price span:** £5–£50  
-**Build status:** `idea`: 2, `prototype`: 2
+**Build status:** `idea`: 1, `prototype`: 3
 
 > Templates, trackers, printable resources, reference packs, original digital assets
 
@@ -12,7 +12,7 @@
 
 | ID | Opportunity | Wave | Proposed price | Development | Launch | Build status | Built repo |
 |---|---|---|---|---|---|---|---|
-| [OP-213](op-213-property-condition-checklist/README.md) | Property condition checklist | W1 | £5–£30 per pack | 1–4 days | 2–7 days | `idea` | — |
+| [OP-213](op-213-property-condition-checklist/README.md) | Property condition checklist | W1 | £5–£30 per pack | 1–4 days | 2–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-213) |
 | [OP-220](op-220-abandoned-belongings-administrative-checklist/README.md) | Abandoned belongings administrative checklist | W1 | £5–£30 per pack | 1–4 days | 2–7 days | `idea` | — |
 | [OP-790](op-790-digital-agency-service-catalogue-and-delivery-pack/README.md) | Digital agency service catalogue and delivery pack | W1 | £10–£50 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-790) |
 | [OP-793](op-793-digital-asset-licensing-and-commercial-rights-review-pack/README.md) | Digital asset licensing and commercial rights review pack | W1 | £10–£50 per toolkit / licence | 1–5 days (software qualification may require longer) | 3–14 days after validation | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-793) |

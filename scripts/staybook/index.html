@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'self'">
+<title>Staybook · @@TITLE@@</title>
+<style>
+:root{--navy:#142e40;--teal:#156760;--accent:#974222;--rule:#d6dbd8;--paper:#f6f5f0;--dim:#496071}
+*{box-sizing:border-box}
+body{margin:0;color:var(--navy);background:var(--paper);font:1rem/1.55 system-ui,sans-serif}
+main,header{max-width:1120px;margin:auto;padding:0 clamp(15px,4vw,46px)}
+header,.row,.brand,nav{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}
+header{justify-content:space-between;padding-block:18px}
+.brand{font:bold 26px Georgia,serif;letter-spacing:-1px}
+.brand svg{width:39px;height:42px}
+.row{margin:.8rem 0}
+h1,h2,p,dl,dd{margin:0}
+h1{font:normal clamp(2.35rem,5vw,3.7rem)/1.1 Georgia,serif;letter-spacing:-.04em;margin:4px 0 12px}
+h2{font-size:1.18rem;line-height:1.3}
+p{max-width:74ch}
+.note,dt,small{font-size:.91rem;color:var(--dim)}
+button,.import,select,input,textarea{font:inherit;color:var(--navy);background:white;border:1px solid #a9b6bc;border-radius:8px;min-height:44px;padding:.55rem .83rem;max-width:100%;min-width:0}
+button,.import{font-weight:620;cursor:pointer;font-size:.94rem}
+button:hover,.import:hover{border-color:var(--teal);background:#e5f2ed}
+button:disabled{opacity:.54;cursor:default}
+.primary,nav button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:white}
+.primary:hover{background:#0a514c;color:white}
+.link{background:none;border-color:transparent;color:var(--teal);padding-inline:.35rem}
+.danger{color:#9a341e}
+.import{position:relative;display:inline-flex;align-items:center}
+.import input{position:absolute;opacity:0;inset:0;cursor:pointer;width:100%}
+:focus-visible,.import:focus-within{outline:3px solid #c86b28;outline-offset:3px}
+nav{border-top:1px solid var(--rule);padding:17px 0;gap:.4rem}
+nav button{flex:1 1 105px;white-space:nowrap}
+[hidden]{display:none!important}
+.top{border-radius:18px;padding:clamp(15px,3vw,30px);background:#e3ece9;margin:6px 0 18px}
+.eyebrow{font-size:.76rem;letter-spacing:.12em;font-weight:750;text-transform:uppercase;color:var(--teal)}
+#badge{background:#ffe5bd;color:#703400;padding:4px 8px;border-radius:5px;font-weight:bold}
+#metrics{margin-top:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(141px,1fr));gap:9px}
+#metrics div{background:#fff;border-radius:10px;padding:12px 16px}
+#metrics dd{font-size:clamp(1.1rem,2vw,1.4rem);font-variant-numeric:tabular-nums;font-weight:680;overflow-wrap:anywhere}
+#metrics div:first-child{background:var(--navy);color:white}
+#metrics div:first-child dt{color:#c9e3df}
+#detail{font-size:.94rem;margin-top:10px;overflow-wrap:anywhere}
+#actions{justify-content:space-between;margin-bottom:12px}
+#notice{min-height:1.5em;color:var(--accent);font-weight:600;margin:4px 0;overflow-wrap:anywhere}
+#stamp{margin:0 0 13px}
+article,form,section,details{background:white;border-radius:12px;border:1px solid var(--rule);padding:clamp(14px,2.2vw,21px);margin:10px 0}
+details p{margin-top:.65rem}
+summary{cursor:pointer;font-weight:670}
+#records article{border-left:4px solid #74a9a0}
+article dl,.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,185px),1fr))}
+article dl{margin-bottom:9px}
+article dd{font-weight:560;overflow-wrap:anywhere}
+article .out{color:var(--teal)}
+article .row{margin:8px 0 0}
+article button{font-size:.88rem}
+label{font-size:.92rem;font-weight:620;display:block}
+input,select,textarea{display:block;font-size:1rem;font-weight:400;margin-top:4px;width:100%;padding:.55rem}
+input[type=date],input[type=time]{appearance:none}
+textarea{resize:vertical}
+#edit-title{margin-bottom:16px}
+#editor{border:2px solid var(--teal)}
+#error{color:var(--accent);font-weight:600}
+#unit,#currency{max-width:15rem}
+#versions{max-width:520px}
+#tools{padding-top:20px;border-top:1px solid var(--rule);margin:24px 0 40px}
+#tools .note{margin:8px 0}
+#identity{display:flex;gap:10px;flex-wrap:wrap;margin:1rem 0;align-items:end}
+#identity label{flex:1 1 125px;max-width:215px}
+#identity button{height:46px}
+@media(max-width:500px){header{gap:10px}header .row{margin:0;gap:.3rem}header button,header .import{padding:.5rem .58rem;font-size:.86rem}
+#metrics{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}#metrics div:first-child{grid-column:1/-1}
+#metrics div{padding:10px}article dl{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.wide{grid-column:1/-1}
+nav button{font-size:.88rem;padding:.4rem .42rem;flex-basis:85px}}
+@media print{body,main,header,.top{background:white;padding:0;font-size:10pt}nav,form,#actions,#tools,button,.import,#notice,details,.no-print,article .row{display:none!important}
+h1{font-size:24pt}article{break-inside:avoid;padding:9px}article dl{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+#metrics{display:flex;flex-wrap:wrap;margin:12px 0}#metrics div,#metrics div:first-child{background:white;color:black;border:1px solid #888;padding:7px}
+#metrics div:first-child dt{color:black}#metrics dd{font-size:12pt}.top{margin:0}#badge{border:1px solid #555;color:black}}
+</style>
+<header>
+<div class="brand"><svg viewBox="0 0 40 44" aria-hidden="true"><rect width="40" height="44" rx="9" fill="#142e40"/><path fill="#f5cb88" d="M9 36V19a11 11 0 0122 0v17z"/><path d="M15 36V19a5 5 0 0110 0v17z" fill="#17635d"/><circle cx="22" cy="26" r="1.4" fill="white"/></svg>Staybook</div>
+<div class="row no-print">
+<button id="new" class="link">New file</button>
+<label class="import">Open JSON<input type="file" accept=".json,application/json" id="open"></label>
+<button id="save" class="primary">Save JSON</button>
+</div>
+</header>
+<main>
+<nav id="tabs" aria-label="Worksheets"></nav>
+<div class="top">
+<div class="eyebrow"><span id="kicker"></span> &nbsp; <span id="badge" hidden>Practice file</span></div>
+<h1 id="title"></h1>
+<p id="lead"></p>
+<dl id="metrics"></dl>
+<p id="detail"></p>
+</div>
+<div id="actions" class="row">
+<h2 id="count">Entries</h2>
+<div class="row" style="margin:0"><button id="demo">Try example</button><button id="add" class="primary">+ Add entry</button></div>
+</div>
+<p id="notice" role="status"></p>
+<p id="stamp" class="note"></p>
+<form id="editor" hidden>
+<h2 id="edit-title"></h2><div id="fields" class="grid"></div><p id="error" role="alert"></p>
+<div class="row"><button type="submit" class="primary" id="apply">Keep entry</button><button type="button" id="cancel">Cancel</button></div>
+</form>
+<div id="records"></div>
+<details id="how"><summary>How this sheet works</summary><p id="guide"></p><p id="exampleHint"></p></details>
+<p id="boundary" class="note"></p>
+<div id="tools">
+<h2>File and exports</h2>
+<p class="note">Use neutral references. Save JSON before leaving this page. The browser keeps changes in this tab only. Files and local snapshots are unencrypted.</p>
+<div id="identity">
+<label>Unit reference<input id="unit" maxlength="20" value="Unit-1" autocomplete="off"></label>
+<label>Currency<select id="currency"></select></label>
+<button id="settings">Apply settings</button>
+</div>
+<p id="moneyHelp" class="note">Currency is a label for two-decimal amounts. It locks when a charge or statement entry exists. No exchange rates are applied.</p>
+<div class="row"><button id="export">Export sheet CSV</button><button id="print">Print sheet</button><button id="undo" disabled>Undo last change</button></div>
+<p id="scope" class="note"></p>
+<section id="local" hidden>
+<h2>Local archive</h2><p class="note">Save a new copy on this computer. Each snapshot preserves the whole file.</p>
+<div class="row"><button id="store">Save snapshot</button><select id="versions" aria-label="Saved snapshots"></select><button id="restore">Open snapshot</button></div>
+</section>
+<p id="feedback" role="status"></p>
+</div>
+<noscript>Enable JavaScript for the recorder or open the printable forms.</noscript>
+</main>
+<script type="application/json" id="spec">@@SPEC@@</script>
+<script>
+@@MODEL@@
+@@APP@@
+</script>
+</html>

@@ -4,7 +4,7 @@
 
 **Category:** [Digital products](../README.md) · **Subject:** Small business productivity  
 **Items:** 68 · **Waves:** W1: 68 · **Price span:** £3–£60  
-**Build status:** `idea`: 46, `prototype`: 22
+**Build status:** `idea`: 42, `prototype`: 26
 
 > Templates, trackers, printable resources, reference packs, original digital assets
 
@@ -23,10 +23,10 @@
 | [OP-209](op-209-self-updating-workbook-database/README.md) | Self-updating workbook database | W1 | £5–£30 per pack | 1–4 days | 2–7 days | `idea` | — |
 | [OP-210](op-210-formula-builder/README.md) | Formula builder | W1 | £5–£30 per pack | 1–4 days | 2–7 days | `idea` | — |
 | [OP-211](op-211-searchable-excel-reference-interface/README.md) | Searchable Excel reference interface | W1 | £5–£30 per pack | 1–4 days | 2–7 days | `idea` | — |
-| [OP-212](op-212-prorated-accommodation-charge-calculator/README.md) | Prorated accommodation charge calculator | W1 | £5–£30 per pack | 1–4 days | 2–7 days | `idea` | — |
-| [OP-214](op-214-key-handover-record/README.md) | Key handover record | W1 | £5–£30 per pack | 1–4 days | 2–7 days | `idea` | — |
-| [OP-215](op-215-incident-log/README.md) | Incident log | W1 | £5–£30 per pack | 1–4 days | 2–7 days | `idea` | — |
-| [OP-216](op-216-outstanding-money-statement/README.md) | Outstanding money statement | W1 | £5–£30 per pack | 1–4 days | 2–7 days | `idea` | — |
+| [OP-212](op-212-prorated-accommodation-charge-calculator/README.md) | Prorated accommodation charge calculator | W1 | £5–£30 per pack | 1–4 days | 2–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-212) |
+| [OP-214](op-214-key-handover-record/README.md) | Key handover record | W1 | £5–£30 per pack | 1–4 days | 2–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-214) |
+| [OP-215](op-215-incident-log/README.md) | Incident log | W1 | £5–£30 per pack | 1–4 days | 2–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-215) |
+| [OP-216](op-216-outstanding-money-statement/README.md) | Outstanding money statement | W1 | £5–£30 per pack | 1–4 days | 2–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-216) |
 | [OP-217](op-217-payment-request-template/README.md) | Payment request template | W1 | £5–£30 per pack | 1–4 days | 2–7 days | `idea` | — |
 | [OP-218](op-218-service-record/README.md) | Service record | W1 | £5–£30 per pack | 1–4 days | 2–7 days | `idea` | — |
 | [OP-219](op-219-early-vacate-agreement-record/README.md) | Early vacate agreement record | W1 | £5–£30 per pack | 1–4 days | 2–7 days | `idea` | — |

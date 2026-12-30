@@ -27,12 +27,12 @@ source_entry_id: "SRC-0214"
 provenance: "Earlier recovered assets and reference products; Detailed feed ingestion"
 trace_resolution: "New granular opportunity"
 product_folder: "master/digital-products/small-business-productivity/op-212-prorated-accommodation-charge-calculator/"
-build_status: "idea"
-repository_built: null
-artifact_url: null
-built_by: null
-built_at: null
-build_notes: null
+build_status: "prototype"
+repository_built: "https://github.com/jayprophit/passive-incomes/tree/main/products/OP-212"
+artifact_url: "https://github.com/jayprophit/passive-incomes/blob/main/products/OP-212/OP-212_Stay_charges.zip"
+built_by: "Kai (AI-assisted)"
+built_at: "2026-12-30"
+build_notes: "Calendar-month, weekly and nightly charges matched 189 comparison cases. Check the agreed basis separately. Offline HTML, fillable A4 form and optional local Python/SQLite archive. Physical device, independent and commercial acceptance pending."
 ---
 
 # OP-212 — Prorated accommodation charge calculator
@@ -101,12 +101,12 @@ build_notes: null
 
 | Field | Value |
 |---|---|
-| Build status | `idea` |
-| Repository built | _not yet built_ |
-| Artifact / app URL | _none_ |
-| Built by | — |
-| Built at | — |
-| Notes | — |
+| Build status | `prototype` |
+| Repository built | <https://github.com/jayprophit/passive-incomes/tree/main/products/OP-212> |
+| Artifact / app URL | <https://github.com/jayprophit/passive-incomes/blob/main/products/OP-212/OP-212_Stay_charges.zip> |
+| Built by | Kai (AI-assisted) |
+| Built at | 2026-12-30 |
+| Notes | Calendar-month, weekly and nightly charges matched 189 comparison cases. Check the agreed basis separately. Offline HTML, fillable A4 form and optional local Python/SQLite archive. Physical device, independent and commercial acceptance pending. |
 
 **Is this built?** Add the repository URL (and optional app URL) to
 [`registry/built-products.csv`](../../../../registry/built-products.csv) and open a pull request,

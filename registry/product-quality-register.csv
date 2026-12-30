@@ -72,11 +72,11 @@ OP-208,Excel formula examples and templates,idea,,planned; no artifact to review
 OP-209,Self-updating workbook database,idea,,planned; no artifact to review,,,,not established
 OP-210,Formula builder,idea,,planned; no artifact to review,,,,not established
 OP-211,Searchable Excel reference interface,idea,,planned; no artifact to review,,,,not established
-OP-212,Prorated accommodation charge calculator,idea,,planned; no artifact to review,,,,not established
-OP-213,Property condition checklist,idea,,planned; no artifact to review,,,,not established
-OP-214,Key handover record,idea,,planned; no artifact to review,,,,not established
-OP-215,Incident log,idea,,planned; no artifact to review,,,,not established
-OP-216,Outstanding money statement,idea,,planned; no artifact to review,,,,not established
+OP-212,Prorated accommodation charge calculator,prototype,faf1a395f8f8058901e5498769d29563cd9b1b7538b03fc450dbd5e7c740ac37,artifact structure/content scan; concise first-use guide,products/OP-212/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-213,Property condition checklist,prototype,4ca9ed7c8bc561692ecfca09f1e082e33b669b3d99925370d51731e99fd88ef1,artifact structure/content scan; concise first-use guide,products/OP-213/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-214,Key handover record,prototype,dc6847896f460bf9d4c4f19f253938a549de0a533e0d17a96074697053e06f26,artifact structure/content scan; concise first-use guide,products/OP-214/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-215,Incident log,prototype,6b3bcd5a8919d49ec4f5119f52c0e2367a8a33d43ce62a7758c5f88b52d59808,artifact structure/content scan; concise first-use guide,products/OP-215/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-216,Outstanding money statement,prototype,479c859aab1702fab42a18f83b9ae169960d4de07127dcc8423455b2e8b065ca,artifact structure/content scan; concise first-use guide,products/OP-216/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-217,Payment request template,idea,,planned; no artifact to review,,,,not established
 OP-218,Service record,idea,,planned; no artifact to review,,,,not established
 OP-219,Early vacate agreement record,idea,,planned; no artifact to review,,,,not established

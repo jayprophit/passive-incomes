@@ -2,6 +2,10 @@
 
 This is the stable home for public build artifacts corresponding to permanent opportunity IDs. The generated `master/` tree contains catalogue records, not the canonical artifact store.
 
+## Staybook · accommodation records
+
+[Try all five sheets](staybook/README.md) or [open the fillable A4 forms](staybook/Staybook.pdf). Record a stay, compare room condition, count returned keys, follow up an incident and reconcile the statement. Each sheet also has its own offline edition.
+
 ## Field Lab · maker and classroom packs
 
 - [Plotmarks](OP-096/README.md) includes individual DXF and SVG plant labels, a printable layout and a six-name editor. [View the drawings](OP-096/Plotmarks.pdf).
