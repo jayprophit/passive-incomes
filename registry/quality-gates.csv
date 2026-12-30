@@ -1,0 +1,17 @@
+gate_id,gate,measurable_acceptance_criterion,required_evidence,default_status
+G01,Deslop,"No filler, duplicated boilerplate or unsupported marketing language in deliverable / README; bounded scan and human review recorded.",Review record + scan output,not evidenced
+G02,Humanisation,"Purpose, audience, limitations and instructions are clear and written for actual users; no unedited generation traces.",Human review record,not evidenced
+G03,De-duplication,Exact/near-duplicate check within product family and against catalogue performed; differences documented.,Duplicate check output,not evidenced
+G04,De-fluffing / de-bloating,"No empty sections, placeholder paragraphs, excessive files or unused assets; size/contents reviewed.",Manifest summary + review,not evidenced
+G05,Fact-checking,"External facts, figures, standards and claims cited with source/date or labelled unverified/hypothesis.",Claims register + citations,not evidenced
+G06,Functional testing,Documented deterministic tests pass for the deliverable purpose; failures and limits recorded.,Test output + log,not evidenced
+G07,Design refinement,Layout/content review against intended use and constraints; issues resolved or tracked.,Design review record,not evidenced
+G08,Accessibility,"Keyboard, contrast, labels, semantics and viewport checks appropriate to format; remediation recorded.",Accessibility checklist/evidence,not evidenced
+G09,Licence verification,"Artifact assets, code and third-party inputs have recorded rights/licence status.",Licence/rights register,not evidenced
+G10,Security review,"Threat model/checklist, secrets scan, dependency/input validation and applicable controls reviewed.",Security review record,not evidenced
+G11,Performance optimisation,"Measured or bounded size, response time, memory, load or compute limits stated; no unsupported speed claims.",Performance evidence,not evidenced
+G12,Cross-platform testing,Target OS/browser/device matrix tested or compatibility limitations stated.,Qualification matrix/evidence,not evidenced
+G13,Documentation,"First-use guide, requirements, limits, backup/recovery (if software) and support/contact route documented.",Doc links,not evidenced
+G14,Commercial packaging,"Price hypotheses, licence terms, delivery, refunds, support, tax/invoice and checkout route prepared and reviewed.",Commercial pack review,not evidenced
+G15,Independent verification,A qualified person/system not responsible for the build reviews acceptance and records result.,Independent acceptance record,not evidenced
+G16,Evidence manifest,"Artifact hashes, file sizes, versions, commit SHA and test links recorded.",Manifest + commit reference,not evidenced

@@ -1,18 +1,31 @@
-# Universal product factory — bootstrap
+# Universal Product Factory (initial scaffolding)
 
-Initial reusable factory layer for the 882-opportunity portfolio. It does not mass-generate low-quality products or claim commercial readiness.
+**Status:** initial reusable factory infrastructure added 2026-12-30. It does not mass-generate products and does not claim commercial readiness, independent qualification or revenue.
 
-## Pushed now
-- **882-opportunity lifecycle audit snapshot:** `registry/opportunity-lifecycle.csv.gz` (gzip CSV; columns: opportunity_id, product_family, build_status, lifecycle_stage, browser_qualified, independently_qualified, actual_revenue_gbp, artifact_present, manifest_matched). Conservative stages: 696 discovered, 2 requirements-registered, 184 prototype-built; 0 independently qualified, 0 commercial releases, £0 actual revenue.
-- **Factory expansion pack:** `factory/factory-expansion-pack.tar.xz` — compressed pack containing the 17 scaffold files: factory README, 18 product-family catalogues, 16 measurable quality gates, docs, decentralised product-manifest schema/Nostr template, international commercial template, shared full-stack references, audit generator and manifest builder.
+## Purpose
+Turn registered opportunities into appropriate deliverables without rebuilding every product manually:
+- choose the right **product family** and formats;
+- reuse eligible shared components (full-stack modules, templates, generators);
+- require measurable **quality gates** and evidence;
+- record lifecycle status and blockers;
+- keep conventional delivery primary, with optional decentralised/Nostr and blockchain evidence.
 
-## Extract the pack
-```sh
-tar -xJf factory/factory-expansion-pack.tar.xz
-```
+## Structure
+- `product-families.csv` — 18 product families, deliverable formats, build routes and required gates.
+- `decentralised/` — product manifest schema, unsigned Nostr event template and boundary rules. No keys, signing, broadcasting, custody or wallet requirement for customers.
+- `international/` — commercial configuration template for region, language, currency, tax, organisation type and compliance fields. Values are placeholders, not verified tax/legal data.
+- `shared/fullstack/` — extraction note and canonical shared component location for auth/rate-limit/restore/API patterns used by OP-881/OP-882.
 
-## Important status
-- Product family assignment and lifecycle records are conservative generated mappings requiring review.
-- No product is independently qualified, commercially packaged, distributed or revenue-generating.
-- No keys/signing/broadcast/blockchain writes, payments, subscriptions, listings, custody or customer wallets.
-- The expanded loose files and CI workflow run are staged in the overlay; GitHub Actions hosted runners were queued for this repository at push time. The compressed pack preserves all 17 scaffold files in git until the expansion workflow runs.
+## Factory rules
+1. A product must have a real purpose, defined audience and useful formats; do not create superficial count-inflating variants.
+2. Standalone documents, CAD, media and templates do **not** get unnecessary servers. Full-stack applies where frontend/API/data are needed.
+3. Reuse only verified components; never copy AGPL/proprietary code into MIT repository without licence review.
+4. Mark every claim: verified fact, estimate, hypothesis or missing information. No fabricated market sizes, sales or revenue.
+5. Commercial packaging, external listing, payments, subscriptions and paid services require separate authorisation and review.
+6. Customers must not need cryptocurrency or a wallet for ordinary purchases.
+7. Public ledgers must never contain private customer data, credentials or sensitive financial records.
+8. Each deliverable needs an evidence manifest (SHA-256, size, licence, test/qualification links) before commercial claims.
+
+## Useful commands
+- Regenerate portfolio reconciliation: `python3 scripts/build_factory_audit.py`
+- Regenerate product manifest for a product: `python3 scripts/build_product_manifest.py <OP-ID>` (see `factory/decentralised/README.md`)

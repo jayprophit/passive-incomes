@@ -1,0 +1,19 @@
+family_id,product_family,example_deliverables,formats,build_route,required_gates
+PF-01,Full-stack software,Applications; APIs; dashboards; SaaS prototypes,PWA/HTML; Python stdlib API; SQLite; JSON; ZIP; Dockerfile blueprint,Shared scaffold + full-stack tests + browser qualification,G06;G08;G09;G10;G11;G12;G13;G14;G15;G16
+PF-02,Templates,Excel; Word; PDF; presentations; Notion-style templates,XLSX; DOCX; PDF; MD; CSV; JSON,Template generator + formula/content checks + licence review,G01;G02;G03;G05;G06;G09;G13;G16
+PF-03,Engineering,CAD; CAM; schematics; blueprints; specifications,STL; STEP; DXF; SVG; PDF; drawings,Parametric generator + geometry/dimension checks + safety bounds,G05;G06;G09;G12;G13;G16
+PF-04,Manufacturing,3D-print files; CNC paths; print profiles; specs,STL; 3MF; STEP; DXF; G-code template; JSON,Manufacturing profile generator + geometry checks + safety review,G05;G06;G09;G12;G13;G15;G16
+PF-05,Gaming,Models; textures; maps; environments; plugins,GLB; glTF; FBX where authorised; PNG; OBJ; Godot plugin files,Asset generator + engine import tests + licence review,G01;G06;G09;G12;G13;G16
+PF-06,Photography / graphics,Stock images; backgrounds; textures; icons,PNG; SVG; WebP; JPG,Procedural/vector generator + contrast/resolution checks + rights review,G01;G06;G09;G13;G16
+PF-07,Video,Animations; footage; transitions; effects,MP4 H.264; WebM VP9; SVG/CSS; storyboards,Deterministic render + decode/frame checks + cost review,G01;G05;G06;G09;G12;G13;G16
+PF-08,Audio,Sound banks; loops; effects; original music,WAV; FLAC; MIDI; JSON cue sheets,Synthesis/generation + signal checks + human listening note,G01;G05;G06;G09;G13;G16
+PF-09,Education,Courses; worksheets; simulations; curricula,PDF; MD; CSV; HTML; XLSX; JSON,Content design + accuracy/accessibility review + assessment checks,G02;G05;G08;G09;G13;G15;G16
+PF-10,Business / operations,ERP; CRM; management and operational tools,PWA; API; SQLite/Postgres; XLSX; CSV; JSON,Shared scaffold + workflow tests + privacy/security review,G06;G08;G09;G10;G12;G13;G14;G16
+PF-11,Finance,Calculators; accounting tools; analytical software,HTML/JS; XLSX; PWA; API; JSON,Deterministic formula tests + scenario ranges + not-advice notices,G05;G06;G08;G09;G10;G13;G15;G16
+PF-12,Artificial intelligence,Models; workflows; datasets; integrations,Python; JSON/JSONL; ONNX only if authorised; prompt/eval packs,Evaluation harness + data rights review + cost/safety limits,G05;G06;G09;G10;G12;G13;G15;G16
+PF-13,Sustainability,Energy; agriculture; recycling; efficiency tools,HTML; XLSX; CSV; PDF; JSON; API,Measured-input model + assumptions/sources review + safety notes,G05;G06;G09;G13;G15;G16
+PF-14,Intellectual property,Original designs; branding; licensable assets,SVG; PDF; JSON; design source files,Originality/rights check + licence terms + registry record,G01;G05;G09;G13;G14;G16
+PF-15,Developer products,Libraries; SDKs; themes; extensions,Python/JS source; JSON; plugin zips; schemas,Tests + semver/docs + security review + licence check,G06;G09;G10;G13;G16
+PF-16,Decentralised products,Nostr apps; blockchain tools; provenance manifests,Nostr event JSON; signed manifest schema; content-addressed JSON,Adapter-defined integration + dry-run/manifest hashes + no-key security review,G06;G09;G10;G12;G13;G15;G16
+PF-17,Research,Reports; datasets; knowledge products,PDF; MD; CSV; JSON; notebooks,Source register + claims verification + peer review where possible,G01;G05;G09;G13;G15;G16
+PF-18,Physical products,Manufacturing specifications; product designs,PDF; CSV; drawings; STEP/SVG where applicable,Sourcing/safety review + BOM and tolerance checks,G05;G06;G09;G12;G15;G16
