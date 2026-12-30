@@ -25,6 +25,7 @@ The repository remains an append-only product catalogue and evidence library, no
 3. **Traceability register** `registry/deepseek-requirements-traceability.csv` mapping every new opportunity `OP-836`–`OP-882` to an app module, workbook, register, template or research-only entry.
 4. **Reference index** `data/reference/README.md` for the three DeepSeek design extracts.
 5. **Build/CI validation** for the two apps and repository integrity.
+6. **Validated import/audit hardening** — preview/commit JSON/CSV import endpoints, append-only audit log, browser qualification (12/12) and production architecture blueprint.
 
 ## Honest status
 - All opportunity records remain **prototypes, ideas, templates or research registers — zero commercial releases**.

@@ -8,7 +8,8 @@ Run: python3 server.py --port 8080 --host 127.0.0.1
 Never expose directly to the public internet without TLS, authentication and review.
 """
 from __future__ import annotations
-import argparse, json, mimetypes, os, ssl, sys
+import argparse, csv, hashlib, io, json, mimetypes, os, ssl, sys, zipfile
+from datetime import datetime, timezone
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -17,7 +18,7 @@ from urllib.parse import unquote, urlparse
 APP_DIR = Path(__file__).resolve().parent
 STATIC_DIR = APP_DIR / "static"
 sys.path.insert(0, str(APP_DIR))
-from db import AppDB, TABLES, APP_ID, APP_TITLE, APP_DESCRIPTION, BOUNDARIES, META  # noqa: E402
+from db import AppDB, TABLES, APP_ID, APP_TITLE, APP_DESCRIPTION, BOUNDARIES, META, READ_ONLY, SCHEMA_VERSION  # noqa: E402
 import production as prod  # noqa: E402
 
 DEFAULT_DB = "impact.db" if APP_ID == "OP-881" else "rewards.db"
@@ -74,7 +75,7 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         if not self._guard(): return
         parsed = urlparse(self.path); path = unquote(parsed.path)
-        if path == "/api/health": self._json(200, {"ok": True, "app": APP_ID, "title": APP_TITLE, "version": "1.0.0"}); return
+        if path == "/api/health": self._json(200, {"ok": True, "app": APP_ID, "title": APP_TITLE, "version": "1.0.0", "schema_version": SCHEMA_VERSION}); return
         if path == "/api/meta":
             self._json(200, {"app_id": APP_ID, "title": APP_TITLE, "description": APP_DESCRIPTION, "tables": META, "boundaries": BOUNDARIES}); return
         if path == "/api/summary":
@@ -85,6 +86,41 @@ class Handler(BaseHTTPRequestHandler):
             try:
                 body = json.dumps(AppDB(DB_PATH).export_all(), indent=2).encode("utf-8")
                 self._send(200, body, "application/json", {"Content-Disposition": f'attachment; filename="{APP_ID}-export.json"'})
+            except Exception as exc: self._error(500, str(exc))
+            return
+        if path == "/api/evidence.zip":
+            try:
+                dbobj = AppDB(DB_PATH)
+                dbobj.log_event("EXPORT", "evidence zip")
+                exported = dbobj.export_all()
+                summary = dbobj.summary()
+                entries = {}
+                entries["data.json"] = json.dumps(exported, indent=2).encode("utf-8")
+                entries["summary.json"] = json.dumps(summary, indent=2).encode("utf-8")
+                audit_rows = exported.get("audit_events", [])
+                buf = io.StringIO(); cw = csv.DictWriter(buf, fieldnames=["action", "table_name", "record_id", "actor", "details", "created_at"])
+                cw.writeheader()
+                for row in audit_rows:
+                    cw.writerow({k: row.get(k, "") for k in cw.fieldnames})
+                entries["audit.csv"] = buf.getvalue().encode("utf-8")
+                entries["README.txt"] = (f"{APP_ID} evidence export\nGenerated UTC: {datetime.now(timezone.utc).isoformat(timespec='seconds')}\n"
+                    "Prototype records/arithmetic only. Not financial, legal, tax, compliance or security certification. "
+                    "No custody, payments, tokens, payouts, live data or external execution. Verify provenance and backup before use.\n").encode("utf-8")
+                manifest = {"app_id": APP_ID, "title": APP_TITLE, "schema_version": SCHEMA_VERSION,
+                    "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                    "boundaries": BOUNDARIES, "limitations": "Narrow prototype export; not tamper-evident, independent audit or compliance evidence.",
+                    "files": {}}
+                for name, raw in entries.items():
+                    manifest["files"][name] = {"sha256": hashlib.sha256(raw).hexdigest(), "bytes": len(raw)}
+                entries["manifest.json"] = json.dumps(manifest, indent=2).encode("utf-8")
+                zbuf = io.BytesIO()
+                with zipfile.ZipFile(zbuf, "w", zipfile.ZIP_DEFLATED) as z:
+                    for name in sorted(entries): z.writestr(name, entries[name])
+                self._send(200, zbuf.getvalue(), "application/zip", {"Content-Disposition": f'attachment; filename="{APP_ID}-evidence.zip"'})
+            except Exception as exc: self._error(500, str(exc))
+            return
+        if path == "/api/audit":
+            try: self._json(200, AppDB(DB_PATH).list_records("audit_events"))
             except Exception as exc: self._error(500, str(exc))
             return
         if path.startswith("/api/"):
@@ -104,12 +140,48 @@ class Handler(BaseHTTPRequestHandler):
             self._error(404, "unknown API endpoint"); return
         if path.startswith("/api"): self._error(404, "unknown API endpoint"); return
         self._serve_static(path)
+    def _parse_import(self):
+        data = self._read_json()
+        table = data.get("table", "")
+        if table not in TABLES: raise ValueError("unknown or missing table")
+        if table in READ_ONLY: raise PermissionError("read-only table")
+        fmt = str(data.get("format", "json")).lower()
+        if fmt == "json":
+            rows = data.get("rows")
+            if not isinstance(rows, list): raise ValueError("rows must be a list")
+        elif fmt == "csv":
+            text = data.get("data", "")
+            if not isinstance(text, str): raise ValueError("data must be CSV text")
+            rows = list(csv.DictReader(io.StringIO(text)))
+        else:
+            raise ValueError("format must be json or csv")
+        return table, rows
     def do_POST(self):
         if not self._guard(): return
         path = urlparse(self.path).path
+        if path in ("/api/import/preview", "/api/import/commit"):
+            try:
+                table, rows = self._parse_import()
+                if path.endswith("/preview"):
+                    self._json(200, AppDB(DB_PATH).validate_import(table, rows))
+                else:
+                    report = AppDB(DB_PATH).import_records(table, rows)
+                    if report.get("invalid") or not report.get("imported"):
+                        self._json(400, report)
+                    else:
+                        self._json(201, report)
+            except PermissionError as exc:
+                self._error(403, str(exc))
+            except ValueError as exc:
+                self._error(400, str(exc))
+            except Exception as exc:
+                self._error(500, str(exc))
+            return
         parts = path.split("/")
         if len(parts) != 3 or parts[1] != "api" or parts[2] not in TABLES:
             self._error(404, "unknown API endpoint"); return
+        if parts[2] in READ_ONLY:
+            self._error(403, "read-only table"); return
         try: self._json(201, AppDB(DB_PATH).create_record(parts[2], self._read_json()))
         except ValueError as exc: self._error(400, str(exc))
         except Exception as exc: self._error(500, str(exc))
@@ -118,6 +190,8 @@ class Handler(BaseHTTPRequestHandler):
         parts = urlparse(self.path).path.split("/")
         if len(parts) != 4 or parts[1] != "api" or parts[2] not in TABLES:
             self._error(404, "unknown API endpoint"); return
+        if parts[2] in READ_ONLY:
+            self._error(403, "read-only table"); return
         try:
             rid = int(parts[3]); row = AppDB(DB_PATH).update_record(parts[2], rid, self._read_json())
             if row is None: self._error(404, "not found")
@@ -129,6 +203,8 @@ class Handler(BaseHTTPRequestHandler):
         parts = urlparse(self.path).path.split("/")
         if len(parts) != 4 or parts[1] != "api" or parts[2] not in TABLES:
             self._error(404, "unknown API endpoint"); return
+        if parts[2] in READ_ONLY:
+            self._error(403, "read-only table"); return
         try:
             rid = int(parts[3])
             if AppDB(DB_PATH).delete_record(parts[2], rid): self._json(200, {"deleted": rid})

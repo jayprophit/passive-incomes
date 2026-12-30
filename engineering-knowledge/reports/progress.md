@@ -1,12 +1,12 @@
 # Engineering knowledge progress report
 
-**As of:** 2026-12-29 · This report is an adapted Universal Document-to-Architecture knowledge view. Existing authoritative registries (catalogue, build register, quality register, platform/stack matrix) remain authoritative.
+**As of 2026-12-30** · [Catalogue totals](../../data/build-coverage-summary.json) · [Build register](../../registry/built-products.csv) · [Independent review](../universal/coverage-report.json)
 
 ## Measured counts
 
 | Measure | Numerator | Denominator | Notes |
 |---|---:|---:|---|
-| Sources registered | 13 | 13 | 10 tracked sources including external chat/xlsx references |
+| Sources registered | 13 | 13 | Includes external chat and workbook references |
 | Building blocks registered | 25 | 25 | Core reusable engineering patterns/assets |
 | Requirements mapped | 25 | 25 | Each requirement linked to a building block and implementation refs |
 | Building blocks with existing implementation | 22 | 25 | Status field distinguishes partial/implemented/specified |
@@ -15,13 +15,18 @@
 | Decisions recorded | 7 | 7 | ADR log |
 | Verification records | 8 | 8 | Structural/generated evidence snapshots |
 
-## Separate coverage metrics (do not combine into one overall percentage)
+## Portfolio coverage
 
-- **Catalogue coverage:** 835 live opportunities mapped to catalogue/registry/master records (835/835).
-- **Prototype coverage:** 138 prototypes / 835 opportunities = **16.53%** (structural prototype status only; includes 93 appended opportunities).
-- **Commercial release coverage:** 0 / 835 = **0%**.
-- **Independent verification coverage:** 0 / 138 prototypes independently verified by a named human reviewer = **0%** (automated structural checks are not independent verification).
-- **Customer-validation coverage:** 0 recorded paid customer validations.
+| Measure | Current count |
+|---|---:|
+| Catalogue entries | 882 |
+| Prototype entries | 189 of 882 (21.43%) |
+| Specifications awaiting implementation | 2 |
+| Ideas awaiting implementation | 691 |
+| Commercial releases | 0 of 882 |
+| Independently verified prototypes | 0 of 189 |
+
+Some entries share a download. Automated checks cover structure and behaviour. Independent reviews and paid customer trials require separate evidence. The [v3.0.0 snapshot](../checkpoints/2026-12-29-v3.0.0.json) retains the earlier totals.
 
 ## Lifecycle distribution (building blocks)
 

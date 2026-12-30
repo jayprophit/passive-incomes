@@ -5,14 +5,14 @@
   "scope": "Two full-stack local-first PWA prototypes (OP-881, OP-882). Python stdlib API + SQLite + static frontend; tests in packages. Not independently audited, browser-qualified or production-ready.",
   "files": {
     "products/OP-881/OP-881_Impact_Funding_Governance_Platform_App.zip": {
-      "sha256": "265bbef99dd157c71d992bb43335b7fe02fe2dcbd1bbfdffb66b5b1d833785da",
-      "bytes": 20848,
+      "sha256": "dd089bf241717972d8e50562f9698909709fe3907138e714b8a291b41aa8856a",
+      "bytes": 26896,
       "member_count": 18,
       "zip_integrity": "PASS"
     },
     "products/OP-882/OP-882_Rewards_Allocation_Compliance_Console_App.zip": {
-      "sha256": "5c9a8e134a6e310bdfadd3224cd6e450fd32760570923bf17d5fee8d0fc5083d",
-      "bytes": 21492,
+      "sha256": "5b1bce368a3767f5a47c7baaae5f8a4e4ea8c9daeca3036165408388381a7691",
+      "bytes": 27599,
       "member_count": 18,
       "zip_integrity": "PASS"
     }

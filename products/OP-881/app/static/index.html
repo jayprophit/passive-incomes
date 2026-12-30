@@ -16,6 +16,7 @@
     </div>
     <div class="actions">
       <a class="btn secondary" href="/api/export">Export JSON</a>
+      <a class="btn secondary" href="/api/evidence.zip">Evidence ZIP</a>
       <button class="btn secondary" id="refresh-btn" type="button">Refresh</button>
     </div>
   </header>
@@ -23,7 +24,25 @@
     <section aria-labelledby="summary-heading">
       <h2 id="summary-heading">Summary</h2>
       <div id="summary" class="cards"></div>
+      <div id="charts" class="charts" aria-label="Summary charts"></div>
     </section>
+    <details id="import-panel" class="panel">
+      <summary>Import JSON / CSV</summary>
+      <p class="muted">Preview validates without writing. Commit is all-or-nothing (max 500 rows). Use trusted data and back up first.</p>
+      <form id="import-form">
+        <div class="form-grid">
+          <div><label for="import-table">Table</label><select id="import-table"></select></div>
+          <div><label for="import-format">Format</label><select id="import-format"><option value="json">JSON rows</option><option value="csv">CSV text</option></select></div>
+        </div>
+        <label for="import-data">Data</label>
+        <textarea id="import-data" rows="5" placeholder='[{"title":"Example"}] or title,pot_type...'></textarea>
+        <div class="form-actions">
+          <button class="btn secondary" id="import-preview-btn" type="button">Preview</button>
+          <button class="btn" id="import-commit-btn" type="button">Commit import</button>
+        </div>
+      </form>
+      <pre id="import-result" class="import-result" hidden></pre>
+    </details>
     <section aria-labelledby="boundaries-heading" class="notice">
       <h2 id="boundaries-heading">Boundaries</h2>
       <ul id="boundaries"></ul>

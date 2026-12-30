@@ -22,6 +22,7 @@ class ApiTests(unittest.TestCase):
         st,body=self.req('/api/meta'); meta=json.loads(body); self.assertIn('tables',meta); self.assertTrue(meta['boundaries'])
         st,body=self.req('/'); self.assertIn('<html',body.lower())
         st,body=self.req('/api/export'); self.assertIsInstance(json.loads(body),dict)
+        st,body=self.req('/api/audit'); self.assertIsInstance(json.loads(body),list)
     def test_create_record_summary_and_validation(self):
         st,body=self.req('/api/pots','POST',{'title':'Test pot','pot_type':'R&D','target_amount':'1000'}); self.assertEqual(st,201); pot=json.loads(body)
         st,body=self.req('/api/pledges','POST',{'pot_id':pot['id'],'amount':'250','source_type':'Mock voucher'}); self.assertEqual(st,201)
@@ -30,6 +31,37 @@ class ApiTests(unittest.TestCase):
             self.req('/api/pots','POST',{})
         self.assertEqual(cm.exception.code,400)
         with self.assertRaises(urllib.error.HTTPError) as cm:
+            self.req('/api/audit_events','POST',{'action':'tamper'})
+        self.assertEqual(cm.exception.code,403)
+        with self.assertRaises(urllib.error.HTTPError) as cm:
             self.req('/api/nope','POST',{'x':1})
         self.assertEqual(cm.exception.code,404)
+
+    def test_import_preview_commit_validation_and_readonly(self):
+        st,body=self.req('/api/import/preview','POST',{'table':'pots','format':'json','rows':[{'title':'Imported pot','pot_type':'R&D'}]})
+        preview=json.loads(body); self.assertEqual(preview['valid'],1); self.assertTrue(preview['can_commit'])
+        with self.assertRaises(urllib.error.HTTPError) as cm:
+            self.req('/api/import/commit','POST',{'table':'pots','format':'json','rows':[{'title':'Bad pot'}]})
+        self.assertEqual(cm.exception.code,400)
+        st,body=self.req('/api/import/commit','POST',{'table':'pots','format':'csv','data':'title,pot_type\nCSV imported pot,Community\n'})
+        self.assertEqual(st,201); report=json.loads(body); self.assertEqual(report['imported'],1)
+        st,body=self.req('/api/audit'); self.assertIn('IMPORT', body)
+        with self.assertRaises(urllib.error.HTTPError) as cm:
+            self.req('/api/import/commit','POST',{'table':'audit_events','format':'json','rows':[{'action':'tamper'}]})
+        self.assertEqual(cm.exception.code,403)
+
+
+    def test_evidence_zip_manifest(self):
+        import io, zipfile
+        r=urllib.request.Request(f'http://127.0.0.1:{self.port}/api/evidence.zip')
+        with urllib.request.urlopen(r,timeout=5) as res:
+            self.assertEqual(res.status,200); payload=res.read()
+        with zipfile.ZipFile(io.BytesIO(payload)) as z:
+            names=set(z.namelist()); self.assertEqual(names, {'README.txt','manifest.json','summary.json','data.json','audit.csv'})
+            manifest=json.loads(z.read('manifest.json')); data_raw=z.read('data.json')
+            self.assertEqual(manifest['app_id'], self.server.APP_ID)
+            import hashlib
+            self.assertEqual(manifest['files']['data.json']['sha256'], hashlib.sha256(data_raw).hexdigest())
+            self.assertIn('EXPORT', z.read('audit.csv').decode())
+
 if __name__ == '__main__': unittest.main()

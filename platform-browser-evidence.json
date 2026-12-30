@@ -1,0 +1,670 @@
+{
+  "date": "2026-12-30",
+  "scope": "Narrow UI smoke flow for OP-881 and OP-882 on Chromium/Firefox/WebKit, desktop and mobile viewports. Not accessibility certification, security review or production readiness.",
+  "browser_engine_version": "playwright 1.51.0 (CI)",
+  "total": 12,
+  "passed": 12,
+  "failed": 0,
+  "results": [
+    {
+      "app": "OP-881",
+      "browser": "chromium",
+      "viewport": "desktop",
+      "width": 1280,
+      "height": 800,
+      "passed": true,
+      "checks": [
+        {
+          "check": "title loads",
+          "passed": true
+        },
+        {
+          "check": "module tabs render",
+          "passed": true
+        },
+        {
+          "check": "no page-level horizontal overflow",
+          "passed": true
+        },
+        {
+          "check": "summary SVG charts render",
+          "passed": true
+        },
+        {
+          "check": "Evidence ZIP link present",
+          "passed": true
+        },
+        {
+          "check": "create funding pot via UI",
+          "passed": true
+        },
+        {
+          "check": "audit log shows CREATE",
+          "passed": true
+        },
+        {
+          "check": "audit log hides create form",
+          "passed": true
+        },
+        {
+          "check": "import preview validates without writing",
+          "passed": true
+        },
+        {
+          "check": "import commit creates record",
+          "passed": true
+        },
+        {
+          "check": "imported record visible in table",
+          "passed": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "app": "OP-881",
+      "browser": "chromium",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "passed": true,
+      "checks": [
+        {
+          "check": "title loads",
+          "passed": true
+        },
+        {
+          "check": "module tabs render",
+          "passed": true
+        },
+        {
+          "check": "no page-level horizontal overflow",
+          "passed": true
+        },
+        {
+          "check": "summary SVG charts render",
+          "passed": true
+        },
+        {
+          "check": "Evidence ZIP link present",
+          "passed": true
+        },
+        {
+          "check": "create funding pot via UI",
+          "passed": true
+        },
+        {
+          "check": "audit log shows CREATE",
+          "passed": true
+        },
+        {
+          "check": "audit log hides create form",
+          "passed": true
+        },
+        {
+          "check": "import preview validates without writing",
+          "passed": true
+        },
+        {
+          "check": "import commit creates record",
+          "passed": true
+        },
+        {
+          "check": "imported record visible in table",
+          "passed": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "app": "OP-882",
+      "browser": "chromium",
+      "viewport": "desktop",
+      "width": 1280,
+      "height": 800,
+      "passed": true,
+      "checks": [
+        {
+          "check": "title loads",
+          "passed": true
+        },
+        {
+          "check": "module tabs render",
+          "passed": true
+        },
+        {
+          "check": "no page-level horizontal overflow",
+          "passed": true
+        },
+        {
+          "check": "summary SVG charts render",
+          "passed": true
+        },
+        {
+          "check": "Evidence ZIP link present",
+          "passed": true
+        },
+        {
+          "check": "create cost stage via UI",
+          "passed": true
+        },
+        {
+          "check": "audit log shows CREATE",
+          "passed": true
+        },
+        {
+          "check": "audit log hides create form",
+          "passed": true
+        },
+        {
+          "check": "import preview validates without writing",
+          "passed": true
+        },
+        {
+          "check": "import commit creates record",
+          "passed": true
+        },
+        {
+          "check": "imported record visible in table",
+          "passed": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "app": "OP-882",
+      "browser": "chromium",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "passed": true,
+      "checks": [
+        {
+          "check": "title loads",
+          "passed": true
+        },
+        {
+          "check": "module tabs render",
+          "passed": true
+        },
+        {
+          "check": "no page-level horizontal overflow",
+          "passed": true
+        },
+        {
+          "check": "summary SVG charts render",
+          "passed": true
+        },
+        {
+          "check": "Evidence ZIP link present",
+          "passed": true
+        },
+        {
+          "check": "create cost stage via UI",
+          "passed": true
+        },
+        {
+          "check": "audit log shows CREATE",
+          "passed": true
+        },
+        {
+          "check": "audit log hides create form",
+          "passed": true
+        },
+        {
+          "check": "import preview validates without writing",
+          "passed": true
+        },
+        {
+          "check": "import commit creates record",
+          "passed": true
+        },
+        {
+          "check": "imported record visible in table",
+          "passed": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "app": "OP-881",
+      "browser": "firefox",
+      "viewport": "desktop",
+      "width": 1280,
+      "height": 800,
+      "passed": true,
+      "checks": [
+        {
+          "check": "title loads",
+          "passed": true
+        },
+        {
+          "check": "module tabs render",
+          "passed": true
+        },
+        {
+          "check": "no page-level horizontal overflow",
+          "passed": true
+        },
+        {
+          "check": "summary SVG charts render",
+          "passed": true
+        },
+        {
+          "check": "Evidence ZIP link present",
+          "passed": true
+        },
+        {
+          "check": "create funding pot via UI",
+          "passed": true
+        },
+        {
+          "check": "audit log shows CREATE",
+          "passed": true
+        },
+        {
+          "check": "audit log hides create form",
+          "passed": true
+        },
+        {
+          "check": "import preview validates without writing",
+          "passed": true
+        },
+        {
+          "check": "import commit creates record",
+          "passed": true
+        },
+        {
+          "check": "imported record visible in table",
+          "passed": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "app": "OP-881",
+      "browser": "firefox",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "passed": true,
+      "checks": [
+        {
+          "check": "title loads",
+          "passed": true
+        },
+        {
+          "check": "module tabs render",
+          "passed": true
+        },
+        {
+          "check": "no page-level horizontal overflow",
+          "passed": true
+        },
+        {
+          "check": "summary SVG charts render",
+          "passed": true
+        },
+        {
+          "check": "Evidence ZIP link present",
+          "passed": true
+        },
+        {
+          "check": "create funding pot via UI",
+          "passed": true
+        },
+        {
+          "check": "audit log shows CREATE",
+          "passed": true
+        },
+        {
+          "check": "audit log hides create form",
+          "passed": true
+        },
+        {
+          "check": "import preview validates without writing",
+          "passed": true
+        },
+        {
+          "check": "import commit creates record",
+          "passed": true
+        },
+        {
+          "check": "imported record visible in table",
+          "passed": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "app": "OP-882",
+      "browser": "firefox",
+      "viewport": "desktop",
+      "width": 1280,
+      "height": 800,
+      "passed": true,
+      "checks": [
+        {
+          "check": "title loads",
+          "passed": true
+        },
+        {
+          "check": "module tabs render",
+          "passed": true
+        },
+        {
+          "check": "no page-level horizontal overflow",
+          "passed": true
+        },
+        {
+          "check": "summary SVG charts render",
+          "passed": true
+        },
+        {
+          "check": "Evidence ZIP link present",
+          "passed": true
+        },
+        {
+          "check": "create cost stage via UI",
+          "passed": true
+        },
+        {
+          "check": "audit log shows CREATE",
+          "passed": true
+        },
+        {
+          "check": "audit log hides create form",
+          "passed": true
+        },
+        {
+          "check": "import preview validates without writing",
+          "passed": true
+        },
+        {
+          "check": "import commit creates record",
+          "passed": true
+        },
+        {
+          "check": "imported record visible in table",
+          "passed": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "app": "OP-882",
+      "browser": "firefox",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "passed": true,
+      "checks": [
+        {
+          "check": "title loads",
+          "passed": true
+        },
+        {
+          "check": "module tabs render",
+          "passed": true
+        },
+        {
+          "check": "no page-level horizontal overflow",
+          "passed": true
+        },
+        {
+          "check": "summary SVG charts render",
+          "passed": true
+        },
+        {
+          "check": "Evidence ZIP link present",
+          "passed": true
+        },
+        {
+          "check": "create cost stage via UI",
+          "passed": true
+        },
+        {
+          "check": "audit log shows CREATE",
+          "passed": true
+        },
+        {
+          "check": "audit log hides create form",
+          "passed": true
+        },
+        {
+          "check": "import preview validates without writing",
+          "passed": true
+        },
+        {
+          "check": "import commit creates record",
+          "passed": true
+        },
+        {
+          "check": "imported record visible in table",
+          "passed": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "app": "OP-881",
+      "browser": "webkit",
+      "viewport": "desktop",
+      "width": 1280,
+      "height": 800,
+      "passed": true,
+      "checks": [
+        {
+          "check": "title loads",
+          "passed": true
+        },
+        {
+          "check": "module tabs render",
+          "passed": true
+        },
+        {
+          "check": "no page-level horizontal overflow",
+          "passed": true
+        },
+        {
+          "check": "summary SVG charts render",
+          "passed": true
+        },
+        {
+          "check": "Evidence ZIP link present",
+          "passed": true
+        },
+        {
+          "check": "create funding pot via UI",
+          "passed": true
+        },
+        {
+          "check": "audit log shows CREATE",
+          "passed": true
+        },
+        {
+          "check": "audit log hides create form",
+          "passed": true
+        },
+        {
+          "check": "import preview validates without writing",
+          "passed": true
+        },
+        {
+          "check": "import commit creates record",
+          "passed": true
+        },
+        {
+          "check": "imported record visible in table",
+          "passed": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "app": "OP-881",
+      "browser": "webkit",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "passed": true,
+      "checks": [
+        {
+          "check": "title loads",
+          "passed": true
+        },
+        {
+          "check": "module tabs render",
+          "passed": true
+        },
+        {
+          "check": "no page-level horizontal overflow",
+          "passed": true
+        },
+        {
+          "check": "summary SVG charts render",
+          "passed": true
+        },
+        {
+          "check": "Evidence ZIP link present",
+          "passed": true
+        },
+        {
+          "check": "create funding pot via UI",
+          "passed": true
+        },
+        {
+          "check": "audit log shows CREATE",
+          "passed": true
+        },
+        {
+          "check": "audit log hides create form",
+          "passed": true
+        },
+        {
+          "check": "import preview validates without writing",
+          "passed": true
+        },
+        {
+          "check": "import commit creates record",
+          "passed": true
+        },
+        {
+          "check": "imported record visible in table",
+          "passed": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "app": "OP-882",
+      "browser": "webkit",
+      "viewport": "desktop",
+      "width": 1280,
+      "height": 800,
+      "passed": true,
+      "checks": [
+        {
+          "check": "title loads",
+          "passed": true
+        },
+        {
+          "check": "module tabs render",
+          "passed": true
+        },
+        {
+          "check": "no page-level horizontal overflow",
+          "passed": true
+        },
+        {
+          "check": "summary SVG charts render",
+          "passed": true
+        },
+        {
+          "check": "Evidence ZIP link present",
+          "passed": true
+        },
+        {
+          "check": "create cost stage via UI",
+          "passed": true
+        },
+        {
+          "check": "audit log shows CREATE",
+          "passed": true
+        },
+        {
+          "check": "audit log hides create form",
+          "passed": true
+        },
+        {
+          "check": "import preview validates without writing",
+          "passed": true
+        },
+        {
+          "check": "import commit creates record",
+          "passed": true
+        },
+        {
+          "check": "imported record visible in table",
+          "passed": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "app": "OP-882",
+      "browser": "webkit",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "passed": true,
+      "checks": [
+        {
+          "check": "title loads",
+          "passed": true
+        },
+        {
+          "check": "module tabs render",
+          "passed": true
+        },
+        {
+          "check": "no page-level horizontal overflow",
+          "passed": true
+        },
+        {
+          "check": "summary SVG charts render",
+          "passed": true
+        },
+        {
+          "check": "Evidence ZIP link present",
+          "passed": true
+        },
+        {
+          "check": "create cost stage via UI",
+          "passed": true
+        },
+        {
+          "check": "audit log shows CREATE",
+          "passed": true
+        },
+        {
+          "check": "audit log hides create form",
+          "passed": true
+        },
+        {
+          "check": "import preview validates without writing",
+          "passed": true
+        },
+        {
+          "check": "import commit creates record",
+          "passed": true
+        },
+        {
+          "check": "imported record visible in table",
+          "passed": true
+        }
+      ],
+      "errors": []
+    }
+  ]
+}
