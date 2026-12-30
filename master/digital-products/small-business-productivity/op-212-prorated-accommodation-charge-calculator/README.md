@@ -39,7 +39,7 @@ build_notes: "Calendar-month, weekly and nightly charges matched 189 comparison 
 
 [← Small business productivity](../README.md) · [Master index](../../../README.md)
 
-**Prototype · 2026-12-30** · [Open the guide and worksheet](../../../../products/OP-212/README.md) · [View package](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-212/OP-212_Stay_charges.zip)
+**Prototype · 2026-12-30** · [Open the product guide](../../../../products/OP-212/README.md) · [View package](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-212/OP-212_Stay_charges.zip)
 
 ## Hosts who quote part of a month or a week
 
@@ -47,7 +47,7 @@ Enter arrival, departure and the agreed rate. Compare the number of nights and t
 
 A calendar month, seven nights and a flat nightly price can produce different totals for the same dates. Confirm the agreed method before entering a rate.
 
-## Try it with fictional data
+## Try the example
 
 Give a host a £870 monthly rate and a stay from 27 February to 3 March 2028. Ask them to explain the two divisors and extend the stay by one night to 4 March.
 
@@ -67,4 +67,4 @@ Calendar-month, weekly and nightly charges matched 189 comparison cases. Check t
 
 [Build register](../../../../registry/built-products.csv) · [Source entry SRC-0214](../../../../data/passive-incomes-catalog.csv) · [Trial notes](../../../../registry/prototype-briefs.csv)
 
-The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed service price still need testing.
+The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed price still need testing.

@@ -39,7 +39,7 @@ build_notes: "Exact Linux x86-64 binary loaded through the LV2 descriptor and na
 
 [← Creative audio](../README.md) · [Master index](../../../README.md)
 
-**Prototype · 2026-12-30** · [Open the guide and worksheet](../../../../products/OP-443/README.md) · [View package](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-443/OP-443_FieldContour_LV2_Saturation_Effect.zip)
+**Prototype · 2026-12-30** · [Open the product guide](../../../../products/OP-443/README.md) · [View package](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-443/OP-443_FieldContour_LV2_Saturation_Effect.zip)
 
 ## Independent audio producers
 
@@ -47,7 +47,7 @@ Load the Linux LV2 effect, select drive, wet mix and output level, then compare 
 
 Linux x86-64 FFmpeg LV2 host qualified; no other native host, OS, device or hearing-safety qualification.
 
-## Try it with fictional data
+## Try the example
 
 Use the effect on a local file you are authorised to edit.
 
@@ -67,4 +67,4 @@ Exact Linux x86-64 binary loaded through the LV2 descriptor and native FFmpeg LV
 
 [Build register](../../../../registry/built-products.csv) · [Source entry SRC-0457](../../../../data/passive-incomes-catalog.csv) · [Trial notes](../../../../registry/prototype-briefs.csv)
 
-The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed service price still need testing.
+The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed price still need testing.

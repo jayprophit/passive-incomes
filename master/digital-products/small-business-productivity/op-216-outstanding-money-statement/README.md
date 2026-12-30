@@ -39,7 +39,7 @@ build_notes: "Charge, payment, credit and overpayment calculations tested. No co
 
 [← Small business productivity](../README.md) · [Master index](../../../README.md)
 
-**Prototype · 2026-12-30** · [Open the guide and worksheet](../../../../products/OP-216/README.md) · [View package](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-216/OP-216_Balance_statement.zip)
+**Prototype · 2026-12-30** · [Open the product guide](../../../../products/OP-216/README.md) · [View package](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-216/OP-216_Balance_statement.zip)
 
 ## Hosts reconciling one stay in a single currency
 
@@ -47,7 +47,7 @@ Check the dated list of charges, payments and credits. Inspect a running balance
 
 A copied charge is a separate entry. Reconcile edited or removed stays yourself. The balance is an arithmetic record and cannot establish liability.
 
-## Try it with fictional data
+## Try the example
 
 Give a host the practice statement. Ask what remains after the payment and credit, then have them record a further £45 payment.
 
@@ -67,4 +67,4 @@ Charge, payment, credit and overpayment calculations tested. No collection or pa
 
 [Build register](../../../../registry/built-products.csv) · [Source entry SRC-0218](../../../../data/passive-incomes-catalog.csv) · [Trial notes](../../../../registry/prototype-briefs.csv)
 
-The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed service price still need testing.
+The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed price still need testing.

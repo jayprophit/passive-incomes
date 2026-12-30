@@ -1,0 +1,304 @@
+{
+  "batch": "design020",
+  "date": "2026-12-30",
+  "stage": "prototype",
+  "environment": {
+    "system": "Linux x86_64",
+    "Python": "3.12.16",
+    "Node": "v24.24.0",
+    "Inkscape": "Inkscape 1.4 (e7c3feb100, 2024-10-09)",
+    "Blender": "Blender 4.3.2",
+    "CadQuery": "2.7.0",
+    "NumPy": "2.3.5",
+    "FFmpeg": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers"
+  },
+  "scope": "Local generation and native checks. No physical device, manufacturing, independent or commercial acceptance.",
+  "checks": {
+    "OP-455": {
+      "panels": 6,
+      "frames": 456,
+      "fps": 24,
+      "matched_cues": [
+        "swell-01",
+        "latch-02",
+        "swell-03",
+        "winch-02",
+        "hawser-02",
+        "swell-02"
+      ]
+    },
+    "OP-447": {
+      "swell-wide.mp4": {
+        "width": 1920,
+        "height": 1080,
+        "frames": 30,
+        "fps": 24,
+        "first_mid_last_mean": [
+          0.0,
+          118.747,
+          255.0
+        ],
+        "silent": true
+      },
+      "aperture-wide.mp4": {
+        "width": 1920,
+        "height": 1080,
+        "frames": 30,
+        "fps": 24,
+        "first_mid_last_mean": [
+          0.0,
+          104.53,
+          255.0
+        ],
+        "silent": true
+      },
+      "dock-shutters-wide.mp4": {
+        "width": 1920,
+        "height": 1080,
+        "frames": 30,
+        "fps": 24,
+        "first_mid_last_mean": [
+          0.0,
+          114.265,
+          255.0
+        ],
+        "silent": true
+      },
+      "swell-vertical.mp4": {
+        "width": 1080,
+        "height": 1920,
+        "frames": 30,
+        "fps": 24,
+        "first_mid_last_mean": [
+          0.0,
+          118.732,
+          255.0
+        ],
+        "silent": true
+      },
+      "aperture-vertical.mp4": {
+        "width": 1080,
+        "height": 1920,
+        "frames": 30,
+        "fps": 24,
+        "first_mid_last_mean": [
+          0.0,
+          104.532,
+          255.0
+        ],
+        "silent": true
+      },
+      "dock-shutters-vertical.mp4": {
+        "width": 1080,
+        "height": 1920,
+        "frames": 30,
+        "fps": 24,
+        "first_mid_last_mean": [
+          0.0,
+          113.723,
+          255.0
+        ],
+        "silent": true
+      }
+    },
+    "OP-467": {
+      "seed": 2719,
+      "sample_rate": 48000,
+      "channels": 1,
+      "bits": 16,
+      "sounds": [
+        {
+          "file": "latch-01.wav",
+          "frames": 15360,
+          "peak_pcm16": 20500,
+          "pcm_sha256": "a505c97485056fcff581c5002dcfc1a7005fda855a2396b869278974229f5211"
+        },
+        {
+          "file": "latch-02.wav",
+          "frames": 16896,
+          "peak_pcm16": 20500,
+          "pcm_sha256": "cce87838cb5e4b6967dfee89df6a906a9fb7a2d729d8fcd7fe5ca67885400b10"
+        },
+        {
+          "file": "latch-03.wav",
+          "frames": 18432,
+          "peak_pcm16": 20500,
+          "pcm_sha256": "9ac3954cd3279d73c88031e30a9e9f3a773d6b8d2877653ee08d3855e99ca809"
+        },
+        {
+          "file": "hawser-01.wav",
+          "frames": 32160,
+          "peak_pcm16": 20500,
+          "pcm_sha256": "b817c1dca6530c907857f5b59032660b86eb48ad4c70929104237b6b4e4a9d0f"
+        },
+        {
+          "file": "hawser-02.wav",
+          "frames": 35376,
+          "peak_pcm16": 20500,
+          "pcm_sha256": "23a6e708ffa0c3bf0027941d7239a32fdf13ed6c3939d6211ae8c62fa33621d5"
+        },
+        {
+          "file": "hawser-03.wav",
+          "frames": 38592,
+          "peak_pcm16": 20500,
+          "pcm_sha256": "9f937a93d97beadd827ed238e2d08642336680039a50b62ccf4da1ecd19dce74"
+        },
+        {
+          "file": "swell-01.wav",
+          "frames": 53760,
+          "peak_pcm16": 20500,
+          "pcm_sha256": "18f5af13922117110695ab8bded0ec1807b6460b1adc5ca7d1bc26e0ca7e99fb"
+        },
+        {
+          "file": "swell-02.wav",
+          "frames": 59136,
+          "peak_pcm16": 20500,
+          "pcm_sha256": "0a5433d47d80c4e7e9900b7a64f222599706934d18353253fa37bcc194e16f93"
+        },
+        {
+          "file": "swell-03.wav",
+          "frames": 64512,
+          "peak_pcm16": 20500,
+          "pcm_sha256": "dc674de212a1aff5899c31c7cf538829ae52ac97a979dd4eded0d2f87bc57407"
+        },
+        {
+          "file": "winch-01.wav",
+          "frames": 24960,
+          "peak_pcm16": 20500,
+          "pcm_sha256": "1e3f53f271b27126b5255e5e274937171d9b783df5951992af5f8670b1bbd4b9"
+        },
+        {
+          "file": "winch-02.wav",
+          "frames": 27456,
+          "peak_pcm16": 20500,
+          "pcm_sha256": "0e2d1c1812b62900e81463b76bef8e0df697f83552a732abca0dcdba7c2bb1f4"
+        },
+        {
+          "file": "winch-03.wav",
+          "frames": 29952,
+          "peak_pcm16": 20500,
+          "pcm_sha256": "85290627177701b37ae7bcf2ecec9865728a34b3a266cad0d507b1a8e9db635b"
+        }
+      ]
+    },
+    "OP-458": {
+      "breakwater-light": {
+        "bounds_mm": [
+          40,
+          40,
+          85.5
+        ],
+        "volume_mm3": 41184.4995,
+        "step_solid_count": 1,
+        "coloured_parts": 16,
+        "cadquery_reimport": true,
+        "imported_meshes": 16,
+        "blender_world_mm": [
+          40.0,
+          39.9597,
+          85.5
+        ],
+        "triangles": 5130,
+        "paired_edges": 7695
+      },
+      "channel-marker": {
+        "bounds_mm": [
+          34,
+          34,
+          53
+        ],
+        "volume_mm3": 19955.8154,
+        "step_solid_count": 1,
+        "coloured_parts": 9,
+        "cadquery_reimport": true,
+        "imported_meshes": 9,
+        "blender_world_mm": [
+          34.0,
+          33.9658,
+          53.0
+        ],
+        "triangles": 2446,
+        "paired_edges": 3669
+      },
+      "twin-bitts": {
+        "bounds_mm": [
+          54,
+          28,
+          28
+        ],
+        "volume_mm3": 15213.4475,
+        "step_solid_count": 1,
+        "coloured_parts": 13,
+        "cadquery_reimport": true,
+        "imported_meshes": 13,
+        "blender_world_mm": [
+          54.0,
+          28.0,
+          28.0
+        ],
+        "triangles": 2636,
+        "paired_edges": 3954
+      },
+      "line-reel": {
+        "bounds_mm": [
+          40,
+          40,
+          29
+        ],
+        "volume_mm3": 23246.9963,
+        "step_solid_count": 1,
+        "coloured_parts": 11,
+        "cadquery_reimport": true,
+        "imported_meshes": 11,
+        "blender_world_mm": [
+          40.0,
+          39.9597,
+          29.0
+        ],
+        "triangles": 37940,
+        "paired_edges": 56910
+      }
+    },
+    "OP-456": {
+      "passed": [
+        "test_archive_limits",
+        "test_boundaries",
+        "test_browser_export_parity",
+        "test_timing",
+        "test_versions_survive_restart"
+      ]
+    }
+  },
+  "artifacts": {
+    "products/OP-447/OP-447_Signal_Harbour_Transitions.zip": {
+      "sha256": "8aa1ed28c74641c51e45385d041901103112c8510c1c6483309ef3036f3126a5",
+      "bytes": 219487,
+      "member_count": 12,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-455/OP-455_The_Last_Crossing_Storyboard.zip": {
+      "sha256": "ff1f0afa89413b272be33049ee24fadc54ecbbc330561138c3d1320b426ce206",
+      "bytes": 1540596,
+      "member_count": 20,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-456/OP-456_Cue_Desk.zip": {
+      "sha256": "2281c38043e48411890ba2a7d5dab5daabc5f14e65d1618fafd13044c5f47361",
+      "bytes": 20136,
+      "member_count": 11,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-458/OP-458_Signal_Harbour_Props.zip": {
+      "sha256": "22a2c4f4b8c7a20023edf1d4662954d54d2e8f45c839f046e5326f6afe58c4f7",
+      "bytes": 1091962,
+      "member_count": 21,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-467/OP-467_Signal_Harbour_One_Shots.zip": {
+      "sha256": "c7eeff9d5b8b7832d1ec75a08616391c922b8025c41ec5cafecb2fad8a20b403",
+      "bytes": 684806,
+      "member_count": 18,
+      "zip_integrity": "PASS"
+    }
+  }
+}

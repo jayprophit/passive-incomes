@@ -39,7 +39,7 @@ build_notes: "Paired check dates and observations tested. Referenced photographs
 
 [← Professional administration](../README.md) · [Master index](../../../README.md)
 
-**Prototype · 2026-12-30** · [Open the guide and worksheet](../../../../products/OP-213/README.md) · [View package](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-213/OP-213_Condition_check.zip)
+**Prototype · 2026-12-30** · [Open the product guide](../../../../products/OP-213/README.md) · [View package](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-213/OP-213_Condition_check.zip)
 
 ## Hosts and staff recording a room before and after a stay
 
@@ -47,7 +47,7 @@ Record both observations against the same item. Use a reference for a separately
 
 A changed description cannot identify who caused a difference. Store photographs separately and use short item codes.
 
-## Try it with fictional data
+## Try the example
 
 Ask two people to compare the fictional hall, desk and shelf. Give them no departure observation for the shelf.
 
@@ -67,4 +67,4 @@ Paired check dates and observations tested. Referenced photographs stay outside 
 
 [Build register](../../../../registry/built-products.csv) · [Source entry SRC-0215](../../../../data/passive-incomes-catalog.csv) · [Trial notes](../../../../registry/prototype-briefs.csv)
 
-The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed service price still need testing.
+The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed price still need testing.

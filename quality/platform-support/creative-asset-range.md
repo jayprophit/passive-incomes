@@ -115,3 +115,9 @@ See the [design014](../../products/evidence/batch-design014-native-tests.json) a
 - OP-443: Original stereo LV2 saturation effect, compiled Linux x86-64 bundle, portable C source and three manual drive/mix/level settings.
 
 See the [native evidence](../../products/evidence/batch-design019-native-tests.json). Fabrication, other hosts and devices, independent review and commercial qualification remain separate.
+
+## Signal Harbour production kit
+
+The six [storyboard panels](../../products/OP-455/README.md) share their shot list with [Cue Desk](../../products/OP-456/README.md). Each sound cue maps to a [WAV file](../../products/OP-467/README.md). The [transition masks](../../products/OP-447/README.md) and [miniatures](../../products/OP-458/README.md) complete the sample edit. All five packages can also be used separately.
+
+[Native checks](../../products/evidence/batch-design020-native-tests.json) cover the recorded tools and file formats. Physical device support, fabrication and commercial qualification remain open.
