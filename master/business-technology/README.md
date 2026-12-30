@@ -12,7 +12,7 @@
 | Subjects | 7 |
 | Launch phases | W1 (100), W2 (6), W3 (84), W4 (49), W5 (1) |
 | Price span (listed prices) | £4–£2,500 |
-| Build status | `idea` (154), `prototype` (86) |
+| Build status | `idea` (149), `prototype` (91) |
 
 ## Subjects in this category
 
@@ -128,14 +128,14 @@
 | [OP-193](construction-and-infrastructure/op-193-complete-small-business-management-suite/README.md) | Complete small business management suite | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
 | [OP-194](construction-and-infrastructure/op-194-self-employed-earnings-calculator/README.md) | Self-employed earnings calculator | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
 | [OP-195](construction-and-infrastructure/op-195-site-diary/README.md) | Site diary | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `prototype` |
-| [OP-196](construction-and-infrastructure/op-196-site-reporting-templates/README.md) | Site reporting templates | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-196](construction-and-infrastructure/op-196-site-reporting-templates/README.md) | Site reporting templates | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `prototype` |
 | [OP-197](construction-and-infrastructure/op-197-shift-planning-dashboard/README.md) | Shift planning dashboard | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `prototype` |
-| [OP-198](construction-and-infrastructure/op-198-supervisor-administration-bundle/README.md) | Supervisor administration bundle | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-198](construction-and-infrastructure/op-198-supervisor-administration-bundle/README.md) | Supervisor administration bundle | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `prototype` |
 | [OP-199](construction-and-infrastructure/op-199-complete-construction-administration-bundle/README.md) | Complete construction administration bundle | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
 | [OP-200](construction-and-infrastructure/op-200-customised-company-edition/README.md) | Customised company edition | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
-| [OP-201](construction-and-infrastructure/op-201-contractor-job-management-dashboard/README.md) | Contractor job management dashboard | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
-| [OP-202](construction-and-infrastructure/op-202-staff-training-tracker/README.md) | Staff training tracker | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
-| [OP-203](construction-and-infrastructure/op-203-equipment-maintenance-register/README.md) | Equipment maintenance register | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-201](construction-and-infrastructure/op-201-contractor-job-management-dashboard/README.md) | Contractor job management dashboard | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `prototype` |
+| [OP-202](construction-and-infrastructure/op-202-staff-training-tracker/README.md) | Staff training tracker | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `prototype` |
+| [OP-203](construction-and-infrastructure/op-203-equipment-maintenance-register/README.md) | Equipment maintenance register | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `prototype` |
 | [OP-204](construction-and-infrastructure/op-204-excel-compatible-workbook/README.md) | Excel-compatible workbook | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
 | [OP-205](construction-and-infrastructure/op-205-google-sheets-compatible-workbook/README.md) | Google Sheets-compatible workbook | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
 | [OP-045](construction-and-infrastructure/op-045-contractor-management-application/README.md) | Contractor management application | Construction and infrastructure | W3 | £10–£50 per month | `prototype` |

@@ -4,7 +4,7 @@
 
 **Category:** [Business technology](../README.md) · **Subject:** Construction and infrastructure  
 **Items:** 69 · **Waves:** W1: 37, W3: 32 · **Price span:** £4.99–£100  
-**Build status:** `idea`: 45, `prototype`: 24
+**Build status:** `idea`: 40, `prototype`: 29
 
 > Ergynth, construction, transport, rail, finance, property, retail, logistics, health administration
 
@@ -37,14 +37,14 @@
 | [OP-193](op-193-complete-small-business-management-suite/README.md) | Complete small business management suite | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
 | [OP-194](op-194-self-employed-earnings-calculator/README.md) | Self-employed earnings calculator | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
 | [OP-195](op-195-site-diary/README.md) | Site diary | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-195) |
-| [OP-196](op-196-site-reporting-templates/README.md) | Site reporting templates | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
+| [OP-196](op-196-site-reporting-templates/README.md) | Site reporting templates | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-196) |
 | [OP-197](op-197-shift-planning-dashboard/README.md) | Shift planning dashboard | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-197) |
-| [OP-198](op-198-supervisor-administration-bundle/README.md) | Supervisor administration bundle | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
+| [OP-198](op-198-supervisor-administration-bundle/README.md) | Supervisor administration bundle | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-198) |
 | [OP-199](op-199-complete-construction-administration-bundle/README.md) | Complete construction administration bundle | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
 | [OP-200](op-200-customised-company-edition/README.md) | Customised company edition | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
-| [OP-201](op-201-contractor-job-management-dashboard/README.md) | Contractor job management dashboard | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
-| [OP-202](op-202-staff-training-tracker/README.md) | Staff training tracker | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
-| [OP-203](op-203-equipment-maintenance-register/README.md) | Equipment maintenance register | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
+| [OP-201](op-201-contractor-job-management-dashboard/README.md) | Contractor job management dashboard | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-201) |
+| [OP-202](op-202-staff-training-tracker/README.md) | Staff training tracker | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-202) |
+| [OP-203](op-203-equipment-maintenance-register/README.md) | Equipment maintenance register | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-203) |
 | [OP-204](op-204-excel-compatible-workbook/README.md) | Excel-compatible workbook | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
 | [OP-205](op-205-google-sheets-compatible-workbook/README.md) | Google Sheets-compatible workbook | W1 | £4.99–£19.99 per module or included bundle | 1–3 days | 1–7 days | `idea` | — |
 | [OP-045](op-045-contractor-management-application/README.md) | Contractor management application | W3 | £10–£50 per month | 2–6 weeks | 2–6 weeks | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-045) |

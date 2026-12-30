@@ -1,5 +1,5 @@
 name,products,prototype,beta,built,released,idea,spec,any_implementation,implementation_coverage_pct,audit_required
-W1,281,140,0,0,0,139,2,140,49.82,5
+W1,281,145,0,0,0,134,2,145,51.6,5
 W2,14,0,0,0,0,14,0,0,0.0,0
 W3,330,38,0,0,0,292,0,38,11.52,14
 W4,177,0,0,0,0,177,0,0,0.0,5

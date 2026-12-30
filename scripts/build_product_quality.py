@@ -8,6 +8,7 @@ from collections import Counter
 from pathlib import Path,PurePosixPath
 from xml.etree import ElementTree as ET
 from staybook.catalogue import SPECS as STAYBOOK
+from sitedesk.sheets import SHEETS as DESK, BUNDLE as DESK_BUNDLE
 from build_quality_delivery import ROOT,NOTES,EXAMPLES,BUNDLES,read_registry,artifact
 NS={"s":"http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
 HYPE=re.compile(r"\b(game.chang(?:er|ing)|revolutioni[sz]\w+|cutting.edge|seamless\w*|unlock the power|world.class|unparalleled|guaranteed|production.ready|fully compliant|certified|risk.free)\b",re.I)
@@ -181,6 +182,14 @@ def audit_one(path):
                         if HYPE.search(line):flags.append({"type":"wording review (not proof of unsupported claim)","file":n,"line":i})
     return {"kind":kind,"members":names,"types":dict(sorted(counts.items())),"embedded_exact_mit_license":license_inside,"workbooks":workbooks,"readme":readme,"schema":schema,"report_specs":reports,"cases":cases,"flags":flags}
 def first_use(oid,a):
+    if oid==DESK_BUNDLE:
+        return ("Extract the ZIP and open the top-level `index.html`. Select **Try example** and inspect J-41. For paper records, open the [four fillable A4 forms](Site_Desk.pdf).",
+                "J-41 has 12 of 20 bays complete, two open reports and three hired units out, including one overdue. [Follow the handover walkthrough](../../docs/site-desk.md).")
+    if oid in DESK:
+        sheet=DESK[oid]
+        pdf=sheet["slug"]+".pdf"
+        return (f"Extract the ZIP and open `index.html`. Choose **Try example** or open the [fillable A4 form]({pdf}) for manual use.",
+                sheet["check"]+" Choose **New file** to start fresh. Save JSON before closing. [Supervisor edition](../OP-198/README.md).")
     if oid=="OP-307":return ("Extract ZIP and open `EquipmentHire.html` in an actual browser. Add a planned hire reference, equipment, job, quantity and dates. Edit when issued or returned.", "Choose review date for return reminders. Save JSON backup manually; reopen to resume, export CSV or print visible records. No booking, cost, equipment availability or safety claim. Device and buyer validation remain open.")
     if oid=="OP-195":return ("Extract ZIP and open `SiteDiary.html` in an actual browser. Fill date, site/job reference and work progress; save JSON backup before closing.", "Reopen backup, export CSV or print/PDF draft. No autosave, attachments, sensitive records or safety/compliance claims; use the organisation’s approved records separately. Physical device and buyer validation remain open.")
     if oid in STAYBOOK:
@@ -212,6 +221,10 @@ def first_use(oid,a):
         return ("Open `index.html` locally. "+details[oid],"Run `node test.cjs` against the included model. No live prices, tax, trading or external execution.")
     raise ValueError("Missing first-use review for "+oid)
 def description(a,oid,registry):
+    if oid==DESK_BUNDLE:
+        return "Site Desk joins job progress and site follow-ups with equipment hire references. It also includes staff training and maintenance histories. The six original downloads are included under `components/`."
+    if oid in DESK:
+        return DESK[oid]["intro"]+" "+DESK[oid]["boundary"]
     if oid=="OP-307":return "Portable offline multi-record hire board for planned issue and return dates, factual status, review-date reminders and record export."
     if oid=="OP-195":return "Portable single-day offline diary for factual work progress, observed conditions, resource references, delays and handover."
     if oid in STAYBOOK:

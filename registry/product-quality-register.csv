@@ -56,14 +56,14 @@ OP-192,Profit and loss dashboard,idea,,planned; no artifact to review,,,,not est
 OP-193,Complete small business management suite,idea,,planned; no artifact to review,,,,not established
 OP-194,Self-employed earnings calculator,idea,,planned; no artifact to review,,,,not established
 OP-195,Site diary,prototype,b7393f459f358549041b512953f341432df8354f31070890a013fcdd2083a9e6,artifact structure/content scan; concise first-use guide,products/OP-195/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
-OP-196,Site reporting templates,idea,,planned; no artifact to review,,,,not established
+OP-196,Site reporting templates,prototype,e0375e264003a2dd3ad3315636c53d53e4e4d5e0ac77c367285a5c46871fd9b3,artifact structure/content scan; concise first-use guide,products/OP-196/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-197,Shift planning dashboard,prototype,67c74ac435d32bf49cc15860f36c8f4bf21fd4ccd771635db8ca9867d04071cc,artifact structure/content scan; concise first-use guide,products/OP-197/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
-OP-198,Supervisor administration bundle,idea,,planned; no artifact to review,,,,not established
+OP-198,Supervisor administration bundle,prototype,3cecb16a88d0514997735845f182b4efd8564d4d9f976772da89e374bd8f815e,artifact structure/content scan; concise first-use guide,products/OP-198/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-199,Complete construction administration bundle,idea,,planned; no artifact to review,,,,not established
 OP-200,Customised company edition,idea,,planned; no artifact to review,,,,not established
-OP-201,Contractor job management dashboard,idea,,planned; no artifact to review,,,,not established
-OP-202,Staff training tracker,idea,,planned; no artifact to review,,,,not established
-OP-203,Equipment maintenance register,idea,,planned; no artifact to review,,,,not established
+OP-201,Contractor job management dashboard,prototype,27c93000870870ac84d9029b2a1ae3ef7a95c16a33c9a25a1b90097ec2c7e3cb,artifact structure/content scan; concise first-use guide,products/OP-201/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-202,Staff training tracker,prototype,cc0c94f455a99223653862087bf1083f729360a9f0da06ce56a25c55a6ba0b5e,artifact structure/content scan; concise first-use guide,products/OP-202/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-203,Equipment maintenance register,prototype,6c44c7709914e6b037576603b30b25f758263ff9c9d54867949153f350fbb64f,artifact structure/content scan; concise first-use guide,products/OP-203/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-204,Excel-compatible workbook,idea,,planned; no artifact to review,,,,not established
 OP-205,Google Sheets-compatible workbook,idea,,planned; no artifact to review,,,,not established
 OP-206,Excel functions A–Z reference,idea,,planned; no artifact to review,,,,not established

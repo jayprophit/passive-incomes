@@ -158,5 +158,22 @@
         "sha256": "8844209458e4e9e9a52c3dfff8a7d60f50bbbc10fa90e3b8f0643130b183caa9"
       }
     ]
+  },
+  "site_desk": {
+    "ids": [
+      "OP-196",
+      "OP-198",
+      "OP-201",
+      "OP-202",
+      "OP-203"
+    ],
+    "observed": "PyMuPDF rendered all four A4 forms and saved and reopened 90 distinct field values in both layouts. Combined and individual field positions matched.",
+    "limitations": "Hardware, other PDF readers, physical printing, full accessibility and independent acceptance remain open.",
+    "evidence": [
+      {
+        "path": "products/evidence/batch-sitedesk-native-tests.json",
+        "sha256": "175a707bc41ab3d80ea6fe6b719f87dd1c37ccacac7f0f80b98a047ece59992f"
+      }
+    ]
   }
 }
