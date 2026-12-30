@@ -111,7 +111,7 @@ def main():
     waves = write_group("build-coverage-by-wave.csv", wave_of, rows)
     st = summarise(rows)
     summary = {
-        "as_of": "2026-12-29",
+        "as_of": max(r["Built at"] for r in rows),
         "products": st["products"],
         "build_status_counts": Counter(r.get("Build status", "idea") for r in rows),
         "prototype_count": st["prototype"],

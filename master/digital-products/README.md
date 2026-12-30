@@ -12,7 +12,7 @@
 | Subjects | 8 |
 | Launch phases | W1 (85) |
 | Price span (listed prices) | £3–£60 |
-| Build status | `idea` (51), `prototype` (34) |
+| Build status | `idea` (46), `prototype` (39) |
 
 ## Subjects in this category
 
@@ -42,10 +42,10 @@
 | [OP-209](small-business-productivity/op-209-self-updating-workbook-database/README.md) | Self-updating workbook database | Small business productivity | W1 | £5–£30 per pack | `idea` |
 | [OP-210](small-business-productivity/op-210-formula-builder/README.md) | Formula builder | Small business productivity | W1 | £5–£30 per pack | `idea` |
 | [OP-211](small-business-productivity/op-211-searchable-excel-reference-interface/README.md) | Searchable Excel reference interface | Small business productivity | W1 | £5–£30 per pack | `idea` |
-| [OP-212](small-business-productivity/op-212-prorated-accommodation-charge-calculator/README.md) | Prorated accommodation charge calculator | Small business productivity | W1 | £5–£30 per pack | `idea` |
-| [OP-214](small-business-productivity/op-214-key-handover-record/README.md) | Key handover record | Small business productivity | W1 | £5–£30 per pack | `idea` |
-| [OP-215](small-business-productivity/op-215-incident-log/README.md) | Incident log | Small business productivity | W1 | £5–£30 per pack | `idea` |
-| [OP-216](small-business-productivity/op-216-outstanding-money-statement/README.md) | Outstanding money statement | Small business productivity | W1 | £5–£30 per pack | `idea` |
+| [OP-212](small-business-productivity/op-212-prorated-accommodation-charge-calculator/README.md) | Prorated accommodation charge calculator | Small business productivity | W1 | £5–£30 per pack | `prototype` |
+| [OP-214](small-business-productivity/op-214-key-handover-record/README.md) | Key handover record | Small business productivity | W1 | £5–£30 per pack | `prototype` |
+| [OP-215](small-business-productivity/op-215-incident-log/README.md) | Incident log | Small business productivity | W1 | £5–£30 per pack | `prototype` |
+| [OP-216](small-business-productivity/op-216-outstanding-money-statement/README.md) | Outstanding money statement | Small business productivity | W1 | £5–£30 per pack | `prototype` |
 | [OP-217](small-business-productivity/op-217-payment-request-template/README.md) | Payment request template | Small business productivity | W1 | £5–£30 per pack | `idea` |
 | [OP-218](small-business-productivity/op-218-service-record/README.md) | Service record | Small business productivity | W1 | £5–£30 per pack | `idea` |
 | [OP-219](small-business-productivity/op-219-early-vacate-agreement-record/README.md) | Early vacate agreement record | Small business productivity | W1 | £5–£30 per pack | `idea` |
@@ -104,7 +104,7 @@
 | [OP-770](creative-production/op-770-video-publishing-and-channel-performance-analysis-templates/README.md) | Video publishing and channel performance analysis templates | Creative production | W1 | £10–£40 per toolkit / licence | `prototype` |
 | [OP-777](creative-production/op-777-search-and-evergreen-content-brief-templates/README.md) | Search and evergreen content brief templates | Creative production | W1 | £5–£30 per toolkit / licence | `prototype` |
 | [OP-795](creative-production/op-795-local-content-repurposing-and-publishing-checklist-pack/README.md) | Local content repurposing and publishing checklist pack | Creative production | W1 | £5–£30 per toolkit / licence | `prototype` |
-| [OP-213](professional-administration/op-213-property-condition-checklist/README.md) | Property condition checklist | Professional administration | W1 | £5–£30 per pack | `idea` |
+| [OP-213](professional-administration/op-213-property-condition-checklist/README.md) | Property condition checklist | Professional administration | W1 | £5–£30 per pack | `prototype` |
 | [OP-220](professional-administration/op-220-abandoned-belongings-administrative-checklist/README.md) | Abandoned belongings administrative checklist | Professional administration | W1 | £5–£30 per pack | `idea` |
 | [OP-790](professional-administration/op-790-digital-agency-service-catalogue-and-delivery-pack/README.md) | Digital agency service catalogue and delivery pack | Professional administration | W1 | £10–£50 per toolkit / licence | `prototype` |
 | [OP-793](professional-administration/op-793-digital-asset-licensing-and-commercial-rights-review-pack/README.md) | Digital asset licensing and commercial rights review pack | Professional administration | W1 | £10–£50 per toolkit / licence | `prototype` |

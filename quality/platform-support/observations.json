@@ -126,5 +126,22 @@
         "sha256": "1ad0f494480c474327d157157866effd763b8bd24f3236355810128015cf282c"
       }
     ]
+  },
+  "staybook": {
+    "ids": [
+      "OP-212",
+      "OP-213",
+      "OP-214",
+      "OP-215",
+      "OP-216"
+    ],
+    "observed": "Linux PyMuPDF rendered five blank A4 forms and their worked examples. All 226 fields retained their values on save and reopen in both individual and combined editions.",
+    "limitations": "Physical printing, other PDF viewers, device compatibility and independent acceptance remain open.",
+    "evidence": [
+      {
+        "path": "products/evidence/batch-staybook-native-tests.json",
+        "sha256": "19f758ec8d2f2c65ce4895c490d3e8beb69629181ab2abfc1c9c2dc403f88afb"
+      }
+    ]
   }
 }

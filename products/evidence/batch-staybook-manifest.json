@@ -1,0 +1,86 @@
+{
+  "batch": "staybook",
+  "date": "2026-12-30",
+  "stage": "prototype",
+  "scope": "Five accommodation tools and a combined edition using the same components.",
+  "files": {
+    "products/OP-212/OP-212_Stay_charges.zip": {
+      "sha256": "faf1a395f8f8058901e5498769d29563cd9b1b7538b03fc450dbd5e7c740ac37",
+      "bytes": 26539,
+      "member_count": 8
+    },
+    "products/OP-213/OP-213_Condition_check.zip": {
+      "sha256": "4ca9ed7c8bc561692ecfca09f1e082e33b669b3d99925370d51731e99fd88ef1",
+      "bytes": 26872,
+      "member_count": 8
+    },
+    "products/OP-214/OP-214_Key_handover.zip": {
+      "sha256": "dc6847896f460bf9d4c4f19f253938a549de0a533e0d17a96074697053e06f26",
+      "bytes": 26614,
+      "member_count": 8
+    },
+    "products/OP-215/OP-215_Incident_log.zip": {
+      "sha256": "6b3bcd5a8919d49ec4f5119f52c0e2367a8a33d43ce62a7758c5f88b52d59808",
+      "bytes": 26956,
+      "member_count": 8
+    },
+    "products/OP-216/OP-216_Balance_statement.zip": {
+      "sha256": "479c859aab1702fab42a18f83b9ae169960d4de07127dcc8423455b2e8b065ca",
+      "bytes": 26800,
+      "member_count": 8
+    },
+    "products/staybook/Staybook.zip": {
+      "sha256": "5544e15e105f411a58ca9b814768940f44af230bad45f68b0d0b1f8bed9a9735",
+      "bytes": 58262,
+      "member_count": 8
+    }
+  },
+  "previews": {
+    "products/OP-212/Stay_charges.pdf": {
+      "sha256": "5a47d9884ef7b5eb53b81e7d657029dc83b4d3d06cccdf4ed683a29fb7f4a621",
+      "bytes": 42296
+    },
+    "products/OP-213/Condition_check.pdf": {
+      "sha256": "3396986393fafa47ce6f9f5011bf0d1061c84ea9b9ec232d18ec32ad3e31a48e",
+      "bytes": 41695
+    },
+    "products/OP-214/Key_handover.pdf": {
+      "sha256": "b70491cf14712738149fcdef5e4441ccc2ada0442e36cf5d591819111f89ce42",
+      "bytes": 41588
+    },
+    "products/OP-215/Incident_log.pdf": {
+      "sha256": "7e9eb5b1ba4d6f642833430b41292c5de3eb34570b38e5a9fedb7e98c8731f17",
+      "bytes": 41607
+    },
+    "products/OP-216/Balance_statement.pdf": {
+      "sha256": "0d4b8d10f30cbe10a9035d1cb4d17ceafecc38def1234ba9b475cbf201861682",
+      "bytes": 41589
+    },
+    "products/staybook/Staybook.pdf": {
+      "sha256": "da00826d3b01883a6333beda5984e8adf5ab384d5e42286819c4965b934c0853",
+      "bytes": 198635
+    }
+  },
+  "combined_sources": {
+    "OP-212": {
+      "path": "products/OP-212/OP-212_Stay_charges.zip",
+      "sha256": "faf1a395f8f8058901e5498769d29563cd9b1b7538b03fc450dbd5e7c740ac37"
+    },
+    "OP-213": {
+      "path": "products/OP-213/OP-213_Condition_check.zip",
+      "sha256": "4ca9ed7c8bc561692ecfca09f1e082e33b669b3d99925370d51731e99fd88ef1"
+    },
+    "OP-214": {
+      "path": "products/OP-214/OP-214_Key_handover.zip",
+      "sha256": "dc6847896f460bf9d4c4f19f253938a549de0a533e0d17a96074697053e06f26"
+    },
+    "OP-215": {
+      "path": "products/OP-215/OP-215_Incident_log.zip",
+      "sha256": "6b3bcd5a8919d49ec4f5119f52c0e2367a8a33d43ce62a7758c5f88b52d59808"
+    },
+    "OP-216": {
+      "path": "products/OP-216/OP-216_Balance_statement.zip",
+      "sha256": "479c859aab1702fab42a18f83b9ae169960d4de07127dcc8423455b2e8b065ca"
+    }
+  }
+}

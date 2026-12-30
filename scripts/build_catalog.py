@@ -369,7 +369,83 @@ def item_front_matter(r, tracking) -> str:
     return "\n".join(lines)
 
 
-def render_item(r, tracking) -> str:
+def load_prototype_briefs(ids, path=REGISTRY.parent/"prototype-briefs.csv",
+                          offers_path=ROOT/"commercial/offer-candidates.csv"):
+    """Opt-in current notes. Never assign into the source, build register or CSV exports."""
+    if not path.is_file():
+        return {}
+    with offers_path.open(encoding="utf-8", newline="") as f:
+        offers = {row["offer_id"]:row for row in csv.DictReader(f)}
+    briefs = {}
+    fields = ["Item ID","Audience","Workflow","Limit","Trial","Check","Offer ID"]
+    with path.open(encoding="utf-8", newline="") as f:
+        reader = csv.DictReader(f)
+        if reader.fieldnames != fields:
+            raise SystemExit("Unexpected prototype brief columns")
+        for row in reader:
+            oid = row["Item ID"]
+            if (oid not in ids or oid in briefs or None in row or
+                    any(not value or not value.strip() for value in row.values())):
+                raise SystemExit(f"Invalid or duplicate prototype brief for {oid}")
+            offer = offers.get(row["Offer ID"])
+            if not offer or oid not in offer["opportunity_ids"].split(";"):
+                raise SystemExit(f"Offer does not include {oid}")
+            briefs[oid] = {**row,"Offer":offer}
+    return briefs
+
+
+def render_prototype(r, tracking, brief):
+    oid = r["Opportunity ID or reference"]
+    offer = brief["Offer"]
+    current = {**r, "Commercial status":offer["status"],
+               "Readiness / evidence":tracking["Notes"], "Target customers":brief["Audience"],
+               "First revenue route":offer["offer_name"]}
+    # Keep estimates available in the original CSV without showing them as live prices.
+    for key in ("Price low (£)", "Price high (£)", "Billing unit / model", "Development estimate",
+                "Launch estimate", "Adoption scenario after launch"):
+        current[key] = ""
+    low, high = offer["price_low_gbp"], offer["price_high_gbp"]
+    price = f"£{low}" if low == high else f"£{low}–£{high}"
+    body = f"""# {oid} — {r['Entry / product / service']}
+
+[← {r['Market segment']}](../README.md) · [Master index](../../../README.md)
+
+**{tracking['Build status'].capitalize()} · {tracking['Built at']}** · [Open the guide and worksheet](../../../../products/{oid}/README.md) · [View package]({tracking['Artifact or app URL']})
+
+## {brief['Audience']}
+
+{brief['Workflow']}
+
+{brief['Limit']}
+
+## Try it with fictional data
+
+{brief['Trial']}
+
+{brief['Check']}
+
+## Commercial proposal
+
+**{offer['offer_name']}** · {price} {offer['billing_basis'].replace('_',' ')} to test · [{offer['offer_id']}](../../../../commercial/offer-candidates.csv)
+
+{offer['proposed_paid_value']}
+
+{offer['required_next_evidence']}
+
+## Build and provenance
+
+{tracking['Notes']}
+
+[Build register](../../../../registry/built-products.csv) · [Source entry {r['Source entry ID']}](../../../../data/passive-incomes-catalog.csv) · [Trial notes](../../../../registry/prototype-briefs.csv)
+
+The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed service price still need testing.
+"""
+    return item_front_matter(current, tracking) + "\n\n" + body
+
+
+def render_item(r, tracking, brief=None) -> str:
+    if brief and tracking["Build status"] == "prototype" and brief["Offer"]["status"] == "proposal_only":
+        return render_prototype(r, tracking, brief)
     item_id = r["Opportunity ID or reference"].strip()
     title = r["Entry / product / service"].strip()
     division = r["Division / field"].strip()
@@ -832,6 +908,7 @@ def main():
             raise SystemExit(f"Empty generated path component for {r['Opportunity ID or reference']}")
     check_generated_paths(opps)
 
+    briefs = load_prototype_briefs(set(ids))
     tracking = build_registry(opps)
     for skipped in [r for r in rows if r.get("Record type") == "Opportunity / component" and r["Opportunity ID or reference"].strip() not in tracking]:
         raise SystemExit(f"Registry missing {skipped['Opportunity ID or reference']}")
@@ -869,7 +946,7 @@ def main():
                 item_id = r["Opportunity ID or reference"].strip()
                 pdir = sdir / product_folder(r)
                 pdir.mkdir(parents=True, exist_ok=True)
-                (pdir / "README.md").write_text(render_item(r, tracking[item_id]), encoding="utf-8")
+                (pdir / "README.md").write_text(render_item(r, tracking[item_id], briefs.get(item_id)), encoding="utf-8")
             (sdir / "README.md").write_text(
                 render_subject_readme(division, subject, subject_rows, division_slug, subject_slug, tracking, scope),
                 encoding="utf-8",

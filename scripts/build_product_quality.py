@@ -7,6 +7,7 @@ import ast,csv,hashlib,html.parser,io,json,re,zipfile
 from collections import Counter
 from pathlib import Path,PurePosixPath
 from xml.etree import ElementTree as ET
+from staybook.catalogue import SPECS as STAYBOOK
 from build_quality_delivery import ROOT,NOTES,EXAMPLES,BUNDLES,read_registry,artifact
 NS={"s":"http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
 HYPE=re.compile(r"\b(game.chang(?:er|ing)|revolutioni[sz]\w+|cutting.edge|seamless\w*|unlock the power|world.class|unparalleled|guaranteed|production.ready|fully compliant|certified|risk.free)\b",re.I)
@@ -176,6 +177,11 @@ def audit_one(path):
                         if HYPE.search(line):flags.append({"type":"wording review (not proof of unsupported claim)","file":n,"line":i})
     return {"kind":kind,"members":names,"types":dict(sorted(counts.items())),"embedded_exact_mit_license":license_inside,"workbooks":workbooks,"readme":readme,"schema":schema,"report_specs":reports,"cases":cases,"flags":flags}
 def first_use(oid,a):
+    if oid in STAYBOOK:
+        form=STAYBOOK[oid]
+        pdf=form["slug"]+".pdf"
+        return (f"Open the [fillable worksheet and worked example]({pdf}) for manual entry. For automatic checks, extract the ZIP, open `index.html` and choose **Try example**.",
+                form["check"]+" Choose **New file** for your own entries. Use **Save JSON** before closing. [All five sheets in one file](../staybook/README.md).")
     if {"example.json", "ledger.py", "reports.py"}.issubset(a["members"]):
         from build_shiftbook import instructions
         return instructions(int(oid[3:]))
@@ -200,6 +206,8 @@ def first_use(oid,a):
         return ("Open `index.html` locally. "+details[oid],"Run `node test.cjs` against the included model. No live prices, tax, trading or external execution.")
     raise ValueError("Missing first-use review for "+oid)
 def description(a,oid,registry):
+    if oid in STAYBOOK:
+        return STAYBOOK[oid]["lead"]+" "+STAYBOOK[oid]["boundary"]
     if oid=="OP-096": return "Plotmarks includes three plant marker shapes, a six-piece sheet, editable lettering and matched SVG and DXF drawings."
     if oid=="OP-105": return "Paper Bridge Lab compares three paper shapes across nine trials. It includes a printable investigation and a recorder for mean drop, range and CSV export."
     if oid == "OP-849": return "Illustrative lifetime cost and global allocation scenario workbook."
