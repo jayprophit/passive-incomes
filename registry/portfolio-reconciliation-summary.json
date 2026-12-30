@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-30",
+  "scope": "Conservative reconciliation of all registered opportunities against catalog, registry, local artifacts, evidence manifests and known qualification evidence. Not an independent audit or revenue verification.",
+  "registered_opportunities": 882,
+  "source_rows_preserved": 921,
+  "local_artifact_present": 184,
+  "artifact_manifest_matched": 184,
+  "build_status_counts": {
+    "prototype": 184,
+    "spec": 2,
+    "idea": 696
+  },
+  "lifecycle_stage_counts": {
+    "1: Opportunity discovered": 696,
+    "3: Requirements registered": 2,
+    "5: Product built (prototype)": 184
+  },
+  "product_family_counts": {
+    "Artificial intelligence": 12,
+    "Audio": 79,
+    "Business / commerce": 62,
+    "Business / operations": 165,
+    "Developer products / software": 82,
+    "Education": 49,
+    "Engineering / manufacturing": 150,
+    "Finance": 64,
+    "Full-stack software": 49,
+    "Gaming": 5,
+    "Intellectual property": 10,
+    "Photography / graphics": 4,
+    "Research": 45,
+    "Sustainability": 29,
+    "Templates / spreadsheets": 4,
+    "Unclassified / review": 68,
+    "Video": 5
+  },
+  "browser_qualified_products": 2,
+  "independently_qualified_products": 0,
+  "commercially_packaged_products_evidenced": 0,
+  "listed_or_distributed_products_evidenced": 0,
+  "actual_revenue_gbp": 0,
+  "exact_duplicate_title_groups": 0,
+  "exact_duplicate_opportunities": 0,
+  "limitations": [
+    "No actual sales/revenue evidence exists in the repository.",
+    "Prototype links are not verified product completion percentages.",
+    "Independent qualification, accessibility/security certification and production readiness are not evidenced.",
+    "Market sizing and price fields remain hypotheses/missing assumptions."
+  ]
+}
