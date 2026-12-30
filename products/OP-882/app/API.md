@@ -7,6 +7,8 @@ Local prototype API; same-origin; JSON; no external integration.
 - `GET /api/summary` — computed summary
 - `GET /api/export` — JSON export of all tables
 - `GET /api/audit` — read-only append-only audit events
+- `POST /api/import/preview` — validate JSON rows or CSV text without writing
+- `POST /api/import/commit` — all-or-nothing validated import (max 500 rows; logs IMPORT audit event; rejects read-only tables)
 - `GET /api/<table>` — list records
 - `GET /api/<table>/<id>` — fetch record
 - `POST /api/<table>` — create record (validates required/numeric fields)

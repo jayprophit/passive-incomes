@@ -36,4 +36,18 @@ class ApiTests(unittest.TestCase):
         with self.assertRaises(urllib.error.HTTPError) as cm:
             self.req('/api/nope','POST',{'x':1})
         self.assertEqual(cm.exception.code,404)
+
+    def test_import_preview_commit_validation_and_readonly(self):
+        st,body=self.req('/api/import/preview','POST',{'table':'cost_stages','format':'json','rows':[{'stage':'Imported stage','start_age':'20','end_age':'30','annual_cost':'1000'}]})
+        preview=json.loads(body); self.assertEqual(preview['valid'],1); self.assertTrue(preview['can_commit'])
+        with self.assertRaises(urllib.error.HTTPError) as cm:
+            self.req('/api/import/commit','POST',{'table':'cost_stages','format':'json','rows':[{'start_age':'20'}]})
+        self.assertEqual(cm.exception.code,400)
+        st,body=self.req('/api/import/commit','POST',{'table':'cost_stages','format':'csv','data':'stage,start_age,end_age,annual_cost,one_time_cost\nCSV stage,20,30,1000,500\n'})
+        self.assertEqual(st,201); report=json.loads(body); self.assertEqual(report['imported'],1)
+        st,body=self.req('/api/audit'); self.assertIn('IMPORT', body)
+        with self.assertRaises(urllib.error.HTTPError) as cm:
+            self.req('/api/import/commit','POST',{'table':'audit_events','format':'json','rows':[{'action':'tamper'}]})
+        self.assertEqual(cm.exception.code,403)
+
 if __name__ == '__main__': unittest.main()

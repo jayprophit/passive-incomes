@@ -103,6 +103,32 @@ class AppDB:
             if cur.rowcount > 0: self._audit(con, 'DELETE', table, record_id, 'deleted')
             con.commit()
         return cur.rowcount > 0
+    def _prepare_import(self, table, rows):
+        self._check_table(table)
+        if table in READ_ONLY: raise ValueError("read-only table")
+        if not isinstance(rows, list): raise ValueError("rows must be a list")
+        if len(rows) > 500: raise ValueError("maximum 500 rows per import")
+        cleaned=[]; errors=[]
+        for idx, row in enumerate(rows, start=1):
+            try: cleaned.append(self._clean(table, row))
+            except ValueError as exc: errors.append({"row": idx, "error": str(exc)})
+        return cleaned, errors
+    def validate_import(self, table, rows):
+        cleaned, errors = self._prepare_import(table, rows)
+        return {"table": table, "total": len(rows), "valid": len(cleaned), "invalid": len(errors), "errors": errors, "preview": cleaned[:5], "can_commit": len(errors) == 0 and len(rows) > 0}
+    def import_records(self, table, rows):
+        cleaned, errors = self._prepare_import(table, rows)
+        report = {"table": table, "total": len(rows), "valid": len(cleaned), "invalid": len(errors), "errors": errors, "preview": cleaned[:5], "can_commit": len(errors) == 0 and len(rows) > 0}
+        if errors or not cleaned: return report
+        ids = []
+        with self._connect() as con:
+            for clean in cleaned:
+                cols = ",".join(clean); ph = ",".join("?" for _ in clean)
+                cur = con.execute(f"INSERT INTO {table} ({cols}) VALUES ({ph})", list(clean.values()))
+                ids.append(cur.lastrowid)
+            self._audit(con, "IMPORT", table, 0, f"rows={len(ids)} first_id={ids[0]}")
+        report["imported"] = len(ids); report["ids"] = ids
+        return report
     def export_all(self):
         return {t: self.list_records(t) for t in TABLES}
 

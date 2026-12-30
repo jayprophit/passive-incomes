@@ -14,8 +14,8 @@ DB-layer tests pass (2); production-hardening tests pass (3). Records only; no c
 
 ## Evidence and boundaries
 
-Full-stack cross-platform PWA prototype: responsive static frontend, Python stdlib JSON API, SQLite tables for pots/pledges/contributions/allocations/proposals, summary/export, launchers, optional Docker blueprint, production-hardening baseline. DB-layer tests pass (2); production-hardening tests pass (3). HTTP/browser routes, accessibility, auth/TLS deployment, customer, charity/voucher/privacy/legal and delivery gates outstanding. Records only; no custody/payment/token. Append-only audit_events log records CREATE/UPDATE/DELETE metadata and is read-only via API/UI; DB connections now close deterministically.
+Full-stack cross-platform PWA prototype: responsive static frontend, Python stdlib JSON API, SQLite tables for pots/pledges/contributions/allocations/proposals, summary/export, launchers, optional Docker blueprint, production-hardening baseline. DB-layer tests pass (2), API tests pass (3); production-hardening tests pass (3). HTTP/browser routes, accessibility, auth/TLS deployment, customer, charity/voucher/privacy/legal and delivery gates outstanding. Records only; no custody/payment/token. Append-only audit_events log records CREATE/UPDATE/DELETE metadata and is read-only via API/UI; DB connections now close deterministically. Validated all-or-nothing JSON/CSV import preview/commit endpoints added (max 500 rows; IMPORT audit event).
 
-Original SHA-256: `5cdbe17766c36734886dfda699650460456d4c9e90a2de5a3ab3f113d6b9a527`
+Original SHA-256: `26c6e36a78622c47e57048714e7353c4d16d19f1d332f953e7f44678b1ed1d46`
 
 [Artifact manifest](../evidence/batch-016-manifest.json) · [MIT licence](../../LICENSE) · [Quality standard](../../docs/product-quality-standard.md)

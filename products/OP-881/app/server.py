@@ -8,7 +8,7 @@ Run: python3 server.py --port 8080 --host 127.0.0.1
 Never expose directly to the public internet without TLS, authentication and review.
 """
 from __future__ import annotations
-import argparse, json, mimetypes, os, ssl, sys
+import argparse, csv, io, json, mimetypes, os, ssl, sys
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -108,9 +108,43 @@ class Handler(BaseHTTPRequestHandler):
             self._error(404, "unknown API endpoint"); return
         if path.startswith("/api"): self._error(404, "unknown API endpoint"); return
         self._serve_static(path)
+    def _parse_import(self):
+        data = self._read_json()
+        table = data.get("table", "")
+        if table not in TABLES: raise ValueError("unknown or missing table")
+        if table in READ_ONLY: raise PermissionError("read-only table")
+        fmt = str(data.get("format", "json")).lower()
+        if fmt == "json":
+            rows = data.get("rows")
+            if not isinstance(rows, list): raise ValueError("rows must be a list")
+        elif fmt == "csv":
+            text = data.get("data", "")
+            if not isinstance(text, str): raise ValueError("data must be CSV text")
+            rows = list(csv.DictReader(io.StringIO(text)))
+        else:
+            raise ValueError("format must be json or csv")
+        return table, rows
     def do_POST(self):
         if not self._guard(): return
         path = urlparse(self.path).path
+        if path in ("/api/import/preview", "/api/import/commit"):
+            try:
+                table, rows = self._parse_import()
+                if path.endswith("/preview"):
+                    self._json(200, AppDB(DB_PATH).validate_import(table, rows))
+                else:
+                    report = AppDB(DB_PATH).import_records(table, rows)
+                    if report.get("invalid") or not report.get("imported"):
+                        self._json(400, report)
+                    else:
+                        self._json(201, report)
+            except PermissionError as exc:
+                self._error(403, str(exc))
+            except ValueError as exc:
+                self._error(400, str(exc))
+            except Exception as exc:
+                self._error(500, str(exc))
+            return
         parts = path.split("/")
         if len(parts) != 3 or parts[1] != "api" or parts[2] not in TABLES:
             self._error(404, "unknown API endpoint"); return
