@@ -12,7 +12,7 @@
 | Subjects | 3 |
 | Launch phases | W1 (8), W3 (69), W4 (4), W5 (1) |
 | Price span (listed prices) | £3–£300 |
-| Build status | `idea` (65), `prototype` (16), `spec` (1) |
+| Build status | `idea` (60), `prototype` (21), `spec` (1) |
 
 ## Subjects in this category
 
@@ -42,7 +42,7 @@
 | [OP-444](creative-audio/op-444-photography-editing-tools/README.md) | Photography editing tools | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
 | [OP-445](creative-audio/op-445-photography-original-presets/README.md) | Photography original presets | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
 | [OP-446](creative-audio/op-446-video-editing-applications/README.md) | Video editing applications | Creative audio | W3 | £5–£100 per asset or licence | `prototype` |
-| [OP-447](creative-audio/op-447-video-effects/README.md) | Video effects | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
+| [OP-447](creative-audio/op-447-video-effects/README.md) | Video effects | Creative audio | W3 | £5–£100 per asset or licence | `prototype` |
 | [OP-448](creative-audio/op-448-motion-templates/README.md) | Motion templates | Creative audio | W3 | £5–£100 per asset or licence | `prototype` |
 | [OP-449](creative-audio/op-449-graphics-design-assets/README.md) | Graphics design assets | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
 | [OP-450](creative-audio/op-450-graphics-software/README.md) | Graphics software | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
@@ -50,17 +50,17 @@
 | [OP-452](creative-audio/op-452-animation-software-tools/README.md) | Animation software tools | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
 | [OP-453](creative-audio/op-453-game-engine-plugins/README.md) | Game engine plugins | Creative audio | W3 | £5–£100 per asset or licence | `prototype` |
 | [OP-454](creative-audio/op-454-original-game-assets/README.md) | Original game assets | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
-| [OP-455](creative-audio/op-455-film-storyboards/README.md) | Film storyboards | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
-| [OP-456](creative-audio/op-456-film-production-tools/README.md) | Film production tools | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
+| [OP-455](creative-audio/op-455-film-storyboards/README.md) | Film storyboards | Creative audio | W3 | £5–£100 per asset or licence | `prototype` |
+| [OP-456](creative-audio/op-456-film-production-tools/README.md) | Film production tools | Creative audio | W3 | £5–£100 per asset or licence | `prototype` |
 | [OP-457](creative-audio/op-457-film-editing-tools/README.md) | Film editing tools | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
-| [OP-458](creative-audio/op-458-3d-models/README.md) | 3D models | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
+| [OP-458](creative-audio/op-458-3d-models/README.md) | 3D models | Creative audio | W3 | £5–£100 per asset or licence | `prototype` |
 | [OP-459](creative-audio/op-459-original-textures/README.md) | Original textures | Creative audio | W3 | £5–£100 per asset or licence | `prototype` |
 | [OP-460](creative-audio/op-460-3d-rendering-tools/README.md) | 3D rendering tools | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
 | [OP-461](creative-audio/op-461-original-books/README.md) | Original books | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
 | [OP-464](creative-audio/op-464-creative-ai-original-content-tools/README.md) | Creative AI original content tools | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
 | [OP-465](creative-audio/op-465-original-virtual-reality-experiences/README.md) | Original virtual reality experiences | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
 | [OP-466](creative-audio/op-466-original-augmented-reality-experiences/README.md) | Original augmented reality experiences | Creative audio | W3 | £5–£100 per asset or licence | `idea` |
-| [OP-467](creative-audio/op-467-original-procedural-one-shot-kit/README.md) | Original procedural one-shot kit | Creative audio | W3 | £5–£100 per pack, tool or licence | `idea` |
+| [OP-467](creative-audio/op-467-original-procedural-one-shot-kit/README.md) | Original procedural one-shot kit | Creative audio | W3 | £5–£100 per pack, tool or licence | `prototype` |
 | [OP-468](creative-audio/op-468-preset-library/README.md) | Preset library | Creative audio | W3 | £5–£100 per pack, tool or licence | `idea` |
 | [OP-469](creative-audio/op-469-audio-project-creation-tool/README.md) | Audio project creation tool | Creative audio | W3 | £5–£100 per pack, tool or licence | `idea` |
 | [OP-470](creative-audio/op-470-local-audio-media-persistence/README.md) | Local audio media persistence | Creative audio | W3 | £5–£100 per pack, tool or licence | `idea` |

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cue Desk · Shot planner</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="sample.js"></script><script defer src="app.js"></script>
+</head>
+<body><main>
+<header><h1>Cue Desk</h1><div class="actions"><button id="new">New project</button><button id="sample">Open example</button><button id="import">Import JSON</button><input hidden type="file" accept=".json,application/json" id="file"></div></header>
+<section aria-label="Project"><div class="project">
+<label>Project<input id="title" maxlength="80" required></label>
+<label>Frames / second<select id="fps"><option>24</option><option>25</option><option>30</option><option>50</option><option>60</option></select></label>
+<div><span>Runtime · HH:MM:SS:FF</span><strong id="runtime"></strong></div>
+<div><span>Filmed</span><strong id="progress"></strong></div>
+</div><div class="track" id="track" aria-hidden="true"></div>
+<div class="actions"><button id="save" class="primary">Save version</button><button id="json">Export JSON</button><button id="csv">Export CSV</button><button id="print">Print</button></div><p id="status" role="status"></p>
+</section>
+<div class="heading"><h2>Shot list</h2><button class="primary" id="add">Add shot</button></div>
+<div id="shots"></div>
+<section><div class="heading"><h2>Saved versions</h2><span id="mode"></span></div>
+<p>Changes stay in this tab until saved. Export JSON to move a project between devices. Changing frame rate keeps each shot’s frame count.</p><ul id="archive"></ul></section>
+</main></body></html>

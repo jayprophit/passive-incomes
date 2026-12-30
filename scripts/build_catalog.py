@@ -410,7 +410,7 @@ def render_prototype(r, tracking, brief):
 
 [← {r['Market segment']}](../README.md) · [Master index](../../../README.md)
 
-**{tracking['Build status'].capitalize()} · {tracking['Built at']}** · [Open the guide and worksheet](../../../../products/{oid}/README.md) · [View package]({tracking['Artifact or app URL']})
+**{tracking['Build status'].capitalize()} · {tracking['Built at']}** · [Open the product guide](../../../../products/{oid}/README.md) · [View package]({tracking['Artifact or app URL']})
 
 ## {brief['Audience']}
 
@@ -418,7 +418,7 @@ def render_prototype(r, tracking, brief):
 
 {brief['Limit']}
 
-## Try it with fictional data
+## Try the example
 
 {brief['Trial']}
 
@@ -438,7 +438,7 @@ def render_prototype(r, tracking, brief):
 
 [Build register](../../../../registry/built-products.csv) · [Source entry {r['Source entry ID']}](../../../../data/passive-incomes-catalog.csv) · [Trial notes](../../../../registry/prototype-briefs.csv)
 
-The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed service price still need testing.
+The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed price still need testing.
 """
     return item_front_matter(current, tracking) + "\n\n" + body
 

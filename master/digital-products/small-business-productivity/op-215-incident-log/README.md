@@ -39,7 +39,7 @@ build_notes: "Closure, review dates and pending entries tested. Use neutral refe
 
 [← Small business productivity](../README.md) · [Master index](../../../README.md)
 
-**Prototype · 2026-12-30** · [Open the guide and worksheet](../../../../products/OP-215/README.md) · [View package](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-215/OP-215_Incident_log.zip)
+**Prototype · 2026-12-30** · [Open the product guide](../../../../products/OP-215/README.md) · [View package](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-215/OP-215_Incident_log.zip)
 
 ## Staff sharing routine maintenance follow-up
 
@@ -47,7 +47,7 @@ Give each observation an owner and a review date. Keep the item open until a clo
 
 There are no automatic reminders. This routine log cannot handle emergency response or replace required reporting.
 
-## Try it with fictional data
+## Try the example
 
 Ask a second reader to take over the example at the end of a shift. Have them identify the next action without relying on a verbal handover.
 
@@ -67,4 +67,4 @@ Closure, review dates and pending entries tested. Use neutral references for rou
 
 [Build register](../../../../registry/built-products.csv) · [Source entry SRC-0217](../../../../data/passive-incomes-catalog.csv) · [Trial notes](../../../../registry/prototype-briefs.csv)
 
-The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed service price still need testing.
+The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed price still need testing.

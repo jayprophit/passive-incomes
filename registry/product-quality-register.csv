@@ -388,7 +388,7 @@ OP-443,Audio production plugins,prototype,f938e7603529cf13b1c565e2d74326c7f95f25
 OP-444,Photography editing tools,idea,,planned; no artifact to review,,,,not established
 OP-445,Photography original presets,idea,,planned; no artifact to review,,,,not established
 OP-446,Video editing applications,prototype,7ee56412246518da1ad62050ed12ac5794bd4227ad860da8e4ea587d051cd2d0,artifact structure/content scan; concise first-use guide,products/OP-446/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
-OP-447,Video effects,idea,,planned; no artifact to review,,,,not established
+OP-447,Video effects,prototype,8aa1ed28c74641c51e45385d041901103112c8510c1c6483309ef3036f3126a5,artifact structure/content scan; concise first-use guide,products/OP-447/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-448,Motion templates,prototype,5e27df9aeffa075777a9819e275eba78791f8dec79d7a2b671d37ac210e1b652,artifact structure/content scan; concise first-use guide,products/OP-448/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-449,Graphics design assets,idea,,planned; no artifact to review,,,,not established
 OP-450,Graphics software,idea,,planned; no artifact to review,,,,not established
@@ -396,10 +396,10 @@ OP-451,Original animation packs,idea,,planned; no artifact to review,,,,not esta
 OP-452,Animation software tools,idea,,planned; no artifact to review,,,,not established
 OP-453,Game engine plugins,prototype,8e553ac89f00bf10180a225ac8ed3811c801f70f1bd97b20589e74c5c072da12,artifact structure/content scan; concise first-use guide,products/OP-453/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-454,Original game assets,idea,,planned; no artifact to review,,,,not established
-OP-455,Film storyboards,idea,,planned; no artifact to review,,,,not established
-OP-456,Film production tools,idea,,planned; no artifact to review,,,,not established
+OP-455,Film storyboards,prototype,ff1f0afa89413b272be33049ee24fadc54ecbbc330561138c3d1320b426ce206,artifact structure/content scan; concise first-use guide,products/OP-455/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
+OP-456,Film production tools,prototype,2281c38043e48411890ba2a7d5dab5daabc5f14e65d1618fafd13044c5f47361,artifact structure/content scan; concise first-use guide,products/OP-456/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-457,Film editing tools,idea,,planned; no artifact to review,,,,not established
-OP-458,3D models,idea,,planned; no artifact to review,,,,not established
+OP-458,3D models,prototype,22a2c4f4b8c7a20023edf1d4662954d54d2e8f45c839f046e5326f6afe58c4f7,artifact structure/content scan; concise first-use guide,products/OP-458/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-459,Original textures,prototype,2a7e517163cd8317aa05add42aa1222b68b837f9eda1fd5fe02642316f3ae79c,artifact structure/content scan; concise first-use guide,products/OP-459/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-460,3D rendering tools,idea,,planned; no artifact to review,,,,not established
 OP-461,Original books,idea,,planned; no artifact to review,,,,not established
@@ -408,7 +408,7 @@ OP-463,Interactive publications,idea,,planned; no artifact to review,,,,not esta
 OP-464,Creative AI original content tools,idea,,planned; no artifact to review,,,,not established
 OP-465,Original virtual reality experiences,idea,,planned; no artifact to review,,,,not established
 OP-466,Original augmented reality experiences,idea,,planned; no artifact to review,,,,not established
-OP-467,Original procedural one-shot kit,idea,,planned; no artifact to review,,,,not established
+OP-467,Original procedural one-shot kit,prototype,c7eeff9d5b8b7832d1ec75a08616391c922b8025c41ec5cafecb2fad8a20b403,artifact structure/content scan; concise first-use guide,products/OP-467/README.md,exact MIT text embedded,No flags in bounded wording/structure scan; human review still required,not established
 OP-468,Preset library,idea,,planned; no artifact to review,,,,not established
 OP-469,Audio project creation tool,idea,,planned; no artifact to review,,,,not established
 OP-470,Local audio media persistence,idea,,planned; no artifact to review,,,,not established

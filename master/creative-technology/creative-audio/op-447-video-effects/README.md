@@ -6,117 +6,65 @@ division: "Creative technology"
 division_slug: "creative-technology"
 subject: "Creative audio"
 subject_slug: "creative-audio"
-price_low: 5
-price_high: 100
+price_low: null
+price_high: null
 currency: "GBP"
-billing_model: "per asset or licence"
+billing_model: null
 launch_phase: "W3 Standalone software"
 launch_wave: "W3"
-development_estimate: "1–12 weeks"
-launch_estimate: "1–12 weeks"
-adoption_after_launch: "6–36 months"
+development_estimate: null
+launch_estimate: null
+adoption_after_launch: null
 origin: "Poietek / Aetherion Engine / Aetherius OS"
-commercial_status: "Not started"
-readiness_evidence: "Proposed expansion; not implemented"
-target_customers: "Independent producers, musicians, studios, sound designers"
+commercial_status: "proposal_only"
+readiness_evidence: "Original AI-assisted prototype. See the package manifest for member hashes and the test record for scope. Rights review, buyer trials and commercial delivery are pending."
+target_customers: "Editors cutting short films and vertical clips"
 market_segment: "Creative audio"
-first_revenue_route: "Paid pilot or first sale"
+first_revenue_route: "Signal Harbour extra transition speeds"
 market_sizing_status: "Missing assumptions"
 sector_evidence_ids: ["MKT-08"]
 source_entry_id: "SRC-0461"
 provenance: "Creative industries; Detailed feed ingestion"
 trace_resolution: "New granular opportunity"
 product_folder: "master/creative-technology/creative-audio/op-447-video-effects/"
-build_status: "idea"
-repository_built: null
-artifact_url: null
-built_by: null
-built_at: null
-build_notes: null
+build_status: "prototype"
+repository_built: "https://github.com/jayprophit/passive-incomes/tree/main/products/OP-447"
+artifact_url: "https://github.com/jayprophit/passive-incomes/blob/main/products/OP-447/OP-447_Signal_Harbour_Transitions.zip"
+built_by: "Kai (AI-assisted)"
+built_at: "2026-12-30"
+build_notes: "Original AI-assisted prototype. See the package manifest for member hashes and the test record for scope. Rights review, buyer trials and commercial delivery are pending."
 ---
 
 # OP-447 — Video effects
 
-[← Creative audio](../README.md) · [← Creative technology](../../README.md) · [Master index](../../../README.md)
+[← Creative audio](../README.md) · [Master index](../../../README.md)
 
-**Division:** Creative technology · **Subject:** Creative audio · **Launch phase:** W3 Standalone software
+**Prototype · 2026-12-30** · [Open the product guide](../../../../products/OP-447/README.md) · [View package](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-447/OP-447_Signal_Harbour_Transitions.zip)
 
-**Product folder:** `master/creative-technology/creative-audio/op-447-video-effects/`
+## Editors cutting short films and vertical clips
 
-## At a glance
+Extract the folder and open index.html. Place two clips on overlapping tracks. Use a wide or vertical MP4 as a luminance mask on the incoming clip. Black keeps the outgoing shot visible. White reveals the incoming shot.
 
-| Field | Value |
-|---|---|
-| Opportunity ID | `OP-447` |
-| Proposed price | £5–£100 per asset or licence |
-| Billing model | per asset or licence |
-| Development estimate | 1–12 weeks |
-| Launch estimate | 1–12 weeks |
-| Adoption horizon after launch | 6–36 months |
-| Launch phase | W3 Standalone software |
-| Origin / canonical owner | Poietek / Aetherion Engine / Aetherius OS |
-| Commercial status | Not started |
-| Readiness / evidence | Proposed expansion; not implemented |
-| First revenue route | Paid pilot or first sale |
+These silent MP4 files carry brightness masks. They need an editor with a luma matte control. Editor-specific installation and playback on phones remain untested.
 
-## Market opportunity
+## Try the example
 
-- **Target customers:** Independent producers, musicians, studios, sound designers
-- **Market segment:** Creative audio
-- **Opportunity scope:** Solve a specific music-production or audio asset problem.
-- **Sector evidence IDs:** [MKT-08](../../../../docs/market-evidence.md)
-- **Market capitalisation:** N/A — no listed equity
-- **Product-specific market size:** Not researched; see sizing inputs
-- **TAM / SAM / SOM (£/yr):** — / — / — — *Missing assumptions*
+Use a light and a dark clip to compare all three wipes. Repeat one cut in the other orientation.
 
-## Commercial assessment
+At 24 fps, overlap the clips by 30 frames. The first frame should show only the outgoing clip and the last only the incoming clip. Invert the mask if your editor reverses them.
 
-**Pros / advantages**
+## Commercial proposal
 
-> Original assets; niche workflows; downloads and specialised licences.
+**Signal Harbour extra transition speeds** · £7–£15 one time to test · [OFFER-OP-447](../../../../commercial/offer-candidates.csv)
 
-**Cons / risks**
+Offer a pack with short and long versions at 25 and 30 fps, plus a project for one named editor.
 
-> Crowded sound pack and DAW market; audio quality; hardware interoperability and rights.
+Check the endpoints and timing in the target editor. Ask two editors which duration they would pay for and confirm distribution terms.
 
-**Competitive alternatives**
+## Build and provenance
 
-> Sample libraries, DAWs and specialist plugins
+Original AI-assisted prototype. See the package manifest for member hashes and the test record for scope. Rights review, buyer trials and commercial delivery are pending.
 
-## Validation and next action
+[Build register](../../../../registry/built-products.csv) · [Source entry SRC-0461](../../../../data/passive-incomes-catalog.csv) · [Trial notes](../../../../registry/prototype-briefs.csv)
 
-- **Market validation action:** Demo original assets and workflow; verify DAW compatibility or audio quality before selling.
-- **Next action:** Validate customer need; define MVP and acceptance criteria
-- **Release gate / requirements:** Original asset rights; qualify audio/export or packaging
-
-## Provenance
-
-| Field | Value |
-|---|---|
-| Source entry | `SRC-0461` |
-| Original discussion / provenance | Creative industries; Detailed feed ingestion |
-| Trace resolution | New granular opportunity |
-
-## Build tracker
-
-| Field | Value |
-|---|---|
-| Build status | `idea` |
-| Repository built | _not yet built_ |
-| Artifact / app URL | _none_ |
-| Built by | — |
-| Built at | — |
-| Notes | — |
-
-**Is this built?** Add the repository URL (and optional app URL) to
-[`registry/built-products.csv`](../../../../registry/built-products.csv) and open a pull request,
-or use the *Register a built item* issue template. Re-running `scripts/build_catalog.py`
-updates this page.
-
-## Citation
-
-If this item is not yet built, cite the Passive Incomes catalogue record:
-
-> Powell, J. *Passive Incomes* (catalogue item OP-447). https://github.com/jayprophit/passive-incomes
-
-If you build it, replace that citation with the repository you created and record the URL above.
+The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed price still need testing.
