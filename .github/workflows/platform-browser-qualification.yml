@@ -33,7 +33,7 @@ jobs:
           path: platform-browser-evidence.json
           if-no-files-found: warn
       - name: Commit browser evidence
-        if: succesr()
+        if: success()
         run: |
           set -e
           git add platform-browser-evidence.json
