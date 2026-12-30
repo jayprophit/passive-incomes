@@ -14,8 +14,8 @@ DB-layer tests pass (2); production-hardening tests pass (3). Records only; no c
 
 ## Evidence and boundaries
 
-Full-stack cross-platform PWA prototype: responsive static frontend, Python stdlib JSON API, SQLite tables for pots/pledges/contributions/allocations/proposals, summary/export, launchers, optional Docker blueprint, production-hardening baseline. DB-layer tests pass (2), API tests pass (3); production-hardening tests pass (3). HTTP/browser routes, accessibility, auth/TLS deployment, customer, charity/voucher/privacy/legal and delivery gates outstanding. Records only; no custody/payment/token. Append-only audit_events log records CREATE/UPDATE/DELETE metadata and is read-only via API/UI; DB connections now close deterministically. Validated all-or-nothing JSON/CSV import preview/commit endpoints added (max 500 rows; IMPORT audit event).
+Full-stack cross-platform PWA prototype: responsive static frontend, Python stdlib JSON API, SQLite tables for pots/pledges/contributions/allocations/proposals, summary/export, launchers, optional Docker blueprint, production-hardening baseline. DB-layer tests pass (2), API tests pass (4); production-hardening tests pass (3). HTTP/browser routes, accessibility, auth/TLS deployment, customer, charity/voucher/privacy/legal and delivery gates outstanding. Records only; no custody/payment/token. Append-only audit_events log records CREATE/UPDATE/DELETE metadata and is read-only via API/UI; DB connections now close deterministically. Validated all-or-nothing JSON/CSV import preview/commit endpoints added (max 500 rows; IMPORT audit event). GET /api/evidence.zip evidence pack (manifest hashes, summary, data, audit CSV, README) added and logs EXPORT audit event.
 
-Original SHA-256: `26c6e36a78622c47e57048714e7353c4d16d19f1d332f953e7f44678b1ed1d46`
+Original SHA-256: `934b48c089050b3aa94340fef81e51de1f07e940c217e8d72bc7043d0d07a24f`
 
 [Artifact manifest](../evidence/batch-016-manifest.json) · [MIT licence](../../LICENSE) · [Quality standard](../../docs/product-quality-standard.md)

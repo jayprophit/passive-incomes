@@ -4,6 +4,8 @@ import os, sqlite3
 from datetime import datetime, timezone
 from pathlib import Path
 
+SCHEMA_VERSION = "1.1"
+
 TABLES = {'pots': ['title', 'pot_type', 'status', 'target_amount', 'currency', 'deadline', 'owner', 'risk_level', 'description'], 'pledges': ['pot_id', 'source_type', 'amount', 'currency', 'reference', 'status', 'date', 'notes'], 'contributions': ['pot_id', 'contributor', 'work_type', 'description', 'evidence_url', 'review_status', 'value_units', 'date'], 'allocations': ['pot_id', 'recipient', 'purpose', 'amount', 'status', 'date', 'evidence', 'notes'], 'proposals': ['pot_id', 'title', 'proposer', 'status', 'votes_for', 'votes_against', 'votes_abstain', 'quorum', 'conflict_declared', 'notes'], 'audit_events': ['action', 'table_name', 'record_id', 'actor', 'details', 'created_at']}
 REQUIRED = {'pots': ['title', 'pot_type'], 'pledges': ['pot_id', 'amount'], 'contributions': ['pot_id', 'contributor', 'work_type'], 'allocations': ['pot_id', 'recipient', 'amount'], 'proposals': ['title', 'proposer'], 'audit_events': []}
 NUMERIC = {'pots': ['target_amount'], 'pledges': ['amount', 'pot_id'], 'contributions': ['pot_id', 'value_units'], 'allocations': ['amount', 'pot_id'], 'proposals': ['pot_id', 'quorum', 'votes_abstain', 'votes_against', 'votes_for'], 'audit_events': ['record_id']}
@@ -129,6 +131,10 @@ class AppDB:
             self._audit(con, "IMPORT", table, 0, f"rows={len(ids)} first_id={ids[0]}")
         report["imported"] = len(ids); report["ids"] = ids
         return report
+    def log_event(self, action, details=''):
+        with self._connect() as con:
+            self._audit(con, action, 'system', 0, details)
+        return True
     def export_all(self):
         return {t: self.list_records(t) for t in TABLES}
 
@@ -138,7 +144,7 @@ class AppDB:
                 row=con.execute(sql).fetchone(); return row[0] if row and row[0] is not None else 0
             pledges=round(one('SELECT COALESCE(SUM(amount),0) FROM pledges'),2)
             allocations=round(one('SELECT COALESCE(SUM(amount),0) FROM allocations'),2)
-            return {'pots':one('SELECT COUNT(*) FROM pots'),'open_pots':one("SELECT COUNT(*) FROM pots WHERE status NOT IN ('Completed','Cancelled')"),'pledges_recorded':round(pledges,2),'allocations_recorded':round(allocations,2),'unallocated_record':max(round(pledges-allocations,2),0),'allocations_exceed_pledges_flag':allocations>pledges and pledges>0,'contributions':one('SELECT COUNT(*) FROM contributions'),'pending_contributions':one("SELECT COUNT(*) FROM contributions WHERE review_status='Pending'"),'proposals':one('SELECT COUNT(*) FROM proposals'),'open_proposals':one("SELECT COUNT(*) FROM proposals WHERE status IN ('Draft','Voting')"),'audit_events':one('SELECT COUNT(*) FROM audit_events'),'records_only':True}
+            return {'schema_version':SCHEMA_VERSION,'pots':one('SELECT COUNT(*) FROM pots'),'open_pots':one("SELECT COUNT(*) FROM pots WHERE status NOT IN ('Completed','Cancelled')"),'pledges_recorded':round(pledges,2),'allocations_recorded':round(allocations,2),'unallocated_record':max(round(pledges-allocations,2),0),'allocations_exceed_pledges_flag':allocations>pledges and pledges>0,'contributions':one('SELECT COUNT(*) FROM contributions'),'pending_contributions':one("SELECT COUNT(*) FROM contributions WHERE review_status='Pending'"),'proposals':one('SELECT COUNT(*) FROM proposals'),'open_proposals':one("SELECT COUNT(*) FROM proposals WHERE status IN ('Draft','Voting')"),'audit_events':one('SELECT COUNT(*) FROM audit_events'),'records_only':True}
 
 META = {'pots': {'label': 'Funding pots', 'fields': [('title', 'Title'), ('pot_type', 'Pot type (R&D / Charity / Community / Education)'), ('status', 'Status'), ('target_amount', 'Target amount'), ('currency', 'Currency'), ('deadline', 'Deadline'), ('owner', 'Owner'), ('risk_level', 'Risk level'), ('description', 'Description')]}, 'pledges': {'label': 'Pledges / mock vouchers / donation records', 'fields': [('pot_id', 'Pot ID'), ('source_type', 'Source type'), ('amount', 'Amount'), ('currency', 'Currency'), ('reference', 'Reference'), ('status', 'Status'), ('date', 'Date'), ('notes', 'Notes')]}, 'contributions': {'label': 'Contribution evidence', 'fields': [('pot_id', 'Pot ID'), ('contributor', 'Contributor'), ('work_type', 'Work type'), ('description', 'Description'), ('evidence_url', 'Evidence URL / reference'), ('review_status', 'Review status'), ('value_units', 'Value units'), ('date', 'Date')]}, 'allocations': {'label': 'Charity / fund allocations (records only)', 'fields': [('pot_id', 'Pot ID'), ('recipient', 'Recipient'), ('purpose', 'Purpose'), ('amount', 'Amount'), ('status', 'Status'), ('date', 'Date'), ('evidence', 'Evidence reference'), ('notes', 'Notes')]}, 'proposals': {'label': 'Governance proposals (simulation)', 'fields': [('pot_id', 'Linked pot ID'), ('title', 'Title'), ('proposer', 'Proposer'), ('status', 'Status'), ('votes_for', 'Votes for'), ('votes_against', 'Votes against'), ('votes_abstain', 'Abstain'), ('quorum', 'Quorum'), ('conflict_declared', 'Conflict declared (Yes/No)'), ('notes', 'Notes')]}}
 READ_ONLY = {'audit_events'}

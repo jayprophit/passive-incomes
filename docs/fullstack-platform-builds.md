@@ -45,6 +45,7 @@ cd products/OP-881/app   # or products/OP-882/app
 - Loopback default binding, fail-closed startup for production, optional TLS cert/key flags
 - Body-size limit, parameterised SQL, path-traversal protection
 - `restore.py` validated JSON restore (replaces tables; backup first)
+- **Evidence pack export:** `GET /api/evidence.zip` returns a ZIP with `manifest.json` (schema version, boundaries, SHA-256/bytes per file), `summary.json`, `data.json`, `audit.csv` and `README.txt`; it logs an `EXPORT` audit event. See `docs/data-import-and-audit.md`.
 - **Import and audit endpoints:** `POST /api/import/preview` validates JSON rows or CSV text without writing; `POST /api/import/commit` performs all-or-nothing validated insert (max 500 rows), logs an `IMPORT` audit event, and rejects read-only audit tables. See `docs/data-import-and-audit.md`.
 - **Append-only audit log:** `audit_events` records CREATE/UPDATE/DELETE metadata (action, table, record id, timestamp, field names only — no field values) and is read-only via API/UI (`GET /api/audit` or `/api/audit_events`).
 - DB connections now always close via a context manager; this fixes the connection leak risk seen during testing.

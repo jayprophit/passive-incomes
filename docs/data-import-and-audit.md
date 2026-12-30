@@ -15,6 +15,11 @@
   - Returns 201 with imported IDs or 400 with the validation report.
 - Read-only `audit_events` cannot be imported, updated or deleted (403).
 
+## Evidence pack export
+- `GET /api/evidence.zip` creates a ZIP containing `manifest.json` (app ID, title, schema version, generated UTC, boundaries, limitations and SHA-256/bytes for every file), `summary.json`, `data.json`, `audit.csv` and `README.txt`.
+- The export logs an `EXPORT` audit event before capturing the data, so the export includes that event.
+- Hash manifests are integrity checks for the exported files only — not tamper-evident storage, independent audit, legal evidence or compliance certification.
+
 ## Provenance rules
 - Import only data you own or are licensed to use.
 - Keep the original file, source URL, licence, date and hash outside the database or in notes.

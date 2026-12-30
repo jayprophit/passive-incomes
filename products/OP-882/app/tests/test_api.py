@@ -50,4 +50,18 @@ class ApiTests(unittest.TestCase):
             self.req('/api/import/commit','POST',{'table':'audit_events','format':'json','rows':[{'action':'tamper'}]})
         self.assertEqual(cm.exception.code,403)
 
+
+    def test_evidence_zip_manifest(self):
+        import io, zipfile
+        r=urllib.request.Request(f'http://127.0.0.1:{self.port}/api/evidence.zip')
+        with urllib.request.urlopen(r,timeout=5) as res:
+            self.assertEqual(res.status,200); payload=res.read()
+        with zipfile.ZipFile(io.BytesIO(payload)) as z:
+            names=set(z.namelist()); self.assertEqual(names, {'README.txt','manifest.json','summary.json','data.json','audit.csv'})
+            manifest=json.loads(z.read('manifest.json')); data_raw=z.read('data.json')
+            self.assertEqual(manifest['app_id'], self.server.APP_ID)
+            import hashlib
+            self.assertEqual(manifest['files']['data.json']['sha256'], hashlib.sha256(data_raw).hexdigest())
+            self.assertIn('EXPORT', z.read('audit.csv').decode())
+
 if __name__ == '__main__': unittest.main()

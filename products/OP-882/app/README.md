@@ -17,6 +17,9 @@ Defaults bind to loopback. For non-loopback use, set `APP_REQUIRE_AUTH=1` with `
 - Append-only `audit_events` log (read-only from API/UI; records CREATE/UPDATE/DELETE metadata)
 assumptions, cost_stages, reward_rules, ledger_events, risk_items
 
+## Evidence export
+`GET /api/evidence.zip` returns a ZIP containing `manifest.json` (hashes/bytes, schema version, boundaries), `summary.json`, `data.json`, `audit.csv` and `README.txt`; it logs an `EXPORT` audit event.
+
 ## Import
 `POST /api/import/preview` and `/api/import/commit` accept JSON `{"table":..., "format":"json", "rows":[...]}` or CSV `{"table":..., "format":"csv", "data":"header,...\n..."}`. Preview validates without writing; commit is all-or-nothing (up to 500 rows), logs an IMPORT audit event, and rejects read-only tables. Import only from trusted/authorised data, keep a backup first, and record provenance manually.
 

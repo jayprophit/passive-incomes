@@ -4,6 +4,8 @@ import os, sqlite3
 from datetime import datetime, timezone
 from pathlib import Path
 
+SCHEMA_VERSION = "1.1"
+
 TABLES = {'assumptions': ['name', 'value', 'unit', 'notes'], 'cost_stages': ['stage', 'start_age', 'end_age', 'annual_cost', 'one_time_cost', 'notes'], 'reward_rules': ['module', 'activity', 'basis', 'rate', 'cap', 'active', 'notes'], 'ledger_events': ['event_type', 'module', 'amount', 'reference', 'date', 'notes'], 'risk_items': ['area', 'risk', 'severity', 'status', 'owner', 'mitigation', 'evidence'], 'audit_events': ['action', 'table_name', 'record_id', 'actor', 'details', 'created_at']}
 REQUIRED = {'assumptions': ['name'], 'cost_stages': ['stage'], 'reward_rules': ['module', 'activity'], 'ledger_events': ['event_type', 'module', 'amount'], 'risk_items': ['area', 'risk', 'severity'], 'audit_events': []}
 NUMERIC = {'assumptions': ['value'], 'cost_stages': ['annual_cost', 'end_age', 'one_time_cost', 'start_age'], 'reward_rules': ['cap', 'rate'], 'ledger_events': ['amount'], 'risk_items': [], 'audit_events': ['record_id']}
@@ -129,6 +131,10 @@ class AppDB:
             self._audit(con, "IMPORT", table, 0, f"rows={len(ids)} first_id={ids[0]}")
         report["imported"] = len(ids); report["ids"] = ids
         return report
+    def log_event(self, action, details=''):
+        with self._connect() as con:
+            self._audit(con, action, 'system', 0, details)
+        return True
     def export_all(self):
         return {t: self.list_records(t) for t in TABLES}
 
@@ -156,7 +162,7 @@ class AppDB:
         gross_sinks=abs(sinks); gross_reserve=abs(reserve)
         max_share=float(self._assumption('max_reward_share',0.35)); share=(rewards/revenue) if revenue>0 else 0.0
         current_pop=float(self._assumption('current_population',8000000000.0)); planning_pop=float(self._assumption('planning_population',10000000000.0))
-        return {'cost_stages':len(stages),'lifetime_cost_today':round(total_today,2),'lifetime_cost_inflated_scenario':round(total_infl,2),'global_current_population_arithmetic':round(total_today*current_pop,2) if current_pop else 0.0,'global_planning_population_arithmetic':round(total_today*planning_pop,2) if planning_pop else 0.0,'reward_rules':counts['reward_rules'],'active_reward_rules':counts['active_reward_rules'],'ledger_events':counts['ledger_events'],'rewards_recorded':rewards,'sinks_recorded':gross_sinks,'conversion_reserve_recorded':gross_reserve,'revenue_recorded':revenue,'operating_cost_recorded':abs(operating),'net_treasury_projection':round(revenue-abs(operating)-rewards+gross_sinks-gross_reserve,2),'reward_share':round(share,4),'reward_guardrail':('WITHIN' if share<=max_share else 'REVIEW'),'risk_items':counts['risk_items'],'open_high_risks':counts['open_high_risks'],'audit_events':counts['audit_events'],'records_only':True}
+        return {'schema_version':SCHEMA_VERSION,'cost_stages':len(stages),'lifetime_cost_today':round(total_today,2),'lifetime_cost_inflated_scenario':round(total_infl,2),'global_current_population_arithmetic':round(total_today*current_pop,2) if current_pop else 0.0,'global_planning_population_arithmetic':round(total_today*planning_pop,2) if planning_pop else 0.0,'reward_rules':counts['reward_rules'],'active_reward_rules':counts['active_reward_rules'],'ledger_events':counts['ledger_events'],'rewards_recorded':rewards,'sinks_recorded':gross_sinks,'conversion_reserve_recorded':gross_reserve,'revenue_recorded':revenue,'operating_cost_recorded':abs(operating),'net_treasury_projection':round(revenue-abs(operating)-rewards+gross_sinks-gross_reserve,2),'reward_share':round(share,4),'reward_guardrail':('WITHIN' if share<=max_share else 'REVIEW'),'risk_items':counts['risk_items'],'open_high_risks':counts['open_high_risks'],'audit_events':counts['audit_events'],'records_only':True}
 
 META = {'assumptions': {'label': 'Scenario assumptions', 'fields': [('name', 'Name'), ('value', 'Value'), ('unit', 'Unit'), ('notes', 'Notes')]}, 'cost_stages': {'label': 'Lifetime cost stages', 'fields': [('stage', 'Stage'), ('start_age', 'Start age'), ('end_age', 'End age'), ('annual_cost', 'Annual cost today'), ('one_time_cost', 'One-time cost today'), ('notes', 'Notes')]}, 'reward_rules': {'label': 'Reward policy rules', 'fields': [('module', 'Module'), ('activity', 'Activity'), ('basis', 'Basis / metric'), ('rate', 'Rate'), ('cap', 'Cap'), ('active', 'Active (Yes/No)'), ('notes', 'Notes')]}, 'ledger_events': {'label': 'Reward / treasury events (synthetic)', 'fields': [('event_type', 'Event type (Reward / Sink / ConversionReserve / Revenue / OperatingCost)'), ('module', 'Module'), ('amount', 'Amount'), ('reference', 'Reference'), ('date', 'Date'), ('notes', 'Notes')]}, 'risk_items': {'label': 'Risk, claims and compliance register', 'fields': [('area', 'Area'), ('risk', 'Risk / claim'), ('severity', 'Severity'), ('status', 'Status'), ('owner', 'Owner'), ('mitigation', 'Mitigation / control'), ('evidence', 'Evidence / verification status')]}}
 READ_ONLY = {'audit_events'}
