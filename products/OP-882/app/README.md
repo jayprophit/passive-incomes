@@ -17,6 +17,9 @@ Defaults bind to loopback. For non-loopback use, set `APP_REQUIRE_AUTH=1` with `
 - Append-only `audit_events` log (read-only from API/UI; records CREATE/UPDATE/DELETE metadata)
 assumptions, cost_stages, reward_rules, ledger_events, risk_items
 
+## Summary charts
+Pure client-side SVG bar charts show selected summary metrics (recorded flows for OP-881; treasury events and lifetime cost scenarios for OP-882). Charts are illustrative only; no charting library or external request is used.
+
 ## Evidence export
 `GET /api/evidence.zip` returns a ZIP containing `manifest.json` (hashes/bytes, schema version, boundaries), `summary.json`, `data.json`, `audit.csv` and `README.txt`; it logs an `EXPORT` audit event.
 

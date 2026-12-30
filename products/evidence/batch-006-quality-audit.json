@@ -4174,7 +4174,7 @@
     {
       "id": "OP-881",
       "artifact": "products/OP-881/OP-881_Impact_Funding_Governance_Platform_App.zip",
-      "sha256": "934b48c089050b3aa94340fef81e51de1f07e940c217e8d72bc7043d0d07a24f",
+      "sha256": "7e081303ca923530e196884899cfd6f3af21b49d541ecc3c061aba426284235b",
       "batch": "016",
       "kind": "ZIP package",
       "member_count": 18,
@@ -4200,7 +4200,7 @@
     {
       "id": "OP-882",
       "artifact": "products/OP-882/OP-882_Rewards_Allocation_Compliance_Console_App.zip",
-      "sha256": "496699aecb3a5e707ae80e1df2a503922bb5ee94e3a87600c363c33ce098f8f5",
+      "sha256": "f143ca1fb7611fa54aa31e93e1189ca0cf0bd7c6675ea9408c34149be7b64b1a",
       "batch": "016",
       "kind": "ZIP package",
       "member_count": 18,

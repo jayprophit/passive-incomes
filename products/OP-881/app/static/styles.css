@@ -31,3 +31,11 @@ textarea { min-height:4.5rem; }
 .record-actions { margin-top:.5rem; display:flex; gap:.4rem; }
 .toast { position:fixed; bottom:1rem; left:50%; transform:translateX(-50%); background:#182026; color:#fff; padding:.6rem .9rem; border-radius:.5rem; max-width:90vw; }
 @media (max-width:600px) { .topbar { align-items:flex-start; } .btn { padding:.55rem .65rem; } }
+
+.charts { display:grid; gap:.75rem; margin-top:.75rem; }
+.chart-card { background:var(--card); border:1px solid var(--line); border-radius:.6rem; padding:.75rem; }
+.chart-card h3 { margin:0 0 .35rem; font-size:.95rem; }
+.chart-card svg { width:100%; height:auto; color:var(--text); display:block; }
+.chart-bar { fill:var(--accent); }
+.chart-label { fill:currentColor; font:11px system-ui, sans-serif; }
+.chart-value { fill:var(--muted); font:11px system-ui, sans-serif; }
