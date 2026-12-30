@@ -6,21 +6,21 @@ division: "Digital products"
 division_slug: "digital-products"
 subject: "Small business productivity"
 subject_slug: "small-business-productivity"
-price_low: 5
-price_high: 30
+price_low: null
+price_high: null
 currency: "GBP"
-billing_model: "per pack"
+billing_model: null
 launch_phase: "W1 Digital products"
 launch_wave: "W1"
-development_estimate: "1–4 days"
-launch_estimate: "2–7 days"
-adoption_after_launch: "3–12 months"
+development_estimate: null
+launch_estimate: null
+adoption_after_launch: null
 origin: "Earlier spreadsheet and template discussions"
-commercial_status: "Not started"
-readiness_evidence: "Proposed expansion; not implemented"
-target_customers: "Sole traders, small firms, agencies and business owners"
+commercial_status: "proposal_only"
+readiness_evidence: "Charge, payment, credit and overpayment calculations tested. No collection or payment service. Offline HTML, fillable A4 form and optional local Python/SQLite archive. Physical device, independent and commercial acceptance pending."
+target_customers: "Hosts reconciling one stay in a single currency"
 market_segment: "Small business productivity"
-first_revenue_route: "First purchase at launch"
+first_revenue_route: "Staybook guided setup for one unit"
 market_sizing_status: "Missing assumptions"
 sector_evidence_ids: ["MKT-01"]
 source_entry_id: "SRC-0218"
@@ -37,86 +37,34 @@ build_notes: "Charge, payment, credit and overpayment calculations tested. No co
 
 # OP-216 — Outstanding money statement
 
-[← Small business productivity](../README.md) · [← Digital products](../../README.md) · [Master index](../../../README.md)
+[← Small business productivity](../README.md) · [Master index](../../../README.md)
 
-**Division:** Digital products · **Subject:** Small business productivity · **Launch phase:** W1 Digital products
+**Prototype · 2026-12-30** · [Open the guide and worksheet](../../../../products/OP-216/README.md) · [View package](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-216/OP-216_Balance_statement.zip)
 
-**Product folder:** `master/digital-products/small-business-productivity/op-216-outstanding-money-statement/`
+## Hosts reconciling one stay in a single currency
 
-## At a glance
+Check the dated list of charges, payments and credits. Inspect a running balance before exporting the statement.
 
-| Field | Value |
-|---|---|
-| Opportunity ID | `OP-216` |
-| Proposed price | £5–£30 per pack |
-| Billing model | per pack |
-| Development estimate | 1–4 days |
-| Launch estimate | 2–7 days |
-| Adoption horizon after launch | 3–12 months |
-| Launch phase | W1 Digital products |
-| Origin / canonical owner | Earlier spreadsheet and template discussions |
-| Commercial status | Not started |
-| Readiness / evidence | Proposed expansion; not implemented |
-| First revenue route | First purchase at launch |
+A copied charge is a separate entry. Reconcile edited or removed stays yourself. The balance is an arithmetic record and cannot establish liability.
 
-## Market opportunity
+## Try it with fictional data
 
-- **Target customers:** Sole traders, small firms, agencies and business owners
-- **Market segment:** Small business productivity
-- **Opportunity scope:** Reduce repetitive administration and improve financial/operational visibility.
-- **Sector evidence IDs:** [MKT-01](../../../../docs/market-evidence.md)
-- **Market capitalisation:** N/A — no listed equity
-- **Product-specific market size:** Not researched; see sizing inputs
-- **TAM / SAM / SOM (£/yr):** — / — / — — *Missing assumptions*
+Give a host the practice statement. Ask what remains after the payment and credit, then have them record a further £45 payment.
 
-## Commercial assessment
+Check that the host reads £40 before the payment and £5 credit afterwards. Verify the exported closing balance is −5.00 and the original payment remains.
 
-**Pros / advantages**
+## Commercial proposal
 
-> Broad customer base; reusable templates; service-to-SaaS progression.
+**Staybook guided setup for one unit** · £15 per project to test · [OFFER-OP-212](../../../../commercial/offer-candidates.csv)
 
-**Cons / risks**
+The five public tools are free. Set up neutral references, rehearse one statement and show how to save and reopen a private file with fictional entries. No transfer of customer records.
 
-> Crowded category; support burden; data accuracy and retention.
+Test the price and time required with hosts, check their devices and restore workflow, agree delivery scope and verify rights. No advice or payment collection.
 
-**Competitive alternatives**
+## Build and provenance
 
-> Spreadsheets, invoicing and CRM incumbents
+Charge, payment, credit and overpayment calculations tested. No collection or payment service. Offline HTML, fillable A4 form and optional local Python/SQLite archive. Physical device, independent and commercial acceptance pending.
 
-## Validation and next action
+[Build register](../../../../registry/built-products.csv) · [Source entry SRC-0218](../../../../data/passive-incomes-catalog.csv) · [Trial notes](../../../../registry/prototype-briefs.csv)
 
-- **Market validation action:** Interview businesses and test a paid fixed-scope sample before building a wider suite.
-- **Next action:** Validate customer need; define MVP and acceptance criteria
-- **Release gate / requirements:** Quality, rights, customer demand and checkout or delivery test
-
-## Provenance
-
-| Field | Value |
-|---|---|
-| Source entry | `SRC-0218` |
-| Original discussion / provenance | Earlier recovered assets and reference products; Detailed feed ingestion |
-| Trace resolution | New granular opportunity |
-
-## Build tracker
-
-| Field | Value |
-|---|---|
-| Build status | `prototype` |
-| Repository built | <https://github.com/jayprophit/passive-incomes/tree/main/products/OP-216> |
-| Artifact / app URL | <https://github.com/jayprophit/passive-incomes/blob/main/products/OP-216/OP-216_Balance_statement.zip> |
-| Built by | Kai (AI-assisted) |
-| Built at | 2026-12-30 |
-| Notes | Charge, payment, credit and overpayment calculations tested. No collection or payment service. Offline HTML, fillable A4 form and optional local Python/SQLite archive. Physical device, independent and commercial acceptance pending. |
-
-**Is this built?** Add the repository URL (and optional app URL) to
-[`registry/built-products.csv`](../../../../registry/built-products.csv) and open a pull request,
-or use the *Register a built item* issue template. Re-running `scripts/build_catalog.py`
-updates this page.
-
-## Citation
-
-If this item is not yet built, cite the Passive Incomes catalogue record:
-
-> Powell, J. *Passive Incomes* (catalogue item OP-216). https://github.com/jayprophit/passive-incomes
-
-If you build it, replace that citation with the repository you created and record the URL above.
+The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed service price still need testing.
