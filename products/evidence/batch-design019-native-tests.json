@@ -1,0 +1,101 @@
+{
+  "batch": "design019",
+  "date": "2026-12-30",
+  "environment": {
+    "platform": "Linux x86_64",
+    "Python": "3.12.16",
+    "CadQuery": "2.7.0",
+    "ezdxf": "1.4.5",
+    "Godot": "4.8.stable.official.6b1d9928d",
+    "Inkscape": "Inkscape 1.4 (e7c3feb100, 2024-10-09)",
+    "FFmpeg": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+    "compiler": "cc (Debian 14.2.0-19) 14.2.0",
+    "Node": "v24.24.0"
+  },
+  "scope": "Actual local native tests. No fabrication, physical device, independent or commercial acceptance.",
+  "checks": {
+    "OP-275": {
+      "window-grid": {
+        "width_mm": 100,
+        "height_mm": 100,
+        "cutouts": 9,
+        "closed_cut_paths": 10,
+        "bounding_box_min_gap_mm": 9.5,
+        "min_border_mm": 12,
+        "net_area_mm2": 6751.0,
+        "native_extrusion_volume_mm3": 13502.0,
+        "native_dxf_import": true
+      },
+      "hex-grid": {
+        "width_mm": 120,
+        "height_mm": 100,
+        "cutouts": 12,
+        "closed_cut_paths": 13,
+        "bounding_box_min_gap_mm": 8.0,
+        "min_border_mm": 8.0,
+        "net_area_mm2": 8882.31,
+        "native_extrusion_volume_mm3": 17764.62,
+        "native_dxf_import": true
+      },
+      "ribbon-slots": {
+        "width_mm": 140,
+        "height_mm": 100,
+        "cutouts": 6,
+        "closed_cut_paths": 7,
+        "bounding_box_min_gap_mm": 10.0,
+        "min_border_mm": 8,
+        "net_area_mm2": 9752.0,
+        "native_extrusion_volume_mm3": 19504.0,
+        "native_dxf_import": true
+      }
+    },
+    "OP-287": {
+      "texture_count": 36,
+      "button_signal_count": 3,
+      "log": "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org\n\nFIELDHUD_NATIVE textures=36 buttons=3 pressed_signals=3"
+    },
+    "OP-299": {
+      "log": "test_bounds (__main__.Tests.test_bounds) ... ok\ntest_exact_math (__main__.Tests.test_exact_math) ... ok\ntest_http_restart (__main__.Tests.test_http_restart) ... ok\ntest_js_parity (__main__.Tests.test_js_parity) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 1.308s\n\nOK",
+      "http_sqlite": true,
+      "python_js_parity": true
+    },
+    "OP-443": {
+      "descriptor": "PASS",
+      "ports": 7,
+      "dry_bypass": true,
+      "wet_formula": true,
+      "NaN_sanitized": true,
+      "zero_level": true,
+      "native_ffmpeg_lv2_host": "PASS",
+      "sample_rate": 48000,
+      "stereo_frames": 9600,
+      "max_native_sample_error": 6.215889936100893e-08
+    }
+  },
+  "artifacts": {
+    "products/OP-275/OP-275_FieldTile_Laser_Profile_Choices.zip": {
+      "sha256": "7ba1368b0238950fb668e45fa1108fdc27c230ffa4c56ba6afcac4fe5965b3eb",
+      "bytes": 34307,
+      "member_count": 14,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-287/OP-287_FieldHUD_Original_Game_UI_Kit.zip": {
+      "sha256": "72cf69486d0c0108b9ae4fd91bef11e4844fede2aaa1f5aaa21375b0a0e412f5",
+      "bytes": 149357,
+      "member_count": 82,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-299/OP-299_FieldMeasure_Surface_Material_Estimator.zip": {
+      "sha256": "26e3f916b8e2354634ae087ae476dcf3a98263d49bf4b5f38d379590c31b8acd",
+      "bytes": 15165,
+      "member_count": 10,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-443/OP-443_FieldContour_LV2_Saturation_Effect.zip": {
+      "sha256": "f938e7603529cf13b1c565e2d74326c7f95f258f48d5e0c4cf9ae61ef02c140d",
+      "bytes": 10330,
+      "member_count": 12,
+      "zip_integrity": "PASS"
+    }
+  }
+}

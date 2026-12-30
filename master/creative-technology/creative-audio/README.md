@@ -4,7 +4,7 @@
 
 **Category:** [Creative technology](../README.md) · **Subject:** Creative audio  
 **Items:** 70 · **Waves:** W1: 3, W3: 64, W4: 2, W5: 1 · **Price span:** £5–£300  
-**Build status:** `idea`: 60, `prototype`: 9, `spec`: 1
+**Build status:** `idea`: 59, `prototype`: 10, `spec`: 1
 
 > Poietek, Universal-Bridge, music, audio, graphics, photography, video, animation, AR/VR
 
@@ -24,7 +24,7 @@
 | [OP-440](op-440-original-music-instruments/README.md) | Original music instruments | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
 | [OP-441](op-441-original-presets/README.md) | Original presets | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
 | [OP-442](op-442-audio-recording-tools/README.md) | Audio recording tools | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
-| [OP-443](op-443-audio-production-plugins/README.md) | Audio production plugins | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
+| [OP-443](op-443-audio-production-plugins/README.md) | Audio production plugins | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-443) |
 | [OP-444](op-444-photography-editing-tools/README.md) | Photography editing tools | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
 | [OP-445](op-445-photography-original-presets/README.md) | Photography original presets | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
 | [OP-446](op-446-video-editing-applications/README.md) | Video editing applications | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-446) |

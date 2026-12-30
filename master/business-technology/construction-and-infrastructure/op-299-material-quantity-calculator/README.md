@@ -6,117 +6,65 @@ division: "Business technology"
 division_slug: "business-technology"
 subject: "Construction and infrastructure"
 subject_slug: "construction-and-infrastructure"
-price_low: 5
-price_high: 50
+price_low: null
+price_high: null
 currency: "GBP"
-billing_model: "per licence or month"
+billing_model: null
 launch_phase: "W3 Standalone software"
 launch_wave: "W3"
-development_estimate: "1–6 weeks"
-launch_estimate: "1–8 weeks"
-adoption_after_launch: "6–24 months"
+development_estimate: null
+launch_estimate: null
+adoption_after_launch: null
 origin: "Construction, transport and Ergynth"
-commercial_status: "Not started"
-readiness_evidence: "Proposed expansion; not implemented"
-target_customers: "UK contractors, agency workers, site supervisors and small contractors"
+commercial_status: "proposal_only"
+readiness_evidence: "Actual Python/JS exact arithmetic parity and local HTTP SQLite create/list/restart/delete tested on Linux. Area-only approximation, not a cutting layout, structural design or procurement order. Physical device and remote hosting not qualified. Product-specific rights, customer and commercial delivery qualification outstanding."
+target_customers: "Contractors and property maintenance teams"
 market_segment: "Construction and infrastructure"
-first_revenue_route: "Paid pilot or first sale"
+first_revenue_route: "FieldMeasure surface estimator"
 market_sizing_status: "Missing assumptions"
 sector_evidence_ids: ["MKT-02", "MKT-04"]
 source_entry_id: "SRC-0309"
 provenance: "Construction and traffic management; Detailed feed ingestion"
 trace_resolution: "New granular opportunity"
 product_folder: "master/business-technology/construction-and-infrastructure/op-299-material-quantity-calculator/"
-build_status: "idea"
-repository_built: null
-artifact_url: null
-built_by: null
-built_at: null
-build_notes: null
+build_status: "prototype"
+repository_built: "https://github.com/jayprophit/passive-incomes/tree/main/products/OP-299"
+artifact_url: "https://github.com/jayprophit/passive-incomes/blob/main/products/OP-299/OP-299_FieldMeasure_Surface_Material_Estimator.zip"
+built_by: "Kai (AI-assisted)"
+built_at: "2026-12-30"
+build_notes: "Actual Python/JS exact arithmetic parity and local HTTP SQLite create/list/restart/delete tested on Linux. Area-only approximation, not a cutting layout, structural design or procurement order. Physical device and remote hosting not qualified. Product-specific rights, customer and commercial delivery qualification outstanding."
 ---
 
 # OP-299 — Material quantity calculator
 
-[← Construction and infrastructure](../README.md) · [← Business technology](../../README.md) · [Master index](../../../README.md)
+[← Construction and infrastructure](../README.md) · [Master index](../../../README.md)
 
-**Division:** Business technology · **Subject:** Construction and infrastructure · **Launch phase:** W3 Standalone software
+**Prototype · 2026-12-30** · [Open the guide and worksheet](../../../../products/OP-299/README.md) · [View package](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-299/OP-299_FieldMeasure_Surface_Material_Estimator.zip)
 
-**Product folder:** `master/business-technology/construction-and-infrastructure/op-299-material-quantity-calculator/`
+## Contractors and property maintenance teams
 
-## At a glance
+Enter each rectangular area, deduct openings, choose waste allowance and pack coverage, then calculate, save and export.
 
-| Field | Value |
-|---|---|
-| Opportunity ID | `OP-299` |
-| Proposed price | £5–£50 per licence or month |
-| Billing model | per licence or month |
-| Development estimate | 1–6 weeks |
-| Launch estimate | 1–8 weeks |
-| Adoption horizon after launch | 6–24 months |
-| Launch phase | W3 Standalone software |
-| Origin / canonical owner | Construction, transport and Ergynth |
-| Commercial status | Not started |
-| Readiness / evidence | Proposed expansion; not implemented |
-| First revenue route | Paid pilot or first sale |
+Planning estimate only; no cutting layout, structural design, installation or automatic purchasing.
 
-## Market opportunity
+## Try it with fictional data
 
-- **Target customers:** UK contractors, agency workers, site supervisors and small contractors
-- **Market segment:** Construction and infrastructure
-- **Opportunity scope:** Industry-specific hours, records and admin; use existing industry knowledge.
-- **Sector evidence IDs:** [MKT-02](../../../../docs/market-evidence.md), [MKT-04](../../../../docs/market-evidence.md)
-- **Market capitalisation:** N/A — no listed equity
-- **Product-specific market size:** Not researched; see sizing inputs
-- **TAM / SAM / SOM (£/yr):** — / — / — — *Missing assumptions*
+Compare one known room with a manually checked takeoff.
 
-## Commercial assessment
+The fictional 4 m by 3 m example with 10% waste and 2 square metres per pack returns seven packs.
 
-**Pros / advantages**
+## Commercial proposal
 
-> Low-cost spreadsheets; practical niche; direct contacts.
+**FieldMeasure surface estimator** · £7–£25 one time to test · [OFFER-OP-299](../../../../commercial/offer-candidates.csv)
 
-**Cons / risks**
+Customised crew workflows, batch schedules and measured site estimate comparison
 
-> Fragmented workflows; payroll accuracy; compliance-sensitive claims; price sensitivity.
+Actual site estimate comparison, device testing, demand, rights and delivery
 
-**Competitive alternatives**
+## Build and provenance
 
-> Generic spreadsheets and construction software
+Actual Python/JS exact arithmetic parity and local HTTP SQLite create/list/restart/delete tested on Linux. Area-only approximation, not a cutting layout, structural design or procurement order. Physical device and remote hosting not qualified. Product-specific rights, customer and commercial delivery qualification outstanding.
 
-## Validation and next action
+[Build register](../../../../registry/built-products.csv) · [Source entry SRC-0309](../../../../data/passive-incomes-catalog.csv) · [Trial notes](../../../../registry/prototype-briefs.csv)
 
-- **Market validation action:** Demonstrate a workflow to 5–10 contractors; confirm willingness to pay and qualification boundary.
-- **Next action:** Validate customer need; define MVP and acceptance criteria
-- **Release gate / requirements:** Quality, rights, customer demand and checkout or delivery test
-
-## Provenance
-
-| Field | Value |
-|---|---|
-| Source entry | `SRC-0309` |
-| Original discussion / provenance | Construction and traffic management; Detailed feed ingestion |
-| Trace resolution | New granular opportunity |
-
-## Build tracker
-
-| Field | Value |
-|---|---|
-| Build status | `idea` |
-| Repository built | _not yet built_ |
-| Artifact / app URL | _none_ |
-| Built by | — |
-| Built at | — |
-| Notes | — |
-
-**Is this built?** Add the repository URL (and optional app URL) to
-[`registry/built-products.csv`](../../../../registry/built-products.csv) and open a pull request,
-or use the *Register a built item* issue template. Re-running `scripts/build_catalog.py`
-updates this page.
-
-## Citation
-
-If this item is not yet built, cite the Passive Incomes catalogue record:
-
-> Powell, J. *Passive Incomes* (catalogue item OP-299). https://github.com/jayprophit/passive-incomes
-
-If you build it, replace that citation with the repository you created and record the URL above.
+The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed service price still need testing.

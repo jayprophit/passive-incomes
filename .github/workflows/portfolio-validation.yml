@@ -22,6 +22,15 @@ jobs:
           if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then sudo apt-get update && sudo apt-get install -y ffmpeg; fi
           ffmpeg -version
           ffprobe -version
+          if ! ffmpeg -hide_banner -filters 2>&1 | grep -E "^[ .A-Z]+lv2[[:space:]]"; then
+            sudo apt-get update && sudo apt-get install -y ffmpeg
+            /usr/bin/ffmpeg -hide_banner -filters 2>&1 | grep -E "^[ .A-Z]+lv2[[:space:]]"
+            mkdir -p "$RUNNER_TEMP/native-media-bin"
+            ln -s /usr/bin/ffmpeg "$RUNNER_TEMP/native-media-bin/ffmpeg"
+            ln -s /usr/bin/ffprobe "$RUNNER_TEMP/native-media-bin/ffprobe"
+            echo "$RUNNER_TEMP/native-media-bin" >> "$GITHUB_PATH"
+          fi
+          command -v cc
       - name: Test catalogue safety
         run: python3 -m unittest discover -s tests -v
       - name: Regenerate and check freshness
@@ -72,3 +81,5 @@ jobs:
         run: python -m unittest discover -s tests -p test_design014.py -v
       - name: Qualify packaged energy app and JavaScript calculation parity
         run: python -m unittest discover -s tests -p test_design018.py -k energy -v
+      - name: Qualify packaged material estimator and exact calculation parity
+        run: python -m unittest discover -s tests -p test_design019.py -k material -v

@@ -292,3 +292,14 @@ Five new prototype IDs; [exact artifact manifest](evidence/batch-design014-manif
 | [OP-446](OP-446/README.md) | [FieldCut Local Video Trimmer](OP-446/OP-446_FieldCut_Local_Video_Trimmer.zip) | Local video application for user-supplied MP4 or WebM imports, start/end trim, native MP4/WebM exports, project archive and deletion. |
 
 [Exact artifact manifest](evidence/batch-design018-manifest.json) · [native evidence](evidence/batch-design018-native-tests.json) · [build sources](../scripts/design018/README.md). No independent or commercial acceptance.
+
+## Batch design019 — laser profiles, game UI, materials and audio effects
+
+| ID | Artifact | Scope |
+|---|---|---|
+| [OP-275](OP-275/README.md) | [FieldTile Laser Profile Choices](OP-275/OP-275_FieldTile_Laser_Profile_Choices.zip) | Three original flat decorative cut profiles: Window Grid, Hex Grid and Ribbon Slots, with closed DXF/SVG paths and PNG previews. |
+| [OP-287](OP-287/README.md) | [FieldHUD Original Game UI Kit](OP-287/OP-287_FieldHUD_Original_Game_UI_Kit.zip) | Three coordinated UI themes: Moss, Ember and Tidal. 36 transparent PNGs and 36 editable SVGs: panels, button states, inventory slots, bars and four icons. Includes an original Godot demo. |
+| [OP-299](OP-299/README.md) | [FieldMeasure Surface Material Estimator](OP-299/OP-299_FieldMeasure_Surface_Material_Estimator.zip) | Local-first full-stack rectangular area and whole-pack estimator with editable quantity groups, waste allowance, CSV export and SQLite archive. |
+| [OP-443](OP-443/README.md) | [FieldContour LV2 Saturation Effect](OP-443/OP-443_FieldContour_LV2_Saturation_Effect.zip) | Original stereo LV2 saturation effect, compiled Linux x86-64 bundle, portable C source and three manual drive/mix/level settings. |
+
+[Exact artifact manifest](evidence/batch-design019-manifest.json) · [native evidence](evidence/batch-design019-native-tests.json) · [build sources](../scripts/design019/README.md). No independent or commercial acceptance.
