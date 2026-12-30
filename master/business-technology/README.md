@@ -12,7 +12,7 @@
 | Subjects | 7 |
 | Launch phases | W1 (100), W2 (6), W3 (84), W4 (49), W5 (1) |
 | Price span (listed prices) | £4–£2,500 |
-| Build status | `idea` (156), `prototype` (84) |
+| Build status | `idea` (154), `prototype` (86) |
 
 ## Subjects in this category
 
@@ -127,7 +127,7 @@
 | [OP-192](construction-and-infrastructure/op-192-profit-and-loss-dashboard/README.md) | Profit and loss dashboard | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
 | [OP-193](construction-and-infrastructure/op-193-complete-small-business-management-suite/README.md) | Complete small business management suite | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
 | [OP-194](construction-and-infrastructure/op-194-self-employed-earnings-calculator/README.md) | Self-employed earnings calculator | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
-| [OP-195](construction-and-infrastructure/op-195-site-diary/README.md) | Site diary | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
+| [OP-195](construction-and-infrastructure/op-195-site-diary/README.md) | Site diary | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `prototype` |
 | [OP-196](construction-and-infrastructure/op-196-site-reporting-templates/README.md) | Site reporting templates | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
 | [OP-197](construction-and-infrastructure/op-197-shift-planning-dashboard/README.md) | Shift planning dashboard | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `prototype` |
 | [OP-198](construction-and-infrastructure/op-198-supervisor-administration-bundle/README.md) | Supervisor administration bundle | Construction and infrastructure | W1 | £4.99–£19.99 per module or included bundle | `idea` |
@@ -159,7 +159,7 @@
 | [OP-304](construction-and-infrastructure/op-304-vehicle-maintenance-tracker/README.md) | Vehicle maintenance tracker | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
 | [OP-305](construction-and-infrastructure/op-305-delivery-route-planner/README.md) | Delivery route planner | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
 | [OP-306](construction-and-infrastructure/op-306-defect-reporting/README.md) | Defect reporting | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
-| [OP-307](construction-and-infrastructure/op-307-equipment-hire-management/README.md) | Equipment hire management | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
+| [OP-307](construction-and-infrastructure/op-307-equipment-hire-management/README.md) | Equipment hire management | Construction and infrastructure | W3 | £5–£50 per licence or month | `prototype` |
 | [OP-308](construction-and-infrastructure/op-308-weather-monitoring/README.md) | Weather monitoring | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
 | [OP-309](construction-and-infrastructure/op-309-environmental-monitoring/README.md) | Environmental monitoring | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |
 | [OP-310](construction-and-infrastructure/op-310-site-induction-record/README.md) | Site induction record | Construction and infrastructure | W3 | £5–£50 per licence or month | `idea` |

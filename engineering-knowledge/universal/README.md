@@ -10,7 +10,7 @@ Applied from **Universal Document-to-Architecture Engineering Protocol v1.0**.
 | `architecture-map.csv` | 2237 building-block/layer mappings (40 layers) |
 | `registry-index.csv` | 50 protocol registries mapped to existing/new locations |
 | `product-opportunities.csv` | 882 catalogue opportunities classified into buildable deliverable types/formats |
-| `work-packages.csv` | 707 open work packages including specifications |
+| `work-packages.csv` | 702 open work packages including specifications |
 | `knowledge-graph.jsonl` | 5269 relationship edges |
 | `architecture-layers.csv` | 40 layers with mapped counts |
 
@@ -19,9 +19,9 @@ Applied from **Universal Document-to-Architecture Engineering Protocol v1.0**.
 - Unique extracted building blocks: **1516** (proposals; unverified).
 - Proposed requirements: **1516**.
 - Product opportunities classified: **882/882**.
-- Existing prototypes: **175/882**.
-- Existing specs: **2**; unbuilt ideas: **705**; open work packages (including specs): **707**.
-- Independent verification: **0/175** (no named independent verifier evidence).
+- Existing prototypes: **180/882**.
+- Existing specs: **2**; unbuilt ideas: **700**; open work packages (including specs): **702**.
+- Independent verification: **0/180** (no named independent verifier evidence).
 - No new prototypes built by this mapping run.
 
 Completed prototype work packages (not independent acceptance) retain their original IDs in [completed-work-packages.csv](completed-work-packages.csv).

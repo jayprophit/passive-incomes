@@ -27,12 +27,12 @@ source_entry_id: "SRC-0269"
 provenance: "Digital product categories and formats; Detailed feed ingestion"
 trace_resolution: "New granular opportunity"
 product_folder: "master/digital-products/publications-and-intellectual-property/op-259-printable-posters/"
-build_status: "idea"
-repository_built: null
-artifact_url: null
-built_by: null
-built_at: null
-build_notes: null
+build_status: "prototype"
+repository_built: "https://github.com/jayprophit/passive-incomes/tree/main/products/OP-259"
+artifact_url: "https://github.com/jayprophit/passive-incomes/blob/main/products/OP-259/OP-259_FieldPrint_Geometric_Poster_Trio.zip"
+built_by: "Kai (AI-assisted)"
+built_at: "2026-12-30"
+build_notes: "Native PDF dimensions, raster rendering and PNG dimensions checked; previews visually inspected. No physical printer, color proof, photographic-content or buyer qualification. Product-specific rights, customer and commercial-delivery qualification outstanding."
 ---
 
 # OP-259 — Printable posters
@@ -101,12 +101,12 @@ build_notes: null
 
 | Field | Value |
 |---|---|
-| Build status | `idea` |
-| Repository built | _not yet built_ |
-| Artifact / app URL | _none_ |
-| Built by | — |
-| Built at | — |
-| Notes | — |
+| Build status | `prototype` |
+| Repository built | <https://github.com/jayprophit/passive-incomes/tree/main/products/OP-259> |
+| Artifact / app URL | <https://github.com/jayprophit/passive-incomes/blob/main/products/OP-259/OP-259_FieldPrint_Geometric_Poster_Trio.zip> |
+| Built by | Kai (AI-assisted) |
+| Built at | 2026-12-30 |
+| Notes | Native PDF dimensions, raster rendering and PNG dimensions checked; previews visually inspected. No physical printer, color proof, photographic-content or buyer qualification. Product-specific rights, customer and commercial-delivery qualification outstanding. |
 
 **Is this built?** Add the repository URL (and optional app URL) to
 [`registry/built-products.csv`](../../../../registry/built-products.csv) and open a pull request,

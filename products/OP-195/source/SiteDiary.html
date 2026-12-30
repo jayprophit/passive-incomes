@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Site Diary — offline daily record</title>
+<style>
+:root{color-scheme:light;--ink:#182b36;--accent:#165d65;--line:#b7c5c8}*{box-sizing:border-box}body{margin:0;background:#eef3f2;color:var(--ink);font:1rem/1.55 system-ui,sans-serif}main{max-width:58rem;margin:auto;padding:1rem}header{border-bottom:3px solid var(--accent);margin-bottom:1rem}h1,h2{line-height:1.2}h1{font-size:clamp(1.6rem,6vw,2.5rem);margin:.5em 0}fieldset{min-inline-size:0;background:#fff;border:1px solid var(--line);border-radius:.5rem;padding:1rem;margin:0 0 1rem}legend{font-weight:700;padding:.25rem .5rem}label{display:block;font-weight:600;margin:.6rem 0 .2rem}input,textarea,select{font:inherit;display:block;width:100%;max-width:100%;border:1px solid #728b91;border-radius:.3rem;padding:.65rem;color:inherit;background:white}textarea{min-height:5em;resize:vertical}button{font:inherit;font-weight:650;border:1px solid var(--accent);border-radius:.4rem;padding:.7rem 1rem;background:var(--accent);color:white;cursor:pointer}button.secondary{background:white;color:var(--accent)}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #e9a622;outline-offset:2px}.buttons{display:flex;flex-wrap:wrap;gap:.5rem}.note{padding:.8rem;border-left:4px solid var(--accent);background:white}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.6rem}#status{min-height:1.6rem;font-weight:600}.invalid{color:#93251b}#printRecord{display:none}#printRecord dd{margin:0 0 1em;white-space:pre-wrap;overflow-wrap:anywhere}#printRecord dt{font-weight:700}.print-meta{font-size:.8rem}
+@media print{body{background:#fff}main{max-width:none;padding:0}header,form,.note,.buttons,#status,#privacy{display:none!important}#printRecord{display:block}#printRecord dt{break-after:avoid}#printRecord dd{break-inside:auto}}
+</style></head><body><main><header><h1>Site Diary</h1><p>Daily progress and handover record · offline draft</p></header>
+<p class="note">For routine administration only. Not an incident reporting, safety, compliance, legal or approval system. Use your organisation’s required records separately. No automatic saving; export a backup before closing or starting a new day.</p>
+<form id="editor" novalidate>
+<fieldset><legend>Day and location</legend><div class="grid"><div><label for="date">Date *</label><input id="date" type="date" required></div><div><label for="site">Site / job reference *</label><input id="site" maxlength="100" required placeholder="Job reference, not personal address"></div><div><label for="shift">Shift</label><select id="shift"><option value="">Not recorded</option><option>Day</option><option>Night</option><option>Other</option></select></div><div><label for="weather">Observed weather / conditions</label><input id="weather" maxlength="160" placeholder="Optional factual observation"></div></div></fieldset>
+<fieldset><legend>Progress and handover</legend>
+<label for="work">Work completed / progress *</label><textarea id="work" maxlength="4000" required></textarea>
+<label for="resources">Materials / resources noted</label><textarea id="resources" maxlength="4000"></textarea>
+<label for="delays">Delays / constraints observed</label><textarea id="delays" maxlength="4000"></textarea>
+<label for="references">Reference IDs (e.g. drawing or photo reference, no attachments)</label><textarea id="references" maxlength="1000"></textarea>
+<label for="handover">Handover / next actions</label><textarea id="handover" maxlength="4000"></textarea>
+</fieldset>
+<div class="buttons"><button id="exportJson" type="button">Save JSON backup</button><button id="exportCsv" type="button">Export CSV</button><button id="print" type="button">Print / PDF</button><button id="newDay" type="button" class="secondary">New day</button></div>
+<fieldset><legend>Reopen your backup</legend><label for="importFile">Choose a Site Diary JSON file (up to 100 KB)</label><input id="importFile" type="file" accept=".json,application/json"></fieldset></form>
+<p id="status" role="status" aria-live="polite"></p>
+<p id="privacy">Files are written only when you choose an export. Keep backups in your own authorised private storage; avoid names, contact details and sensitive site information. This page never uploads data. Print output is a draft, not sign-off.</p>
+<section id="printRecord" aria-label="Printable diary"><h1>Site Diary — daily record</h1><p class="print-meta">User-entered administration draft; no safety or compliance attestation.</p><dl id="printFields"></dl></section>
+<script id="model">
+"use strict";
+const SiteDiary = (() => {
+ const limits={site:100,weather:160,work:4000,resources:4000,delays:4000,references:1000,handover:4000};
+ const keys=["date","site","shift","weather","work","resources","delays","references","handover"];
+ const labels=["Date","Site / job reference","Shift","Observed weather / conditions","Work completed / progress","Materials / resources noted","Delays / constraints observed","Reference IDs","Handover / next actions"];
+ const schema="site-diary/v1";
+ function validDate(s){if(typeof s!=="string"||!/^\d{4}-\d{2}-\d{2}$/.test(s)||s<"1900-01-01"||s>"2199-12-31")return false;const d=new Date(s+"T00:00:00Z");return Number.isFinite(d.getTime())&&d.toISOString().slice(0,10)===s;}
+ function reject(msg){throw Error(msg);}
+ function normalize(raw){
+  if(!raw||Object.getPrototypeOf(raw)!==Object.prototype||Object.keys(raw).length!==keys.length||keys.some(k=>!Object.hasOwn(raw,k)))reject("Backup fields are missing or unexpected.");
+  const out={};
+  for(const k of keys){const v=raw[k];if(typeof v!=="string"||/[\x00-\x08\x0B\x0C\x0E-\x1F\x7F]/.test(v))reject("Invalid text in "+k);out[k]=v.replace(/\r\n?/g,"\n").trim();}
+  if(!validDate(out.date))reject("Please enter a real date.");
+  if(!out.site||!out.work)reject("Site / job reference and work progress are required.");
+  if(!["","Day","Night","Other"].includes(out.shift))reject("Unsupported shift.");
+  for(const [k,n] of Object.entries(limits))if(out[k].length>n)reject(k+" exceeds "+n+" characters.");
+  return out;
+ }
+ function backup(raw){return JSON.stringify({schema,record:normalize(raw)},null,2)+"\n";}
+ function restore(text){if(typeof text!=="string"||text.length>100000)reject("Backup too large.");let p;try{p=JSON.parse(text);}catch{reject("Invalid JSON.");}if(!p||Object.getPrototypeOf(p)!==Object.prototype||Object.keys(p).length!==2||p.schema!==schema||!Object.hasOwn(p,"record"))reject("Unsupported backup schema.");return normalize(p.record);}
+ function csvCell(value){let v=String(value);if(/^[\s\uFEFF]*[=+\-@]/.test(v)||/^[\t\r\n]/.test(v))v="'"+v;return '"'+v.replace(/"/g,'""')+'"';}
+ function csv(raw){const v=normalize(raw);return "\uFEFF"+labels.map(csvCell).join(",")+"\r\n"+keys.map(k=>csvCell(v[k])).join(",")+"\r\n";}
+ return {keys,labels,normalize,backup,restore,csv};
+})();
+if(typeof module!=="undefined")module.exports=SiteDiary;
+</script>
+<script>
+"use strict";
+const $=s=>document.getElementById(s);const S=SiteDiary;
+function read(){return Object.fromEntries(S.keys.map(k=>[k,$(k).value]));}
+function show(text,bad=false){$("status").textContent=text;$("status").className=bad?"invalid":"";}
+function fill(record){for(const k of S.keys)$(k).value=record[k]||"";}
+function download(text,type,ext,date){const url=URL.createObjectURL(new Blob([text],{type}));const a=document.createElement("a");a.href=url;a.download="site-diary-"+date+"."+ext;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+function checked(action){try{action(S.normalize(read()));}catch(e){show(e.message,true);}}
+function renderPrint(record){const dl=$("printFields");dl.replaceChildren();for(let i=0;i<S.keys.length;i++){const dt=document.createElement("dt"),dd=document.createElement("dd");dt.textContent=S.labels[i];dd.textContent=record[S.keys[i]]||"Not recorded";dl.append(dt,dd);}}
+$("exportJson").onclick=()=>checked(r=>{download(S.backup(r),"application/json","json",r.date);show("JSON backup generated. Check your downloads folder.");});
+$("exportCsv").onclick=()=>checked(r=>{download(S.csv(r),"text/csv;charset=utf-8","csv",r.date);show("CSV generated. Check your downloads folder.");});
+$("print").onclick=()=>checked(r=>{renderPrint(r);window.print();show("Print draft prepared.");});
+window.addEventListener("beforeprint",()=>{try{renderPrint(S.normalize(read()));}catch{ const dl=$("printFields");dl.replaceChildren();const note=document.createElement("dd");note.textContent="Incomplete record. Complete required fields and use Print / PDF.";dl.append(note);}});
+$("newDay").onclick=()=>{if(confirm("Clear this draft? Export a backup first if needed.")){fill({});show("Blank draft started.");}};
+$("importFile").onchange=async()=>{const input=$("importFile"),file=input.files[0];try{if(!file)return;if(file.size>100000)throw Error("Backup too large.");const r=S.restore(await file.text());if(S.keys.some(k=>$(k).value)&&!confirm("Replace the current draft with this valid backup?"))return;fill(r);show("Backup reopened. Export again after editing.");}catch(e){show(e.message+" Current draft kept.",true);}finally{input.value="";}};
+</script></main></body></html>

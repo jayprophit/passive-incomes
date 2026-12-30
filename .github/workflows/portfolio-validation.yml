@@ -14,6 +14,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Require native media encoders
+        run: |
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then sudo apt-get update && sudo apt-get install -y ffmpeg; fi
+          ffmpeg -version
+          ffprobe -version
       - name: Test catalogue safety
         run: python3 -m unittest discover -s tests -v
       - name: Regenerate and check freshness
@@ -31,9 +39,6 @@ jobs:
         run: |
           python3 scripts/pilot_checkout.py --rehearse > "$RUNNER_TEMP/pilot-checkout-rehearsal.json"
           python3 -c 'import json, os; from pathlib import Path; p=json.loads((Path(os.environ["RUNNER_TEMP"])/"pilot-checkout-rehearsal.json").read_text()); assert all(r["result"]=="PASS" for r in p["results"]); print("PASS:", p["offer_count"], "offers,", sum(len(r["checks"]) for r in p["results"]), "synthetic lifecycle checks")'
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
       - name: Qualify actual pilot interactions and downloads in Chrome
         run: node scripts/qualify_pilot_browser.mjs --output "$RUNNER_TEMP/pilot-browser-report.json"
       - name: Preserve quality, platform, synthetic checkout and browser reports
@@ -60,5 +65,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
       - name: Verify exact original packages and run packaged waveform HTTP tests
         run: python -m unittest discover -s tests -p test_design014.py -v
+      - name: Qualify packaged energy app and JavaScript calculation parity
+        run: python -m unittest discover -s tests -p test_design018.py -k energy -v

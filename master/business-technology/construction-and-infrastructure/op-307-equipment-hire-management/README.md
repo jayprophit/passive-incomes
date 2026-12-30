@@ -27,12 +27,12 @@ source_entry_id: "SRC-0317"
 provenance: "Construction and traffic management; Detailed feed ingestion"
 trace_resolution: "New granular opportunity"
 product_folder: "master/business-technology/construction-and-infrastructure/op-307-equipment-hire-management/"
-build_status: "idea"
-repository_built: null
-artifact_url: null
-built_by: null
-built_at: null
-build_notes: null
+build_status: "prototype"
+repository_built: "https://github.com/jayprophit/passive-incomes/tree/main/products/OP-307"
+artifact_url: "https://github.com/jayprophit/passive-incomes/blob/main/products/OP-307/OP-307_Equipment_Hire_Board.zip"
+built_by: "Dot-assisted"
+built_at: "2026-12-29"
+build_notes: "Portable offline hire board: validated booking dates, status/issue/return records, case-insensitive unique hire references, review-date return reminders, JSON backup/reopen, CSV and print. Local model tests passed; device, PDF, accessibility, buyer and commercial gates open. No hire agreement, payment, actual availability or safety claim."
 ---
 
 # OP-307 — Equipment hire management
@@ -101,12 +101,12 @@ build_notes: null
 
 | Field | Value |
 |---|---|
-| Build status | `idea` |
-| Repository built | _not yet built_ |
-| Artifact / app URL | _none_ |
-| Built by | — |
-| Built at | — |
-| Notes | — |
+| Build status | `prototype` |
+| Repository built | <https://github.com/jayprophit/passive-incomes/tree/main/products/OP-307> |
+| Artifact / app URL | <https://github.com/jayprophit/passive-incomes/blob/main/products/OP-307/OP-307_Equipment_Hire_Board.zip> |
+| Built by | Dot-assisted |
+| Built at | 2026-12-29 |
+| Notes | Portable offline hire board: validated booking dates, status/issue/return records, case-insensitive unique hire references, review-date return reminders, JSON backup/reopen, CSV and print. Local model tests passed; device, PDF, accessibility, buyer and commercial gates open. No hire agreement, payment, actual availability or safety claim. |
 
 **Is this built?** Add the repository URL (and optional app URL) to
 [`registry/built-products.csv`](../../../../registry/built-products.csv) and open a pull request,

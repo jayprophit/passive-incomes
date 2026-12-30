@@ -1,0 +1,22 @@
+{
+  "batch": "equipment-hire",
+  "product": "OP-307",
+  "artifact": "products/OP-307/OP-307_Equipment_Hire_Board.zip",
+  "sha256": "abb510725656059c94421815f50f6282b70de770f00b6c9113630f7dee532464",
+  "checks": [
+    {
+      "test": "test_exact_zip_and_model",
+      "result": "PASS",
+      "runtime": "Node 24.24.0 JavaScript; packaged model extracted, ZIP member bytes checked",
+      "scope": "record status/dates/quantity, unique ID, exact backup, restore, 200 record/512KB bounds, overdue reminder, CSV escaping"
+    },
+    {
+      "test": "test_browser_hire_lifecycle_exports_restore",
+      "result": "NOT_RUN_LOCALLY",
+      "reason": "Local ChromeDriver unavailable; hosted workflow must exercise actual package UI"
+    }
+  ],
+  "qualified_as": "prototype only",
+  "native_ipad_verified": false,
+  "commercial_release_ready": false
+}

@@ -98,3 +98,11 @@ The [product library](../../products/README.md#creative-batch-012--native-tested
 - OP-285: Two original stylised rigid robot characters, Moss Scout and Dune Courier, with one synchronized scan clip per GLB.
 
 See the [design014](../../products/evidence/batch-design014-native-tests.json) and [design017](../../products/evidence/batch-design017-native-tests.json) evidence files. Product-specific OS/device, physical, independent and commercial gates remain separate.
+
+## Original print and software prototype batch design018
+
+- OP-126: Local electrical-demand and solar scenario calculator with editable appliance groups, browser and SQLite modes and CSV export.
+- OP-259: Three original geometric poster designs: Solar Arc, Tidal Lines and Terrace Grid. Each includes an editable SVG, A4 and A3 PDF, A4 300 dpi PNG and preview.
+- OP-446: Local video application for user-supplied MP4 or WebM imports, start/end trim, native MP4/WebM exports, project archive and deletion.
+
+See the [design014](../../products/evidence/batch-design014-native-tests.json) and [design018](../../products/evidence/batch-design018-native-tests.json) evidence files. Product-specific OS/device, physical, independent and commercial gates remain separate.
