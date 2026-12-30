@@ -27,6 +27,14 @@
           "passed": true
         },
         {
+          "check": "summary SVG charts render",
+          "passed": true
+        },
+        {
+          "check": "Evidence ZIP link present",
+          "passed": true
+        },
+        {
           "check": "create funding pot via UI",
           "passed": true
         },
@@ -36,6 +44,18 @@
         },
         {
           "check": "audit log hides create form",
+          "passed": true
+        },
+        {
+          "check": "import preview validates without writing",
+          "passed": true
+        },
+        {
+          "check": "import commit creates record",
+          "passed": true
+        },
+        {
+          "check": "imported record visible in table",
           "passed": true
         }
       ],
@@ -62,6 +82,14 @@
           "passed": true
         },
         {
+          "check": "summary SVG charts render",
+          "passed": true
+        },
+        {
+          "check": "Evidence ZIP link present",
+          "passed": true
+        },
+        {
           "check": "create funding pot via UI",
           "passed": true
         },
@@ -71,6 +99,18 @@
         },
         {
           "check": "audit log hides create form",
+          "passed": true
+        },
+        {
+          "check": "import preview validates without writing",
+          "passed": true
+        },
+        {
+          "check": "import commit creates record",
+          "passed": true
+        },
+        {
+          "check": "imported record visible in table",
           "passed": true
         }
       ],
@@ -97,6 +137,14 @@
           "passed": true
         },
         {
+          "check": "summary SVG charts render",
+          "passed": true
+        },
+        {
+          "check": "Evidence ZIP link present",
+          "passed": true
+        },
+        {
           "check": "create cost stage via UI",
           "passed": true
         },
@@ -106,6 +154,18 @@
         },
         {
           "check": "audit log hides create form",
+          "passed": true
+        },
+        {
+          "check": "import preview validates without writing",
+          "passed": true
+        },
+        {
+          "check": "import commit creates record",
+          "passed": true
+        },
+        {
+          "check": "imported record visible in table",
           "passed": true
         }
       ],
@@ -132,6 +192,14 @@
           "passed": true
         },
         {
+          "check": "summary SVG charts render",
+          "passed": true
+        },
+        {
+          "check": "Evidence ZIP link present",
+          "passed": true
+        },
+        {
           "check": "create cost stage via UI",
           "passed": true
         },
@@ -141,6 +209,18 @@
         },
         {
           "check": "audit log hides create form",
+          "passed": true
+        },
+        {
+          "check": "import preview validates without writing",
+          "passed": true
+        },
+        {
+          "check": "import commit creates record",
+          "passed": true
+        },
+        {
+          "check": "imported record visible in table",
           "passed": true
         }
       ],
@@ -167,6 +247,14 @@
           "passed": true
         },
         {
+          "check": "summary SVG charts render",
+          "passed": true
+        },
+        {
+          "check": "Evidence ZIP link present",
+          "passed": true
+        },
+        {
           "check": "create funding pot via UI",
           "passed": true
         },
@@ -176,6 +264,18 @@
         },
         {
           "check": "audit log hides create form",
+          "passed": true
+        },
+        {
+          "check": "import preview validates without writing",
+          "passed": true
+        },
+        {
+          "check": "import commit creates record",
+          "passed": true
+        },
+        {
+          "check": "imported record visible in table",
           "passed": true
         }
       ],
@@ -202,6 +302,14 @@
           "passed": true
         },
         {
+          "check": "summary SVG charts render",
+          "passed": true
+        },
+        {
+          "check": "Evidence ZIP link present",
+          "passed": true
+        },
+        {
           "check": "create funding pot via UI",
           "passed": true
         },
@@ -211,6 +319,18 @@
         },
         {
           "check": "audit log hides create form",
+          "passed": true
+        },
+        {
+          "check": "import preview validates without writing",
+          "passed": true
+        },
+        {
+          "check": "import commit creates record",
+          "passed": true
+        },
+        {
+          "check": "imported record visible in table",
           "passed": true
         }
       ],
@@ -237,6 +357,14 @@
           "passed": true
         },
         {
+          "check": "summary SVG charts render",
+          "passed": true
+        },
+        {
+          "check": "Evidence ZIP link present",
+          "passed": true
+        },
+        {
           "check": "create cost stage via UI",
           "passed": true
         },
@@ -246,6 +374,18 @@
         },
         {
           "check": "audit log hides create form",
+          "passed": true
+        },
+        {
+          "check": "import preview validates without writing",
+          "passed": true
+        },
+        {
+          "check": "import commit creates record",
+          "passed": true
+        },
+        {
+          "check": "imported record visible in table",
           "passed": true
         }
       ],
@@ -272,6 +412,14 @@
           "passed": true
         },
         {
+          "check": "summary SVG charts render",
+          "passed": true
+        },
+        {
+          "check": "Evidence ZIP link present",
+          "passed": true
+        },
+        {
           "check": "create cost stage via UI",
           "passed": true
         },
@@ -281,6 +429,18 @@
         },
         {
           "check": "audit log hides create form",
+          "passed": true
+        },
+        {
+          "check": "import preview validates without writing",
+          "passed": true
+        },
+        {
+          "check": "import commit creates record",
+          "passed": true
+        },
+        {
+          "check": "imported record visible in table",
           "passed": true
         }
       ],
@@ -307,6 +467,14 @@
           "passed": true
         },
         {
+          "check": "summary SVG charts render",
+          "passed": true
+        },
+        {
+          "check": "Evidence ZIP link present",
+          "passed": true
+        },
+        {
           "check": "create funding pot via UI",
           "passed": true
         },
@@ -316,6 +484,18 @@
         },
         {
           "check": "audit log hides create form",
+          "passed": true
+        },
+        {
+          "check": "import preview validates without writing",
+          "passed": true
+        },
+        {
+          "check": "import commit creates record",
+          "passed": true
+        },
+        {
+          "check": "imported record visible in table",
           "passed": true
         }
       ],
@@ -342,6 +522,14 @@
           "passed": true
         },
         {
+          "check": "summary SVG charts render",
+          "passed": true
+        },
+        {
+          "check": "Evidence ZIP link present",
+          "passed": true
+        },
+        {
           "check": "create funding pot via UI",
           "passed": true
         },
@@ -351,6 +539,18 @@
         },
         {
           "check": "audit log hides create form",
+          "passed": true
+        },
+        {
+          "check": "import preview validates without writing",
+          "passed": true
+        },
+        {
+          "check": "import commit creates record",
+          "passed": true
+        },
+        {
+          "check": "imported record visible in table",
           "passed": true
         }
       ],
@@ -377,6 +577,14 @@
           "passed": true
         },
         {
+          "check": "summary SVG charts render",
+          "passed": true
+        },
+        {
+          "check": "Evidence ZIP link present",
+          "passed": true
+        },
+        {
           "check": "create cost stage via UI",
           "passed": true
         },
@@ -386,6 +594,18 @@
         },
         {
           "check": "audit log hides create form",
+          "passed": true
+        },
+        {
+          "check": "import preview validates without writing",
+          "passed": true
+        },
+        {
+          "check": "import commit creates record",
+          "passed": true
+        },
+        {
+          "check": "imported record visible in table",
           "passed": true
         }
       ],
@@ -412,6 +632,14 @@
           "passed": true
         },
         {
+          "check": "summary SVG charts render",
+          "passed": true
+        },
+        {
+          "check": "Evidence ZIP link present",
+          "passed": true
+        },
+        {
           "check": "create cost stage via UI",
           "passed": true
         },
@@ -421,6 +649,18 @@
         },
         {
           "check": "audit log hides create form",
+          "passed": true
+        },
+        {
+          "check": "import preview validates without writing",
+          "passed": true
+        },
+        {
+          "check": "import commit creates record",
+          "passed": true
+        },
+        {
+          "check": "imported record visible in table",
           "passed": true
         }
       ],
