@@ -1,0 +1,32 @@
+{
+  "batch": "design019",
+  "date": "2026-12-30",
+  "stage": "prototype",
+  "validation": "Native DXF/CadQuery, Godot textures and signals, local HTTP/SQLite and LV2 host processing; no independent or commercial acceptance.",
+  "files": {
+    "products/OP-275/OP-275_FieldTile_Laser_Profile_Choices.zip": {
+      "sha256": "7ba1368b0238950fb668e45fa1108fdc27c230ffa4c56ba6afcac4fe5965b3eb",
+      "bytes": 34307,
+      "member_count": 14,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-287/OP-287_FieldHUD_Original_Game_UI_Kit.zip": {
+      "sha256": "72cf69486d0c0108b9ae4fd91bef11e4844fede2aaa1f5aaa21375b0a0e412f5",
+      "bytes": 149357,
+      "member_count": 82,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-299/OP-299_FieldMeasure_Surface_Material_Estimator.zip": {
+      "sha256": "26e3f916b8e2354634ae087ae476dcf3a98263d49bf4b5f38d379590c31b8acd",
+      "bytes": 15165,
+      "member_count": 10,
+      "zip_integrity": "PASS"
+    },
+    "products/OP-443/OP-443_FieldContour_LV2_Saturation_Effect.zip": {
+      "sha256": "f938e7603529cf13b1c565e2d74326c7f95f258f48d5e0c4cf9ae61ef02c140d",
+      "bytes": 10330,
+      "member_count": 12,
+      "zip_integrity": "PASS"
+    }
+  }
+}

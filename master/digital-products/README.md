@@ -12,7 +12,7 @@
 | Subjects | 8 |
 | Launch phases | W1 (85) |
 | Price span (listed prices) | £3–£60 |
-| Build status | `idea` (45), `prototype` (40) |
+| Build status | `idea` (43), `prototype` (42) |
 
 ## Subjects in this category
 
@@ -69,7 +69,7 @@
 | [OP-272](small-business-productivity/op-272-science-stock-illustrations/README.md) | Science stock illustrations | Small business productivity | W1 | £3–£50 per download or pack | `prototype` |
 | [OP-273](small-business-productivity/op-273-industry-stock-illustrations/README.md) | Industry stock illustrations | Small business productivity | W1 | £3–£50 per download or pack | `idea` |
 | [OP-274](small-business-productivity/op-274-education-stock-illustrations/README.md) | Education stock illustrations | Small business productivity | W1 | £3–£50 per download or pack | `idea` |
-| [OP-275](small-business-productivity/op-275-laser-cutting-files/README.md) | Laser cutting files | Small business productivity | W1 | £3–£50 per download or pack | `idea` |
+| [OP-275](small-business-productivity/op-275-laser-cutting-files/README.md) | Laser cutting files | Small business productivity | W1 | £3–£50 per download or pack | `prototype` |
 | [OP-276](small-business-productivity/op-276-cnc-machining-files/README.md) | CNC machining files | Small business productivity | W1 | £3–£50 per download or pack | `idea` |
 | [OP-277](small-business-productivity/op-277-engineering-design-notebook/README.md) | Engineering design notebook | Small business productivity | W1 | £3–£50 per download or pack | `idea` |
 | [OP-278](small-business-productivity/op-278-engineering-test-notebook/README.md) | Engineering test notebook | Small business productivity | W1 | £3–£50 per download or pack | `idea` |
@@ -81,7 +81,7 @@
 | [OP-284](small-business-productivity/op-284-web-app-starter-kits/README.md) | Web app starter kits | Small business productivity | W1 | £3–£50 per download or pack | `idea` |
 | [OP-285](small-business-productivity/op-285-original-game-characters/README.md) | Original game characters | Small business productivity | W1 | £3–£50 per download or pack | `prototype` |
 | [OP-286](small-business-productivity/op-286-original-game-environments/README.md) | Original game environments | Small business productivity | W1 | £3–£50 per download or pack | `prototype` |
-| [OP-287](small-business-productivity/op-287-original-game-ui-assets/README.md) | Original game UI assets | Small business productivity | W1 | £3–£50 per download or pack | `idea` |
+| [OP-287](small-business-productivity/op-287-original-game-ui-assets/README.md) | Original game UI assets | Small business productivity | W1 | £3–£50 per download or pack | `prototype` |
 | [OP-288](small-business-productivity/op-288-math-calculation-tools/README.md) | Math calculation tools | Small business productivity | W1 | £3–£50 per download or pack | `idea` |
 | [OP-289](small-business-productivity/op-289-physics-calculation-tools/README.md) | Physics calculation tools | Small business productivity | W1 | £3–£50 per download or pack | `idea` |
 | [OP-290](small-business-productivity/op-290-engineering-calculation-tools/README.md) | Engineering calculation tools | Small business productivity | W1 | £3–£50 per download or pack | `idea` |

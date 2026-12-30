@@ -106,3 +106,12 @@ See the [design014](../../products/evidence/batch-design014-native-tests.json) a
 - OP-446: Local video application for user-supplied MP4 or WebM imports, start/end trim, native MP4/WebM exports, project archive and deletion.
 
 See the [design014](../../products/evidence/batch-design014-native-tests.json) and [design018](../../products/evidence/batch-design018-native-tests.json) evidence files. Product-specific OS/device, physical, independent and commercial gates remain separate.
+
+## Original native design and software batch design019
+
+- OP-275: Three original flat decorative cut profiles: Window Grid, Hex Grid and Ribbon Slots, with closed DXF/SVG paths and PNG previews.
+- OP-287: Three coordinated UI themes: Moss, Ember and Tidal. 36 transparent PNGs and 36 editable SVGs: panels, button states, inventory slots, bars and four icons. Includes an original Godot demo.
+- OP-299: Local-first full-stack rectangular area and whole-pack estimator with editable quantity groups, waste allowance, CSV export and SQLite archive.
+- OP-443: Original stereo LV2 saturation effect, compiled Linux x86-64 bundle, portable C source and three manual drive/mix/level settings.
+
+See the [native evidence](../../products/evidence/batch-design019-native-tests.json). Fabrication, other hosts and devices, independent review and commercial qualification remain separate.

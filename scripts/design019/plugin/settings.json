@@ -1,0 +1,8 @@
+{
+  "settings_type": "manual control reference, not native host preset files",
+  "choices": {
+    "Gentle": {"drive": 1.5, "mix": 0.25, "level": 0.85},
+    "Warm": {"drive": 3.0, "mix": 0.60, "level": 0.65},
+    "Dense": {"drive": 6.0, "mix": 0.90, "level": 0.45}
+  }
+}

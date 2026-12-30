@@ -4,7 +4,7 @@
 
 **Category:** [Digital products](../README.md) · **Subject:** Small business productivity  
 **Items:** 68 · **Waves:** W1: 68 · **Price span:** £3–£60  
-**Build status:** `idea`: 42, `prototype`: 26
+**Build status:** `idea`: 40, `prototype`: 28
 
 > Templates, trackers, printable resources, reference packs, original digital assets
 
@@ -50,7 +50,7 @@
 | [OP-272](op-272-science-stock-illustrations/README.md) | Science stock illustrations | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-272) |
 | [OP-273](op-273-industry-stock-illustrations/README.md) | Industry stock illustrations | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `idea` | — |
 | [OP-274](op-274-education-stock-illustrations/README.md) | Education stock illustrations | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `idea` | — |
-| [OP-275](op-275-laser-cutting-files/README.md) | Laser cutting files | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `idea` | — |
+| [OP-275](op-275-laser-cutting-files/README.md) | Laser cutting files | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-275) |
 | [OP-276](op-276-cnc-machining-files/README.md) | CNC machining files | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `idea` | — |
 | [OP-277](op-277-engineering-design-notebook/README.md) | Engineering design notebook | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `idea` | — |
 | [OP-278](op-278-engineering-test-notebook/README.md) | Engineering test notebook | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `idea` | — |
@@ -62,7 +62,7 @@
 | [OP-284](op-284-web-app-starter-kits/README.md) | Web app starter kits | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `idea` | — |
 | [OP-285](op-285-original-game-characters/README.md) | Original game characters | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-285) |
 | [OP-286](op-286-original-game-environments/README.md) | Original game environments | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-286) |
-| [OP-287](op-287-original-game-ui-assets/README.md) | Original game UI assets | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `idea` | — |
+| [OP-287](op-287-original-game-ui-assets/README.md) | Original game UI assets | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-287) |
 | [OP-288](op-288-math-calculation-tools/README.md) | Math calculation tools | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `idea` | — |
 | [OP-289](op-289-physics-calculation-tools/README.md) | Physics calculation tools | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `idea` | — |
 | [OP-290](op-290-engineering-calculation-tools/README.md) | Engineering calculation tools | W1 | £3–£50 per download or pack | 1–7 days | 2–14 days | `idea` | — |
