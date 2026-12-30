@@ -32,7 +32,7 @@ repository_built: "https://github.com/jayprophit/passive-incomes/tree/main/produ
 artifact_url: "https://github.com/jayprophit/passive-incomes/blob/main/products/OP-882/OP-882_Rewards_Allocation_Compliance_Console_App.zip"
 built_by: "Pi (AI-assisted)"
 built_at: "2026-12-29"
-build_notes: "Full-stack cross-platform PWA prototype: responsive static frontend, Python stdlib JSON API, SQLite tables for assumptions/cost stages/reward rules/ledger events/risk items, summary arithmetic/export, launchers, optional Docker blueprint, production-hardening baseline. DB-layer tests pass (2); production-hardening tests pass (3). HTTP/browser routes, native recalculation, accessibility, customer, legal/economic/security and delivery gates outstanding. Records/simulation only; no token/wallet/payout/advice/compliance certification."
+build_notes: "Full-stack cross-platform PWA prototype: responsive static frontend, Python stdlib JSON API, SQLite tables for assumptions/cost stages/reward rules/ledger events/risk items, summary arithmetic/export, launchers, optional Docker blueprint, production-hardening baseline. DB-layer tests pass (2); production-hardening tests pass (3). HTTP/browser routes, native recalculation, accessibility, customer, legal/economic/security and delivery gates outstanding. Records/simulation only; no token/wallet/payout/advice/compliance certification. Append-only audit_events log records CREATE/UPDATE/DELETE metadata and is read-only via API/UI; DB connections now close deterministically."
 ---
 
 # OP-882 — Rewards, allocation and compliance console (full-stack)
@@ -106,7 +106,7 @@ build_notes: "Full-stack cross-platform PWA prototype: responsive static fronten
 | Artifact / app URL | <https://github.com/jayprophit/passive-incomes/blob/main/products/OP-882/OP-882_Rewards_Allocation_Compliance_Console_App.zip> |
 | Built by | Pi (AI-assisted) |
 | Built at | 2026-12-29 |
-| Notes | Full-stack cross-platform PWA prototype: responsive static frontend, Python stdlib JSON API, SQLite tables for assumptions/cost stages/reward rules/ledger events/risk items, summary arithmetic/export, launchers, optional Docker blueprint, production-hardening baseline. DB-layer tests pass (2); production-hardening tests pass (3). HTTP/browser routes, native recalculation, accessibility, customer, legal/economic/security and delivery gates outstanding. Records/simulation only; no token/wallet/payout/advice/compliance certification. |
+| Notes | Full-stack cross-platform PWA prototype: responsive static frontend, Python stdlib JSON API, SQLite tables for assumptions/cost stages/reward rules/ledger events/risk items, summary arithmetic/export, launchers, optional Docker blueprint, production-hardening baseline. DB-layer tests pass (2); production-hardening tests pass (3). HTTP/browser routes, native recalculation, accessibility, customer, legal/economic/security and delivery gates outstanding. Records/simulation only; no token/wallet/payout/advice/compliance certification. Append-only audit_events log records CREATE/UPDATE/DELETE metadata and is read-only via API/UI; DB connections now close deterministically. |
 
 **Is this built?** Add the repository URL (and optional app URL) to
 [`registry/built-products.csv`](../../../../registry/built-products.csv) and open a pull request,

@@ -45,6 +45,9 @@ cd products/OP-881/app   # or products/OP-882/app
 - Loopback default binding, fail-closed startup for production, optional TLS cert/key flags
 - Body-size limit, parameterised SQL, path-traversal protection
 - `restore.py` validated JSON restore (replaces tables; backup first)
+- **Append-only audit log:** `audit_events` records CREATE/UPDATE/DELETE metadata (action, table, record id, timestamp, field names only — no field values) and is read-only via API/UI (`GET /api/audit` or `/api/audit_events`).
+- DB connections now always close via a context manager; this fixes the connection leak risk seen during testing.
+- Schema/import/migration templates: `templates/engineering/schema-migration-checklist.md`, `csv-import-adapter-template.csv`, `audit-event-schema.json`; production roadmap: `docs/production-architecture-blueprint.md`.
 
 This is a baseline, not a security certification or penetration test.
 

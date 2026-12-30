@@ -22,6 +22,7 @@ class ApiTests(unittest.TestCase):
         st,body=self.req('/api/meta'); meta=json.loads(body); self.assertIn('tables',meta); self.assertTrue(meta['boundaries'])
         st,body=self.req('/'); self.assertIn('<html',body.lower())
         st,body=self.req('/api/export'); self.assertIsInstance(json.loads(body),dict)
+        st,body=self.req('/api/audit'); self.assertIsInstance(json.loads(body),list)
     def test_create_record_summary_and_validation(self):
         st,body=self.req('/api/cost_stages','POST',{'stage':'Test stage','start_age':'20','end_age':'30','annual_cost':'1000','one_time_cost':'500'}); self.assertEqual(st,201)
         st,body=self.req('/api/ledger_events','POST',{'event_type':'Revenue','module':'platform','amount':'5000'}); self.assertEqual(st,201)
@@ -29,6 +30,9 @@ class ApiTests(unittest.TestCase):
         with self.assertRaises(urllib.error.HTTPError) as cm:
             self.req('/api/ledger_events','POST',{'event_type':'Reward','module':'x','amount':'bad'})
         self.assertEqual(cm.exception.code,400)
+        with self.assertRaises(urllib.error.HTTPError) as cm:
+            self.req('/api/audit_events','POST',{'action':'tamper'})
+        self.assertEqual(cm.exception.code,403)
         with self.assertRaises(urllib.error.HTTPError) as cm:
             self.req('/api/nope','POST',{'x':1})
         self.assertEqual(cm.exception.code,404)

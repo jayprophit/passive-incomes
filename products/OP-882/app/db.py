@@ -1,13 +1,14 @@
 """SQLite data layer for OP-882 Rewards, Allocation and Compliance Console (prototype; records only)."""
 from __future__ import annotations
 import os, sqlite3
+from datetime import datetime, timezone
 from pathlib import Path
 
-TABLES = {'assumptions': ['name', 'value', 'unit', 'notes'], 'cost_stages': ['stage', 'start_age', 'end_age', 'annual_cost', 'one_time_cost', 'notes'], 'reward_rules': ['module', 'activity', 'basis', 'rate', 'cap', 'active', 'notes'], 'ledger_events': ['event_type', 'module', 'amount', 'reference', 'date', 'notes'], 'risk_items': ['area', 'risk', 'severity', 'status', 'owner', 'mitigation', 'evidence']}
-REQUIRED = {'assumptions': ['name'], 'cost_stages': ['stage'], 'reward_rules': ['module', 'activity'], 'ledger_events': ['event_type', 'module', 'amount'], 'risk_items': ['area', 'risk', 'severity']}
-NUMERIC = {'assumptions': ['value'], 'cost_stages': ['annual_cost', 'end_age', 'one_time_cost', 'start_age'], 'reward_rules': ['cap', 'rate'], 'ledger_events': ['amount'], 'risk_items': []}
-FLOATS = {'assumptions': ['value'], 'cost_stages': ['annual_cost', 'one_time_cost'], 'reward_rules': ['cap', 'rate'], 'ledger_events': ['amount'], 'risk_items': []}
-SCHEMA = """CREATE TABLE IF NOT EXISTS assumptions (id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT NOT NULL, value REAL DEFAULT 0, unit TEXT DEFAULT '', notes TEXT DEFAULT '');CREATE TABLE IF NOT EXISTS cost_stages (id INTEGER PRIMARY KEY AUTOINCREMENT, stage TEXT NOT NULL, start_age REAL DEFAULT 0, end_age REAL DEFAULT 0, annual_cost REAL DEFAULT 0, one_time_cost REAL DEFAULT 0, notes TEXT DEFAULT '');CREATE TABLE IF NOT EXISTS reward_rules (id INTEGER PRIMARY KEY AUTOINCREMENT, module TEXT NOT NULL, activity TEXT NOT NULL, basis TEXT DEFAULT '', rate REAL DEFAULT 0, cap REAL DEFAULT 0, active TEXT DEFAULT 'Yes', notes TEXT DEFAULT '');CREATE TABLE IF NOT EXISTS ledger_events (id INTEGER PRIMARY KEY AUTOINCREMENT, event_type TEXT NOT NULL, module TEXT NOT NULL, amount REAL NOT NULL, reference TEXT DEFAULT '', date TEXT DEFAULT '', notes TEXT DEFAULT '');CREATE TABLE IF NOT EXISTS risk_items (id INTEGER PRIMARY KEY AUTOINCREMENT, area TEXT NOT NULL, risk TEXT NOT NULL, severity TEXT NOT NULL, status TEXT DEFAULT 'Open', owner TEXT DEFAULT '', mitigation TEXT DEFAULT '', evidence TEXT DEFAULT '')"""
+TABLES = {'assumptions': ['name', 'value', 'unit', 'notes'], 'cost_stages': ['stage', 'start_age', 'end_age', 'annual_cost', 'one_time_cost', 'notes'], 'reward_rules': ['module', 'activity', 'basis', 'rate', 'cap', 'active', 'notes'], 'ledger_events': ['event_type', 'module', 'amount', 'reference', 'date', 'notes'], 'risk_items': ['area', 'risk', 'severity', 'status', 'owner', 'mitigation', 'evidence'], 'audit_events': ['action', 'table_name', 'record_id', 'actor', 'details', 'created_at']}
+REQUIRED = {'assumptions': ['name'], 'cost_stages': ['stage'], 'reward_rules': ['module', 'activity'], 'ledger_events': ['event_type', 'module', 'amount'], 'risk_items': ['area', 'risk', 'severity'], 'audit_events': []}
+NUMERIC = {'assumptions': ['value'], 'cost_stages': ['annual_cost', 'end_age', 'one_time_cost', 'start_age'], 'reward_rules': ['cap', 'rate'], 'ledger_events': ['amount'], 'risk_items': [], 'audit_events': ['record_id']}
+FLOATS = {'assumptions': ['value'], 'cost_stages': ['annual_cost', 'one_time_cost'], 'reward_rules': ['cap', 'rate'], 'ledger_events': ['amount'], 'risk_items': [], 'audit_events': []}
+SCHEMA = """CREATE TABLE IF NOT EXISTS assumptions (id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT NOT NULL, value REAL DEFAULT 0, unit TEXT DEFAULT '', notes TEXT DEFAULT '');CREATE TABLE IF NOT EXISTS cost_stages (id INTEGER PRIMARY KEY AUTOINCREMENT, stage TEXT NOT NULL, start_age REAL DEFAULT 0, end_age REAL DEFAULT 0, annual_cost REAL DEFAULT 0, one_time_cost REAL DEFAULT 0, notes TEXT DEFAULT '');CREATE TABLE IF NOT EXISTS reward_rules (id INTEGER PRIMARY KEY AUTOINCREMENT, module TEXT NOT NULL, activity TEXT NOT NULL, basis TEXT DEFAULT '', rate REAL DEFAULT 0, cap REAL DEFAULT 0, active TEXT DEFAULT 'Yes', notes TEXT DEFAULT '');CREATE TABLE IF NOT EXISTS ledger_events (id INTEGER PRIMARY KEY AUTOINCREMENT, event_type TEXT NOT NULL, module TEXT NOT NULL, amount REAL NOT NULL, reference TEXT DEFAULT '', date TEXT DEFAULT '', notes TEXT DEFAULT '');CREATE TABLE IF NOT EXISTS risk_items (id INTEGER PRIMARY KEY AUTOINCREMENT, area TEXT NOT NULL, risk TEXT NOT NULL, severity TEXT NOT NULL, status TEXT DEFAULT 'Open', owner TEXT DEFAULT '', mitigation TEXT DEFAULT '', evidence TEXT DEFAULT '');CREATE TABLE IF NOT EXISTS audit_events (id INTEGER PRIMARY KEY AUTOINCREMENT, action TEXT NOT NULL, table_name TEXT NOT NULL, record_id INTEGER DEFAULT 0, actor TEXT DEFAULT 'local-prototype', details TEXT DEFAULT '', created_at TEXT DEFAULT '')"""
 
 class AppDB:
     def __init__(self, path=None):
@@ -17,9 +18,21 @@ class AppDB:
         with self._connect() as con:
             con.executescript(SCHEMA)
     def _connect(self):
-        con = sqlite3.connect(str(self.path), timeout=10)
-        con.row_factory = sqlite3.Row
-        return con
+        """Return a context manager that commits/rolls back and always closes the connection."""
+        class _Conn:
+            def __init__(self, path):
+                self.con = sqlite3.connect(str(path), timeout=10)
+                self.con.row_factory = sqlite3.Row
+            def __enter__(self):
+                return self.con
+            def __exit__(self, exc_type, exc, tb):
+                try:
+                    if exc_type is None: self.con.commit()
+                    else: self.con.rollback()
+                finally:
+                    self.con.close()
+                return False
+        return _Conn(self.path)
     @staticmethod
     def _check_table(table):
         if table not in TABLES: raise ValueError("unknown table")
@@ -47,12 +60,17 @@ class AppDB:
         for req in REQUIRED[table]:
             if req not in out or out[req] in (None, ""): raise ValueError(f"{req} is required")
         return out
+    def _audit(self, con, action, table, rid, details=''):
+        con.execute("INSERT INTO audit_events (action,table_name,record_id,actor,details,created_at) VALUES (?,?,?,?,?,?)",
+                    (action, table, int(rid or 0), 'local-prototype', details[:1000], datetime.now(timezone.utc).isoformat(timespec='seconds')))
     def create_record(self, table, data):
         clean = self._clean(table, data)
         cols = ",".join(clean); ph = ",".join("?" for _ in clean)
         with self._connect() as con:
             cur = con.execute(f"INSERT INTO {table} ({cols}) VALUES ({ph})", list(clean.values()))
-            rid = cur.lastrowid; con.commit()
+            rid = cur.lastrowid
+            self._audit(con, 'CREATE', table, rid, 'fields=' + ','.join(clean.keys()))
+            con.commit()
         return self.get_record(table, rid)
     def update_record(self, table, record_id, data):
         self._check_table(table)
@@ -73,13 +91,17 @@ class AppDB:
             if req in fields and fields[req] in (None, ""): raise ValueError(f"{req} is required")
         assigns = ",".join(f"{k}=?" for k in fields)
         with self._connect() as con:
-            cur = con.execute(f"UPDATE {table} SET {assigns} WHERE id=?", list(fields.values()) + [record_id]); con.commit()
+            cur = con.execute(f"UPDATE {table} SET {assigns} WHERE id=?", list(fields.values()) + [record_id])
             if cur.rowcount == 0: return None
+            self._audit(con, 'UPDATE', table, record_id, 'fields=' + ','.join(fields.keys()))
+            con.commit()
         return self.get_record(table, record_id)
     def delete_record(self, table, record_id):
         self._check_table(table)
         with self._connect() as con:
-            cur = con.execute(f"DELETE FROM {table} WHERE id=?", (record_id,)); con.commit()
+            cur = con.execute(f"DELETE FROM {table} WHERE id=?", (record_id,))
+            if cur.rowcount > 0: self._audit(con, 'DELETE', table, record_id, 'deleted')
+            con.commit()
         return cur.rowcount > 0
     def export_all(self):
         return {t: self.list_records(t) for t in TABLES}
@@ -94,6 +116,7 @@ class AppDB:
             events=[dict(r) for r in con.execute('SELECT event_type, COALESCE(SUM(amount),0) AS total FROM ledger_events GROUP BY event_type').fetchall()]
             def one(sql):
                 row=con.execute(sql).fetchone(); return row[0] if row and row[0] is not None else 0
+            counts={'reward_rules':one('SELECT COUNT(*) FROM reward_rules'),'active_reward_rules':one("SELECT COUNT(*) FROM reward_rules WHERE active='Yes'"),'ledger_events':one('SELECT COUNT(*) FROM ledger_events'),'risk_items':one('SELECT COUNT(*) FROM risk_items'),'open_high_risks':one("SELECT COUNT(*) FROM risk_items WHERE status='Open' AND severity IN ('High','Critical')"),'audit_events':one('SELECT COUNT(*) FROM audit_events')}
         infl=float(self._assumption('lifetime_inflation',0.0))
         total_today=0.0; total_infl=0.0
         for s in stages:
@@ -107,9 +130,11 @@ class AppDB:
         gross_sinks=abs(sinks); gross_reserve=abs(reserve)
         max_share=float(self._assumption('max_reward_share',0.35)); share=(rewards/revenue) if revenue>0 else 0.0
         current_pop=float(self._assumption('current_population',8000000000.0)); planning_pop=float(self._assumption('planning_population',10000000000.0))
-        return {'cost_stages':len(stages),'lifetime_cost_today':round(total_today,2),'lifetime_cost_inflated_scenario':round(total_infl,2),'global_current_population_arithmetic':round(total_today*current_pop,2) if current_pop else 0.0,'global_planning_population_arithmetic':round(total_today*planning_pop,2) if planning_pop else 0.0,'reward_rules':one('SELECT COUNT(*) FROM reward_rules'),'active_reward_rules':one("SELECT COUNT(*) FROM reward_rules WHERE active='Yes'"),'ledger_events':one('SELECT COUNT(*) FROM ledger_events'),'rewards_recorded':rewards,'sinks_recorded':gross_sinks,'conversion_reserve_recorded':gross_reserve,'revenue_recorded':revenue,'operating_cost_recorded':abs(operating),'net_treasury_projection':round(revenue-abs(operating)-rewards+gross_sinks-gross_reserve,2),'reward_share':round(share,4),'reward_guardrail':('WITHIN' if share<=max_share else 'REVIEW'),'risk_items':one('SELECT COUNT(*) FROM risk_items'),'open_high_risks':one("SELECT COUNT(*) FROM risk_items WHERE status='Open' AND severity IN ('High','Critical')"),'records_only':True}
+        return {'cost_stages':len(stages),'lifetime_cost_today':round(total_today,2),'lifetime_cost_inflated_scenario':round(total_infl,2),'global_current_population_arithmetic':round(total_today*current_pop,2) if current_pop else 0.0,'global_planning_population_arithmetic':round(total_today*planning_pop,2) if planning_pop else 0.0,'reward_rules':counts['reward_rules'],'active_reward_rules':counts['active_reward_rules'],'ledger_events':counts['ledger_events'],'rewards_recorded':rewards,'sinks_recorded':gross_sinks,'conversion_reserve_recorded':gross_reserve,'revenue_recorded':revenue,'operating_cost_recorded':abs(operating),'net_treasury_projection':round(revenue-abs(operating)-rewards+gross_sinks-gross_reserve,2),'reward_share':round(share,4),'reward_guardrail':('WITHIN' if share<=max_share else 'REVIEW'),'risk_items':counts['risk_items'],'open_high_risks':counts['open_high_risks'],'audit_events':counts['audit_events'],'records_only':True}
 
 META = {'assumptions': {'label': 'Scenario assumptions', 'fields': [('name', 'Name'), ('value', 'Value'), ('unit', 'Unit'), ('notes', 'Notes')]}, 'cost_stages': {'label': 'Lifetime cost stages', 'fields': [('stage', 'Stage'), ('start_age', 'Start age'), ('end_age', 'End age'), ('annual_cost', 'Annual cost today'), ('one_time_cost', 'One-time cost today'), ('notes', 'Notes')]}, 'reward_rules': {'label': 'Reward policy rules', 'fields': [('module', 'Module'), ('activity', 'Activity'), ('basis', 'Basis / metric'), ('rate', 'Rate'), ('cap', 'Cap'), ('active', 'Active (Yes/No)'), ('notes', 'Notes')]}, 'ledger_events': {'label': 'Reward / treasury events (synthetic)', 'fields': [('event_type', 'Event type (Reward / Sink / ConversionReserve / Revenue / OperatingCost)'), ('module', 'Module'), ('amount', 'Amount'), ('reference', 'Reference'), ('date', 'Date'), ('notes', 'Notes')]}, 'risk_items': {'label': 'Risk, claims and compliance register', 'fields': [('area', 'Area'), ('risk', 'Risk / claim'), ('severity', 'Severity'), ('status', 'Status'), ('owner', 'Owner'), ('mitigation', 'Mitigation / control'), ('evidence', 'Evidence / verification status')]}}
+READ_ONLY = {'audit_events'}
+META['audit_events'] = {'label': 'Audit log (append-only)', 'read_only': True, 'fields': [('action', 'Action'), ('table_name', 'Table'), ('record_id', 'Record ID'), ('actor', 'Actor'), ('details', 'Details'), ('created_at', 'Created at')]}
 APP_ID = 'OP-882'
 APP_TITLE = 'Rewards, Allocation and Compliance Console'
 APP_DESCRIPTION = 'Synthetic scenario records and arithmetic for lifetime/global allocation, reward rules, treasury events and risk/compliance claims.'

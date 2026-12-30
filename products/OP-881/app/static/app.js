@@ -74,6 +74,8 @@ function fillForm(row) {
 }
 function renderWorkspace(prefill = null) {
   const root = $("workspace"); root.replaceChildren();
+  const info = state.meta.tables[state.table];
+  if (info && info.read_only) { root.append(renderRecords()); return; }
   root.append(renderForm(), renderRecords());
   if (prefill) fillForm(prefill);
 }

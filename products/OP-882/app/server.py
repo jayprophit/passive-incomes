@@ -17,7 +17,7 @@ from urllib.parse import unquote, urlparse
 APP_DIR = Path(__file__).resolve().parent
 STATIC_DIR = APP_DIR / "static"
 sys.path.insert(0, str(APP_DIR))
-from db import AppDB, TABLES, APP_ID, APP_TITLE, APP_DESCRIPTION, BOUNDARIES, META  # noqa: E402
+from db import AppDB, TABLES, APP_ID, APP_TITLE, APP_DESCRIPTION, BOUNDARIES, META, READ_ONLY  # noqa: E402
 import production as prod  # noqa: E402
 
 DEFAULT_DB = "impact.db" if APP_ID == "OP-881" else "rewards.db"
@@ -87,6 +87,10 @@ class Handler(BaseHTTPRequestHandler):
                 self._send(200, body, "application/json", {"Content-Disposition": f'attachment; filename="{APP_ID}-export.json"'})
             except Exception as exc: self._error(500, str(exc))
             return
+        if path == "/api/audit":
+            try: self._json(200, AppDB(DB_PATH).list_records("audit_events"))
+            except Exception as exc: self._error(500, str(exc))
+            return
         if path.startswith("/api/"):
             parts = path.split("/")
             if len(parts) >= 3 and parts[2] in TABLES:
@@ -110,6 +114,8 @@ class Handler(BaseHTTPRequestHandler):
         parts = path.split("/")
         if len(parts) != 3 or parts[1] != "api" or parts[2] not in TABLES:
             self._error(404, "unknown API endpoint"); return
+        if parts[2] in READ_ONLY:
+            self._error(403, "read-only table"); return
         try: self._json(201, AppDB(DB_PATH).create_record(parts[2], self._read_json()))
         except ValueError as exc: self._error(400, str(exc))
         except Exception as exc: self._error(500, str(exc))
@@ -118,6 +124,8 @@ class Handler(BaseHTTPRequestHandler):
         parts = urlparse(self.path).path.split("/")
         if len(parts) != 4 or parts[1] != "api" or parts[2] not in TABLES:
             self._error(404, "unknown API endpoint"); return
+        if parts[2] in READ_ONLY:
+            self._error(403, "read-only table"); return
         try:
             rid = int(parts[3]); row = AppDB(DB_PATH).update_record(parts[2], rid, self._read_json())
             if row is None: self._error(404, "not found")
@@ -129,6 +137,8 @@ class Handler(BaseHTTPRequestHandler):
         parts = urlparse(self.path).path.split("/")
         if len(parts) != 4 or parts[1] != "api" or parts[2] not in TABLES:
             self._error(404, "unknown API endpoint"); return
+        if parts[2] in READ_ONLY:
+            self._error(403, "read-only table"); return
         try:
             rid = int(parts[3])
             if AppDB(DB_PATH).delete_record(parts[2], rid): self._json(200, {"deleted": rid})

@@ -6,6 +6,7 @@ Local prototype API; same-origin; JSON; no external integration.
 - `GET /api/meta` — title, description, table field metadata, boundaries
 - `GET /api/summary` — computed summary
 - `GET /api/export` — JSON export of all tables
+- `GET /api/audit` — read-only append-only audit events
 - `GET /api/<table>` — list records
 - `GET /api/<table>/<id>` — fetch record
 - `POST /api/<table>` — create record (validates required/numeric fields)

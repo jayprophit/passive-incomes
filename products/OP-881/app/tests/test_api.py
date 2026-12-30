@@ -22,6 +22,7 @@ class ApiTests(unittest.TestCase):
         st,body=self.req('/api/meta'); meta=json.loads(body); self.assertIn('tables',meta); self.assertTrue(meta['boundaries'])
         st,body=self.req('/'); self.assertIn('<html',body.lower())
         st,body=self.req('/api/export'); self.assertIsInstance(json.loads(body),dict)
+        st,body=self.req('/api/audit'); self.assertIsInstance(json.loads(body),list)
     def test_create_record_summary_and_validation(self):
         st,body=self.req('/api/pots','POST',{'title':'Test pot','pot_type':'R&D','target_amount':'1000'}); self.assertEqual(st,201); pot=json.loads(body)
         st,body=self.req('/api/pledges','POST',{'pot_id':pot['id'],'amount':'250','source_type':'Mock voucher'}); self.assertEqual(st,201)
@@ -29,6 +30,9 @@ class ApiTests(unittest.TestCase):
         with self.assertRaises(urllib.error.HTTPError) as cm:
             self.req('/api/pots','POST',{})
         self.assertEqual(cm.exception.code,400)
+        with self.assertRaises(urllib.error.HTTPError) as cm:
+            self.req('/api/audit_events','POST',{'action':'tamper'})
+        self.assertEqual(cm.exception.code,403)
         with self.assertRaises(urllib.error.HTTPError) as cm:
             self.req('/api/nope','POST',{'x':1})
         self.assertEqual(cm.exception.code,404)

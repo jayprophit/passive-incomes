@@ -14,8 +14,8 @@ DB-layer tests pass (2); production-hardening tests pass (3). Records and arithm
 
 ## Evidence and boundaries
 
-Full-stack cross-platform PWA prototype: responsive static frontend, Python stdlib JSON API, SQLite tables for assumptions/cost stages/reward rules/ledger events/risk items, summary arithmetic/export, launchers, optional Docker blueprint, production-hardening baseline. DB-layer tests pass (2); production-hardening tests pass (3). HTTP/browser routes, native recalculation, accessibility, customer, legal/economic/security and delivery gates outstanding. Records/simulation only; no token/wallet/payout/advice/compliance certification.
+Full-stack cross-platform PWA prototype: responsive static frontend, Python stdlib JSON API, SQLite tables for assumptions/cost stages/reward rules/ledger events/risk items, summary arithmetic/export, launchers, optional Docker blueprint, production-hardening baseline. DB-layer tests pass (2); production-hardening tests pass (3). HTTP/browser routes, native recalculation, accessibility, customer, legal/economic/security and delivery gates outstanding. Records/simulation only; no token/wallet/payout/advice/compliance certification. Append-only audit_events log records CREATE/UPDATE/DELETE metadata and is read-only via API/UI; DB connections now close deterministically.
 
-Original SHA-256: `5c9a8e134a6e310bdfadd3224cd6e450fd32760570923bf17d5fee8d0fc5083d`
+Original SHA-256: `13ae07a962664eaf13814e362b7de1940a8edd37c618368faabae2887805f3dc`
 
 [Artifact manifest](../evidence/batch-016-manifest.json) · [MIT licence](../../LICENSE) · [Quality standard](../../docs/product-quality-standard.md)

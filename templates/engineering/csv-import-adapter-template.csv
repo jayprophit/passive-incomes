@@ -1,0 +1,7 @@
+source_field,target_table,target_field,required,type,transform,validation_rule,example,notes
+source_id,[PLACEHOLDER],[PLACEHOLDER],yes,string,strip,unique non-empty,[PLACEHOLDER],External IDs must not overwrite existing records silently
+amount,[PLACEHOLDER],[PLACEHOLDER],yes,decimal,parse decimal,>= 0 and max [PLACEHOLDER],100.00,Currency must be explicit
+currency,[PLACEHOLDER],[PLACEHOLDER],no,string,uppercase,ISO 4217 or configured list,GBP,Do not assume currency
+date,[PLACEHOLDER],[PLACEHOLDER],no,date,ISO 8601,valid date and not future unless allowed,2026-12-29,Record source timezone
+status,[PLACEHOLDER],[PLACEHOLDER],no,enum,map allowed values,allowed set,[PLACEHOLDER],Unknown values route to review
+provenance_source,[PLACEHOLDER],notes,no,string,append label,non-empty when imported,[PLACEHOLDER],Retain source file/hash/date

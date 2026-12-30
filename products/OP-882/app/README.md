@@ -14,6 +14,7 @@ Dependency-free local-first full-stack prototype: responsive PWA frontend + Pyth
 Defaults bind to loopback. For non-loopback use, set `APP_REQUIRE_AUTH=1` with `APP_AUTH_USER`/`APP_AUTH_PASSWORD` or `APP_AUTH_TOKEN`; `APP_ENV=production` requires auth and TLS (`--certfile`/`--keyfile`) or a reviewed TLS proxy (`APP_TLS_TERMINATED=1`). See `production.py`.
 
 ## Modules
+- Append-only `audit_events` log (read-only from API/UI; records CREATE/UPDATE/DELETE metadata)
 assumptions, cost_stages, reward_rules, ledger_events, risk_items
 
 ## Tests
