@@ -2,6 +2,15 @@
 
 This is the stable home for public build artifacts corresponding to permanent opportunity IDs. The generated `master/` tree contains catalogue records, not the canonical artifact store.
 
+## Site Desk · contractor handover
+
+Use the [supervisor bundle](OP-198/README.md) to link job progress, open reports and hire records. The [walkthrough](../docs/site-desk.md) shows how to import the diary and hire board. [View the four manual forms](OP-198/Site_Desk.pdf).
+
+- [Site reports](OP-196/README.md) track delivery queries, delays, progress and handovers.
+- [Job dashboard](OP-201/README.md) compares planned and completed units for each job.
+- [Training follow-up](OP-202/README.md) keeps repeat completions by staff and course.
+- [Maintenance register](OP-203/README.md) separates tasks for each asset.
+
 ## Staybook · accommodation records
 
 [Try all five sheets](staybook/README.md) or [open the fillable A4 forms](staybook/Staybook.pdf). Record a stay, compare room condition, count returned keys, follow up an incident and reconcile the statement. Each sheet also has its own offline edition.

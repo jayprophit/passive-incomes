@@ -1,9 +1,9 @@
 verification_id,evidence_path,sha256,evidence_type,verification_scope,status
 VRF-000001,products/evidence/batch-007-manifest.json,f72500dc5ef93c98149b94157d5f3ff2c21da4f970a751c20411fbb3fab6f6f2,json,structural/generated evidence; not independent human acceptance,RECORDED
 VRF-000002,products/evidence/batch-008-manifest.json,c017cee663797fe5167f420a743cd50eece6fb93e70d59a876202c1be9b39777,json,structural/generated evidence; not independent human acceptance,RECORDED
-VRF-000003,products/evidence/batch-006-quality-audit.json,3921e808f81135f57d4391f4f5c21a577ed483ebea344efd15c188dc55e24974,json,structural/generated evidence; not independent human acceptance,RECORDED
-VRF-000004,registry/platform-stack-matrix.csv,295507c14f83ef034ddf4c79de0980e04e60c6cece8ea8256defa02b2e10a35f,csv,structural/generated evidence; not independent human acceptance,RECORDED
-VRF-000005,registry/product-quality-register.csv,383851467ac03a893a40c31194e66be24413d25caa6849778b5b5c8cb2523125,csv,structural/generated evidence; not independent human acceptance,RECORDED
-VRF-000006,data/build-coverage-summary.json,01dbd495d44cc0132128096db73c11daea6aca992489f50920e92d0fef4b1b3a,json,structural/generated evidence; not independent human acceptance,RECORDED
+VRF-000003,products/evidence/batch-006-quality-audit.json,2762bbb9784d09f4b1a333adccb23102ca710726a88a7e1a5460fce9f0bfdb43,json,structural/generated evidence; not independent human acceptance,RECORDED
+VRF-000004,registry/platform-stack-matrix.csv,f8f80b686c497862231bc497b9280944b49dd9ddd905ce87f86b5d3bff181196,csv,structural/generated evidence; not independent human acceptance,RECORDED
+VRF-000005,registry/product-quality-register.csv,eff9bb9bd57efd9148ba2295411339d55181c5874c25a80e61d7cc38a9ba3045,csv,structural/generated evidence; not independent human acceptance,RECORDED
+VRF-000006,data/build-coverage-summary.json,2cad4c888b68775acfe008a3e19a6473f5364bdefe85b4b1ef3c7dd16d73021a,json,structural/generated evidence; not independent human acceptance,RECORDED
 VRF-000007,docs/gap-analysis.md,b8d0eaba23a16b3a389acd3f90138e9c52450939b4f47a52e599e80f3b42c556,md,structural/generated evidence; not independent human acceptance,RECORDED
 VRF-000008,docs/monetisation-and-adoption.md,76d9e2951fc6be1dd0d04c180bb650c22f083b7c5ac65e2adf0c37e690d9ce9b,md,structural/generated evidence; not independent human acceptance,RECORDED

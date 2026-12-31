@@ -8,7 +8,6 @@ register, platform/stack matrix); it links them.
 from __future__ import annotations
 import csv, hashlib, json
 from collections import Counter
-from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -31,13 +30,28 @@ def main():
     for d in ["sources", "registries", "architecture", "mappings", "traceability", "specifications", "research", "decisions", "work-packages", "evidence", "gaps", "risks", "learning", "reports", "checkpoints", "schemas", "archive"]:
         (EK / d).mkdir(parents=True, exist_ok=True)
 
+    coverage = json.loads((ROOT / "data/build-coverage-summary.json").read_bytes())
+    architecture = json.loads((EK / "universal/coverage-report.json").read_bytes())
+    total, prototypes = coverage["products"], coverage["prototype_count"]
+    verified = architecture["independent_verified"]
+    if (total, prototypes) != (architecture["product_opportunities"], architecture["existing_prototypes"]):
+        raise ValueError("Refresh catalogue coverage and reconcile universal product status before building this report.")
+    extensions = sorted((ROOT / "data/extensions").glob("*.csv"))
+    extension_ids = []
+    for source in extensions:
+        with source.open(encoding="utf-8-sig", newline="") as f:
+            extension_ids.extend(row["Opportunity ID or reference"] for row in csv.DictReader(f))
+    if len(set(extension_ids)) != len(extension_ids):
+        raise ValueError("Duplicate extension opportunity")
+    extension_desc = f"{len(extension_ids)} appended opportunities across {len(extensions)} files"
+    percentage = 100 * prototypes / total if total else 0
     src_files = [
         ("SRC-000001", "Chat feed: Monetising Existing Ideas", "ai_conversation", "ChatGPT conversation visible in browser session (external, not stored in repo)", "https://chatgpt.com/c/6b329439-740c-83eb-b218-37c58a61798e", "Original portfolio discussion; ingested into catalogue/registry by earlier batches.", "INGESTED"),
         ("SRC-000002", "Commercial_Portfolio_All_Entries.csv", "csv_source_register", "data/source/Commercial_Portfolio_All_Entries.csv", "921 rows × 35 columns; immutable original snapshot", "Original commercial register; preserved unchanged.", "REGISTERED"),
         ("SRC-000003", "Commercial_Portfolio_Master.xlsx", "xlsx_source_workbook", "attachment reference; not stored in this repository", "11 worksheets, v1, attached to original conversation", "Overview, evidence, revenue models and division scopes; evidence later reproduced in docs/register.", "EXTRACTED_EXTERNAL"),
-        ("SRC-000004", "Append-only extension CSVs", "csv_extensions", "data/extensions/*.csv", "93 appended opportunities OP-743–OP-835 across 5 extension files", "Extends live catalogue without modifying original snapshot.", "REGISTERED"),
-        ("SRC-000005", "Build register", "csv_registry", "registry/built-products.csv", "835 opportunities; status, repository/artifact URLs, notes (138 prototypes at v3.0.0)", "Authoritative build-status and artifact-link register.", "REGISTERED"),
-        ("SRC-000006", "Live catalogue export", "csv_generated", "data/passive-incomes-catalog.csv", "835 rows", "Generated join of source/extensions and registry tracking.", "GENERATED"),
+        ("SRC-000004", "Append-only extension CSVs", "csv_extensions", "data/extensions/*.csv", extension_desc, "Extends live catalogue without modifying original snapshot.", "REGISTERED"),
+        ("SRC-000005", "Build register", "csv_registry", "registry/built-products.csv", f"{total} opportunities including {prototypes} prototypes, with status and artefact links", "Authoritative build-status and artifact-link register.", "REGISTERED"),
+        ("SRC-000006", "Live catalogue export", "csv_generated", "data/passive-incomes-catalog.csv", f"{total} rows", "Generated join of source/extensions and registry tracking.", "GENERATED"),
         ("SRC-000007", "Batch 007 manifest", "json_evidence", "products/evidence/batch-007-manifest.json", "Full-stack apps + creative/CAD/audio asset packs", "Hash and structural checks for Batch 007.", "VERIFIED_STRUCTURE"),
         ("SRC-000008", "Batch 008 manifest", "json_evidence", "products/evidence/batch-008-manifest.json", "20 new contract/full-stack/asset/blueprint prototypes", "Hash and ZIP checks for Batch 008.", "VERIFIED_STRUCTURE"),
         ("SRC-000009", "Gap analysis and monetisation docs", "markdown_analysis", "docs/gap-analysis.md; docs/monetisation-and-adoption.md", "Coverage gaps, alternatives, pricing/channels/adoption comparables", "Planning analysis; adopted as knowledge sources.", "REGISTERED"),
@@ -261,13 +275,13 @@ def main():
     status_counts = Counter(b["status"] for b in bb_rows)
     progress = f"""# Engineering knowledge progress report
 
-**As of:** {date.today().isoformat()} · This report is an adapted Universal Document-to-Architecture knowledge view. Existing authoritative registries (catalogue, build register, quality register, platform/stack matrix) remain authoritative.
+**As of {coverage['as_of']}** · [Catalogue totals](../../data/build-coverage-summary.json) · [Build register](../../registry/built-products.csv) · [Independent review](../universal/coverage-report.json)
 
 ## Measured counts
 
 | Measure | Numerator | Denominator | Notes |
 |---|---:|---:|---|
-| Sources registered | {n_src} | {n_src} | 10 tracked sources including external chat/xlsx references |
+| Sources registered | {n_src} | {n_src} | Includes external chat and workbook references |
 | Building blocks registered | {n_bb} | {n_bb} | Core reusable engineering patterns/assets |
 | Requirements mapped | {n_req} | {n_req} | Each requirement linked to a building block and implementation refs |
 | Building blocks with existing implementation | {sum(v for k,v in status_counts.items() if k.startswith('IMPLEMENTED'))} | {n_bb} | Status field distinguishes partial/implemented/specified |
@@ -276,13 +290,18 @@ def main():
 | Decisions recorded | {len(decisions)} | {len(decisions)} | ADR log |
 | Verification records | {len(ver_rows)} | {len(ver_rows)} | Structural/generated evidence snapshots |
 
-## Separate coverage metrics (do not combine into one overall percentage)
+## Portfolio coverage
 
-- **Catalogue coverage:** 835 live opportunities mapped to catalogue/registry/master records (835/835).
-- **Prototype coverage:** 138 prototypes / 835 opportunities = **16.53%** (structural prototype status only; includes 93 appended opportunities).
-- **Commercial release coverage:** 0 / 835 = **0%**.
-- **Independent verification coverage:** 0 / 138 prototypes independently verified by a named human reviewer = **0%** (automated structural checks are not independent verification).
-- **Customer-validation coverage:** 0 recorded paid customer validations.
+| Measure | Current count |
+|---|---:|
+| Catalogue entries | {total} |
+| Prototype entries | {prototypes} of {total} ({percentage:.2f}%) |
+| Specifications awaiting implementation | {coverage['spec_count']} |
+| Ideas awaiting implementation | {coverage['unbuilt_ideas']} |
+| Commercial releases | {coverage['released']} of {total} |
+| Independently verified prototypes | {verified} of {prototypes} |
+
+Some entries share a download. Automated checks cover structure and behaviour. Independent reviews and paid customer trials require separate evidence. The [v3.0.0 snapshot](../checkpoints/2026-12-29-v3.0.0.json) retains the earlier totals.
 
 ## Lifecycle distribution (building blocks)
 
@@ -303,13 +322,8 @@ def main():
 """
     (EK / "reports/progress.md").write_text(progress, encoding="utf-8")
 
-    # checkpoint JSON
-    checkpoint = {
-        "date": "2026-12-29", "catalogue_opportunities": 835, "prototypes": 138, "specs": 2, "ideas": 695, "released": 0,
-        "sources": n_src, "building_blocks": n_bb, "requirements": n_req, "gaps": n_gap, "work_packages": n_wp,
-        "building_block_status": dict(status_counts), "note": "Automated knowledge snapshot; no independent verification or commercial release claimed."
-    }
-    (EK / "checkpoints/2026-12-29-v3.0.0.json").write_text(json.dumps(checkpoint, indent=2), encoding="utf-8")
+    # Dated release checkpoints belong to the release that created them.
+    # A live report refresh must leave these historical records untouched.
 
     # learning doc for BLK-000004
     (EK / "learning/fullstack-pwa-building-block.md").write_text("""# Learning pathway — Full-stack PWA building block (BLK-000004)

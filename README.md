@@ -4,9 +4,9 @@ Browse income ideas, download prototypes and see which checks each product still
 
 <!-- live-portfolio:start -->
 [![Catalogue](https://img.shields.io/badge/catalogue-882_opportunities-green)](master/README.md)
-[![Prototypes](https://img.shields.io/badge/prototypes-189%2F882-orange)](registry/BUILD_STATUS.md)
+[![Prototypes](https://img.shields.io/badge/prototypes-194%2F882-orange)](registry/BUILD_STATUS.md)
 
-**189 prototype entries out of 882 opportunities** (21.43%). The catalogue also tracks 2 specifications, 691 ideas and 0 commercial releases.
+**194 prototype entries out of 882 opportunities** (22.00%). The catalogue also tracks 2 specifications, 686 ideas and 0 commercial releases.
 
 [Browse 14 categories and 19 subjects](master/README.md) or [check each build](registry/BUILD_STATUS.md). Several entries share an implementation.
 <!-- live-portfolio:end -->
@@ -23,6 +23,7 @@ Browse income ideas, download prototypes and see which checks each product still
 |---|---|
 | Plan a shoot or try 3D props, transition masks and sound effects | [Signal Harbour downloads and two shot lists](scripts/design020/README.md) |
 | Design six plant markers or run a paper bridge experiment | [Plotmarks and Paper Bridge Lab](scripts/fieldlab/README.md) |
+| Hand over a job, review training and track hired equipment | [Site Desk and its four fillable forms](docs/site-desk.md) |
 | Record a stay, hand over keys and check a balance | [Staybook and five fillable forms](products/staybook/README.md) |
 | Record shifts, compare overtime and export reports | [Shiftbook and 13 report components](docs/shiftbook.md) |
 | Build or qualify the next item | [Prioritised build queue](registry/BUILD_QUEUE.md) |

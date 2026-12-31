@@ -1,7 +1,7 @@
 name,products,prototype,beta,built,released,idea,spec,any_implementation,implementation_coverage_pct,audit_required
 AI and automation,12,1,0,0,0,11,0,1,8.33,1
 Commerce and marketplaces,64,2,0,0,0,62,0,2,3.12,0
-Construction and infrastructure,76,26,0,0,0,50,0,26,34.21,2
+Construction and infrastructure,76,31,0,0,0,45,0,31,40.79,2
 Creative audio,76,16,0,0,0,59,1,16,21.05,8
 Creative production,15,11,0,0,0,4,0,11,73.33,0
 Cybersecurity and digital infrastructure,37,2,0,0,0,35,0,2,5.41,1

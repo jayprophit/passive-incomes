@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-30",
+  "artifacts": {
+    "products/OP-201/OP-201_Job_dashboard.zip": {
+      "sha256": "27c93000870870ac84d9029b2a1ae3ef7a95c16a33c9a25a1b90097ec2c7e3cb",
+      "bytes": 26001,
+      "member_count": 11,
+      "components": {}
+    },
+    "products/OP-196/OP-196_Site_reports.zip": {
+      "sha256": "e0375e264003a2dd3ad3315636c53d53e4e4d5e0ac77c367285a5c46871fd9b3",
+      "bytes": 24653,
+      "member_count": 11,
+      "components": {}
+    },
+    "products/OP-202/OP-202_Training_follow_up.zip": {
+      "sha256": "cc0c94f455a99223653862087bf1083f729360a9f0da06ce56a25c55a6ba0b5e",
+      "bytes": 22780,
+      "member_count": 10,
+      "components": {}
+    },
+    "products/OP-203/OP-203_Maintenance_register.zip": {
+      "sha256": "6c44c7709914e6b037576603b30b25f758263ff9c9d54867949153f350fbb64f",
+      "bytes": 23118,
+      "member_count": 10,
+      "components": {}
+    },
+    "products/OP-198/OP-198_Site_Desk.zip": {
+      "sha256": "3cecb16a88d0514997735845f182b4efd8564d4d9f976772da89e374bd8f815e",
+      "bytes": 149303,
+      "member_count": 21,
+      "components": {
+        "components/OP-195_Site_Diary.zip": "products/OP-195/OP-195_Site_Diary.zip",
+        "components/OP-307_Equipment_Hire_Board.zip": "products/OP-307/OP-307_Equipment_Hire_Board.zip",
+        "components/OP-201_Job_dashboard.zip": "products/OP-201/OP-201_Job_dashboard.zip",
+        "components/OP-196_Site_reports.zip": "products/OP-196/OP-196_Site_reports.zip",
+        "components/OP-202_Training_follow_up.zip": "products/OP-202/OP-202_Training_follow_up.zip",
+        "components/OP-203_Maintenance_register.zip": "products/OP-203/OP-203_Maintenance_register.zip"
+      }
+    }
+  },
+  "editions": {
+    "OP-201": {
+      "pages": 1,
+      "fields_saved_and_reopened": 25,
+      "pdf_sha256": "c99d8d340d71bda5a80020aea07be2d52cbf9a9ef34334478fc41bcf3fd09a63"
+    },
+    "OP-196": {
+      "pages": 1,
+      "fields_saved_and_reopened": 23,
+      "pdf_sha256": "b127b184349840d0fcdfa3a91aaa7e69b1b5830381487cfa30917ea052085028"
+    },
+    "OP-202": {
+      "pages": 1,
+      "fields_saved_and_reopened": 21,
+      "pdf_sha256": "b2968498803980425da6ded3949b37a5297bdc6a6ce479c56313a9a989e16580"
+    },
+    "OP-203": {
+      "pages": 1,
+      "fields_saved_and_reopened": 21,
+      "pdf_sha256": "9113274e19b86d84f1dfe564cd87cd8deec1c458c2c832168de0ce1245e1c83a"
+    },
+    "OP-198": {
+      "pages": 4,
+      "fields_saved_and_reopened": 90,
+      "pdf_sha256": "1a84efdadafa4155bf032da37db7715a71c06f3b5b7e69443ef7b8be832fb30e"
+    }
+  },
+  "libraries": {
+    "PyMuPDF": "1.26.6",
+    "ReportLab": "4.4.10"
+  },
+  "scope": "Printed layout size, text and widget bounds, rasterisation and round-trip on in-memory copies of the archived forms. Combined pages reuse the individual layouts.",
+  "open": "Physical print, additional readers, hardware, accessibility, independent review and buyer trials."
+}

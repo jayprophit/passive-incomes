@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'self'">
+<title>Site Desk · @@TITLE@@</title>
+<style>
+:root{--ink:#192e3a;--dark:#183844;--paper:#f6f5ef;--teal:#08665f;--pale:#dcebe7;--rule:#ced8d7;--amber:#ffcb78;--muted:#435c66}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.48 system-ui,sans-serif;overflow-wrap:anywhere}
+header,main{max-width:1120px;margin:auto;padding:0 clamp(.85rem,4vw,2.8rem)}
+header,nav,.bar,.buttons{display:flex;align-items:center;flex-wrap:wrap;gap:.55rem}
+header,.bar{justify-content:space-between}
+header{padding-block:1.1rem}
+.brand{font-weight:800;font-size:1.3rem;letter-spacing:-.05em;display:flex;align-items:center;gap:10px}
+.brand span{background:var(--dark);width:31px;height:31px;border-radius:7px;display:grid;align-content:center;justify-content:center;gap:3px}
+.brand i{width:15px;height:3px;background:var(--amber)}
+.brand i:last-child{width:9px}
+nav{margin:.25rem 0 1rem}
+nav button{flex:1 1 7rem}
+button,.file,input,select,textarea{font:inherit;min-height:44px;min-width:0;max-width:100%;color:inherit;background:white;border:1px solid #a3afb3;border-radius:7px;padding:.56rem .78rem}
+button,.file{font-weight:650;font-size:.93rem;cursor:pointer}
+button:disabled{opacity:.55;cursor:default}
+button:hover:enabled,.file:hover{border-color:var(--teal);box-shadow:0 0 0 1px var(--teal)}
+.main,nav [aria-pressed=true]{color:white;background:var(--teal);border-color:var(--teal)}
+.file{position:relative;display:inline-flex;align-items:center}
+.file input{width:100%;position:absolute;inset:0;opacity:0;cursor:pointer}
+:focus-visible,.file:focus-within{outline:3px solid #c36907;outline-offset:3px}
+[hidden]{display:none!important}
+h1,h2,h3,p,dl,dd{margin:0}
+h1{font:normal clamp(2rem,4.6vw,3.3rem)/1.1 Georgia,serif;letter-spacing:-.03em}
+h2{font-size:1.13rem}h3{font-size:1.02rem}
+#summary{padding:clamp(1rem,3vw,1.85rem);background:var(--dark);border-radius:15px;color:white}
+#stamp{font-size:.78rem;color:var(--amber);letter-spacing:.07em;font-weight:700;text-transform:uppercase;margin-bottom:.5rem}
+#intro{color:#e6efed;margin:.65rem 0 1.2rem;max-width:66ch}
+#metrics,article dl,#fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:.85rem}
+#metrics div{background:#f3f6f3;border-radius:9px;padding:.7rem 1rem;color:var(--ink)}
+#metrics div:nth-child(2){background:var(--amber)}
+dt,.small,summary{color:var(--muted);font-size:.92rem}
+dt{font-weight:500}
+dd{font-weight:600;font-variant-numeric:tabular-nums}
+#metrics dd{font-size:1.55rem}
+#tip,#links,#status{margin:.75rem 0}
+#links p{border-left:4px solid var(--teal);padding:.38rem .75rem;margin:4px 0;background:var(--pale)}
+.bar,.buttons{margin:.8rem 0}
+header .buttons{margin:0}
+#status,#error,#bottom{font-weight:650;color:#8b390d}
+form,article,details,section.panel{background:white;border:1px solid var(--rule);border-radius:10px;margin:.85rem 0;padding:clamp(.85rem,2vw,1.35rem)}
+article dl{margin:1rem 0}
+article .bar{margin:0}
+article .buttons{margin-bottom:0}
+.tag{font-size:.87rem;border-radius:5px;background:var(--pale);padding:.35rem .58rem;font-weight:680}
+.due{background:#ffe7bd}
+.out dd{color:var(--teal)}
+.wide{grid-column:1/-1}
+details p{margin-top:.6rem}summary{font-weight:680;cursor:pointer}
+#editor{border:2px solid var(--teal)}
+#fields{margin:1rem 0}
+label{display:block;font-size:.92rem;font-weight:620;min-width:0}
+input,select,textarea{display:block;width:100%;font-size:1rem;font-weight:400;margin-top:.2rem}
+input[type=date]{appearance:none}textarea{min-height:5rem;resize:vertical}
+#prefs{align-items:end}#prefs label{flex:1 1 10rem;max-width:16rem}
+#versions{width:min(100%,27rem)}
+#archive{padding:1rem 0}
+#bounds{margin:.75rem 0}
+main{padding-bottom:2rem}
+@media(max-width:600px){
+#metrics,article dl{grid-template-columns:repeat(2,minmax(0,1fr));gap:.53rem}
+#metrics div{padding:.5rem .68rem}
+header .buttons,nav{gap:.32rem}
+header button,header .file,nav button{font-size:.86rem;padding:.5rem .65rem}
+nav button{flex-basis:38%}
+}
+@media print{
+body,main,header,#summary{color:black;background:white;padding:0;font-size:10pt}
+nav,button,.file,.buttons,form,details,.panel,#controls,#status,#tip{display:none!important}
+#summary{margin:.7rem 0}#intro,#stamp,#bounds,dt{color:#222}
+#metrics,article dl{grid-template-columns:repeat(4,minmax(0,1fr))}
+#metrics div,#metrics div:nth-child(2){background:white;border:1px solid #aaa}
+article{break-inside:avoid;padding:.6rem}h1{font-size:23pt}
+}
+</style>
+<header><div class="brand"><span aria-hidden="true"><i></i><i></i><i></i></span>Site Desk</div>
+<div class="buttons"><button id="new">New file</button><label class="file">Open JSON<input id="open" type="file" accept=".json,application/json"></label><button id="save" class="main">Save JSON</button></div></header>
+<main>
+<nav aria-label="Registers" id="tabs"></nav>
+<section id="summary">
+<p id="stamp"></p><h1 id="title"></h1><p id="intro"></p><dl id="metrics"></dl>
+</section>
+<div id="links"></div>
+<div class="bar" id="controls"><div class="buttons"><button id="demo">Try example</button><button class="main" id="add">+ Add entry</button>
+<label class="file" id="diaryBtn">Start from diary<input id="diary" type="file" accept=".json,application/json"></label>
+<label class="file" id="hireBtn">Load hire board<input id="hire" type="file" accept=".json,application/json"></label>
+<button id="clearHire">Clear hires</button></div>
+<label>Show<select id="filter"><option value="all">All records</option><option value="due">Overdue or due within 7 days</option></select></label>
+</div>
+<p id="status" role="status"></p>
+<p id="tip" class="small">Keep a JSON copy before leaving. Changes stay in this tab until you save.</p>
+<form id="editor" hidden><h2 id="editTitle"></h2><div id="fields"></div><p id="error" role="alert"></p>
+<div class="buttons"><button class="main" id="apply" type="submit">Keep entry</button><button id="cancel" type="button">Cancel</button></div></form>
+<h2 id="count"></h2>
+<div id="records"></div>
+<details><summary>How this register works</summary><p id="hint"></p><p id="check"></p>
+<p>The seven-day count covers tomorrow through day seven. The filter also includes today and overdue records. Totals cover the whole register. Unmatched links need a manual check.</p></details>
+<p id="bounds" class="small"></p>
+<section class="panel">
+<h2>Review date and files</h2>
+<div class="buttons" id="prefs">
+<label>File code<input id="ref" maxlength="20" autocomplete="off"></label><label>Review date<input id="review" type="date" min="1900-01-01" max="2199-12-31"></label>
+<button id="set">Apply settings</button></div>
+<p class="small">Use short reference codes. Keep names, locations and private details out. Files and snapshots are unencrypted. Print and CSV use the selected register and filter. JSON includes the whole file.</p>
+<div class="buttons"><button id="export">Export CSV</button><button id="print">Print view</button><button id="undo">Undo last change</button></div>
+<div id="archive" hidden><h2>Local archive</h2><div class="buttons"><button id="store">Save snapshot</button>
+<select id="versions" aria-label="Previous snapshots"></select><button id="restore">Open snapshot</button></div></div>
+<p id="bottom" role="status"></p>
+</section>
+<noscript>Open the included PDF to use the forms without JavaScript.</noscript>
+</main>
+<script type="application/json" id="spec">@@SPEC@@</script>
+<script>
+@@MODELS@@
+@@DESK@@
+@@APP@@
+</script>
+</html>
