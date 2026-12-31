@@ -39,7 +39,7 @@ build_notes: "Tested diary import, paired closure fields, review-date filtering 
 
 [← Construction and infrastructure](../README.md) · [Master index](../../../README.md)
 
-**Prototype · 2026-12-30** · [Open the guide and worksheet](../../../../products/OP-196/README.md) · [View package](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-196/OP-196_Site_reports.zip)
+**Prototype · 2026-12-30** · [Open the product guide](../../../../products/OP-196/README.md) · [View package](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-196/OP-196_Site_reports.zip)
 
 ## Supervisors handing an action to the next shift
 
@@ -47,7 +47,7 @@ Turn a diary entry into a progress, delivery, delay or handover report. Give it 
 
 Check the imported text before keeping a draft. An earlier entry stays open until you record both an outcome and closure date.
 
-## Try it with fictional data
+## Try the example
 
 Use the combined edition. Import practice/diary.json, give it reference R-4 and assign the follow-up to L2 for 16 February 2027.
 
@@ -67,4 +67,4 @@ Tested diary import, paired closure fields, review-date filtering and CSV quotin
 
 [Build register](../../../../registry/built-products.csv) · [Source entry SRC-0197](../../../../data/passive-incomes-catalog.csv) · [Trial notes](../../../../registry/prototype-briefs.csv)
 
-The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed service price still need testing.
+The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed price still need testing.

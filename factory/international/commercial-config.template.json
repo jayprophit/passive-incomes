@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1",
+  "status": "template_only_not_legal_tax_or_pricing_advice",
+  "organisation_types": ["individual", "sole_trader", "partnership", "company", "holding_company", "charity", "private_group", "government_or_public_body", "other"],
+  "geography_levels": ["global", "continent", "country", "region", "locality"],
+  "locale": {
+    "language": "",
+    "region": "",
+    "date_format": "",
+    "number_format": "",
+    "currency": "",
+    "timezone": ""
+  },
+  "pricing": {
+    "list_price_minor_units": null,
+    "currency": "",
+    "tax_inclusive": null,
+    "purchasing_power_review_reference": "",
+    "price_source_or_hypothesis": "missing",
+    "status": "hypothesis"
+  },
+  "tax": {
+    "jurisdiction": "",
+    "registration_id": "",
+    "tax_treatment": "requires_qualified_review",
+    "invoice_fields": []
+  },
+  "compliance": {
+    "consumer_rights": "requires_review",
+    "privacy": "requires_review",
+    "product_regulation": "requires_review",
+    "export_control": "requires_review",
+    "sanctions": "requires_review"
+  },
+  "distribution": ["direct_sale", "marketplace", "affiliate", "licensing"],
+  "payment": {
+    "conventional": ["card_or_bank_provider_placeholder"],
+    "decentralised": [],
+    "customer_wallet_required": false,
+    "boundary": "No live payment/subscription/listing without separate authorisation."
+  },
+  "accessibility": {"target": "WCAG review where applicable", "status": "not_evidenced"},
+  "exchange_rate_policy": "Do not hardcode volatile exchange rates; use dated reputable source or explicit hypothesis. No transaction or conversion implemented."
+}

@@ -39,7 +39,7 @@ build_notes: "Native DXF re-import, closed polylines, conservative inter-cut spa
 
 [← Small business productivity](../README.md) · [Master index](../../../README.md)
 
-**Prototype · 2026-12-30** · [Open the guide and worksheet](../../../../products/OP-275/README.md) · [View package](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-275/OP-275_FieldTile_Laser_Profile_Choices.zip)
+**Prototype · 2026-12-30** · [Open the product guide](../../../../products/OP-275/README.md) · [View package](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-275/OP-275_FieldTile_Laser_Profile_Choices.zip)
 
 ## Makers and small fabrication studios
 
@@ -47,7 +47,7 @@ Choose one of three decorative profiles; inspect dimensions and closed paths in 
 
 No physical cutting, kerf or material qualification; no load-bearing use.
 
-## Try it with fictional data
+## Try the example
 
 Trial one profile in a compatible CAD viewer before cutting.
 
@@ -67,4 +67,4 @@ Native DXF re-import, closed polylines, conservative inter-cut spacing and CAD e
 
 [Build register](../../../../registry/built-products.csv) · [Source entry SRC-0285](../../../../data/passive-incomes-catalog.csv) · [Trial notes](../../../../registry/prototype-briefs.csv)
 
-The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed service price still need testing.
+The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed price still need testing.

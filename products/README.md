@@ -312,3 +312,15 @@ Five new prototype IDs; [exact artifact manifest](evidence/batch-design014-manif
 | [OP-443](OP-443/README.md) | [FieldContour LV2 Saturation Effect](OP-443/OP-443_FieldContour_LV2_Saturation_Effect.zip) | Original stereo LV2 saturation effect, compiled Linux x86-64 bundle, portable C source and three manual drive/mix/level settings. |
 
 [Exact artifact manifest](evidence/batch-design019-manifest.json) · [native evidence](evidence/batch-design019-native-tests.json) · [build sources](../scripts/design019/README.md). No independent or commercial acceptance.
+
+## Batch design020 — Signal Harbour production kit
+
+| ID | Artifact | Scope |
+|---|---|---|
+| [OP-447](OP-447/README.md) | [Signal Harbour Transitions](OP-447/OP-447_Signal_Harbour_Transitions.zip) | Three moving masks for a cut between two shots. Choose a wave, a circular aperture or sliding dock shutters. Each has a landscape and a portrait version. |
+| [OP-455](OP-455/README.md) | [The Last Crossing Storyboard](OP-455/OP-455_The_Last_Crossing_Storyboard.zip) | Six editable illustrations follow a fishing boat into harbour at dusk. Includes PNGs, a printable shot board, a blank planning sheet and a timed shot list. |
+| [OP-456](OP-456/README.md) | [Cue Desk](OP-456/OP-456_Cue_Desk.zip) | Plan shots, change their order, mark takes as filmed and export a timed CSV or a reusable JSON project. Save separate versions in browser storage or a local SQLite database. |
+| [OP-458](OP-458/README.md) | [Signal Harbour Props](OP-458/OP-458_Signal_Harbour_Props.zip) | A breakwater light, channel marker, twin mooring posts and line reel. Each model has a coloured GLB, a single-solid STEP file and a binary STL mesh. |
+| [OP-467](OP-467/README.md) | [Signal Harbour One Shots](OP-467/OP-467_Signal_Harbour_One_Shots.zip) | Twelve original, synthesised sound effects. Each latch, winch, rope and wave has three takes. Includes mono 48 kHz 16-bit WAV files and a Python generator. |
+
+[Exact artifact manifest](evidence/batch-design020-manifest.json) · [native evidence](evidence/batch-design020-native-tests.json) · [build sources](../scripts/design020/README.md). No independent or commercial acceptance.

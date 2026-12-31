@@ -39,7 +39,7 @@ build_notes: "Godot native imports of all 36 textures and three live scene butto
 
 [← Small business productivity](../README.md) · [Master index](../../../README.md)
 
-**Prototype · 2026-12-30** · [Open the guide and worksheet](../../../../products/OP-287/README.md) · [View package](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-287/OP-287_FieldHUD_Original_Game_UI_Kit.zip)
+**Prototype · 2026-12-30** · [Open the product guide](../../../../products/OP-287/README.md) · [View package](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-287/OP-287_FieldHUD_Original_Game_UI_Kit.zip)
 
 ## Independent game developers
 
@@ -47,7 +47,7 @@ Choose Moss, Ember or Tidal, then import the transparent assets individually or 
 
 Headless Godot native tests only; no actual device rendering, other engine or accessibility qualification.
 
-## Try it with fictional data
+## Try the example
 
 Import one theme into an existing original scene.
 
@@ -67,4 +67,4 @@ Godot native imports of all 36 textures and three live scene button signals test
 
 [Build register](../../../../registry/built-products.csv) · [Source entry SRC-0297](../../../../data/passive-incomes-catalog.csv) · [Trial notes](../../../../registry/prototype-briefs.csv)
 
-The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed service price still need testing.
+The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed price still need testing.

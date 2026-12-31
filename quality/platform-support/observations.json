@@ -175,6 +175,23 @@
       }
     ]
   },
+  "native_design_batch020": {
+    "ids": [
+      "OP-447",
+      "OP-455",
+      "OP-456",
+      "OP-458",
+      "OP-467"
+    ],
+    "observed": "Linux export and re-import of miniature solids with CadQuery, Blender import of four GLBs, paired STL edges, FFmpeg matte decoding, six SVG renders, PCM checks and local HTTP, SQLite and JavaScript planner tests.",
+    "limitations": "Physical devices, fabrication, game engine performance, editor integration, customer testing and independent acceptance are outstanding.",
+    "evidence": [
+      {
+        "path": "products/evidence/batch-design020-native-tests.json",
+        "sha256": "1fa2708fb4a8eb27f9774fb8606c12f55435bfb777698b6b077c9890717e45bb"
+      }
+    ]
+  },
   "site_desk": {
     "ids": [
       "OP-196",

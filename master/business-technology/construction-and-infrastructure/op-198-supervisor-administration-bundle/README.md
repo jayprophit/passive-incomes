@@ -39,7 +39,7 @@ build_notes: "Four integrated registers with exact copies of six standalone pack
 
 [← Construction and infrastructure](../README.md) · [Master index](../../../README.md)
 
-**Prototype · 2026-12-30** · [Open the guide and worksheet](../../../../products/OP-198/README.md) · [View package](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-198/OP-198_Site_Desk.zip)
+**Prototype · 2026-12-30** · [Open the product guide](../../../../products/OP-198/README.md) · [View package](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-198/OP-198_Site_Desk.zip)
 
 ## Team leads preparing a shift handover
 
@@ -47,7 +47,7 @@ Open the top-level page to review jobs, reports, training and service records to
 
 The integrated file is a local copy. Reload a hire snapshot when the original changes. Use separate approved records for formal decisions.
 
-## Try it with fictional data
+## Try the example
 
 Have a supervisor find the overdue hired item, close one report and save a JSON copy. Give the file to a second tester to reopen in the same edition.
 
@@ -67,4 +67,4 @@ Four integrated registers with exact copies of six standalone packages. Tested J
 
 [Build register](../../../../registry/built-products.csv) · [Source entry SRC-0199](../../../../data/passive-incomes-catalog.csv) · [Trial notes](../../../../registry/prototype-briefs.csv)
 
-The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed service price still need testing.
+The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed price still need testing.

@@ -1,0 +1,12 @@
+{
+  "title": "One object in 30 seconds",
+  "fps": 25,
+  "shots": [
+    {"title":"Show the starting point","camera":"Overhead","frames":100,"note":"Set a familiar object beside the product for scale. Keep both in focus.","cue":"Room tone","done":false},
+    {"title":"Reveal the profile","camera":"Low side view","frames":125,"note":"Turn the object a quarter turn. Pause at the angle that shows its shape most clearly.","cue":"Soft contact","done":false},
+    {"title":"Show the working detail","camera":"Close-up","frames":150,"note":"Demonstrate one feature from the user's viewpoint. Keep the action in frame from start to finish.","cue":"Live action sound","done":false},
+    {"title":"Repeat at normal speed","camera":"Locked wide","frames":175,"note":"Use the product once in its intended setting without a cut. Leave the background uncluttered.","cue":"Room tone","done":false},
+    {"title":"Show the result","camera":"Match opening angle","frames":125,"note":"Return to the first framing. Let the viewer compare the result with the opening image.","cue":"Natural tail","done":false},
+    {"title":"Leave space for the title","camera":"Static","frames":75,"note":"Place the product on the left third and hold. Add a name or web address on the right during editing.","cue":"Fade room tone","done":false}
+  ]
+}

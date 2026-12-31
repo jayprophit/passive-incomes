@@ -50,6 +50,8 @@ jobs:
           python3 -c 'import json, os; from pathlib import Path; p=json.loads((Path(os.environ["RUNNER_TEMP"])/"pilot-checkout-rehearsal.json").read_text()); assert all(r["result"]=="PASS" for r in p["results"]); print("PASS:", p["offer_count"], "offers,", sum(len(r["checks"]) for r in p["results"]), "synthetic lifecycle checks")'
       - name: Qualify actual pilot interactions and downloads in Chrome
         run: node scripts/qualify_pilot_browser.mjs --output "$RUNNER_TEMP/pilot-browser-report.json"
+      - name: Exercise packaged Cue Desk in Chrome in offline and server modes
+        run: node scripts/design020/browser.mjs "$RUNNER_TEMP/cue-desk-browser.json"
       - name: Preserve quality, platform, synthetic checkout and browser reports
         if: always()
         uses: actions/upload-artifact@v4
@@ -60,6 +62,7 @@ jobs:
             ${{ runner.temp }}/pilot-checkout-rehearsal.json
             ${{ runner.temp }}/pilot-browser-report.json
             ${{ runner.temp }}/platform-stack-report.json
+            ${{ runner.temp }}/cue-desk-browser.json
           retention-days: 30
           if-no-files-found: warn
   waveform-portability:
@@ -83,3 +86,5 @@ jobs:
         run: python -m unittest discover -s tests -p test_design018.py -k energy -v
       - name: Qualify packaged material estimator and exact calculation parity
         run: python -m unittest discover -s tests -p test_design019.py -k material -v
+      - name: Run the packaged shot planner across desktop runners
+        run: python -m unittest discover -s tests -p test_design020.py -k packaged_desk -v

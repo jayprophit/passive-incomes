@@ -1,0 +1,121 @@
+{
+  "schema_version": "0.1",
+  "product_id": "OP-882",
+  "title": "OP-882 prototype artifact",
+  "version": "0.1.0-prototype",
+  "license": "Repository MIT; embedded artifact licence requires verification",
+  "artifact": {
+    "path": "products/OP-882/OP-882_Rewards_Allocation_Compliance_Console_App.zip",
+    "sha256": "5b1bce368a3767f5a47c7baaae5f8a4e4ea8c9daeca3036165408388381a7691",
+    "bytes": 27599
+  },
+  "components": [
+    {
+      "name": "OP-882_README.md",
+      "sha256": "0f083068968366bec5bf1aaf5c3d314351581ee1d787fa799e47c5582e42d150",
+      "bytes": 2675
+    },
+    {
+      "name": "app/API.md",
+      "sha256": "6c8ce34803aada2d71658e10d6e2f67bebf1514bf39b39b13fefec3c683c89bf",
+      "bytes": 1223
+    },
+    {
+      "name": "app/Dockerfile",
+      "sha256": "4a8c042d8dbd731124425f2e62f9cea391097c5225cb75d3eff285d10a47650d",
+      "bytes": 242
+    },
+    {
+      "name": "app/README.md",
+      "sha256": "0f083068968366bec5bf1aaf5c3d314351581ee1d787fa799e47c5582e42d150",
+      "bytes": 2675
+    },
+    {
+      "name": "app/db.py",
+      "sha256": "5dd49159a89738a144744c56ebdc5216e618e6cbacdb3e65d0597772522be489",
+      "bytes": 14589
+    },
+    {
+      "name": "app/production.py",
+      "sha256": "0957f115b4255cf576b05dc65f203a643688f249186b2590db8ce28839d160f9",
+      "bytes": 3939
+    },
+    {
+      "name": "app/restore.py",
+      "sha256": "0f05e9a170d77efe162f2a652ce57462eed900fa39e8edece5d1be16b5147033",
+      "bytes": 4198
+    },
+    {
+      "name": "app/server.py",
+      "sha256": "ef0a5bde8f5618824f9ff4da9be98e4844356fdc3a9e369c393a8608fcfc2dc5",
+      "bytes": 13373
+    },
+    {
+      "name": "app/start.bat",
+      "sha256": "9d6d92347256c839fa3cbea454faa297d7877d7e1751aef539bc0edcd1c38212",
+      "bytes": 109
+    },
+    {
+      "name": "app/start.sh",
+      "sha256": "0e150b7a76356b61becbf73755ae63201ca3ecd1489d16abbed3dbcc63c643a3",
+      "bytes": 107
+    },
+    {
+      "name": "app/static/app.js",
+      "sha256": "7df3868001a762f727d7e159b5446a49f33d60f2ebd21dfc0fbebd15855de97f",
+      "bytes": 10350
+    },
+    {
+      "name": "app/static/index.html",
+      "sha256": "06622894bbd921bad51d07f4ad5f01030c09824f67ac3ed89ed991f5d9eb90be",
+      "bytes": 2526
+    },
+    {
+      "name": "app/static/manifest.webmanifest",
+      "sha256": "9728480b3f871c6cffdb0a5aaf0dcb919655cf5accfcfc58c5e976d18cf38080",
+      "bytes": 255
+    },
+    {
+      "name": "app/static/styles.css",
+      "sha256": "ff4c7c9729e6b5e83af0ba4e93d64ed75f2bf21746960b742cf4ccd37c0576a8",
+      "bytes": 3939
+    },
+    {
+      "name": "app/static/sw.js",
+      "sha256": "6fa21aae63601ba18fcb0a1b67fc417499a0379e3b12e37a9b96b35bbd294f34",
+      "bytes": 728
+    },
+    {
+      "name": "app/tests/test_api.py",
+      "sha256": "b9495a857d011daf51d9a7c44834d7b2b208f9a6b0e77108560b81a16851b51e",
+      "bytes": 4972
+    },
+    {
+      "name": "app/tests/test_db.py",
+      "sha256": "06de9e19f7d399d6d7ae8c56f66f65d8554af003c2f0746b40abb6bb2724bec9",
+      "bytes": 4079
+    },
+    {
+      "name": "app/tests/test_production.py",
+      "sha256": "fb538e6d9ae04d3249932f9ee915341317bb0c4b31a90250a0e6879e253901bb",
+      "bytes": 3019
+    }
+  ],
+  "evidence": {
+    "artifact_manifest": "products/evidence/batch-016-platform-manifest.json",
+    "package_tests": "see products/evidence and product README",
+    "browser_qualification": "platform-browser-evidence.json (OP-881/OP-882 narrow UI flow only)",
+    "independent_qualification": "not evidenced"
+  },
+  "boundaries": [
+    "Unsigned manifest only; no key, signature, broadcast or blockchain transaction.",
+    "Not commercial packaging, independent qualification or compliance certification.",
+    "No private customer data, credentials or sensitive financial records."
+  ],
+  "optional_nostr_event": null,
+  "optional_blockchain_anchor": null,
+  "signatures": {
+    "status": "unsigned"
+  },
+  "generated_at": "2026-12-30T17:00:34+00:00"
+}

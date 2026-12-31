@@ -39,7 +39,7 @@ build_notes: "Latest completion per staff and course pair drives the reminder. T
 
 [← Construction and infrastructure](../README.md) · [Master index](../../../README.md)
 
-**Prototype · 2026-12-30** · [Open the guide and worksheet](../../../../products/OP-202/README.md) · [View package](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-202/OP-202_Training_follow_up.zip)
+**Prototype · 2026-12-30** · [Open the product guide](../../../../products/OP-202/README.md) · [View package](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-202/OP-202_Training_follow_up.zip)
 
 ## Coordinators tracking repeat training by staff code
 
@@ -47,7 +47,7 @@ Use staff and course codes to keep one current reminder per pair. Older completi
 
 Use the original evidence to verify each record. An entry cannot confirm competence or authorisation.
 
-## Try it with fictional data
+## Try the example
 
 Find the two completions for P7. Change the review date from 15 February 2027 to 8 January 2027.
 
@@ -67,4 +67,4 @@ Latest completion per staff and course pair drives the reminder. Tested history,
 
 [Build register](../../../../registry/built-products.csv) · [Source entry SRC-0203](../../../../data/passive-incomes-catalog.csv) · [Trial notes](../../../../registry/prototype-briefs.csv)
 
-The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed service price still need testing.
+The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed price still need testing.

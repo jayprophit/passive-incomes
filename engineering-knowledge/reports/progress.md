@@ -20,11 +20,11 @@
 | Measure | Current count |
 |---|---:|
 | Catalogue entries | 882 |
-| Prototype entries | 189 of 882 (21.43%) |
+| Prototype entries | 194 of 882 (22.00%) |
 | Specifications awaiting implementation | 2 |
-| Ideas awaiting implementation | 691 |
+| Ideas awaiting implementation | 686 |
 | Commercial releases | 0 of 882 |
-| Independently verified prototypes | 0 of 189 |
+| Independently verified prototypes | 0 of 194 |
 
 Some entries share a download. Automated checks cover structure and behaviour. Independent reviews and paid customer trials require separate evidence. The [v3.0.0 snapshot](../checkpoints/2026-12-29-v3.0.0.json) retains the earlier totals.
 

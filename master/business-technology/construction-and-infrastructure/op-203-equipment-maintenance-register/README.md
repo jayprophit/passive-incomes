@@ -39,7 +39,7 @@ build_notes: "Latest entry per asset and task controls its reminder. Tested sepa
 
 [← Construction and infrastructure](../README.md) · [Master index](../../../README.md)
 
-**Prototype · 2026-12-30** · [Open the guide and worksheet](../../../../products/OP-203/README.md) · [View package](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-203/OP-203_Maintenance_register.zip)
+**Prototype · 2026-12-30** · [Open the product guide](../../../../products/OP-203/README.md) · [View package](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-203/OP-203_Maintenance_register.zip)
 
 ## Equipment coordinators reviewing different tasks on one item
 
@@ -47,7 +47,7 @@ Use the same asset code with separate task codes. Check the latest service recor
 
 This supplements the OP-104 asset inventory. Dates are supplied by the user. No service interval or equipment status is inferred.
 
-## Try it with fictional data
+## Try the example
 
 Find both current tasks for A-7 and move the review date from 15 to 22 February 2027.
 
@@ -67,4 +67,4 @@ Latest entry per asset and task controls its reminder. Tested separate tasks and
 
 [Build register](../../../../registry/built-products.csv) · [Source entry SRC-0204](../../../../data/passive-incomes-catalog.csv) · [Trial notes](../../../../registry/prototype-briefs.csv)
 
-The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed service price still need testing.
+The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed price still need testing.

@@ -1,0 +1,14 @@
+{
+  "kind": 30078,
+  "pubkey": "<seller-public-key-if-authorised>",
+  "created_at": 0,
+  "tags": [
+    ["d", "passive-incomes:<OP-ID>:<version>"],
+    ["t", "passive-incomes"],
+    ["t", "product-manifest"],
+    ["subject", "<product title>"]
+  ],
+  "content": "<JSON string of product manifest; unsigned draft template only>",
+  "sig": "",
+  "boundary": "Unsigned template only. No private key, signing, broadcast or wallet requirement. Verify NIP/kind semantics before any live use."
+}

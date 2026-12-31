@@ -4,7 +4,7 @@
 
 **Category:** [Creative technology](../README.md) · **Subject:** Creative audio  
 **Items:** 70 · **Waves:** W1: 3, W3: 64, W4: 2, W5: 1 · **Price span:** £5–£300  
-**Build status:** `idea`: 59, `prototype`: 10, `spec`: 1
+**Build status:** `idea`: 54, `prototype`: 15, `spec`: 1
 
 > Poietek, Universal-Bridge, music, audio, graphics, photography, video, animation, AR/VR
 
@@ -28,7 +28,7 @@
 | [OP-444](op-444-photography-editing-tools/README.md) | Photography editing tools | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
 | [OP-445](op-445-photography-original-presets/README.md) | Photography original presets | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
 | [OP-446](op-446-video-editing-applications/README.md) | Video editing applications | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-446) |
-| [OP-447](op-447-video-effects/README.md) | Video effects | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
+| [OP-447](op-447-video-effects/README.md) | Video effects | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-447) |
 | [OP-448](op-448-motion-templates/README.md) | Motion templates | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-448) |
 | [OP-449](op-449-graphics-design-assets/README.md) | Graphics design assets | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
 | [OP-450](op-450-graphics-software/README.md) | Graphics software | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
@@ -36,17 +36,17 @@
 | [OP-452](op-452-animation-software-tools/README.md) | Animation software tools | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
 | [OP-453](op-453-game-engine-plugins/README.md) | Game engine plugins | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-453) |
 | [OP-454](op-454-original-game-assets/README.md) | Original game assets | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
-| [OP-455](op-455-film-storyboards/README.md) | Film storyboards | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
-| [OP-456](op-456-film-production-tools/README.md) | Film production tools | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
+| [OP-455](op-455-film-storyboards/README.md) | Film storyboards | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-455) |
+| [OP-456](op-456-film-production-tools/README.md) | Film production tools | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-456) |
 | [OP-457](op-457-film-editing-tools/README.md) | Film editing tools | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
-| [OP-458](op-458-3d-models/README.md) | 3D models | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
+| [OP-458](op-458-3d-models/README.md) | 3D models | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-458) |
 | [OP-459](op-459-original-textures/README.md) | Original textures | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-459) |
 | [OP-460](op-460-3d-rendering-tools/README.md) | 3D rendering tools | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
 | [OP-461](op-461-original-books/README.md) | Original books | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
 | [OP-464](op-464-creative-ai-original-content-tools/README.md) | Creative AI original content tools | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
 | [OP-465](op-465-original-virtual-reality-experiences/README.md) | Original virtual reality experiences | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
 | [OP-466](op-466-original-augmented-reality-experiences/README.md) | Original augmented reality experiences | W3 | £5–£100 per asset or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
-| [OP-467](op-467-original-procedural-one-shot-kit/README.md) | Original procedural one-shot kit | W3 | £5–£100 per pack, tool or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
+| [OP-467](op-467-original-procedural-one-shot-kit/README.md) | Original procedural one-shot kit | W3 | £5–£100 per pack, tool or licence | 1–12 weeks | 1–12 weeks | `prototype` | [repository](https://github.com/jayprophit/passive-incomes/tree/main/products/OP-467) |
 | [OP-468](op-468-preset-library/README.md) | Preset library | W3 | £5–£100 per pack, tool or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
 | [OP-469](op-469-audio-project-creation-tool/README.md) | Audio project creation tool | W3 | £5–£100 per pack, tool or licence | 1–12 weeks | 1–12 weeks | `idea` | — |
 | [OP-470](op-470-local-audio-media-persistence/README.md) | Local audio media persistence | W3 | £5–£100 per pack, tool or licence | 1–12 weeks | 1–12 weeks | `idea` | — |

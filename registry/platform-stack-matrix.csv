@@ -445,7 +445,7 @@ OP-443,prototype,plugin_extension,curated,unqualified,unqualified,unqualified
 OP-444,idea,visual_stock,title_plan,unqualified,unqualified,unqualified
 OP-445,idea,audio_sound,title_plan,unqualified,unqualified,unqualified
 OP-446,prototype,web_app,curated,unqualified,unqualified,unqualified
-OP-447,idea,video_motion,title_plan,unqualified,unqualified,unqualified
+OP-447,prototype,video_motion,curated,unqualified,unqualified,unqualified
 OP-448,prototype,video_motion,curated,unqualified,unqualified,unqualified
 OP-449,idea,visual_stock,title_plan,unqualified,unqualified,unqualified
 OP-450,idea,local_software,title_plan,unqualified,unqualified,unqualified
@@ -453,10 +453,10 @@ OP-451,idea,video_motion,title_plan,unqualified,unqualified,unqualified
 OP-452,idea,video_motion,title_plan,unqualified,unqualified,unqualified
 OP-453,prototype,plugin_extension,curated,unqualified,unqualified,unqualified
 OP-454,idea,game_asset,title_plan,unqualified,unqualified,unqualified
-OP-455,idea,video_motion,title_plan,unqualified,unqualified,unqualified
-OP-456,idea,video_motion,title_plan,unqualified,unqualified,unqualified
+OP-455,prototype,video_motion,curated,unqualified,unqualified,unqualified
+OP-456,prototype,web_app,curated,unqualified,unqualified,unqualified
 OP-457,idea,video_motion,title_plan,unqualified,unqualified,unqualified
-OP-458,idea,game_asset,title_plan,unqualified,unqualified,unqualified
+OP-458,prototype,game_asset,curated,unqualified,unqualified,unqualified
 OP-459,prototype,game_asset,curated,unqualified,unqualified,unqualified
 OP-460,idea,visual_stock,division_plan,unqualified,unqualified,unqualified
 OP-461,idea,visual_stock,division_plan,unqualified,unqualified,unqualified
@@ -465,7 +465,7 @@ OP-463,idea,visual_stock,division_plan,unqualified,unqualified,unqualified
 OP-464,idea,visual_stock,division_plan,unqualified,unqualified,unqualified
 OP-465,idea,visual_stock,division_plan,unqualified,unqualified,unqualified
 OP-466,idea,visual_stock,division_plan,unqualified,unqualified,unqualified
-OP-467,idea,audio_sound,title_plan,unqualified,unqualified,unqualified
+OP-467,prototype,audio_sound,curated,unqualified,unqualified,unqualified
 OP-468,idea,audio_sound,title_plan,unqualified,unqualified,unqualified
 OP-469,idea,audio_sound,title_plan,unqualified,unqualified,unqualified
 OP-470,idea,audio_sound,title_plan,unqualified,unqualified,unqualified

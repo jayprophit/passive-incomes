@@ -39,7 +39,7 @@ build_notes: "Chronological quantities tested by item and holder. Omit addresses
 
 [← Small business productivity](../README.md) · [Master index](../../../README.md)
 
-**Prototype · 2026-12-30** · [Open the guide and worksheet](../../../../products/OP-214/README.md) · [View package](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-214/OP-214_Key_handover.zip)
+**Prototype · 2026-12-30** · [Open the product guide](../../../../products/OP-214/README.md) · [View package](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-214/OP-214_Key_handover.zip)
 
 ## The person handing over or collecting keys and fobs
 
@@ -47,7 +47,7 @@ Record each movement against one item code and holder reference. Check the outst
 
 The ledger cannot confirm physical possession. Check the actual return and omit addresses, key photographs and lock details.
 
-## Try it with fictional data
+## Try the example
 
 Ask a host to return two more fobs in the practice file when H1 has only one left. Then ask them to correct the quantity.
 
@@ -67,4 +67,4 @@ Chronological quantities tested by item and holder. Omit addresses and access cr
 
 [Build register](../../../../registry/built-products.csv) · [Source entry SRC-0216](../../../../data/passive-incomes-catalog.csv) · [Trial notes](../../../../registry/prototype-briefs.csv)
 
-The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed service price still need testing.
+The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed price still need testing.

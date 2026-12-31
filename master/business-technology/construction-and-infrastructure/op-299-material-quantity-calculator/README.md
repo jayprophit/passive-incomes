@@ -39,7 +39,7 @@ build_notes: "Actual Python/JS exact arithmetic parity and local HTTP SQLite cre
 
 [← Construction and infrastructure](../README.md) · [Master index](../../../README.md)
 
-**Prototype · 2026-12-30** · [Open the guide and worksheet](../../../../products/OP-299/README.md) · [View package](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-299/OP-299_FieldMeasure_Surface_Material_Estimator.zip)
+**Prototype · 2026-12-30** · [Open the product guide](../../../../products/OP-299/README.md) · [View package](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-299/OP-299_FieldMeasure_Surface_Material_Estimator.zip)
 
 ## Contractors and property maintenance teams
 
@@ -47,7 +47,7 @@ Enter each rectangular area, deduct openings, choose waste allowance and pack co
 
 Planning estimate only; no cutting layout, structural design, installation or automatic purchasing.
 
-## Try it with fictional data
+## Try the example
 
 Compare one known room with a manually checked takeoff.
 
@@ -67,4 +67,4 @@ Actual Python/JS exact arithmetic parity and local HTTP SQLite create/list/resta
 
 [Build register](../../../../registry/built-products.csv) · [Source entry SRC-0309](../../../../data/passive-incomes-catalog.csv) · [Trial notes](../../../../registry/prototype-briefs.csv)
 
-The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed service price still need testing.
+The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed price still need testing.

@@ -39,7 +39,7 @@ build_notes: "Progress uses one unit type per job. Tested equipment hire import 
 
 [← Construction and infrastructure](../README.md) · [Master index](../../../README.md)
 
-**Prototype · 2026-12-30** · [Open the guide and worksheet](../../../../products/OP-201/README.md) · [View package](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-201/OP-201_Job_dashboard.zip)
+**Prototype · 2026-12-30** · [Open the product guide](../../../../products/OP-201/README.md) · [View package](https://github.com/jayprophit/passive-incomes/blob/main/products/OP-201/OP-201_Job_dashboard.zip)
 
 ## Contractors comparing recorded work with a target
 
@@ -47,7 +47,7 @@ Enter completed and planned quantities in the same unit. Check overdue hires lin
 
 Review dates affect reminders. Unit counts and percentages describe the latest entered progress.
 
-## Try it with fictional data
+## Try the example
 
 Change J-41 from 12 to 15 bays complete. Try 21 completed bays against a plan of 20, then cancel the edit.
 
@@ -67,4 +67,4 @@ Progress uses one unit type per job. Tested equipment hire import and date-based
 
 [Build register](../../../../registry/built-products.csv) · [Source entry SRC-0202](../../../../data/passive-incomes-catalog.csv) · [Trial notes](../../../../registry/prototype-briefs.csv)
 
-The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed service price still need testing.
+The catalogue CSV preserves the original price estimates and planning status alongside the current build columns. Demand and the proposed price still need testing.
